@@ -1,0 +1,77 @@
+{
+  "fuente": "Wikipedia ES, fichas de línea (color_hex, flota) y características (rodadura); acceso 2026-12-14; licencia CC BY-SA",
+  "lineas": {
+    "1": {
+      "color_nombre": "Rosa",
+      "color_hex": "#F04E98",
+      "rodadura": "neumática",
+      "tren_referencia": "NM-16 / NM-22"
+    },
+    "2": {
+      "color_nombre": "Azul",
+      "color_hex": "#0068C5",
+      "rodadura": "neumática",
+      "tren_referencia": "NM-02"
+    },
+    "3": {
+      "color_nombre": "Verde olivo",
+      "color_hex": "#AF9800",
+      "rodadura": "neumática",
+      "tren_referencia": "NM-79 / NM-83A / NE-92"
+    },
+    "4": {
+      "color_nombre": "Cian",
+      "color_hex": "#6BBBAE",
+      "rodadura": "neumática",
+      "tren_referencia": "NM-73AR / NM-73BR"
+    },
+    "5": {
+      "color_nombre": "Amarilla",
+      "color_hex": "#FFD100",
+      "rodadura": "neumática",
+      "tren_referencia": "MP-68R93 / NM-73AR"
+    },
+    "6": {
+      "color_nombre": "Roja",
+      "color_hex": "#DA291C",
+      "rodadura": "neumática",
+      "tren_referencia": "NM-73 / NC-82 / NM-83A"
+    },
+    "7": {
+      "color_nombre": "Naranja",
+      "color_hex": "#E87722",
+      "rodadura": "neumática",
+      "tren_referencia": "NM-73BR / NM-79 / NM-83 / NM-02"
+    },
+    "8": {
+      "color_nombre": "Verde",
+      "color_hex": "#009A44",
+      "rodadura": "neumática",
+      "tren_referencia": "NM-79 / MP-82"
+    },
+    "9": {
+      "color_nombre": "Café",
+      "color_hex": "#512F2E",
+      "rodadura": "neumática",
+      "tren_referencia": "NM-79 / NC-82 / NM-83"
+    },
+    "A": {
+      "color_nombre": "Morada",
+      "color_hex": "#981D97",
+      "rodadura": "férrea",
+      "tren_referencia": "FM-86 / FE-07"
+    },
+    "B": {
+      "color_nombre": "Verde y gris",
+      "color_hex": "#B1B3B3",
+      "rodadura": "neumática",
+      "tren_referencia": "MP-68R93 / MP-68R96B"
+    },
+    "12": {
+      "color_nombre": "Dorada",
+      "color_hex": "#B0A32A",
+      "rodadura": "férrea",
+      "tren_referencia": "FE-10"
+    }
+  }
+}

@@ -1,0 +1,789 @@
+{{Ficha de transporte público
+|nombre          = Línea B<br><small>Metro de la Ciudad de México</small>
+|logo            = MetroDF Línea B.svg
+|color_título    = #00843D
+|color_texto     = white
+|color_fondo     = #B1B3B3
+|imagen          = Metro_Mexico_DF_MP68_R93_01.jpg
+|tamaño_imagen   = 300px
+
+|ubicación       = [[Ciudad de México]]<br>[[Estado de México]]
+|área_abastecida = [[Municipio de Ecatepec de Morelos|Ecatepec]]<br/>[[Nezahualcóyotl (Estado de México)|Nezahualcóyotl]]<br/>[[Gustavo A. Madero (Ciudad de México)|Gustavo A. Madero]]<br/>[[Venustiano Carranza (Ciudad de México)|Venustiano Carranza]]<br/>[[Cuauhtémoc (Ciudad de México)|Cuauhtémoc]]
+
+|tipo            = [[Metro (sistema de transporte)|Metro]] 
+|sistema         = [[Metro de la Ciudad de México]]
+|correspondencia = *{{FFCC|MMexico 3|M}} [[Guerrero (estación)|Guerrero]]<br>
+*{{FFCC|MMexico 4|M}} [[Morelos (estación)|Morelos]]
+*{{FFCC|MMexico 5|M}} [[Oceanía (estación)|Oceanía]]
+*{{FFCC|MMexico 8|M}} [[Garibaldi/Lagunilla (estación)|Garibaldi/Lagunilla]]
+*{{FFCC|MMexico 1|M}} [[San Lázaro (estación)|San Lázaro]]
+
+|inauguración    = 15 de diciembre de 1999 <br> ({{edad|15|12|1999}})<br>{{small|([[Villa de Aragón (estación)|Villa de Aragón]]-[[Buenavista (estación)|Buenavista]])}}
+|ampliación      = 30 de noviembre de 2000 <br> ({{edad|30|11|2000}})<br>{{small|([[Villa de Aragón (estación)|Villa de Aragón]]-[[Ciudad Azteca (estación)|Ciudad Azteca]])}}
+|inicio          = [[Ciudad Azteca (estación)|Ciudad Azteca]]
+|fin             = [[Buenavista (estación)|Buenavista]]
+
+|longitud        = 23.722 km
+|vías            = 2
+|estaciones      = 21
+|características = '''Sistema de rodaje:''' neumático<br/>'''Posición de estaciones:'''<br/>Superficie {{small|(Ciudad Azteca-Deportivo Oceanía)}}<br/>Viaducto Elevado {{small|(Oceanía-San Lázaro)}}<br/>Cajón subterráneo {{small|(Morelos-Buenavista)}}
+|flota           = [[MP-68]]R93 y [[MP-68]]R96B <ref>{{cita web |url=http://www.metro.df.gob.mx/operacion/index.html |título=Copia archivada |fechaacceso=18 de enero de 2012 |urlarchivo=https://web.archive.org/web/20120128094737/http://www.metro.df.gob.mx/operacion/index.html |fechaarchivo=28 de enero de 2012 }}</ref>
+|pasajeros       = 87&nbsp;519&nbsp;002 (2021)
+|operador        = Sistema de Transporte Colectivo
+| mapframe = {{switcher
+| <mapframe width="290" height="240" zoom="11" latitude="19.48" longitude="-99.09" align="center">
+[
+  {
+    "type": "ExternalData",
+    "service": "geoline",
+    "ids": "Q3239062",
+    "properties": {
+      "stroke": "#B1B3B3",
+      "stroke-width": 4
+    }
+  },
+  {
+    "type": "Feature",
+    "geometry": {
+      "type": "Point",
+      "coordinates": [-99.15264, 19.44622]
+    },
+    "properties": {
+      "title": "Buenavista",
+      "marker-color": "#B1B3B3",
+      "marker-symbol": "rail-metro"
+    }
+  },
+  {
+    "type": "Feature",
+    "geometry": {
+      "type": "Point",
+      "coordinates": [-99.14514, 19.44495]
+    },
+    "properties": {
+      "title": "Guerrero",
+      "marker-color": "#B1B3B3",
+      "marker-symbol": "rail-metro"
+    }
+  },
+  {
+    "type": "Feature",
+    "geometry": {
+      "type": "Point",
+      "coordinates": [-99.13876, 19.44398]
+    },
+    "properties": {
+      "title": "Garibaldi/Lagunilla",
+      "marker-color": "#B1B3B3",
+      "marker-symbol": "rail-metro"
+    }
+  },
+  {
+    "type": "Feature",
+    "geometry": {
+      "type": "Point",
+      "coordinates": [-99.13184, 19.44331]
+    },
+    "properties": {
+      "title": "Lagunilla",
+      "marker-color": "#B1B3B3",
+      "marker-symbol": "rail-metro"
+    }
+  },
+  {
+    "type": "Feature",
+    "geometry": {
+      "type": "Point",
+      "coordinates": [-99.12418, 19.44279]
+    },
+    "properties": {
+      "title": "Tepito",
+      "marker-color": "#B1B3B3",
+      "marker-symbol": "rail-metro"
+    }
+  },
+  {
+    "type": "Feature",
+    "geometry": {
+      "type": "Point",
+      "coordinates": [-99.11966, 19.43932]
+    },
+    "properties": {
+      "title": "Morelos",
+      "marker-color": "#B1B3B3",
+      "marker-symbol": "rail-metro"
+    }
+  },
+  {
+    "type": "Feature",
+    "geometry": {
+      "type": "Point",
+      "coordinates": [-99.11293, 19.43243]
+    },
+    "properties": {
+      "title": "San Lázaro",
+      "marker-color": "#B1B3B3",
+      "marker-symbol": "rail-metro"
+    }
+  },
+  {
+    "type": "Feature",
+    "geometry": {
+      "type": "Point",
+      "coordinates": [-99.10369, 19.43662]
+    },
+    "properties": {
+      "title": "Ricardo Flores Magón",
+      "marker-color": "#B1B3B3",
+      "marker-symbol": "rail-metro"
+    }
+  },
+  {
+    "type": "Feature",
+    "geometry": {
+      "type": "Point",
+      "coordinates": [-99.09455, 19.44072]
+    },
+    "properties": {
+      "title": "Romero Rubio",
+      "marker-color": "#B1B3B3",
+      "marker-symbol": "rail-metro"
+    }
+  },
+  {
+    "type": "Feature",
+    "geometry": {
+      "type": "Point",
+      "coordinates": [-99.08718, 19.44579]
+    },
+    "properties": {
+      "title": "Oceanía",
+      "marker-color": "#B1B3B3",
+      "marker-symbol": "rail-metro"
+    }
+  },
+  {
+    "type": "Feature",
+    "geometry": {
+      "type": "Point",
+      "coordinates": [-99.07925, 19.45105]
+    },
+    "properties": {
+      "title": "Deportivo Oceanía",
+      "marker-color": "#B1B3B3",
+      "marker-symbol": "rail-metro"
+    }
+  },
+  {
+    "type": "Feature",
+    "geometry": {
+      "type": "Point",
+      "coordinates": [-99.06935, 19.45808]
+    },
+    "properties": {
+      "title": "Bosque de Aragón",
+      "marker-color": "#B1B3B3",
+      "marker-symbol": "rail-metro"
+    }
+  },
+  {
+    "type": "Feature",
+    "geometry": {
+      "type": "Point",
+      "coordinates": [-99.0614, 19.46167]
+    },
+    "properties": {
+      "title": "Villa de Aragón",
+      "marker-color": "#B1B3B3",
+      "marker-symbol": "rail-metro"
+    }
+  },
+  {
+    "type": "Feature",
+    "geometry": {
+      "type": "Point",
+      "coordinates": [-99.05465, 19.47284]
+    },
+    "properties": {
+      "title": "Nezahualcóyotl",
+      "marker-color": "#B1B3B3",
+      "marker-symbol": "rail-metro"
+    }
+  },
+  {
+    "type": "Feature",
+    "geometry": {
+      "type": "Point",
+      "coordinates": [-99.049, 19.48568]
+    },
+    "properties": {
+      "title": "Impulsora",
+      "marker-color": "#B1B3B3",
+      "marker-symbol": "rail-metro"
+    }
+  },
+  {
+    "type": "Feature",
+    "geometry": {
+      "type": "Point",
+      "coordinates": [-99.04681, 19.49065]
+    },
+    "properties": {
+      "title": "Río de los Remedios",
+      "marker-color": "#B1B3B3",
+      "marker-symbol": "rail-metro"
+    }
+  },
+  {
+    "type": "Feature",
+    "geometry": {
+      "type": "Point",
+      "coordinates": [-99.04208, 19.50148]
+    },
+    "properties": {
+      "title": "Múzquiz",
+      "marker-color": "#B1B3B3",
+      "marker-symbol": "rail-metro"
+    }
+  },
+  {
+    "type": "Feature",
+    "geometry": {
+      "type": "Point",
+      "coordinates": [-99.03606, 19.51513]
+    },
+    "properties": {
+      "title": "Ecatepec",
+      "marker-color": "#B1B3B3",
+      "marker-symbol": "rail-metro"
+    }
+  },
+  {
+    "type": "Feature",
+    "geometry": {
+      "type": "Point",
+      "coordinates": [-99.03337, 19.52131]
+    },
+    "properties": {
+      "title": "Olímpica",
+      "marker-color": "#B1B3B3",
+      "marker-symbol": "rail-metro"
+    }
+  },
+  {
+    "type": "Feature",
+    "geometry": {
+      "type": "Point",
+      "coordinates": [-99.0302, 19.52848]
+    },
+    "properties": {
+      "title": "Plaza Aragón",
+      "marker-color": "#B1B3B3",
+      "marker-symbol": "rail-metro"
+    }
+  },
+  {
+    "type": "Feature",
+    "geometry": {
+      "type": "Point",
+      "coordinates": [-99.02751, 19.53451]
+    },
+    "properties": {
+      "title": "Ciudad Azteca",
+      "marker-color": "#B1B3B3",
+      "marker-symbol": "rail-metro"
+    }
+  }
+]
+</mapframe>
+| Mostrar mapa interactivo
+| {{Routemap
+|title=Línea B del Metro de la Ciudad de México
+|title-color=#000000
+|title-bg=#B1B3B3
+|legend=metro
+|map=
+uKBHFa~~[[Ciudad Azteca (estación)|Ciudad Azteca]]
+uHST~~[[Plaza Aragón (estación)|Plaza Aragón]]
+uHST~~[[Olímpica (estación)|Olímpica]]
+uHST~~[[Ecatepec (estación)|Ecatepec]]
+uHST~~[[Múzquiz (estación)|Múzquiz]]
+uHST~~[[Río de los Remedios (estación)|Río de los Remedios]]
+uHST~~[[Impulsora (estación)|Impulsora]]
+uHST~~[[Nezahualcóyotl (estación)|Nezahualcóyotl]]
+uHST~~[[Villa de Aragón (estación)|Villa de Aragón]]
+uHST~~[[Bosque de Aragón (estación)|Bosque de Aragón]]
+uHST~~[[Deportivo Oceanía (estación)|Deportivo Oceanía]]
+[[Archivo:MetroDF Línea 5.svg|15px|link=Línea 5 del Metro de la Ciudad de México]]! !uhINTa~~[[Oceanía (estación)|Oceanía]]
+uhHST~~[[Romero Rubio (estación)|Romero Rubio]]
+uhHST~~[[Ricardo Flores Magón (estación)|Ricardo Flores Magón]]
+[[Archivo:MetroDF Línea 1.svg|15px|link=Línea 1 del Metro de la Ciudad de México]]! !uhINTe~~[[San Lázaro (estación)|San Lázaro]]
+utSTRa
+[[Archivo:MetroDF Línea 4.svg|15px|link=Línea 4 del Metro de la Ciudad de México]]! !utINT~~[[Morelos (estación)|Morelos]]
+utHST~~[[Tepito (estación)|Tepito]]
+utHST~~[[Lagunilla (estación)|Lagunilla]]
+[[Archivo:MetroDF Línea 8.svg|15px|link=Línea 8 del Metro de la Ciudad de México]]! !utINT~~[[Garibaldi/Lagunilla (estación)|Garibaldi/Lagunilla]]
+[[Archivo:MetroDF Línea 3.svg|15px|link=Línea 3 del Metro de la Ciudad de México]]! !utINT~~[[Guerrero (estación)|Guerrero]]
+utKBHFe~~[[Buenavista (estación)|Buenavista]]
+}}
+| Mostrar esquema
+}}
+|líneas_relacionadas = {{FFCC|MMexico 1|M}} {{FFCC|MMexico 2|M}} {{FFCC|MMexico 3|M}} {{FFCC|MMexico 4|M}} {{FFCC|MMexico 5|M}} {{FFCC|MMexico 6|M}} {{FFCC|MMexico 7|M}} {{FFCC|MMexico 8|M}} {{FFCC|MMexico 9|M}} {{FFCC|MMexico 12|M}} {{FFCC|MMexico A|M}}
+|anterior=[[Línea 8 del Metro de la Ciudad de México|Línea 8]]
+|siguiente=[[Línea 12 del Metro de la Ciudad de México|Línea 12]]
+}}
+
+La '''Línea B''' del [[Metro de la Ciudad de México]] es una de las doce [[Anexo:Líneas del Metro de la Ciudad de México|líneas del Metro]] de la [[Ciudad de México|capital de México]]. Fue inaugurada el 15 de diciembre de 1999 y es la decimoprimera línea en incorporarse al sistema. Está integrada por 21 estaciones y 23.7 kilómetros de vías. Abarca las alcaldías [[Cuauhtémoc (Ciudad de México)|Cuauhtémoc]], [[Venustiano Carranza (Ciudad de México)|Venustiano Carranza]] y [[Gustavo A. Madero (Ciudad de México)|Gustavo A. Madero]] de la Ciudad de México, así como los municipios de [[Municipio de Nezahualcóyotl|Nezahualcóyotl]] y [[Municipio de Ecatepec de Morelos|Ecatepec]] del [[Estado de México]]. Tiene correspondencia con cinco líneas del Metro y sus colores distintivos son el verde oscuro y el plateado, es la única línea en usar dos colores identificativos.<ref name=":0">{{Cita web|url=https://www.metro.cdmx.gob.mx/la-red/linea-b|título=Línea B|fechaacceso=2023-12-19|sitioweb=Metro de la Ciudad de México}}</ref> En 2021 fue la cuarta línea con mayor afluencia de la red, con 87.5 millones de pasajeros.<ref name="Sin_nombre-pEun-1">{{cita web|url=https://metro.cdmx.gob.mx/afluencia-estacion-por-linea_2021|título=Afluencia de estación por línea 2021|fechaacceso=14 de mayo de 2022|autor=|enlaceautor=|fecha=|sitioweb=|editor=|editorial=|idioma=|urlarchivo=https://web.archive.org/web/20220307203941/https://metro.cdmx.gob.mx/afluencia-estacion-por-linea_2021|fechaarchivo=7 de marzo de 2022}}</ref>
+
+==Historia==
+La construcción de la línea fue planeada en 1993. Inicialmente iba a ser nombrada «línea 10», aunque fue renombrada como «Línea B» para ajustar su denominación a la otorgada a la [[Línea A del Metro de la Ciudad de México|Línea A]], inaugurada en 1991. Su construcción inició en octubre de 1994 y fue detenida poco después a causa de la [[Crisis económica en México de 1994|crisis económica de 1994]]. La construcción de la línea fue rechazada por los habitantes de la colonia [[Santa María la Ribera]], que afirmaban que los trabajos de edificación dañarían a los edificios cercanos. La inauguración de la línea estaba estimada en 1997, sin embargo, para esa fecha la construcción apenas iba a la mitad.<ref>{{Cita publicación|url=http://www.scielo.org.mx/scielo.php?script=sci_abstract&pid=S1405-10792018000300089&lng=es&nrm=iso&tlng=es|título=Decisiones e implementación en la construcción de las primeras once líneas de la red del Metro en la Ciudad de México: Hacia la desorganización del metro (1967-2000)|apellidos=Blancas Ramírez|nombre=Silvia|apellidos2=Hernández Rojo|nombre2=Marcos|fecha=2018-12|publicación=Gestión y política pública|volumen=27|número=3|páginas=89–125|fechaacceso=2023-12-19|idioma=es|issn=1405-1079|doi=10.29265/gypp.v27i3.450|apellidos3=Arellano Gault|nombre3=David|apellidos4=Blancas Ramírez|nombre4=Silvia|apellidos5=Hernández Rojo|nombre5=Marcos|apellidos6=Arellano Gault|nombre6=David}}</ref><ref>{{Cita web|url=https://archivo.eluniversal.com.mx/ciudad/20017.html|título=Abrirán en tres días la línea "B"|fechaacceso=2023-12-19|fecha=27 de noviembre de 2000|sitioweb=El Universal}}</ref> El proyecto original de la línea incluía la estación «Penitenciaría», ubicada entre las estaciones [[San Lázaro (estación del Metro de la Ciudad de México)|San Lázaro]] y [[Morelos (estación)|Morelos]], la cual no fue construida.<ref>{{Cita web|url=https://www.imagenradio.com.mx/estaciones-del-metro-que-nunca-se-construyeron-en-las-viejas-lineas|título=Estaciones del metro que nunca se construyeron en las viejas líneas|fechaacceso=2023-12-19|fecha=2023-03-10|sitioweb=Imagen Radio 90.5|idioma=es}}</ref>
+
+La línea B fue inaugurada el 15 de diciembre de 1999 por el [[presidente de México]], [[Ernesto Zedillo]], y la [[Jefe de Gobierno de Ciudad de México|Jefa de Gobierno del Distrito Federal]], [[Rosario Robles]]. Estaba integrada por 13 estaciones en el tramo [[Buenavista (estación)|Buenavista]]-[[Villa de Aragón (estación)|Villa de Aragón]], y se extendía por 12.1 kilómetros. El 30 de noviembre de 2000 fue inaugurada la ampliación de la línea, con 11.5 kilómetros adicionales y la apertura de ocho estaciones más hasta la terminal norte, [[Ciudad Azteca (estación)|Ciudad Azteca]].<ref name=":0" /> Durante la inauguración, el [[gobernador del Estado de México]], [[Arturo Montiel Rojas]], propuso que la estación «[[Nezahualcóyotl (estación)|Continentes]]» fuese renombrada como «Nezahualcóyotl» para hacer referencia al municipio en que está ubicada.<ref>{{Cita web|url=https://www.jornada.com.mx/2000/12/01/043n1cap.html|título=Cumple norma la línea B: reporte de Systra|fechaacceso=2023-12-19|autor=Laura Gómez Flores y Javier Salinas|fecha=1 de diciembre de 2000|sitioweb=www.jornada.com.mx}}</ref>La propuesta fue aplicada en 2002.<ref name=":1" />
+
+== Estaciones ==
+{| class="wikitable col7izq" width=75% style="text-align:center; font-size:90% "
+! width=15%|Estación<ref>{{cita web |url=https://www.metro.cdmx.gob.mx/la-red/linea |título=Línea A del Metro de la Ciudad de México |fecha=2022 |fechaacceso=1 de agosto de 2022 |editorial=[[Metro de la Ciudad de México]] }}</ref>
+! width=10%|Iconografía
+! width=15%|Inauguración
+! width=10%|Ubicación
+! width=10%|Tipo de estación
+! width=10%|Construcción
+! width=20%|Conexiones
+|-
+| '''[[Ciudad Azteca (estación)|Ciudad Azteca]]'''
+| Glifo de [[México-Tenochtitlan|Tenochtitlán]]
+| 30 de noviembre de 2000
+| [[Ecatepec]]
+| Terminal
+| Superficie
+| '''Otros servicios'''
+* [[Archivo:Movilidad Integrada (logo) Órgano Regulador de Transporte (CETRAM).svg|15px]] CETRAM Ciudad Azteca
+* [[File:Logo_Mexibús_Movimex.png |15px|link=Mexibús]] [[Archivo:Mexibús Línea I logo.png|15x15px]] Ciudad Azteca
+|-
+| '''[[Plaza Aragón (estación)|Plaza Aragón]]'''
+| Puesto de Mercado
+| 30 de noviembre de 2000
+| [[Ecatepec]]
+| Paso
+| Superficie
+|
+|-
+| '''[[Olímpica (estación)|Olímpica]]'''
+| [[Anillos olímpicos]]
+| 30 de noviembre de 2000
+| [[Ecatepec]]
+| Paso
+| Superficie
+|
+|-
+| '''[[Ecatepec (estación)|Ecatepec]]'''
+| Glifo de [[Ecatepec]]
+| 30 de noviembre de 2000
+| [[Ecatepec]]
+| Paso
+| Superficie
+|
+|-
+| '''[[Múzquiz (estación)|Múzquiz]]'''
+| Busto de [[Melchor Múzquiz]]
+| 30 de noviembre de 2000
+| [[Ecatepec]]
+| Paso
+| Superficie
+|'''Otros servicios'''
+* [[Archivo:Movilidad_Integrada_(logo)_Red_de_Autobuses_de_la_CDMX.svg|15x15px]] Ruta: Z4-G
+|-
+| '''[[Río de los Remedios (estación)|Río de los Remedios]]'''
+| Barco
+| 30 de noviembre de 2000
+| [[Nezahualcóyotl (estado de México)|Nezahualcóyotl]]
+| Paso
+| Superficie
+|'''Otros servicios'''
+* [[Archivo:Movilidad Integrada (logo) Órgano Regulador de Transporte (CETRAM).svg|15px]] CETRAM Río de los Remedios
+* [[Archivo:Movilidad_Integrada_(logo)_Red_de_Autobuses_de_la_CDMX.svg|15x15px]] Ruta: Z4-I <small>(a distancia)</small>
+|-
+| '''[[Impulsora (estación)|Impulsora]]'''
+| Carreta sobre el casco de una hacienda 
+| 30 de noviembre de 2000
+| [[Nezahualcóyotl (estado de México)|Nezahualcóyotl]]
+| Paso
+| Superficie
+|'''Otros servicios'''
+* [[Archivo:Movilidad_Integrada_(logo)_Red_de_Autobuses_de_la_CDMX.svg|15x15px]] Ruta: Z4-I
+|-
+| '''[[Nezahualcóyotl (estación)|Nezahualcóyotl]]'''
+| Glifo de [[Nezahualcóyotl]]
+| 30 de noviembre de 2000
+| [[Nezahualcóyotl (estado de México)|Nezahualcóyotl]]
+| Paso
+| Superficie
+|'''Otros servicios'''
+* [[Archivo:Movilidad_Integrada_(logo)_Red_de_Autobuses_de_la_CDMX.svg|15x15px]] Ruta: Z4-A
+|-
+| '''[[Villa de Aragón (estación)|Villa de Aragón]]'''
+| Tres casas
+| 15 de diciembre de 1999
+| [[Gustavo A. Madero (Ciudad de México)|Gustavo A. Madero]]
+| Paso
+| Superficie
+| '''Otros servicios'''
+* [[Archivo:Movilidad Integrada (logo) Metrobús de la CDMX.svg|15px]] [[Archivo:Mexico City Metrobús Line 6 icon.svg|15px]] Villa de Aragón
+* [[Archivo:Movilidad_Integrada_(logo)_Red_de_Autobuses_de_la_CDMX.svg|15x15px]] Rutas: 15-A, 15-C
+|-
+| '''[[Bosque de Aragón (estación)|Bosque de Aragón]]'''
+| Tres árboles
+| 15 de diciembre de 1999
+| [[Gustavo A. Madero (Ciudad de México)|Gustavo A. Madero]]
+| Paso
+| Superficie
+|
+|-
+| '''[[Deportivo Oceanía (estación)|Deportivo Oceanía]]'''
+| Koala con pelota de fútbol
+| 15 de diciembre de 1999
+| [[Gustavo A. Madero (Ciudad de México)|Gustavo A. Madero]]
+| Paso
+| Superficie
+|'''Otros servicios'''
+* [[Archivo:Movilidad_Integrada_(logo)_Red_de_Transporte_de_Pasajeros.svg|15x15px]] Rutas: 11-A, 12, 43
+* [[Archivo:Movilidad_Integrada_(logo)_Red_de_Autobuses_de_la_CDMX.svg|15x15px]] Rutas: 7-B, 7-D, Z4-J
+|-
+| '''[[Oceanía (estación)|Oceanía]]'''
+| Canguro
+| 15 de diciembre de 1999
+| [[Gustavo A. Madero (Ciudad de México)|Gustavo A. Madero]]
+| Correspondencia
+| Elevado
+| '''Correspondencia'''
+* [[Archivo:MetroDF_Línea_5.svg|15px]] [[Línea 5 del Metro de la Ciudad de México|Línea 5]]
+
+'''Otros servicios'''
+
+* [[Archivo:Logo_de_los_Servicio_de_Transportes_Eléctricos_de_la_Ciudad_de_México.svg|15x15px]] [[Archivo:Línea_4_del_Trolebús_de_la_Ciudad_de_México.svg|15x15px]] Oceanía
+* [[Archivo:Movilidad_Integrada_(logo)_Red_de_Transporte_de_Pasajeros.svg|15x15px]] Rutas: 43, 200
+* [[Archivo:Movilidad_Integrada_(logo)_Red_de_Autobuses_de_la_CDMX.svg|15x15px]] Rutas: 10-D, 20-B, Z4-I <small>(a distancia)</small>, Z4-J <small>(a distancia)</small>
+|-
+| '''[[Romero Rubio (estación)|Romero Rubio]]'''
+| Busto de [[Manuel Romero Rubio]]
+| 15 de diciembre de 1999
+| [[Venustiano Carranza (Ciudad de México)|Venustiano Carranza]]
+| Paso
+| Elevado
+|'''Otros servicios'''
+* [[Archivo:Movilidad_Integrada_(logo)_Red_de_Autobuses_de_la_CDMX.svg|15x15px]] Rutas: Z4-G, Z4-I, Z4-J
+* [[Archivo:Movilidad_Integrada_(logo)_Red_de_Transporte_de_Pasajeros.svg|15x15px]] Rutas: 10-B, 18
+|-
+| '''[[Ricardo Flores Magón (estación)|Ricardo Flores Magón]]'''
+| Busto de [[Ricardo Flores Magón]]
+| 15 de diciembre de 1999
+| [[Venustiano Carranza (Ciudad de México)|Venustiano Carranza]]
+| Paso
+| Elevado
+|'''Otros servicios'''
+* [[Archivo:Movilidad_Integrada_(logo)_Red_de_Autobuses_de_la_CDMX.svg|15x15px]] Ruta: Z4-H
+|-
+| '''[[San Lázaro (estación)|San Lázaro]]'''
+| Locomotora de vapor
+| 15 de diciembre de 1999
+| [[Venustiano Carranza (Ciudad de México)|Venustiano Carranza]]
+| Correspondencia
+| Elevado
+| '''Correspondencia'''
+* [[Archivo:MetroDF Línea 1.svg|15px]] [[Línea 1 del Metro de la Ciudad de México|Línea 1]]
+'''Otros servicios'''
+* [[Archivo:Movilidad Integrada (logo) Órgano Regulador de Transporte (CETRAM).svg|15px]] CETRAM San Lázaro
+* [[Archivo:Movilidad Integrada (logo) Metrobús de la CDMX.svg|15px]] [[Archivo:Mexico City Metrobús Line 4 icon.svg|15px]] San Lázaro
+* [[Archivo:Movilidad Integrada (logo) Metrobús de la CDMX.svg|15px]] [[Archivo:Mexico City Metrobús Line 5 icon.svg|15px]] San Lázaro
+* [[Archivo:Movilidad_Integrada_(logo)_Red_de_Autobuses_de_la_CDMX.svg|15x15px]] Rutas: Z4-G, Z4-H
+* [[Archivo:Bus-logo.svg|15px]] [[Terminal de Autobuses de Pasajeros de Oriente]]
+|-
+| '''[[Morelos (estación)|Morelos]]'''
+| Busto de [[José María Morelos]]
+| 15 de diciembre de 1999
+| [[Venustiano Carranza (Ciudad de México)|Venustiano Carranza]]
+| Correspondencia
+| Subterráneo
+| '''Correspondencia'''
+* [[Archivo:MetroDF Línea 4.svg|15px]] [[Línea 4 del Metro de la Ciudad de México|Línea 4]]
+
+'''Otros servicios'''
+
+* [[Archivo:Movilidad_Integrada_(logo)_Metrobús_de_la_CDMX.svg|15x15px]] [[Archivo:Mexico_City_Metrobús_Line_4_icon.svg|15x15px]] Morelos <small>(a distancia)</small>
+* [[Archivo:Movilidad_Integrada_(logo)_Red_de_Transporte_de_Pasajeros.svg|15x15px]] Rutas: 18, 37
+* [[Archivo:Movilidad_Integrada_(logo)_Red_de_Autobuses_de_la_CDMX.svg|15x15px]] Rutas: 5-A, 10-E, Z4-E
+|-
+| '''[[Tepito (estación)|Tepito]]'''
+| [[Guantes de boxeo|Guante de boxeo]]
+| 15 de diciembre de 1999
+| [[Cuauhtémoc (Ciudad de México)|Cuauhtémoc]]
+| Paso
+| Subterráneo
+|'''Otros servicios'''
+* [[Archivo:Movilidad_Integrada_(logo)_Red_de_Transporte_de_Pasajeros.svg|15x15px]] Rutas: 18, 33
+* [[Archivo:Movilidad_Integrada_(logo)_Red_de_Autobuses_de_la_CDMX.svg|15x15px]] Rutas: 10-E, 11-C, Z4-E
+|-
+| '''[[Lagunilla (estación)|Lagunilla]]'''
+| Pato silvestre 
+| 15 de diciembre de 1999
+| [[Cuauhtémoc (Ciudad de México)|Cuauhtémoc]]
+| Paso
+| Subterráneo
+|'''Otros servicios'''
+* [[Archivo:Movilidad_Integrada_(logo)_Red_de_Transporte_de_Pasajeros.svg|15x15px]] Ruta 18
+* [[Archivo:Movilidad_Integrada_(logo)_Red_de_Autobuses_de_la_CDMX.svg|15x15px]] Rutas: 10-E, 11-C
+|-
+| '''[[Garibaldi/Lagunilla (estación)|Garibaldi/Lagunilla]]'''
+| Guitarra con [[sarape]]
+| 15 de diciembre de 1999
+| [[Cuauhtémoc (Ciudad de México)|Cuauhtémoc]]
+| Correspondencia
+| Subterráneo
+| '''Correspondencia'''
+* [[Archivo:MetroDF Línea 8.svg|15px]] [[Línea 8 del Metro de la Ciudad de México|Línea 8]]
+
+'''Otros servicios'''
+
+* [[Archivo:Movilidad_Integrada_(logo)_Metrobús_de_la_CDMX.svg|15x15px]] [[Archivo:Mexico_City_Metrobús_Line_7_icon.svg|15x15px]] Garibaldi
+* [[Archivo:Logo_de_los_Servicio_de_Transportes_Eléctricos_de_la_Ciudad_de_México.svg|15x15px]] [[Archivo:Línea 1 del Trolebús de la Ciudad de México.svg|15x15px]] Luna <small>(a distancia)</small>
+* [[Archivo:Logo_de_los_Servicio_de_Transportes_Eléctricos_de_la_Ciudad_de_México.svg|15x15px]] [[Archivo:Línea_5_del_Trolebús_de_la_Ciudad_de_México.svg|15x15px]] Garibaldi
+* [[Archivo:Movilidad_Integrada_(logo)_Red_de_Transporte_de_Pasajeros.svg|15x15px]] Rutas: 18, 27-A
+* [[Archivo:Movilidad_Integrada_(logo)_Red_de_Autobuses_de_la_CDMX.svg|15x15px]] Rutas: 10-E, 11-C
+|-
+| '''[[Guerrero (estación)|Guerrero]]'''
+| Busto de [[Vicente Guerrero]]
+| 15 de diciembre de 1999
+| [[Cuauhtémoc (Ciudad de México)|Cuauhtémoc]]
+| Correspondencia
+| Subterráneo
+| '''Correspondencia'''
+* [[Archivo:MetroDF Línea 3.svg|15px]] [[Línea 3 del Metro de la Ciudad de México|Línea 3]]
+
+'''Otros servicios'''
+
+* [[Archivo:Movilidad_Integrada_(logo)_Metrobús_de_la_CDMX.svg|15x15px]] [[Archivo:Mexico_City_Metrobús_Line_3_icon.svg|15x15px]] Guerrero
+* [[Archivo:Movilidad_Integrada_(logo)_Red_de_Autobuses_de_la_CDMX.svg|15x15px]] Rutas: 10-E, 11-C
+|-
+| '''[[Buenavista (estación)|Buenavista]]'''
+| Locomotora
+| 15 de diciembre de 1999
+| [[Cuauhtémoc (Ciudad de México)|Cuauhtémoc]]
+| Terminal
+| Subterráneo
+| '''Otros servicios'''
+* [[Archivo:Movilidad Integrada (logo) Órgano Regulador de Transporte (CETRAM).svg|15px]] CETRAM Buenavista
+* [[Archivo:Ferrocarril Suburbano.svg|15px]] [[Archivo:Logo del Sistema 1 del Tren suburbano del valle de México.svg|15x15px]] [[Buenavista (estación Ferrocarril Suburbano de la Zona Metropolitana del Valle de México)|Buenavista]]
+* [[Archivo:Movilidad_Integrada_(logo)_EcoBici.svg|15x15px]] Alquiler de Ecobici
+* [[Archivo:Movilidad_Integrada_(logo)_Metrobús_de_la_CDMX.svg|15px]] [[Archivo:Mexico City Metrobús Line 1 icon.svg|15px]] Buenavista
+* [[Archivo:Movilidad_Integrada_(logo)_Metrobús_de_la_CDMX.svg|15px]] [[Archivo:Mexico City Metrobús Line 3 icon.svg|15px]] Buenavista
+* [[Archivo:Movilidad_Integrada_(logo)_Metrobús_de_la_CDMX.svg|15px]] [[Archivo:Mexico City Metrobús Line 4 icon.svg|15px]] Buenavista
+* [[Archivo:Movilidad_Integrada_(logo)_Red_de_Autobuses_de_la_CDMX.svg|15x15px]] Rutas: 10-E, 11-C, 12-B
+'''En construcción'''
+
+* [[Archivo:BSicon_BAHN.svg|15x15px]] [[Estación Buenavista|Buenavista]]
+|}
+=== Cambios de nombre ===
+{| class="wikitable" style="text-align:center; font-size:90% " width="70%"
+! width="15%" |Nombre previo
+! width="15%" |Iconografía previa
+! width="15%" |Nombre nuevo
+! width="15%" |Iconografía nueva
+! width="10%" |Fecha del cambio
+|-
+| '''Continentes'''<ref name=":1">{{cita web |url=https://metro.cdmx.gob.mx/la-red/linea-b/nezahualcoyotl |título=Nezahualcóyotl |fechaacceso=20 de agosto de 2022 |editorial=Metro de la Ciudad de México }}</ref>
+| [[Mapamundi]]
+| '''Nezahualcóyotl'''
+| Cabeza de coyote
+| 2002
+|-
+| '''Tecnológico'''<ref>{{Cita web|url=https://wradio.com.mx/radio/2008/08/25/nacional/1219704780_658328.html|título=Cambian nombre a estación Tecnológico de la Línea B del Metro|fechaacceso=2023-12-13|fecha=2008-08-25|sitioweb=W Radio México}}</ref>
+| Logo del [[Tecnológico de Estudios Superiores de Ecatepec]]
+| '''Ecatepec'''
+| Glifo de Ecatepec
+| 25 de agosto de 2008
+|-
+| '''Garibaldi'''<ref>{{cita web |url=https://www.metro.cdmx.gob.mx/la-red/linea-8/garibaldi |título=Garibaldi |fechaacceso=20 de agosto de 2022 |editorial=Metro de la Ciudad de México }}</ref>
+| Guitarra con sarape
+| '''Garibaldi-Lagunilla'''
+| Guitarra con sarape
+| 9 de abril de 2009
+|}
+
+== Afluencia por estación ==
+La siguiente tabla muestra cada una de las estaciones de la '''Línea B''', el total y el promedio de pasajeros diarios durante 2022.<ref>{{Cita web|url=https://metro.cdmx.gob.mx/operacion/mas-informacion/afluencia-de-estacion-por-linea|título=Afluencia de estación por línea 2022-23|fechaacceso=2023-01-27|apellido=CDMX|nombre=Metro|sitioweb=Metro CDMX|idioma=es}}</ref>
+{| class="wikitable"
+!Estación
+!Tipo de estación
+!Ranking Local
+!Ranking General
+!Total de Pasajeros
+!A diario
+|-
+| align="center" |[[Buenavista (estación)|Buenavista]]
+| align="center" |Terminal
+| align="center" |'''1°/21'''
+| align="center" |'''9°/175'''
+| align="center" |16,208,913
+| align="center" |44,407
+|-
+| align="center" |[[Ciudad Azteca (estación)|Ciudad Azteca]]
+| align="center" |Terminal
+| align="center" |'''2°/21'''
+| align="center" |'''11°/175'''
+| align="center" |14,166,172
+| align="center" |38,811
+|-
+| align="center" |[[Múzquiz (estación)|Múzquiz]]
+| align="center" |De paso
+| align="center" |'''3°/21'''
+| align="center" |'''23°/175'''
+| align="center" |9,077,067
+| align="center" |24,868
+|-
+| align="center" |[[Ecatepec (estación)|Ecatepec]]
+| align="center" |De paso
+| align="center" |'''4°/21'''
+| align="center" |'''44°/175'''
+| align="center" |7,303,818
+| align="center" |20,010
+|-
+| align="center" |[[Impulsora (estación)|Impulsora]]
+| align="center" |De paso
+| align="center" |'''5°/21'''
+| align="center" |'''45°/175'''
+| align="center" |7,245,485
+| align="center" |19,850
+|-
+| align="center" |[[Tepito (estación)|Tepito]]
+| align="center" |De paso
+| align="center" |'''6°/21'''
+| align="center" |'''49°/175'''
+| align="center" |6,829,628
+| align="center" |18,711
+|-
+| align="center" |[[Lagunilla (estación)|Lagunilla]]
+| align="center" |De paso
+| align="center" |'''7°/21'''
+| align="center" |'''50°/175'''
+| align="center" |6,827,483
+| align="center" |18,705
+|-
+| align="center" |[[Nezahualcóyotl (estación)|Nezahualcóyotl]]
+| align="center" |De paso
+| align="center" |'''8°/21'''
+| align="center" |'''65°/175'''
+| align="center" |5,947,863
+| align="center" |16,295
+|-
+| align="center" |[[San Lázaro (estación)|San Lázaro]]
+| align="center" |De correspondencia
+| align="center" |'''9°/21'''
+| align="center" |'''68°/175'''
+| align="center" |5,740,753
+| align="center" |15,728
+|-
+| align="center" |[[Plaza Aragón (estación)|Plaza Aragón]]
+| align="center" |De paso
+| align="center" |'''10°/21'''
+| align="center" |'''72°/175'''
+| align="center" |5,598,573
+| align="center" |15,338
+|-
+| align="center" |[[Río de los Remedios (estación)|Río de los Remedios]]
+| align="center" |De paso
+| align="center" |'''11°/21'''
+| align="center" |'''77°/175'''
+| align="center" |5,454,050
+| align="center" |14,942
+|-
+| align="center" |[[Olímpica (estación)|Olímpica]]
+| align="center" |De paso
+| align="center" |'''12°/21'''
+| align="center" |'''88°/175'''
+| align="center" |5,068,269
+| align="center" |13,885
+|-
+| align="center" |[[Deportivo Oceanía (estación)|Deportivo Oceanía]]
+| align="center" |De paso
+| align="center" |'''13°/21'''
+| align="center" |'''92°/175'''
+| align="center" |4,636,198
+| align="center" |12,701
+|-
+| align="center" |[[Villa de Aragón (estación)|Villa de Aragón]]
+| align="center" |De paso
+| align="center" |'''14°/21'''
+| align="center" |'''95°/175'''
+| align="center" |4,442,634
+| align="center" |12,171
+|-
+| align="center" |[[Romero Rubio (estación)|Romero Rubio]]
+| align="center" |De paso
+| align="center" |'''15°/21'''
+| align="center" |'''110°/175'''
+| align="center" |3,934,214
+| align="center" |10,778
+|-
+| align="center" |[[Oceanía (estación)|Oceanía]]
+| align="center" |De correspondencia
+| align="center" |'''16°/21'''
+| align="center" |'''134°/175'''
+| align="center" |2,908,426
+| align="center" |7,968
+|-
+| align="center" |[[Garibaldi/Lagunilla (estación)|Garibaldi/Lagunilla]]
+| align="center" |De correspondencia
+| align="center" |'''17°/21'''
+| align="center" |'''147°/175'''
+| align="center" |2,211,440
+| align="center" |6,058
+|-
+| align="center" |[[Ricardo Flores Magón (estación)|Ricardo Flores Magón]]
+| align="center" |De paso
+| align="center" |'''18°/21'''
+| align="center" |'''156°/175'''
+| align="center" |1,824,238
+| align="center" |4,997
+|-
+| align="center" |[[Guerrero (estación)|Guerrero]]
+| align="center" |De correspondencia
+| align="center" |'''19°/21'''
+| align="center" |'''158°/175'''
+| align="center" |1,786,580
+| align="center" |4,894
+|-
+| align="center" |[[Morelos (estación)|Morelos]]
+| align="center" |De correspondencia
+| align="center" |'''20°/21'''
+| align="center" |'''160°/175'''
+| align="center" |1,685,910
+| align="center" |4,618
+|-
+| align="center" |[[Bosque de Aragón (estación)|Bosque de Aragón]]
+| align="center" |De paso
+| align="center" |'''21°/21'''
+| align="center" |'''165°/175'''
+| align="center" |1,577,284
+| align="center" |4,321
+|}
+
+== Información técnica ==
+=== Material rodante ===
+* Desde la inauguración en 1999 a la línea se le asignaron las formaciones [[MP-68]] ya rehabilitadas en Estándar R96 (mismas que anteriormente prestaron servicio en las Líneas 7 y 9).
+* Por lo tanto se reasignaron a la línea las formaciones [[MP-68|MP-68R96B]] mismas que estaban en las anteriores líneas, para manejar la alta afluencia de la misma.
+* Para el año 2008 se añadieron 8 formaciones más [[MP-68R93]] provenientes de Línea 9 mismas que se les adaptó el pilotaje automático [[SACEM (sistema ferroviario)|SACEM]] de características similares a las líneas operativas en [[París]] siendo más avanzadas que la versión del SACEM utilizado en las Líneas A y 8.
+* Por lo tanto, el parque vehicular de la línea comprende el modelo MP68 rehabilitado en estándares R93 Y R96, aunque a futuro se planea ampliar más el parque posiblemente tomando más trenes de este modelo de la línea 5 para adaptarlos a SACEM o algunas otras formaciones de otros modelos que se readapten a este sistema de pilotaje.
+
+=== Enlaces de servicio con otras líneas ===
+*''Con Línea 5:'' Entre las estaciones Oceanía y Deportivo Oceanía, dirección Buenavista
+*''Con Línea 6:'' Entre las estaciones Bosque de Aragón y Villa de Aragón, dirección Ciudad Azteca (en este enlace solo existe la preparación con un nicho para dicho fin, si la Línea 6 se expande a Villa de Aragón.)
+
+== Véase también ==
+* [[Metro de la Ciudad de México]]
+* [[Anexo:Líneas del Metro de la Ciudad de México]]
+
+== Referencias ==
+{{Listaref}}
+
+{{Control de autoridades}}
+[[Categoría:Línea B del Metro de Ciudad de México| ]]

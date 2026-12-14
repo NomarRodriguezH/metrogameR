@@ -1,0 +1,583 @@
+{{Ficha de transporte público
+|nombre          = Línea 7<br><small>Metro de la Ciudad de México</small>
+|logo            = MetroDF Línea 7.svg
+|color_fondo     = #E87722 
+|color_texto     = #ffffff
+|imagen          = Barranca del Muerto platforms.jpg
+|tamaño_imagen   = 300px
+|pie_imagen      = Estación [[Barranca del Muerto (estación)|Barranca del Muerto]] de la Línea 7
+
+|ubicación       = [[Ciudad de México]]
+|área_abastecida = [[Azcapotzalco]] <br/>[[Miguel Hidalgo (Ciudad de México)|Miguel Hidalgo]] <br/>[[Benito Juárez (Ciudad de México)|Benito Juárez]] <br/>[[Álvaro Obregón (Ciudad de México)|Álvaro Obregón]]
+
+|tipo            = [[Metro (sistema de transporte)|Metro]]
+|sistema         = [[Metro de la Ciudad de México]]
+|correspondencia =
+*{{FFCC|MMexico 2|M}} [[Tacuba (estación)|Tacuba]]
+*{{FFCC|MMexico 6|M}} [[El Rosario (estación)|El Rosario]]
+*{{FFCC|MMexico 12|M}} [[Mixcoac (estación)|Mixcoac]]
+*{{FFCC|MMexico 1|M}} {{FFCC|MMexico 9|M}} [[Tacubaya (estación)|Tacubaya]]
+|inauguración    = {{fecha|20|12|1984|e}} {{small|([[Tacuba (estación)|Tacuba]]-[[Auditorio (estación del Metro de Ciudad de México)|Auditorio)]]}}
+|ampliación      =
+{{lista desplegable|título=3 Ampliaciones|
+* {{fecha|22|08|1985|e}} {{small|([[Auditorio (estación del Metro de Ciudad de México)|Auditorio]]-[[Tacubaya (estación)|Tacubaya]])}}
+* {{fecha|19|12|1985|e}} {{small|([[Tacubaya (estación)|Tacubaya]]-[[Barranca del Muerto (estación)|Barranca del Muerto]])}}
+* {{fecha|29|11|1988|e}} {{small|([[Tacuba (estación)|Tacuba]]-[[El Rosario (estación)|El Rosario]])}} }}
+|inicio          = [[El Rosario (estación)|El Rosario]]
+|fin             = [[Barranca del Muerto (estación)|Barranca del Muerto]] 
+
+|longitud        = 18.784 km
+|vías            = 2
+|estaciones      = 14
+|características = '''Sistema de rodaje:''' neumático<br/>'''Electrificación:''' Tercer riel a 750 Vcc<br/>'''Posición de estaciones:'''<br/>Superficie {{small|(El Rosario)}}<br/>Túnel profundo {{small|(Aquiles Serdán-Barranca del Muerto)}}
+
+|pasajeros       = 88&nbsp;129&nbsp;419 (2025)
+|flota           = [[NM-73]]BR, [[NM-79]], [[NM-83]]A y B y [[NM-02]]<ref>{{cita web |url=http://www.metro.df.gob.mx/operacion/index.html |título=Copia archivada |fechaacceso=18 de enero de 2012 |urlarchivo=https://web.archive.org/web/20120128094737/http://www.metro.df.gob.mx/operacion/index.html |fechaarchivo=28 de enero de 2012 }}</ref>
+|operador        = Sistema de Transporte Colectivo
+| mapframe = {{switcher
+| <mapframe width="290" height="240" zoom="11" latitude="19.43" longitude="-99.19" align="center">
+[
+  {
+    "type": "ExternalData",
+    "service": "geoline",
+    "ids": "Q929645",
+    "properties": {
+      "stroke": "#E87722",
+      "stroke-width": 4
+    }
+  },
+  {
+    "type": "Feature",
+    "geometry": {
+      "type": "Point",
+      "coordinates": [-99.20011, 19.50471]
+    },
+    "properties": {
+      "title": "El Rosario",
+      "marker-color": "#E87722",
+      "marker-symbol": "rail-metro"
+    }
+  },
+  {
+    "type": "Feature",
+    "geometry": {
+      "type": "Point",
+      "coordinates": [-99.19534, 19.49066]
+    },
+    "properties": {
+      "title": "Aquiles Serdán",
+      "marker-color": "#E87722",
+      "marker-symbol": "rail-metro"
+    }
+  },
+  {
+    "type": "Feature",
+    "geometry": {
+      "type": "Point",
+      "coordinates": [-99.18997, 19.47907]
+    },
+    "properties": {
+      "title": "Camarones",
+      "marker-color": "#E87722",
+      "marker-symbol": "rail-metro"
+    }
+  },
+  {
+    "type": "Feature",
+    "geometry": {
+      "type": "Point",
+      "coordinates": [-99.19053, 19.46955]
+    },
+    "properties": {
+      "title": "Refinería",
+      "marker-color": "#E87722",
+      "marker-symbol": "rail-metro"
+    }
+  },
+  {
+    "type": "Feature",
+    "geometry": {
+      "type": "Point",
+      "coordinates": [-99.18719, 19.45818]
+    },
+    "properties": {
+      "title": "Tacuba",
+      "marker-color": "#E87722",
+      "marker-symbol": "rail-metro"
+    }
+  },
+  {
+    "type": "Feature",
+    "geometry": {
+      "type": "Point",
+      "coordinates": [-99.19179, 19.44497]
+    },
+    "properties": {
+      "title": "San Joaquín",
+      "marker-color": "#E87722",
+      "marker-symbol": "rail-metro"
+    }
+  },
+  {
+    "type": "Feature",
+    "geometry": {
+      "type": "Point",
+      "coordinates": [-99.19096, 19.43351]
+    },
+    "properties": {
+      "title": "Polanco",
+      "marker-color": "#E87722",
+      "marker-symbol": "rail-metro"
+    }
+  },
+  {
+    "type": "Feature",
+    "geometry": {
+      "type": "Point",
+      "coordinates": [-99.19225, 19.42497]
+    },
+    "properties": {
+      "title": "Auditorio",
+      "marker-color": "#E87722",
+      "marker-symbol": "rail-metro"
+    }
+  },
+  {
+    "type": "Feature",
+    "geometry": {
+      "type": "Point",
+      "coordinates": [-99.19141, 19.41173]
+    },
+    "properties": {
+      "title": "Constituyentes",
+      "marker-color": "#E87722",
+      "marker-symbol": "rail-metro"
+    }
+  },
+  {
+    "type": "Feature",
+    "geometry": {
+      "type": "Point",
+      "coordinates": [-99.18675, 19.40217]
+    },
+    "properties": {
+      "title": "Tacubaya",
+      "marker-color": "#E87722",
+      "marker-symbol": "rail-metro"
+    }
+  },
+  {
+    "type": "Feature",
+    "geometry": {
+      "type": "Point",
+      "coordinates": [-99.18556, 19.3915]
+    },
+    "properties": {
+      "title": "San Pedro de los Pinos",
+      "marker-color": "#E87722",
+      "marker-symbol": "rail-metro"
+    }
+  },
+  {
+    "type": "Feature",
+    "geometry": {
+      "type": "Point",
+      "coordinates": [-99.18664, 19.3845]
+    },
+    "properties": {
+      "title": "San Antonio",
+      "marker-color": "#E87722",
+      "marker-symbol": "rail-metro"
+    }
+  },
+  {
+    "type": "Feature",
+    "geometry": {
+      "type": "Point",
+      "coordinates": [-99.18759, 19.37623]
+    },
+    "properties": {
+      "title": "Mixcoac",
+      "marker-color": "#E87722",
+      "marker-symbol": "rail-metro"
+    }
+  },
+  {
+    "type": "Feature",
+    "geometry": {
+      "type": "Point",
+      "coordinates": [-99.18926, 19.36154]
+    },
+    "properties": {
+      "title": "Barranca del Muerto",
+      "marker-color": "#E87722",
+      "marker-symbol": "rail-metro"
+    }
+  }
+]
+</mapframe>
+| Mostrar mapa interactivo
+| {{Routemap
+|title=Línea 7 del Metro de la Ciudad de México
+|title-color=#FFFFFF
+|title-bg=#E87722
+|legend=metro
+|map=
+[[Archivo:MetroDF Línea 6.svg|15px|link=Línea 6 del Metro de la Ciudad de México]]! !uKINTa~~[[El Rosario (estación)|El Rosario]]
+utSTRa
+utHST~~[[Aquiles Serdán (estación)|Aquiles Serdán]]
+utHST~~[[Camarones (estación)|Camarones]]
+utHST~~[[Refinería (estación)|Refinería]]
+[[Archivo:MetroDF Línea 2.svg|15px|link=Línea 2 del Metro de la Ciudad de México]]! !utINT~~[[Tacuba (estación)|Tacuba]]
+utHST~~[[San Joaquín (estación del Metro de Ciudad de México)|San Joaquín]]
+utHST~~[[Polanco (estación)|Polanco]]
+utHST~~[[Auditorio (estación del Metro de Ciudad de México)|Auditorio]]
+utHST~~[[Constituyentes (estación)|Constituyentes]]
+[[Archivo:MetroDF Línea 1.svg|15px|link=Línea 1 del Metro de la Ciudad de México]] [[Archivo:MetroDF Línea 9.svg|15px|link=Línea 9 del Metro de la Ciudad de México]]! !utINT~~[[Tacubaya (estación)|Tacubaya]]
+utHST~~[[San Pedro de los Pinos (estación)|San Pedro de los Pinos]]
+utHST~~[[San Antonio (estación del Metro de Ciudad de México)|San Antonio]]
+[[Archivo:MetroDF Línea 12.svg|15px|link=Línea 12 del Metro de la Ciudad de México]]! !utINT~~[[Mixcoac (estación)|Mixcoac]]
+utKBHFe~~[[Barranca del Muerto (estación)|Barranca del Muerto]]
+}}
+| Mostrar esquema
+}}
+|líneas_relacionadas = {{FFCC|MMexico 1|M}} {{FFCC|MMexico 2|M}} {{FFCC|MMexico 3|M}} {{FFCC|MMexico 4|M}} {{FFCC|MMexico 5|M}} {{FFCC|MMexico 6|M}} {{FFCC|MMexico 8|M}} {{FFCC|MMexico 9|M}} {{FFCC|MMexico 12|M}} {{FFCC|MMexico A|M}} {{FFCC|MMexico B|M}}
+|anterior=[[Línea 6 del Metro de la Ciudad de México|Línea 6]]<br/>{{small|(1983-1986)}}
+|siguiente=[[Línea 9 del Metro de la Ciudad de México|Línea 9]]<br/>{{small|(1987-1988)}}
+}}
+
+[[Archivo:MetroCiudadMexicoEstacionTacuba.JPG|alt=Tacuba|miniaturadeimagen|250px|Estación Tacuba.]]
+La '''Línea 7''' del [[Metro de la Ciudad de México]] es una de las doce [[Anexo:Líneas del Metro de la Ciudad de México|líneas del Metro]] de la [[Ciudad de México|capital de México]]. Fue inaugurada el 20 de diciembre de 1984 y es la séptima línea en incorporarse al sistema. Está integrada por 14 estaciones y tiene 18.7 kilómetros de longitud que abarcan las alcaldías [[Azcapotzalco]], [[Miguel Hidalgo (Ciudad de México)|Miguel Hidalgo]], [[Benito Juárez (Ciudad de México)|Benito Juárez]] y [[Álvaro Obregón (Ciudad de México)|Álvaro Obregón]]. Tiene correspondencia con cinco líneas del Metro y su color distintivo es el naranja.<ref name=":0">{{Cita web|url=https://www.metro.cdmx.gob.mx/la-red/linea-7|título=Línea 7|fechaacceso=2023-12-12|sitioweb=Metro de la Ciudad de México}}</ref>  En 2025 la línea fue usada por 88.1 millones de pasajeros.<ref name="Sin_nombre-pEvB-1">{{cita web|url=https://metro.cdmx.gob.mx/afluencia-estacion-por-linea_2021|título=Afluencia de estación por línea 2021|fechaacceso=14 de mayo de 2022|autor=|enlaceautor=|fecha=|sitioweb=|editor=|editorial=|idioma=|urlarchivo=https://web.archive.org/web/20220307203941/https://metro.cdmx.gob.mx/afluencia-estacion-por-linea_2021|fechaarchivo=7 de marzo de 2022}}</ref>
+
+== Historia ==
+
+=== Construcción ===
+Para la construcción de la línea 7 se recurrió al método austriaco, consistente en el uso de una [[Tuneladora|máquina rozadora]] para la excavación, la cual aplica concreto a los muros del túnel perforado como revestimiento primario, para posteriormente colocar concreto hidráulico como muro definitivo. Igualmente se recurrió al método de escudo de frente abierto, donde la excavación se realiza con el empuje de gatos hidráulicos colocados en la circunferencia del escudo, para revestir el terreno con dovelas de concreto. Su construcción fue encargada a [[Grupo ICA]].<ref>{{Cita web|url=http://infraestructura.ingenet.com.mx/2009/07/linea-7-ciudad-de-mexico/|título=Línea 7, Ciudad de México|fechaacceso=5 de enero de 2023|fecha=20 de julio de 2009|editorial=Ingenet Infraestructura}}</ref> La línea 7 fue inaugurada el 20 de diciembre de 1984, estaba integrada por 4 estaciones en 5.4 kilómetros en el tramo [[Tacuba (estación)|Tacuba]]-[[Auditorio (estación del Metro de Ciudad de México)|Auditorio]].<ref name=":0" />
+
+=== Ampliación ===
+El 22 de agosto de 1985 fue inaugurada su primera ampliación hacia el sur, con la incorporación de las estaciones Constituyentes y Tacubaya. Cuatro meses después, el 19 de diciembre, fueron inauguradas otras cuatro estaciones al sur, estableciendo a la estación [[Barranca del Muerto (estación)|Barranca del Muerto]] como su terminal sur. El 29 de noviembre de 1988 la línea fue expandida hacia el norte con cuatro estaciones, fijando a la estación [[El Rosario (estación)|El Rosario]] como la terminal norte de la línea. Con esta última ampliación, la línea completó 18.7 kilómetros de longitud, de los cuales 17 kilómetros son de servicio y 1.7 kilómetros de vías de maniobras.<ref name=":0" /> Debido a que la línea fue construida en una zona montañosa, tiene la mayor profundidad de toda la red, llegando a alcanzar los 40 metros de profundidad en la estación [[Camarones (estación)|Camarones]].<ref>{{Cita web|url=https://www.adn40.mx/ciudad/cual-es-linea-metro-cdmx-mas-profunda|título=¿Sabes cuánto mide? Esta es la línea más profunda del Metro CDMX|fechaacceso=2023-12-12|fecha=2023-06-27|sitioweb=ADN 40|idioma=es}}</ref>
+
+== Estaciones ==
+{| class="wikitable col7izq" width=70% style="text-align:center; font-size:90%"
+! width=15%|Estación<ref>{{cita web |url=https://www.metro.cdmx.gob.mx/la-red/linea-6 |título=Línea 6 del Metro de la Ciudad de México |fecha=2022 |fechaacceso=1 de agosto de 2022 |editorial=[[Metro de la Ciudad de México]] }}</ref>
+! width=10%|Iconografía
+! width=15%|Inauguración
+! width=10%|Alcaldía
+! width=10%|Tipo de estación
+! width=10%|Construcción
+! width=15%|Conexiones
+|-
+| '''[[El Rosario (estación)|El Rosario]]'''
+| Rosario
+| 29 de noviembre de 1988
+| [[Azcapotzalco]]
+| Terminal de correspondencia
+| Superficial
+| '''Correspondencia'''
+* [[Archivo:MetroDF Línea 6.svg|15px]] [[Línea 6 del Metro de la Ciudad de México|Línea 6]]
+'''Otros servicios'''
+* [[Archivo:Movilidad_Integrada_(logo)_Órgano_Regulador_de_Transporte_(CETRAM).svg|15x15px]] CETRAM El Rosario
+* [[Archivo:Movilidad_Integrada_(logo)_Metrobús_de_la_CDMX.svg|15x15px]] [[Archivo:Mexico_City_Metrobús_Line_6_icon.svg|15x15px]] El Rosario
+* [[Archivo:Logo de los Servicio de Transportes Eléctricos de la Ciudad de México.svg|15x15px]] [[Archivo:Línea_4_del_Trolebús_de_la_Ciudad_de_México.svg|15x15px]] El Rosario
+* [[Archivo:Logo de los Servicio de Transportes Eléctricos de la Ciudad de México.svg|15x15px]] [[Archivo:Línea_6_del_Trolebús_de_la_Ciudad_de_México.svg|15x15px]] El Rosario
+* [[Archivo:Movilidad_Integrada_(logo)_Red_de_Transporte_de_Pasajeros.svg|15x15px]] Rutas: 19, 19-A, 59, 59-A, 107
+'''En construcción'''
+
+* [[Archivo:Logo_Mexibús_Movimex.png|vínculo=Mexibús|15x15px]] [[Archivo:MexibúsZMVM Línea 5.svg|15x15px]] El Rosario
+|-
+| '''[[Aquiles Serdán (estación)|Aquiles Serdán]]'''
+| Busto de [[Aquiles Serdán]]
+| 29 de noviembre de 1988
+| [[Azcapotzalco]]
+| Paso
+| Túnel Profundo
+| '''Otros servicios'''
+* [[Archivo:Logo de los Servicio de Transportes Eléctricos de la Ciudad de México.svg|15px]] [[Archivo:Línea 4 del Trolebús de la Ciudad de México.svg|15px]] Metro Aquiles Serdán
+* [[Archivo:Logo de los Servicio de Transportes Eléctricos de la Ciudad de México.svg|15px]] [[Archivo:Línea 6 del Trolebús de la Ciudad de México.svg|15px]] Metro Aquiles Serdán
+* [[Archivo:Movilidad_Integrada_(logo)_Red_de_Transporte_de_Pasajeros.svg|15x15px]] Rutas: 59, 59-A, 107
+|-
+| '''[[Camarones (estación)|Camarones]]'''
+| Camarón
+| 29 de noviembre de 1988
+| [[Azcapotzalco]]
+| Paso
+| Túnel Profundo
+| '''Otros servicios'''
+* [[Archivo:Logo de los Servicio de Transportes Eléctricos de la Ciudad de México.svg|15px]] [[Archivo:Línea 4 del Trolebús de la Ciudad de México.svg|15px]] Camarones
+* [[Archivo:Logo de los Servicio de Transportes Eléctricos de la Ciudad de México.svg|15px]] [[Archivo:Línea 6 del Trolebús de la Ciudad de México.svg|15px]] Camarones 
+* [[Archivo:Movilidad_Integrada_(logo)_Red_de_Transporte_de_Pasajeros.svg|15x15px]] Rutas: 12, 59, 59-A, 107
+* [[Archivo:Movilidad_Integrada_(logo)_Red_de_Autobuses_de_la_CDMX.svg|15x15px]] Rutas: 10-B, 10-E
+|-
+| '''[[Refinería (estación)|Refinería]]'''
+| [[Columna de fraccionamiento|Torres de destilación de petróleo]]
+| 29 de noviembre de 1988
+| [[Azcapotzalco]]
+| Paso
+| Túnel Profundo
+|'''Otros servicios'''
+* [[Archivo:Movilidad_Integrada_(logo)_Órgano_Regulador_de_Transporte_(CETRAM).svg|15x15px]] CETRAM Refinería
+* [[Archivo:Movilidad_Integrada_(logo)_EcoBici.svg|15x15px]] Alquiler de Ecobici
+* [[Archivo:Movilidad_Integrada_(logo)_Red_de_Transporte_de_Pasajeros.svg|15x15px]] Rutas: 59, 107, 107-B
+* [[Archivo:Movilidad_Integrada_(logo)_Red_de_Autobuses_de_la_CDMX.svg|15x15px]] Ruta 16-D
+|-
+| '''[[Tacuba (estación)|Tacuba]]'''
+| Tres flores
+| 20 de diciembre de 1984
+| [[Miguel Hidalgo (Ciudad de México)|Miguel Hidalgo]]
+| Correspondencia
+| Túnel Profundo
+| '''Correspondencia'''
+* [[Archivo:MetroDF Línea 2.svg|15px]] [[Línea 2 del Metro de la Ciudad de México|Línea 2]]
+'''Otros servicios'''
+* [[Archivo:Movilidad_Integrada_(logo)_Órgano_Regulador_de_Transporte_(CETRAM).svg|15x15px]] CETRAM Tacuba
+* [[Archivo:Movilidad_Integrada_(logo)_EcoBici.svg|15x15px]] Alquiler de Ecobici
+* [[Archivo:Movilidad_Integrada_(logo)_Red_de_Transporte_de_Pasajeros.svg|15x15px]] Rutas: 18, 59, 107
+* [[Archivo:Movilidad_Integrada_(logo)_Red_de_Autobuses_de_la_CDMX.svg|15x15px]] Rutas: 11-A, 16-B, 16-D, 19-H
+|-
+| '''[[San Joaquín (estación del Metro de Ciudad de México)|San Joaquín]]'''
+| Puente del Viaducto Río San Joaquín
+| 20 de diciembre de 1984
+| [[Miguel Hidalgo (Ciudad de México)|Miguel Hidalgo]]
+| Paso
+| Túnel Profundo
+|'''Otros servicios'''
+* [[Archivo:Movilidad_Integrada_(logo)_EcoBici.svg|15x15px]] Alquiler de Ecobici
+|-
+| '''[[Polanco (estación)|Polanco]]'''
+| Reloj del [[Parque Lincoln]]
+| 20 de diciembre de 1984
+| [[Miguel Hidalgo (Ciudad de México)|Miguel Hidalgo]]
+| Paso
+| Túnel Profundo
+|'''Otros servicios'''
+* [[Archivo:Movilidad_Integrada_(logo)_EcoBici.svg|15x15px]] Alquiler de Ecobici
+* [[Archivo:Movilidad_Integrada_(logo)_Red_de_Autobuses_de_la_CDMX.svg|15x15px]] Ruta 13-D
+|-
+| '''[[Auditorio (estación del Metro de Ciudad de México)|Auditorio]]'''
+| Fachada del [[Auditorio Nacional]]
+| 20 de diciembre de 1984
+| [[Miguel Hidalgo (Ciudad de México)|Miguel Hidalgo]]
+| Paso
+| Túnel Profundo
+| '''Otros servicios'''
+* [[Archivo:Movilidad Integrada (logo) Metrobús de la CDMX.svg|15px]] [[Archivo:Mexico City Metrobús Line 7 icon.svg|15px]] Auditorio
+* [[Archivo:Movilidad_Integrada_(logo)_EcoBici.svg|15x15px]] Alquiler de Ecobici
+* [[Archivo:Movilidad_Integrada_(logo)_Red_de_Transporte_de_Pasajeros.svg|15x15px]] Rutas: 76, 76-A, 300-A
+* [[Archivo:Movilidad_Integrada_(logo)_Red_de_Autobuses_de_la_CDMX.svg|15x15px]] Rutas: 8-B, 8-C, 8-D, 18-D
+|-
+| '''[[Constituyentes (estación)|Constituyentes]]'''
+| Libro y pluma
+| 20 de diciembre de 1984
+| [[Miguel Hidalgo (Ciudad de México)|Miguel Hidalgo]]
+| Paso
+| Túnel Profundo
+|'''Otros servicios'''
+* [[Archivo:Logo_del_Cablebús.svg|15x15px]] [[Archivo:CablebúsCDMX Línea 3.svg|17x17px]] [[Los Pinos/Constituyentes (estación)|Los Pinos/Constituyentes]]
+* [[Archivo:Movilidad_Integrada_(logo)_EcoBici.svg|15x15px]] Alquiler de Ecobici
+* [[Archivo:Movilidad_Integrada_(logo)_Red_de_Transporte_de_Pasajeros.svg|15x15px]] Ruta 34-A
+* [[Archivo:Movilidad_Integrada_(logo)_Red_de_Autobuses_de_la_CDMX.svg|15x15px]] Ruta 8-C
+|-
+| '''[[Tacubaya (estación)|Tacubaya]]'''
+| Cántaro
+| 20 de diciembre de 1984
+| [[Miguel Hidalgo (Ciudad de México)|Miguel Hidalgo]]
+| Correspondencia
+| Túnel Profundo
+| '''Correspondencia'''
+* [[Archivo:MetroDF Línea 1.svg|15px]] [[Línea 1 del Metro de la Ciudad de México|Línea 1]]
+* [[Archivo:MetroDF_Línea_9.svg|15x15px]] [[Línea 9 del Metro de la Ciudad de México|Línea 9]]
+'''Otros servicios'''
+* [[Archivo:Movilidad_Integrada_(logo)_Órgano_Regulador_de_Transporte_(CETRAM).svg|15x15px]] CETRAM Tacubaya
+* [[Archivo:Movilidad_Integrada_(logo)_Metrobús_de_la_CDMX.svg|15x15px]] [[Archivo:Mexico_City_Metrobús_Line_2_icon.svg|15x15px]] Tacubaya
+* [[Archivo:Movilidad_Integrada_(logo)_Metrobús_de_la_CDMX.svg|15x15px]] [[Archivo:Mexico_City_Metrobús_Line_7_icon.svg|15x15px]] Alameda Tacubaya
+* [[Archivo:Movilidad_Integrada_(logo)_Red_de_Transporte_de_Pasajeros.svg|15x15px]] Rutas: 110, 110-B, 110-C, 112, 113-B, 115, 118, 119, 200
+* [[Archivo:Movilidad_Integrada_(logo)_Red_de_Autobuses_de_la_CDMX.svg|15x15px]] Rutas: 1-B, 9-C, 9-E, 21-A
+* Ruta 4, 6, 15, 24, 28, 42, 44, 46, 54, 57, 60, 89, 98 y 99 de la Ciudad de México
+|-
+| '''[[San Pedro de los Pinos (estación)|San Pedro de los Pinos]]'''
+| Dos pinos
+| 19 de diciembre de 1985
+| [[Benito Juárez (Ciudad de México)|Benito Juárez]]
+| Paso
+| Túnel Profundo
+|'''Otros servicios'''
+* [[Archivo:Movilidad_Integrada_(logo)_EcoBici.svg|15x15px]] Alquiler de Ecobici
+* [[Archivo:Movilidad_Integrada_(logo)_Red_de_Transporte_de_Pasajeros.svg|15x15px]] Rutas: 13-A, 112, 115-A, 119, 200
+* [[Archivo:Movilidad_Integrada_(logo)_Red_de_Autobuses_de_la_CDMX.svg|15x15px]] Ruta 21-A
+|-
+| '''[[San Antonio (estación del Metro de Ciudad de México)|San Antonio]]'''
+| Busto de [[Antonio de Padua|San Antonio de Padua]]
+| 19 de diciembre de 1985
+| [[Benito Juárez (Ciudad de México)|Benito Juárez]]
+| Paso
+| Túnel Profundo
+|'''Otros servicios'''
+* [[Archivo:Movilidad_Integrada_(logo)_EcoBici.svg|15x15px]] Alquiler de Ecobici
+* [[Archivo:Movilidad_Integrada_(logo)_Red_de_Transporte_de_Pasajeros.svg|15x15px]] Rutas: 13-A, 112, 115-A, 119, 200
+* [[Archivo:Movilidad_Integrada_(logo)_Red_de_Autobuses_de_la_CDMX.svg|15x15px]] Ruta 21-A
+|-
+| '''[[Mixcoac (estación)|Mixcoac]]'''
+| Serpiente
+| 19 de diciembre de 1985
+| [[Benito Juárez (Ciudad de México)|Benito Juárez]]
+| Correspondencia
+| Túnel Profundo
+| '''Correspondencia'''
+* [[Archivo:MetroDF_Línea_12.svg|15x15px]] [[Línea 12 del Metro de la Ciudad de México|Línea 12]]
+'''Otros servicios'''
+* [[Archivo:Movilidad_Integrada_(logo)_Órgano_Regulador_de_Transporte_(CETRAM).svg|15x15px]] CETRAM Mixcoac
+* [[Archivo:Movilidad_Integrada_(logo)_EcoBici.svg|15x15px]] Alquiler de Ecobici
+* [[Archivo:Logo de los Servicio de Transportes Eléctricos de la Ciudad de México.svg|15x15px]] [[Archivo:Línea_3_del_Trolebús_de_la_Ciudad_de_México.svg|15x15px]] Mixcoac
+* [[Archivo:Logo_de_los_Servicio_de_Transportes_Eléctricos_de_la_Ciudad_de_México.svg|15x15px]] [[Archivo:Línea_13_del_Trolebús_de_la_Ciudad_de_México.svg|15x15px]] Mixcoac 
+* [[Archivo:Movilidad_Integrada_(logo)_Red_de_Transporte_de_Pasajeros.svg|15x15px]] Rutas: 1-D, 13-A, 115-A, 116, 119-B, 124, 124-A, 200
+* [[Archivo:Movilidad_Integrada_(logo)_Red_de_Autobuses_de_la_CDMX.svg|15x15px]] Ruta 21-A
+'''En construcción'''
+
+* [[Archivo:Logo_del_Cablebús.svg|15x15px]] [[Archivo:CablebúsCDMX Línea 5.svg|16x16px]] Mixcoac
+|-
+| '''[[Barranca del Muerto (estación)|Barranca del Muerto]]'''
+| Dos buitres
+| 19 de diciembre de 1985
+| [[Álvaro Obregón (Ciudad de México)|Álvaro Obregón]]
+| Terminal
+| Túnel Profundo
+|'''Otros servicios'''
+* [[Archivo:Movilidad_Integrada_(logo)_Órgano_Regulador_de_Transporte_(CETRAM).svg|15x15px]] CETRAM Barranca del Muerto
+* [[Archivo:Movilidad_Integrada_(logo)_EcoBici.svg|15x15px]] Alquiler de Ecobici
+* [[Archivo:Movilidad_Integrada_(logo)_Red_de_Transporte_de_Pasajeros.svg|15x15px]] Rutas: 13-A, 115-A, 116, 121-A, 124, 124-A
+* [[Archivo:Movilidad_Integrada_(logo)_Red_de_Autobuses_de_la_CDMX.svg|15x15px]] Rutas: 1-C, 6-A, 21-A, 21-D
+|}
+
+== Información técnica ==
+=== Afluencia por estación ===
+La siguiente tabla muestra cada una de las estaciones de la '''Línea 7''', el total y el promedio de pasajeros diarios durante 2022.<ref>{{Cita web|url=https://metro.cdmx.gob.mx/operacion/mas-informacion/afluencia-de-estacion-por-linea|título=Afluencia de estación por línea 2022-23|fechaacceso=2023-01-27|apellido=CDMX|nombre=Metro|sitioweb=Metro CDMX|idioma=es}}</ref>
+{| class="wikitable"
+!Estación
+!Tipo de estación
+!Ranking Local
+!Ranking General
+!Total de Pasajeros
+!A diario
+|-
+| align="center" |[[Polanco (estación)|Polanco]]
+| align="center" |De paso
+| align="center" |'''1°/14'''
+| align="center" |'''16°/195'''
+| align="center" |12,214,282
+| align="center" |33,464
+|-
+| align="center" |[[Barranca del Muerto (estación)|Barranca del Muerto]]
+| align="center" |Terminal
+| align="center" |'''2°/14'''
+| align="center" |'''17°/195'''
+| align="center" |11,434,645
+| align="center" |31,328
+|-
+| align="center" |[[Auditorio (estación del Metro de Ciudad de México)|Auditorio]]
+| align="center" |De paso
+| align="center" |'''3°/14'''
+| align="center" |'''19°/195'''
+| align="center" |11,247,139
+| align="center" |30,814
+|-
+| align="center" |[[El Rosario (estación)|El Rosario]]
+| align="center" |Terminal / De correspondencia
+| align="center" |'''4°/14'''
+| align="center" |'''29°/195'''
+| align="center" |9,813,746
+| align="center" |26,887
+|-
+| align="center" |[[San Joaquín (estación del Metro de Ciudad de México)|San Joaquín]]
+| align="center" |De paso
+| align="center" |'''5°/14'''
+| align="center" |'''43°/195'''
+| align="center" |8,281,027
+| align="center" |22,688
+|-
+| align="center" |[[Mixcoac (estación)|Mixcoac]]
+| align="center" |De correspondencia
+| align="center" |'''6°/14'''
+| align="center" |'''79°/195'''
+| align="center" |5,962,258
+| align="center" |16,335
+|-
+| align="center" |[[Constituyentes (estación)|Constituyentes]]
+| align="center" |De paso
+| align="center" |'''7°/14'''
+| align="center" |'''109°/195'''
+| align="center" |4,812,800
+| align="center" |13,186
+|-
+| align="center" |[[Camarones (estación)|Camarones]]
+| align="center" |De paso
+| align="center" |'''8°/14'''
+| align="center" |'''122°/195'''
+| align="center" |4,352,213
+| align="center" |11,924
+|-
+| align="center" |[[Aquiles Serdán (estación)|Aquiles Serdán]]
+| align="center" |De paso
+| align="center" |'''9°/14'''
+| align="center" |'''123°/195'''
+| align="center" |4,267,643
+| align="center" |11,692
+|-
+| align="center" |[[San Antonio (estación del Metro de Ciudad de México)|San Antonio]]
+| align="center" |De paso
+| align="center" |'''10°/14'''
+| align="center" |'''131°/195'''
+| align="center" |3,979,989
+| align="center" |10,904
+|-
+| align="center" |[[San Pedro de los Pinos (estación)|San Pedro de los Pinos]]
+| align="center" |De paso
+| align="center" |'''11°/14'''
+| align="center" |'''138°/195'''
+| align="center" |3,748,381
+| align="center" |10,270
+|-
+| align="center" |[[Refinería (estación)|Refinería]]
+| align="center" |De paso
+| align="center" |'''12°/14'''
+| align="center" |'''151°/195'''
+| align="center" |3,179,860
+| align="center" |8,712
+|-
+| align="center" |[[Tacuba (estación)|Tacuba]]
+| align="center" |De correspondencia
+| align="center" |'''13°/14'''
+| align="center" |'''165°/195'''
+| align="center" |2,594,767
+| align="center" |7,109
+|-
+| align="center" |[[Tacubaya (estación)|Tacubaya]]
+| align="center" |De correspondencia
+| align="center" |'''14°/14'''
+| align="center" |'''177°/195'''
+| align="center" |2,240,669
+| align="center" |6,139
+|}
+
+=== Material rodante ===
+
+* En 1984 asignaron los trenes [[MP-68]], [[NM-73|NM-73A]] y [[NM-79]] provenientes de las Líneas 1, 2, 3 y 6 cuando estaba en construcción de las etapas.
+* Para finales de los 80s y a principios de los 90s contaron con trenes [[MP-68]] [[NM-73|NM-73A]], [[NM-73|NM-73B]] [[NM-79]] [[MP-82]] hasta 1994 todos los MP-82  fue inaugurado la Línea 8.
+* Los trenes se funcionaron NM-73A, NM-73B, NM-79 y NM-83A, para 1999 cuando el STC asignó 28 trenes del segundo contrato modelo [[MP-68|MP-68R96B]] Rehabilitados por [[Bombardier Transportation México]]. No obstante, fueron retirados por medio lapso donde se inauguró la Línea B.
+* En la década de los 2000 los trenes sufrieron un enorme cambio con la llegada de los [[NM-02]] de la Línea 2, además que se rehabiltaron los NM-73A y NM-73B, si como los 10 trenes [[MP-68|MP-68R93]] provenientes de la Línea 9.
+* Entre 2007 a 2011 se contaban con los trenes MP-68R93, NM-73B, NM-79 y NM-83A.
+* A principios de la década de los 2010s llegaron los 4 trenes [[NM-02]] provenientes de la Línea 2 así como los 4 [[NM-83|NM-83A]] que estuvieron en Línea 5 fueron reemplazados los MP-68R93 y movidos para Línea 5, esto para que los trenes puedan circulan por el túnel profundo
+* En 2022 tras el cierre de la línea 1, dos trenes [[NC-82]] provenientes de líneas 6 y 9 han dado servicio en la línea, se desconoce si se quedarán en la línea 7.
+
+=== Enlaces de servicio con otras líneas ===
+*''Con la Línea 6 :'' Entre la estación terminal El Rosario y las cocheras de la línea, más la vía adicional para acceder a Talleres.
+*''Con la Línea 2:'' Entre las estaciones Tacuba y San Joaquín, dirección Barranca del Muerto.
+
+== Véase también ==
+* [[Metro de la Ciudad de México]]
+* [[Anexo:Líneas del Metro de Ciudad de México]]
+
+== Referencias ==
+{{listaref}}
+
+{{Control de autoridades}}
+[[Categoría:Línea 7 del Metro de Ciudad de México| ]]

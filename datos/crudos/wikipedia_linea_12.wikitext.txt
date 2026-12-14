@@ -1,0 +1,1000 @@
+{{Ficha de transporte público
+|nombre          = Línea 12 del Metro<br><small>Metro de la Ciudad de México</small>
+|color_fondo     = #B0A32A
+|color_título    = #B0A32A
+|color_texto     = #FFFFFF
+|logo            = MetroDF Línea 12.svg
+|imagen          = FE-10 06.jpg
+|tamaño_imagen   = 300px
+|pie_imagen      = FE-10 durante los recorridos de prueba de la Línea 12.
+
+|ubicación       = [[Ciudad de México]]
+|área_abastecida = [[Álvaro Obregón (Ciudad de México)|Álvaro Obregón]] <br/> [[Benito Juárez (Ciudad de México)|Benito Juárez]] <br/> [[Coyoacán]] <br/> [[Iztapalapa]] <br/> [[Tláhuac (delegación)|Tláhuac]]
+
+|tipo            = [[Metro (sistema de transporte)|Metro]]
+|sistema         = [[Metro de la Ciudad de México]]
+|correspondencia = *{{FFCC|MMexico 2|M}} [[Ermita (estación)|Ermita]]<br>
+*{{FFCC|MMexico 3|M}} [[Zapata (estación)|Zapata]]
+*{{FFCC|MMexico 7|M}} [[Mixcoac (estación)|Mixcoac]]
+*{{FFCC|MMexico 8|M}} [[Atlalilco (estación)|Atlalilco]]
+|inauguración    = 30 de octubre de 2012 <br> ({{edad|30|10|2012}})<br>{{small|([[Mixcoac (estación)|Mixcoac]]-[[Tláhuac (estación)|Tláhuac]])}}
+|clausura        = '''Primera rehabilitación:'''<br>12 de marzo de 2014<br>{{small|([[Tláhuac (estación)|Tláhuac]]-[[Culhuacán (estación)|Culhuacán]])}}<br>'''Segunda rehabilitación:'''<br>3 de mayo de 2021<br>{{small|([[Tláhuac (estación)|Tláhuac]]-[[Mixcoac (estación)|Mixcoac]])}}
+|reapertura      = '''Primera rehabilitación:'''<br>28 de octubre de 2015<br>{{small|([[Periférico Oriente (estación)|Periférico Oriente]]-[[Culhuacán (estación)|Culhuacán]])}}<br>29 de noviembre de 2015<br>{{small|([[Tláhuac (estación)|Tláhuac]]-[[Tezonco (estación)|Tezonco]])}}<br/>'''Segunda rehabilitación:'''<br>15 de enero de 2023<br>{{small|([[Mixcoac (estación)|Mixcoac]]-[[Atlalilco (estación)|Atlalilco]])}}<br>15 de julio de 2023<br>{{small|([[Culhuacán (estación)|Culhuacán]]-[[Periférico Oriente (estación)|Periférico Oriente]])}}<br>30 de enero de 2024<br>{{small|([[Tezonco (estación)|Tezonco]]-[[Tláhuac (estación)|Tláhuac]])}}
+|inicio        = [[Mixcoac (estación)|Mixcoac]]
+|fin           = [[Tláhuac (estación)|Tláhuac]]
+|depósitos     = Talleres Tláhuac
+|longitud      = 20.278 km
+|longitud_red  = 24.475 km
+|paradas       = 20 
+|estaciones    = 20
+|ancho_vía     = 1,435 mm (estándar)
+|electrificación = [[Catenaria]] a 1.5 [[kilovoltio|kV]]
+|características = '''Sistema de rodaje:''' férreo<br/>'''Posición de estaciones:'''<br/>Superficie {{small|(Tláhuac-Tlaltenco)}}<br/>Viaducto Elevado {{small|(Zapotitlán-Tezonco)}} {{small|(Calle 11-Culhuacán)}}<br/>Sobre-Elevado {{small|(Periférico Oriente)}}<br/>Cajón subterráneo {{small|(Atlalilco-Mexicaltzingo)}}<br/>Túnel profundo {{small|(Ermita-Mixcoac)}}
+|elevación     = 8-12 [[metro|m]]<br/>23.1 m (estación [[Periférico Oriente (estación)|Periférico Oriente]])
+|velocidad_máxima = 85 [[km/h]]
+
+|estatus       ='''En Servicio'''<br>[[Tláhuac (estación)|Tláhuac]]-[[Mixcoac (estación)|Mixcoac]]<br>'''En construcción'''<br>[[Valentín Campa (estación)|Valentín Campa]]-[[Observatorio (estación del Metro de la Ciudad de México)|Observatorio]]
+|nº_trenes     = 30
+|vagones       = 7 por tren <br/> (210 unidades)
+|pasajeros     = 120 474 998 (2022)
+|flota         = [[FE-10]] 
+|operador      = Sistema de Transporte Colectivo Metro
+| mapframe = {{switcher
+| [[Archivo:Mexico City STC Metro Line 12.svg|300px]]
+| Mostrar mapa estático
+| <mapframe width="290" height="240" zoom="11" latitude="19.33" longitude="-99.10" align="center">
+[
+  {
+    "type": "ExternalData",
+    "service": "geoline",
+    "ids": "Q5985548",
+    "properties": {
+      "stroke": "#B0A32A",
+      "stroke-width": 4
+    }
+  },
+  {
+    "type": "Feature",
+    "geometry": {
+      "type": "Point",
+      "coordinates": [-99.18674, 19.3757]
+    },
+    "properties": {
+      "title": "Mixcoac",
+      "marker-color": "#B0A32A",
+      "marker-symbol": "rail-metro"
+    }
+  },
+  {
+    "type": "Feature",
+    "geometry": {
+      "type": "Point",
+      "coordinates": [-99.17841, 19.37358]
+    },
+    "properties": {
+      "title": "Insurgentes Sur",
+      "marker-color": "#B0A32A",
+      "marker-symbol": "rail-metro"
+    }
+  },
+  {
+    "type": "Feature",
+    "geometry": {
+      "type": "Point",
+      "coordinates": [-99.17075, 19.37196]
+    },
+    "properties": {
+      "title": "Hospital 20 de Noviembre",
+      "marker-color": "#B0A32A",
+      "marker-symbol": "rail-metro"
+    }
+  },
+  {
+    "type": "Feature",
+    "geometry": {
+      "type": "Point",
+      "coordinates": [-99.16481, 19.37067]
+    },
+    "properties": {
+      "title": "Zapata",
+      "marker-color": "#B0A32A",
+      "marker-symbol": "rail-metro"
+    }
+  },
+  {
+    "type": "Feature",
+    "geometry": {
+      "type": "Point",
+      "coordinates": [-99.15878, 19.37064]
+    },
+    "properties": {
+      "title": "Parque de los Venados",
+      "marker-color": "#B0A32A",
+      "marker-symbol": "rail-metro"
+    }
+  },
+  {
+    "type": "Feature",
+    "geometry": {
+      "type": "Point",
+      "coordinates": [-99.15148, 19.36136]
+    },
+    "properties": {
+      "title": "Eje Central",
+      "marker-color": "#B0A32A",
+      "marker-symbol": "rail-metro"
+    }
+  },
+  {
+    "type": "Feature",
+    "geometry": {
+      "type": "Point",
+      "coordinates": [-99.14226, 19.35987]
+    },
+    "properties": {
+      "title": "Ermita",
+      "marker-color": "#B0A32A",
+      "marker-symbol": "rail-metro"
+    }
+  },
+  {
+    "type": "Feature",
+    "geometry": {
+      "type": "Point",
+      "coordinates": [-99.12269, 19.35766]
+    },
+    "properties": {
+      "title": "Mexicaltzingo",
+      "marker-color": "#B0A32A",
+      "marker-symbol": "rail-metro"
+    }
+  },
+  {
+    "type": "Feature",
+    "geometry": {
+      "type": "Point",
+      "coordinates": [-99.10626, 19.35267]
+    },
+    "properties": {
+      "title": "Atlalilco",
+      "marker-color": "#B0A32A",
+      "marker-symbol": "rail-metro"
+    }
+  },
+  {
+    "type": "Feature",
+    "geometry": {
+      "type": "Point",
+      "coordinates": [-99.10894, 19.33686]
+    },
+    "properties": {
+      "title": "Culhuacán",
+      "marker-color": "#B0A32A",
+      "marker-symbol": "rail-metro"
+    }
+  },
+  {
+    "type": "Feature",
+    "geometry": {
+      "type": "Point",
+      "coordinates": [-99.10444, 19.32811]
+    },
+    "properties": {
+      "title": "San Andrés Tomatlán",
+      "marker-color": "#B0A32A",
+      "marker-symbol": "rail-metro"
+    }
+  },
+  {
+    "type": "Feature",
+    "geometry": {
+      "type": "Point",
+      "coordinates": [-99.09567, 19.32216]
+    },
+    "properties": {
+      "title": "Lomas Estrella",
+      "marker-color": "#B0A32A",
+      "marker-symbol": "rail-metro"
+    }
+  },
+  {
+    "type": "Feature",
+    "geometry": {
+      "type": "Point",
+      "coordinates": [-99.08587, 19.32049]
+    },
+    "properties": {
+      "title": "Calle 11",
+      "marker-color": "#B0A32A",
+      "marker-symbol": "rail-metro"
+    }
+  },
+  {
+    "type": "Feature",
+    "geometry": {
+      "type": "Point",
+      "coordinates": [-99.07462, 19.31773]
+    },
+    "properties": {
+      "title": "Periférico Oriente",
+      "marker-color": "#B0A32A",
+      "marker-symbol": "rail-metro"
+    }
+  },
+  {
+    "type": "Feature",
+    "geometry": {
+      "type": "Point",
+      "coordinates": [-99.06517, 19.30627]
+    },
+    "properties": {
+      "title": "Tezonco",
+      "marker-color": "#B0A32A",
+      "marker-symbol": "rail-metro"
+    }
+  },
+  {
+    "type": "Feature",
+    "geometry": {
+      "type": "Point",
+      "coordinates": [-99.05946, 19.30429]
+    },
+    "properties": {
+      "title": "Olivos",
+      "marker-color": "#B0A32A",
+      "marker-symbol": "rail-metro"
+    }
+  },
+  {
+    "type": "Feature",
+    "geometry": {
+      "type": "Point",
+      "coordinates": [-99.04594, 19.29993]
+    },
+    "properties": {
+      "title": "Nopalera",
+      "marker-color": "#B0A32A",
+      "marker-symbol": "rail-metro"
+    }
+  },
+  {
+    "type": "Feature",
+    "geometry": {
+      "type": "Point",
+      "coordinates": [-99.03419, 19.29668]
+    },
+    "properties": {
+      "title": "Zapotitlán",
+      "marker-color": "#B0A32A",
+      "marker-symbol": "rail-metro"
+    }
+  },
+  {
+    "type": "Feature",
+    "geometry": {
+      "type": "Point",
+      "coordinates": [-99.02403, 19.2944]
+    },
+    "properties": {
+      "title": "Tlaltenco",
+      "marker-color": "#B0A32A",
+      "marker-symbol": "rail-metro"
+    }
+  },
+  {
+    "type": "Feature",
+    "geometry": {
+      "type": "Point",
+      "coordinates": [-99.01425, 19.28606]
+    },
+    "properties": {
+      "title": "Tláhuac",
+      "marker-color": "#B0A32A",
+      "marker-symbol": "rail-metro"
+    }
+  }
+]
+</mapframe>
+| Mostrar mapa interactivo
+| {{Routemap
+|title=Línea 12 del Metro de la Ciudad de México
+|title-color=#000000
+|title-bg=#B0A32A
+|legend=metro
+|map=
+[[Archivo:MetroDF Línea 7.svg|15px|link=Línea 7 del Metro de la Ciudad de México]]! !uKINTa~~[[Mixcoac (estación)|Mixcoac]]
+utBHF~~[[Insurgentes Sur (estación)|Insurgentes Sur]]
+utBHF~~[[Hospital 20 de Noviembre (estación)|Hospital 20 de Noviembre]]
+[[Archivo:MetroDF Línea 3.svg|15px|link=Línea 3 del Metro de la Ciudad de México]]! !uCONTgq\utINT\uCONTfq~~ ~~[[Zapata (estación)|Zapata]]
+utBHF~~[[Parque de los venados (estación)|Parque de los venados]]
+utBHF~~[[Eje central (estación)|Eje central]]
+[[Archivo:MetroDF Línea 2.svg|15px|link=Línea 2 del Metro de la Ciudad de México]]! !uCONTgq\utINT\uCONTfq~~ ~~[[Ermita (estación)|Ermita]]
+utBHF~~[[Mexicaltzingo (estación del Metro de Ciudad de México)|Mexicaltzingo]]
+[[Archivo:MetroDF Línea 8.svg|15px|link=Línea 8 del Metro de la Ciudad de México]]! !uCONTgq\utINT\uCONTfq~~ ~~[[Atlalilco (estación)|Atlalilco]]
+uhHSTa~~[[Culhuacán (estación)|Culhuacán]]
+uhHST~~[[San Andrés Tomatlán (estación)|San Andrés Tomatlán]]
+uhHST~~[[Lomas Estrella (estación)|Lomas Estrella]]
+uhHST~~[[Calle 11 (estación)|Calle 11]]
+uhHST~~[[Periférico Oriente (estación)|Periférico Oriente]]
+uhHST~~[[Tezonco (estación)|Tezonco]]
+uhHST~~[[Olivos (estación)|Olivos]]
+uhHST~~[[Nopalera (estación)|Nopalera]]
+uhHSTe~~[[Zapotitlán (estación)|Zapotitlán]]
+uHST~~[[Tlaltenco (estación)|Tlaltenco]]
+uKBHFe~~[[Tláhuac (estación)|Tláhuac]]
+}}
+| Mostrar esquema
+}}
+|líneas_relacionadas = {{FFCC|MMexico 1|M}} {{FFCC|MMexico 2|M}} {{FFCC|MMexico 3|M}} {{FFCC|MMexico 4|M}} {{FFCC|MMexico 5|M}} {{FFCC|MMexico 6|M}} {{FFCC|MMexico 7|M}} {{FFCC|MMexico 8|M}} {{FFCC|MMexico 9|M}} {{FFCC|MMexico A|M}} {{FFCC|MMexico B|M}}
+|anterior=[[Línea B del Metro de la Ciudad de México|Línea B]]<br/>{{small|(1999-2000)}}
+}}
+
+La '''Línea 12 del [[Metro de la Ciudad de México]]''' es una de las doce [[Anexo:Líneas del Metro de la Ciudad de México|líneas del Metro]] de la [[Ciudad de México|capital de México]]. Fue inaugurada el 30 de octubre de 2012 y es la decimosegunda línea en incorporarse al sistema, siendo la última en ser construida y en inaugurarse recientemente. Está compuesta por 20 estaciones y 24.475 km kilómetros de vías. Abarca las alcaldías de [[Benito Juárez (Ciudad de México)|Benito Juárez]], [[Coyoacán]], [[Iztapalapa]] y [[Tláhuac]]. Tiene correspondencia con cuatro líneas del Metro y su color distintivo es el [[Dorado (color)|oro]].<ref>{{Cita web|url=https://www.metro.cdmx.gob.mx/la-red/linea-12-2|título=Línea 12|fechaacceso=2025-06-22|sitioweb=Metro de la Ciudad de México}}</ref> En 2024 la línea fue usada por 105,030,602 de pasajeros.<ref>{{Cita web|url=https://metro.cdmx.gob.mx/operacion/mas-informacion/afluencia-de-estacion-por-linea|título=Afluencia de estación por línea|fechaacceso=2025-06-23|apellido=CDMX|nombre=Metro|sitioweb=Metro CDMX|idioma=es}}</ref>
+
+== Historia ==
+
+=== Antecedentes ===
+La línea 12 hace su primera aparición en el Plan Rector de Vialidad y Transporte de 1978 con un trazado similar a la posterior línea 10 (ahora [[Línea B]]). 
+En el Plan Maestro del Metro de 1985 se presenta una línea que correría desde las cercanías de la entonces delegación Álvaro Obregón hasta Periférico cruzando por la Calzada Ermita-Iztapalapa. 
+
+En el Plan Maestro del Metro y Trenes Ligero de 1996 se vuelve a retomar esta propuesta, pero cómo la reciente [[Línea 8 del Metro de la Ciudad de México|Línea 8]] utilizaba el tramo de Ermita-Iztapalapa se decide utilizar un túnel adicional que se dejó en su construcción para que la Línea 8 comunicara a los límites de las delegaciones Coyoacán y Xochimilco mientras que la línea 12 reutilizaría el tramo comprendido entre [[Atlalilco (estación)|Atlalilco]] y [[Constitución de 1917 (estación)|Constitución de 1917]] para poder continuar hasta la zona de Santa Lucia en Álvaro Obregón.
+
+En 2002 durante la administración de [[Andrés Manuel López Obrador]], se realizarían estudios dónde se modificaría el proyecto de 1996, descartando la posibilidad de intercambiar trayectos con la línea 8 siendo que está conservaría su recorrido mientras que la línea 12 sería la que llegaría a Acoxpa.
+
+=== Consulta verde ===
+[[Archivo:Construcción del tramo Periférico-San Lorenzo Tezonco de la Linea 12 del STC-Metro de la Ciudad de México.jpg|thumb|left|250px|Construcción del tramo Periférico Oriente-Tezonco (6 de marzo de 2010)]]
+En diciembre de 2006 se anunció la posible construcción de una nueva línea del Metro, para atender la demanda de servicio de transporte público al sur de la Ciudad de México. El 29 de julio de 2007 se aplicó una encuesta denominada '''Consulta Verde''' a través de la cual se preguntó a la población de la Ciudad de México su opinión sobre transporte público; manejo del agua; medio ambiente y definir el trazo de la línea 12 del Metro. La encuesta propuso dos posibles rutas: Iztapalapa-Acoxpa e Iztapalapa-Tláhuac. El 7 de agosto de 2007 se dieron a conocer los resultados de la encuesta en donde la ruta Iztapalapa-Tláhuac resultó elegida. El 8 de agosto de 2007 se presentó el proyecto de manera oficial ante la población con el nombre de '''Línea 12: línea dorada, la línea del Bicentenario'''.
+
+La construcción de este medio de transporte fue llevado a cabo por: Empresas ICA, SAB de CV, Alstom Transport, SA, Alstom Mexicana, SA de CV y Carso Infraestructura y Construcción, S.A. de C.V., quienes firmaron contrato con el Gobierno del Distrito Federal (el cliente) el 17 de junio de 2008.
+
+El proyecto final consideró la construcción de una vía de longitud total de 24.48 km, de los cuales 20.28 km son para el servicio de pasajeros y 4.2 km para servicio de mantenimiento. La vialidad es de oriente a poniente. El formato de vialidad es el siguiente: 2.83 km en modo superficial, 12.07 km en viaducto elevado, 2.81 km en cajón subterráneo y 6.77 km en túnel profundo. El color oro como identidad gráfica, el uso de [[FE-10|trenes de 7 coches]] de rodadura férrea alimentados por [[Catenaria (ferrocarril)|catenaria]],<ref>https://web.archive.org/web/20120524064743/http://www.proyectometro.df.gob.mx/comunicacion-social/boletines-informativos/llega-el-primer-tren-de-la-linea-dorada-a-talleres-tlahuac</ref> los cuales fueron construidos por la empresa [[Construcciones y Auxiliar de Ferrocarriles]] en [[España]].<ref>{{Enlace roto|1=http://ciudadanosenred.com.mx/metroaldia/prueban-trenes-linea-12 |2=http://ciudadanosenred.com.mx/metroaldia/prueban-trenes-linea-12 |bot=InternetArchiveBot }}</ref>
+
+=== Cambios en el proyecto ===
+[[Archivo:FE-10 01.jpg|thumb|left|250px|[[Cartel|Póster]] informativo usual que incluye nombre, iconografía y transbordos o correspondencias de las estaciones. En la fotografía se observa un [[cartel]] alusivo a la línea 12 en el interior de un tren.]]
+Desde la presentación oficial (8 de agosto de 2007), por parte de las autoridades del Gobierno del Distrito Federal y el Sistema de Transporte Colectivo, se realizaron diversas modificaciones al proyecto que incluyeron: ruta; cantidad y nombre de estaciones; inicio y terminación de la obra civil, tipo de rodadura y tipo de construcción.
+* '''Ruta:''' Inicialmente se anunció la trayectoria siguiente: iniciaría en territorio de la delegación [[Tláhuac]] en los terrenos localizados en el predio denominado Llanos de Tláhuac, ubicado entre la Av. San Rafael Atlixco y la calle Luis Delgado. Se incorporaría a la Av. Tláhuac en dirección poniente. Seguiría por Calzada de la Virgen, las calles Canal Nacional, Cafetales hasta entroncar con el Eje 3 Oriente (Av. Carlota Armero) hasta el cruce con la Calzada Ermita-Iztapalapa. En ese punto giraría hacia el poniente hasta llegar al cruce con la Av. División del Norte, lugar donde viraría hacia el norte hasta el Eje 7 Sur, donde viraría nuevamente hacia el poniente hasta la estación Mixcoac.<ref name="presentaciondelinea12">{{cita web|apellido=Bolaños|nombre=Ángel|autor2=Josefina Quintero|título=Presentó Ebrard el proyecto de la línea 12 del Metro, que irá de Tláhuac a Mixcoac|fecha=9 de agosto de 2007|ubicación=Ciudad de México, México|editorial=La Jornada|url=http://www.jornada.unam.mx/2007/08/09/index.php?section=capital&article=036n1cap|fechaacceso=30 de agosto de 2007}}</ref><ref>{{cita publicación
+ |autor       = Consejería Jurídica y de Servicios Legales del Distrito Federal
+ |título      = Licitación Pública Internacional (Convocatoria No. 024)
+ |fecha       = 8 de octubre de 2007
+ |número      = 186
+ |publicación = Gaceta Oficial del Distrito Federal
+ |editorial   = Gobierno del Distrito Federal
+ |ubicación   = Ciudad de México, México
+ |páginas     = 19
+ |url         = http://www.consejeria.df.gob.mx//uploads/gacetas/Octubre07_8_186.pdf
+ |fechaacceso = 8 de octubre de 2007
+}}</ref><ref name="licitacionconvocatoria001">{{cita publicación
+ |autor       = Consejería Jurídica y de Servicios Legales del Distrito Federal
+ |título      = Licitación Pública Internacional (Convocatoria No. 001)
+ |fecha       = 21 de enero de 2008
+ |páginas     = 18
+ |número      = 257
+ |publicación = Gaceta Oficial del Distrito Federal
+ |editorial   = Gobierno del Distrito Federal
+ |ubicación   = Ciudad de México, México
+ |url         = http://www.consejeria.df.gob.mx//uploads/gacetas/Enero08_%2021_257.pdf
+ |fechaacceso = 21 de enero de 2008
+}}</ref><ref name="licitacionconvocatoria001jornada">{{cita web|apellido=Bolaños Sánchez|nombre=Ángel|título=Lanza mañana GDF convocatoria de licitación para la Línea 12 del Metro|fecha=20 de enero de 2008|ubicación=Ciudad de México, México|editorial=La Jornada|url=http://www.jornada.unam.mx/2008/01/20/index.php?section=capital&article=030n2cap|fechaacceso=20 de enero de 2008}}</ref> El proyecto final considera el trazo de la línea a través de la Av. Tláhuac desde la Calzada Ermita-Iztapalapa hasta el predio Llanos de Tláhuac.<ref name="cambiosenlalinea8abril2009">{{cita web|apellido=Gómez Flores|nombre=Laura|título=Razones técnicas, económicas y sociales obligan a cambiar proyecto de línea 12|fecha=8 de abril de 2009|ubicación=Ciudad de México, México|editorial=La Jornada|url=http://www.jornada.unam.mx/2009/04/08/index.php?section=capital&article=031n1cap|fechaacceso=2 de mayo de 2009}}</ref><ref name="suspensiondelinea12">{{cita web|apellido=Grajeda|nombre=Ella|título=ALDF aprueba suspensión de la línea 12, por modificaciones|fecha=3 de abril de 2009|ubicación=Ciudad de México, México|editorial=El Universal|url=http://www.eluniversal.com.mx/ciudad/94780.html|fechaacceso=2 de mayo de 2009}}</ref>
+* '''Cantidad de estaciones:''' El proyecto inicial consideró 23 estaciones: Tláhuac, Tlaltenco, Zapotitlán, Francisco Villa, Olivos, Tezonco, Periférico Oriente, Calle 11, La Virgen, ESIME Culhuacán, Canal Nacional, Ganaderos, Del Paso, Mexicaltzingo, Vía Láctea, Sur 69, [[Ermita (estación)|Ermita]], Eje Central, Parque de los Venados, [[Zapata (estación)|Zapata]], 20 de noviembre, Insurgentes Sur y [[Mixcoac (estación)|Mixcoac]].<ref name="presentaciondelinea12"/> El 6 de enero de 2008 el Sistema de Transporte Colectivo dio a conocer la cancelación de la estación Sur 69 por oposición vecinal.<ref>{{cita web|apellido=Canseco|nombre=Flor|título=Modifican ruta de Línea 12 por presiones de vecinos|fecha=18 de noviembre de 2008|ubicación=Ciudad de México, México|editorial=Milenio|url=http://impreso.milenio.com/node/8001588|fechaacceso=2 de mayo de 2009|urlarchivo=https://web.archive.org/web/20110605104056/http://impreso.milenio.com/node/8001588|fechaarchivo=5 de junio de 2011}}</ref> El 11 de septiembre de 2008 autoridades del Sistema de Transporte Colectivo anunciaron la cancelación de las estaciones Vía Láctea y Ganaderos debido a una serie de recomendaciones por parte del [[Instituto Nacional de Antropología e Historia]].<ref>{{cita web|apellido=Castillo|nombre=Miriam|título=Cancelan 2 estaciones de la línea 12|fecha=25 de noviembre de 2008|ubicación=Ciudad de México, México|editorial=Milenio|url=http://impreso.milenio.com/node/8104037|fechaacceso=11 de septiembre de 2009|urlarchivo=https://web.archive.org/web/20090919165920/http://impreso.milenio.com/node/8104037|fechaarchivo=19 de septiembre de 2009}}</ref> En el cruce de la Calzada Ermita-Iztapalapa y la Av. Arneses se planeó construir la estación Axomulco (originalmente llamada Del Paso). La estación funcionaría como transbordo hacía la [[Metro de la Ciudad de México#Línea 8|línea 8]], para lo cual, también se tendría que construir una estación sobre el trazo de esta última línea. [[Francisco Bojórquez Hernández]], director del Sistema de Transporte Colectivo, reconoció que la construcción de una estación sobre el trazo de la [[Metro de la Ciudad de México#Línea 8|línea 8]] implicaría el cierre de la línea por casi 6 meses. Por tal motivo, se procedió a cancelar la estación Axomulco y únicamente construir una sola estación para efectuar el transbordo hacia la estación [[Atlalilco (estación)|Atlalilco]], la cual ya existe.<ref name="nuevaruta">{{cita web|apellido=Castillejos|nombre=Jessica|título=Línea 12 arranca construcción a vapor|fecha=21 de septiembre de 2008|ubicación=Ciudad de México, México|editorial=Excelsior|url=http://www.exonline.com.mx/diario/noticia/comunidad/pulsocapitalino/linea_12_arranca_construccion_a_vapor/358194|urlarchivo=https://web.archive.org/web/20081209084823/http://www.exonline.com.mx/diario/noticia/comunidad/pulsocapitalino/linea_12_arranca_construccion_a_vapor/358194|fechaarchivo=9 de diciembre de 2008|fechaacceso=21 de septiembre de 2008}}</ref>
+* '''Nombre de estaciones:''' 6 estaciones fueron renombradas por autoridades del Sistema de Transporte Colectivo. La estación Francisco Villa se renombró de manera definitiva a Nopalera.<ref name="nopalera">{{cita web|apellido=Canseco|nombre=Flor|título=El GDF quiso nombrar Francisco Villa una estación del Metro|fecha=16 de noviembre de 2008|ubicación=Ciudad de México, México|editorial=Milenio|url=http://impreso.milenio.com/node/7162536|fechaacceso=2 de mayo de 2009|urlarchivo=https://web.archive.org/web/20110605141654/http://impreso.milenio.com/node/7162536|fechaarchivo=5 de junio de 2011}}</ref> Las 5 estaciones restantes fueron nombradas, durante la construcción, con dos o más nombres: Canal Nacional (Barrio Tula, Pueblo Culhuacán o Culhuacán), Tezonco (San Lorenzo o San Lorenzo Tezonco), La Virgen (Tomatlán o Santa María Tomatlán), ESIME Culhuacán (San Andrés Tomatlán), Calle 11 (Tomatlán), Insurgentes Sur (Parque Hundido).<ref name="presentaciondelinea12"/><ref name="cambiodenombre">{{cita web|apellido=Pantoja|nombre=Sara|título=Comprará Metro predios para construcción de Línea 12|fecha=23 de septiembre de 2008|ubicación=Ciudad de México, México|editorial=El Universal|url=http://www.eluniversal.com.mx/notas/540648.html|fechaacceso=7 de septiembre de 2008}}</ref><ref>{{cita web|apellido=Valdéz|nombre=Ilich|título=Cambian nombre a 2 paradas de Línea 12|fecha=23 de septiembre de 2008|ubicación=Ciudad de México, México|editorial=Reforma|suscripción=sí|url=https://www.reforma.com/ciudad/articulo/924362/|fechaacceso=3 de mayo de 2009}}</ref>
+* '''Estaciones cerradas:''' las estaciones Vía Láctea    y Sur 69 fueron canceladas por recomendaciones del [[Instituto Nacional de Antropología e Historia]], y por opocisiones vecinales.
+* '''Inicio y terminación de la obra civil:''' La licitación publicada el 21 de enero de 2008 indicó las siguientes fechas: 10 de junio de 2008 para inicio y 31 de diciembre de 2010 para terminación del tramo Tláhuac-Axomulco; y 31 de diciembre de 2011 para terminación del tramo Axomulco-[[Mixcoac (estación)|Mixcoac]].<ref name="licitacionconvocatoria001"/> Posteriormente, se anunciaron tres fechas más para el inicio de la obra: 3 de julio, 15 de septiembre y 22 de septiembre de 2008.<ref name="nuevaruta"/><ref>{{cita web|apellido=Robles|nombre=Johana|título=Atrasan un mes obras de línea 12|fecha=2 de mayo de 2008|ubicación=Ciudad de México, México|editorial=El Universal|url=http://estadis.eluniversal.com.mx/ciudad/89963.html|fechaacceso=2 de mayo de 2008|urlarchivo=https://web.archive.org/web/20080615232402/http://estadis.eluniversal.com.mx/ciudad/89963.html|fechaarchivo=15 de junio de 2008}}</ref><ref>{{cita web|apellido=Gómez Flores|nombre=Laura|título=A mediados de este mes comenzará la construcción de la línea 12 del Metro|fecha=5 de septiembre de 2008|ubicación=Ciudad de México, México|editorial=La Jornada|url=http://www.jornada.unam.mx/2008/09/05/index.php?section=capital&article=043n1cap|fechaacceso=7 de septiembre de 2008}}</ref> Las fechas de terminación de la obra también sufrieron cambios: Tláhuac-[[Atlalilco (estación)|Atlalilco]] en abril de 2011 y [[Atlalilco (estación)|Atlalilco]]-[[Mixcoac (estación)|Mixcoac]] en abril de 2012<ref>{{cita web|nombre=Héctor|apellido=Molina|título=Acaban trazo de la línea 12 del Metro|fecha=6 de febrero de 2009|ubicación=Ciudad de México, México|editorial=El Gráfico|url=http://www.eluniversal.com.mx/grafico/94209_old.html|fechaacceso=29 de agosto de 2011}}</ref> Finalmente, el 23 de septiembre de 2008 sobre la calzada Ermita-Iztapalapa, en el tramo comprendido entre calzada de La Viga y el Eje 3 Oriente inició la construcción del tramo Tláhuac-[[Atlalilco (estación)|Atlalilco]].<ref name="nuevaruta"/>
+* '''Tipo de construcción''': El trazo de más de 24&nbsp;km que originalmente se planteó subterráneo<ref name="presentaciondelinea12"/> fue modificado para construir 2.8 km en modo superficial, 12 km en viaducto elevado, 2.8 km en cajón subterráneo y 7.8 km en túnel profundo.<ref name="cambiosenlalinea8abril2009"/><ref name="cambiosenlinea12alteran">{{cita web|apellido=Castillejos|nombre=Jessica|título=Cambios en Línea 12 alteran daño estimado|fecha=4 de octubre de 2008|ubicación=Ciudad de México, México|editorial=Excelsior|url=http://www.exonline.com.mx/diario/noticia/comunidad/pulsocapitalino/cambios_en_linea_12_alteran_dano_estimado/371733|urlarchivo=https://web.archive.org/web/20081209084823/http://www.exonline.com.mx/diario/noticia/comunidad/pulsocapitalino/linea_12_arranca_construccion_a_vapor/358194|fechaarchivo=9 de diciembre de 2008|fechaacceso=2 de mayo de 2009}}</ref>
+
+=== Periodo de pruebas e inauguración ===
+Del 17 de junio al 2 de octubre de 2012 tuvo lugar un período de pruebas que ofreció recorridos gratuitos con ascenso y descenso de pasajeros en algunas de sus estaciones. El [[Gobierno del Distrito Federal]] indicó que la intención fue familiarizar a la población en el uso de la línea.<ref>{{cita web|autor =Notimex
+|título = Línea 12 del Metro inicia recorridos de familiarización
+|fecha =  16 de junio de 2012
+|ubicación = Ciudad de México, México
+|editorial = Noticieros Televisa
+|url=http://noticierostelevisa.esmas.com/df/457898/linea-12-del-metro-inicia-recorridos-familiarizacion/
+|fechaacceso = 24 de junio de 2012
+}}
+</ref>
+
+La línea 12 fue inaugurada el 30 de octubre de 2012 por [[Marcelo Ebrard Casaubón]], [[Jefe de Gobierno del Distrito Federal]] de 2006 a 2012 y [[Felipe Calderón Hinojosa]], [[Presidente de México]] de 2006 a 2012.<ref>{{cita web|autor=Redacción|título=FCH: Línea 12, esfuerzo de voluntades; reconoce Ebrard|año=2012|ubicación=Ciudad de México, México|editorial=El Universal|url=http://www.eluniversal.com.mx/notas/879793.html|fechaacceso=30 de octubre de 2012|fechaarchivo=3 de noviembre de 2012|urlarchivo=https://web.archive.org/web/20121103163920/http://www.eluniversal.com.mx/notas/879793.html|deadurl=yes}}</ref>
+
+== Estaciones ==
+La línea contiene 20 estaciones y 1 taller durante todo su recorrido, además de que actualmente hay 3 estaciones en construcción:<ref>{{Cita web|url=https://www.metro.cdmx.gob.mx/la-red/linea-12-2|título=Línea 12|fechaacceso=2023-05-15|apellido=CDMX|nombre=Metro|sitioweb=Metro CDMX|idioma=es}}</ref><ref>{{Cita web|url=https://www.jornada.com.mx/2010/03/15/capital/038n1cap|título=La Jornada: La construcción de la línea 12 del Metro cambia el paisaje rural de Tláhuac|fechaacceso=2023-05-15|apellido=C.V|nombre=DEMOS, Desarrollo de Medios, S. A. de|fecha=2010-03-15|sitioweb=www.jornada.com.mx|idioma=es-MX}}</ref><ref>{{Cita web|url=https://www.nmas.com.mx/ciudad-de-mexico/cdmx-linea-12-del-metro-cuales-seran-las-3-nuevas-estaciones-de-linea-dorada|título=Estas Son las 3 Nuevas Estaciones que Tendrá La Línea 12 del Metro de la CDMX|fechaacceso=2023-05-15|sitioweb=N+ Noticias|idioma=es}}</ref>
+{| class="wikitable col7izq" width="100%" style="text-align:center; font-size:90%"
+! width="15%" |Estación
+! width="10%" |Iconografía
+! width="15%" |Inauguración
+! width="10%" |Ubicación
+! width="10%" |Tipo de estación
+! width="10%" |Construcción
+! width="30%" |Conexiones
+|-
+| '''[[Mixcoac (estación)|Mixcoac]]'''
+| Serpiente
+| 30 de octubre de 2012
+| [[Benito Juárez (Ciudad de México)|Benito Juárez]]
+| Terminal de correspondencia
+| Túnel Profundo
+| '''Correspondencia'''
+* [[Archivo:MetroDF Línea 7.svg|15px]] [[Línea 7 del Metro de la Ciudad de México|Línea 7]]
+
+'''Otros servicios'''
+
+* [[Archivo:Movilidad_Integrada_(logo)_Órgano_Regulador_de_Transporte_(CETRAM).svg|15x15px]] CETRAM Mixcoac
+* [[Archivo:Movilidad_Integrada_(logo)_EcoBici.svg|15x15px]] Alquiler de Ecobici
+* [[Archivo:Logo_de_los_Servicio_de_Transportes_Eléctricos_de_la_Ciudad_de_México.svg|15x15px]] [[Archivo:Línea_3_del_Trolebús_de_la_Ciudad_de_México.svg|15x15px]] Mixcoac
+* [[Archivo:Logo_de_los_Servicio_de_Transportes_Eléctricos_de_la_Ciudad_de_México.svg|15x15px]] [[Archivo:Línea_13_del_Trolebús_de_la_Ciudad_de_México.svg|15x15px]] Mixcoac
+* [[Archivo:Movilidad_Integrada_(logo)_Red_de_Transporte_de_Pasajeros.svg|15x15px]] Líneas: 1-D, 13-A, 115-A, 116, 119-B, 124, 124-A, 200
+* [[Archivo:Movilidad_Integrada_(logo)_Red_de_Autobuses_de_la_CDMX.svg|15x15px]] Ruta 21-A
+'''En construcción'''
+
+* [[Archivo:Logo_del_Cablebús.svg|15x15px]] [[Archivo:CablebúsCDMX_Línea_5.svg|16x16px]] Mixcoac
+|-
+| '''[[Insurgentes Sur (estación)|Insurgentes Sur]]'''
+| Bustos de [[Miguel Hidalgo y Costilla|Miguel Hidalgo]] y [[José María Morelos]]
+| 30 de octubre de 2012
+| [[Benito Juárez (Ciudad de México)|Benito Juárez]]
+| Paso
+| Túnel Profundo
+| '''Otros servicios'''
+* [[Archivo:Movilidad_Integrada (logo) EcoBici.svg|15px]] Alquiler de Ecobici
+* [[Archivo:Movilidad Integrada (logo) Metrobús_de_la_CDMX.svg|15px]] [[Archivo:Mexico City Metrobús Line 1 icon.svg|15px]] [[Félix Cuevas (estación)|Félix Cuevas]]
+* [[Archivo:Logo de los Servicio de Transportes Eléctricos de la Ciudad de México.svg|15px]] [[Archivo:Línea 3 del Trolebús de la Ciudad de México.svg|15px]] Insurgentes Sur
+* [[Archivo:Movilidad_Integrada_(logo)_Red_de_Autobuses_de_la_CDMX.svg|15x15px]] Ruta 6-A <small>(a distancia)</small>
+|-
+| '''[[Hospital 20 de Noviembre (estación)|Hospital 20 de Noviembre]]'''
+| Fachada del [[Hospital 20 de noviembre]]
+| 30 de octubre de 2012
+| [[Benito Juárez (Ciudad de México)|Benito Juárez]]
+| Paso
+| Túnel Profundo
+| '''Otros servicios'''
+* [[Archivo:Movilidad_Integrada (logo) EcoBici.svg|15px]] Alquiler de Ecobici
+* [[Archivo:Logo de los Servicio de Transportes Eléctricos de la Ciudad de México.svg|15px]] [[Archivo:Línea 3 del Trolebús de la Ciudad de México.svg|15px]] Hospital 20 de noviembre
+* [[Archivo:Movilidad_Integrada_(logo)_Red_de_Autobuses_de_la_CDMX.svg|15x15px]] Ruta 6-A <small>(a distancia)</small>
+|-
+| '''[[Zapata (estación)|Zapata]]'''
+| Busto de [[Emiliano Zapata]]
+| 30 de octubre de 2012
+| [[Benito Juárez (Ciudad de México)|Benito Juárez]]
+| Correspondencia
+| Túnel Profundo
+| '''Correspondencia'''
+* [[Archivo:MetroDF Línea 3.svg|15px]] [[Línea 3 del Metro de la Ciudad de México|Línea 3]]
+
+'''Otros servicios'''
+
+* [[Archivo:Movilidad_Integrada_(logo)_Órgano_Regulador_de_Transporte_(CETRAM).svg|15x15px]] CETRAM Zapata
+* [[Archivo:Movilidad_Integrada_(logo)_EcoBici.svg|15x15px]] Alquiler de Ecobici
+* [[Archivo:Movilidad_Integrada_(logo)_Metrobús_de_la_CDMX.svg|15x15px]] [[Archivo:Mexico_City_Metrobús_Line_3_icon.svg|15x15px]] Pueblo de Santa Cruz Atoyac <small>(a distancia)</small>
+* [[Archivo:Logo_de_los_Servicio_de_Transportes_Eléctricos_de_la_Ciudad_de_México.svg|15x15px]] [[Archivo:Línea_3_del_Trolebús_de_la_Ciudad_de_México.svg|15x15px]] Zapata
+* [[Archivo:Movilidad_Integrada_(logo)_Red_de_Transporte_de_Pasajeros.svg|15x15px]] Líneas: 1-D, 52-C, 120, 121-A
+* [[Archivo:Movilidad_Integrada_(logo)_Red_de_Autobuses_de_la_CDMX.svg|15x15px]] Ruta 6-A
+|-
+| '''[[Parque de los venados (estación)|Parque de los Venados]]'''
+| Dos venados
+| 30 de octubre de 2012
+| [[Benito Juárez (Ciudad de México)|Benito Juárez]]
+| Paso
+| Túnel Profundo
+| '''Otros servicios'''
+* [[Archivo:Movilidad_Integrada (logo) EcoBici.svg|15px]] Alquiler de Ecobici
+* [[Archivo:Movilidad_Integrada_(logo)_Metrobús_de_la_CDMX.svg|15x15px]] [[Archivo:Mexico_City_Metrobús_Line_3_icon.svg|15x15px]] Pueblo de Santa Cruz Atoyac <small>(a distancia)</small>
+* [[Archivo:Logo_de_los_Servicio_de_Transportes_Eléctricos_de_la_Ciudad_de_México.svg|15x15px]] [[Archivo:Línea_3_del_Trolebús_de_la_Ciudad_de_México.svg|15x15px]] Parque de los Venados
+* [[Archivo:Movilidad_Integrada_(logo)_Red_de_Autobuses_de_la_CDMX.svg|15x15px]] Ruta 6-A
+|-
+| '''[[Eje Central (estación)|Eje Central]]'''
+| [[Trolebús (Ciudad de México)|Trolebús]] del [[Servicio de Transportes Eléctricos de la Ciudad de México|Servicio de Transportes Eléctricos]]
+| 30 de octubre de 2012
+| [[Benito Juárez (Ciudad de México)|Benito Juárez]]
+| Paso
+| Túnel Profundo
+| '''Otros servicios'''
+* [[Archivo:Logo de los Servicio de Transportes Eléctricos de la Ciudad de México.svg|15px]] [[Archivo:Línea 1 del Trolebús de la Ciudad de México.svg|15px]] Popocatépetl
+* [[Archivo:Logo_de_los_Servicio_de_Transportes_Eléctricos_de_la_Ciudad_de_México.svg|15x15px]] [[Archivo:Línea_13_del_Trolebús_de_la_Ciudad_de_México.svg|15x15px]] Eje Central
+* [[Archivo:Logo_de_los_Servicio_de_Transportes_Eléctricos_de_la_Ciudad_de_México.svg|15x15px]] [[Archivo:Línea_3_del_Trolebús_de_la_Ciudad_de_México.svg|15x15px]] Eje Central <small>(a distancia)</small>
+* [[Archivo:Movilidad_Integrada (logo) Red de Transporte de Pasajeros.svg|15px]] Líneas: 52-C, 1-D <small>(a distancia)</small> 
+* [[Archivo:Movilidad_Integrada_(logo)_Red_de_Autobuses_de_la_CDMX.svg|15x15px]] Ruta 6-A
+|-
+| '''[[Ermita (estación)|Ermita]]'''
+| Ermita
+| 30 de octubre de 2012
+| [[Benito Juárez (Ciudad de México)|Benito Juárez]]
+| Correspondencia
+| Túnel Profundo
+| '''Correspondencia'''
+* [[Archivo:MetroDF Línea 2.svg|15px]] [[Línea 2 del Metro de la Ciudad de México|Línea 2]]
+
+'''Otros servicios'''
+
+* [[Archivo:Logo_de_los_Servicio_de_Transportes_Eléctricos_de_la_Ciudad_de_México.svg|15x15px]] [[Archivo:Línea_3_del_Trolebús_de_la_Ciudad_de_México.svg|15x15px]] Balboa <small>(a distancia)</small>
+* [[Archivo:Logo_de_los_Servicio_de_Transportes_Eléctricos_de_la_Ciudad_de_México.svg|15x15px]] [[Archivo:Línea_3_del_Trolebús_de_la_Ciudad_de_México.svg|15x15px]] Plutarco Elías Calles <small>(a distancia)</small>
+* [[Archivo:Logo_de_los_Servicio_de_Transportes_Eléctricos_de_la_Ciudad_de_México.svg|15x15px]] [[Archivo:Línea_13_del_Trolebús_de_la_Ciudad_de_México.svg|15x15px]] Ermita
+* [[Archivo:Movilidad_Integrada_(logo)_Red_de_Transporte_de_Pasajeros.svg|15x15px]] Líneas: 2-A, 31-B, 52-C, 111-A, 145-A
+* [[Archivo:Movilidad_Integrada_(logo)_Red_de_Autobuses_de_la_CDMX.svg|15x15px]] Rutas: 6-A <small>(a distancia)</small>, 17-C, 17-H, 17-I
+|-
+| '''[[Mexicaltzingo (estación del Metro de Ciudad de México)|Mexicaltzingo]]'''
+| Persona sobre un maguey
+| 30 de octubre de 2012
+|[[Iztapalapa]]
+| Paso
+| Subterránea
+| '''Otros servicios'''
+* [[Archivo:Logo_de_los_Servicio_de_Transportes_Eléctricos_de_la_Ciudad_de_México.svg|15x15px]] [[Archivo:Línea_13_del_Trolebús_de_la_Ciudad_de_México.svg|15x15px]] Mexicaltzingo
+* [[Archivo:Movilidad_Integrada (logo) Red de Transporte de Pasajeros.svg|15px]] Líneas: 1-D, 37, 52-C
+* [[Archivo:Movilidad_Integrada_(logo)_Red_de_Autobuses_de_la_CDMX.svg|15x15px]] Rutas: 5-A, 6-A
+|-
+| '''[[Atlalilco (estación)|Atlalilco]]'''
+| Pozo de agua
+| 30 de octubre de 2012
+| [[Iztapalapa]]
+| Correspondencia
+| Subterránea
+| '''Correspondencia'''
+* [[Archivo:MetroDF Línea 8.svg|15px]] [[Línea 8 del Metro de la Ciudad de México|Línea 8]]
+
+'''Otros servicios'''
+
+* [[Archivo:Movilidad_Integrada_(logo)_Metrobús_de_la_CDMX.svg|15x15px]] [[Archivo:Mexico_City_Metrobús_Line_5_icon.svg|15x15px]] Ermita/Iztapalapa <small>(a distancia)</small>
+* [[Archivo:Logo_de_los_Servicio_de_Transportes_Eléctricos_de_la_Ciudad_de_México.svg|15x15px]] [[Archivo:Línea_13_del_Trolebús_de_la_Ciudad_de_México.svg|15x15px]] Atlalilco <small>(a distancia)</small>
+* [[Archivo:Movilidad_Integrada_(logo)_Red_de_Transporte_de_Pasajeros.svg|15x15px]] Líneas: 1-D, 52-C
+* [[Archivo:Movilidad_Integrada_(logo)_Red_de_Autobuses_de_la_CDMX.svg|15x15px]] Ruta 6-A
+|-
+| '''[[Culhuacán (estación)|Culhuacán]]'''
+| Glifo de Culhuacán
+| 30 de octubre de 2012
+| [[Iztapalapa]]
+| Paso
+| Elevada
+| '''Otros servicios'''
+* [[Archivo:Movilidad_Integrada_(logo)_Metrobús_de_la_CDMX.svg|15x15px]] [[Archivo:Mexico_City_Metrobús_Line_5_icon.svg|15x15px]] Calzada Taxqueña <small>(a distancia)</small>
+* [[Archivo:Logo de los Servicio de Transportes Eléctricos de la Ciudad de México.svg|15px]] [[Archivo:Línea 7 del Trolebús de la Ciudad de México.svg|15px]] Culhuacán
+* [[Archivo:Movilidad_Integrada_(logo)_Red_de_Autobuses_de_la_CDMX.svg|15x15px]] Rutas: Z3-A, Z3-B
+|-
+| '''[[San Andrés Tomatlán (estación)|San Andrés Tomatlán]]'''
+| Fachada de la Parroquia de San Andrés Apóstol
+| 30 de octubre de 2012
+| [[Iztapalapa]]
+| Paso
+| Elevada
+| '''Otros servicios'''
+* [[Archivo:Logo de los Servicio de Transportes Eléctricos de la Ciudad de México.svg|15px]] [[Archivo:Línea 7 del Trolebús de la Ciudad de México.svg|15px]] San Andrés Tomatlán
+* [[Archivo:Movilidad_Integrada_(logo)_Red_de_Autobuses_de_la_CDMX.svg|15x15px]] Rutas: Z3-F, Z3-G, Z3-H
+|-
+| '''[[Lomas Estrella (estación)|Lomas Estrella]]'''
+| Estrella sobre el cerro de la Estrella.
+| 30 de octubre de 2012
+| [[Iztapalapa]]
+| Paso
+| Elevada
+| '''Otros servicios'''
+* [[Archivo:Logo de los Servicio de Transportes Eléctricos de la Ciudad de México.svg|15px]] [[Archivo:Línea 7 del Trolebús de la Ciudad de México.svg|15px]] Lomas Estrella
+* [[Archivo:Movilidad_Integrada_(logo)_Red_de_Autobuses_de_la_CDMX.svg|15x15px]] Rutas: Z3-G, Z3-H
+|-
+| '''[[Calle 11 (estación)|Calle 11]]'''
+| [[Ceremonia del Fuego Nuevo]]
+| 30 de octubre de 2012
+| [[Iztapalapa]]
+| Paso
+| Elevada
+| '''Otros servicios'''
+* [[Archivo:Logo de los Servicio de Transportes Eléctricos de la Ciudad de México.svg|15px]] [[Archivo:Línea 7 del Trolebús de la Ciudad de México.svg|15px]] Calle 11
+* [[Archivo:Movilidad_Integrada_(logo)_Red_de_Autobuses_de_la_CDMX.svg|15x15px]] Rutas: Z3-G, Z3-H
+|-
+| '''[[Periférico Oriente (estación)|Periférico Oriente]]'''
+| Torre de vigilancia del [[Reclusorio Oriente]]
+| 30 de octubre de 2012
+| [[Iztapalapa]]
+| Paso
+| Sobre-Elevada
+| '''Otros servicios'''
+* [[Archivo:Movilidad_Integrada_(logo)_Órgano_Regulador_de_Transporte_(CETRAM).svg|15x15px]] CETRAM Periférico Oriente
+* [[Archivo:Logo de los Servicio de Transportes Eléctricos de la Ciudad de México.svg|15px]] [[Archivo:Línea 7 del Trolebús de la Ciudad de México.svg|15px]] Periférico oriente
+* [[Archivo:Movilidad_Integrada (logo) Red de Transporte de Pasajeros.svg|15px]] Líneas: 47-A, [[Línea 57A (RTP)|57-A]], [[Línea 57C (RTP)|57-C]], 162
+* [[Archivo:Movilidad_Integrada_(logo)_Red_de_Autobuses_de_la_CDMX.svg|15x15px]] Ruta Z3-H
+|-
+| '''[[Tezonco (estación)|Tezonco]]'''
+| Calavera
+| 30 de octubre de 2012
+| [[Iztapalapa]]
+| Paso
+| Elevada
+| '''Otros servicios'''
+* [[Archivo:Movilidad_Integrada (logo) Red de Transporte de Pasajeros.svg|15px]] Línea 162
+|-
+| '''[[Olivos (estación)|Olivos]]'''
+| Rama de olivo
+| 30 de octubre de 2012
+| [[Tláhuac]]
+| Paso
+| Elevada
+| '''Otros servicios'''
+* [[Archivo:Movilidad_Integrada_(logo)_Red_de_Autobuses_de_la_CDMX.svg|15x15px]] Ruta Z3-H
+* [[Archivo:Movilidad_Integrada (logo) Red de Transporte de Pasajeros.svg|15px]] Línea 162
+|-
+| '''[[Nopalera (estación)|Nopalera]]'''
+| Flor y Fruto de una Nopalera
+| 30 de octubre de 2012
+| [[Tláhuac]]
+| Paso
+| Elevada
+| '''Otros servicios'''
+* [[Archivo:Movilidad_Integrada (logo) Red de Transporte de Pasajeros.svg|15px]] Línea 162
+|-
+| '''[[Zapotitlán (estación)|Zapotitlán]]'''
+| Glifo de Zapotitlán 
+| 30 de octubre de 2012
+| [[Tláhuac]]
+| Paso
+| Elevada
+| '''Otros servicios'''
+* [[Archivo:Movilidad_Integrada (logo) Red de Transporte de Pasajeros.svg|15px]] Línea 162
+|-
+| '''[[Tlaltenco (estación)|Tlaltenco]]'''
+| Arco de la antigua aduana de [[San Francisco Tlaltenco]]
+| 30 de octubre de 2012
+| [[Tláhuac]]
+| Paso
+| Superficie
+| 
+|-
+| '''[[Tláhuac (estación)|Tláhuac]]'''
+| Glifo de [[Alcaldía Tláhuac|Tláhuac]]
+| 30 de octubre de 2012
+| [[Tláhuac]]
+| Terminal
+| Superficie
+| '''Otros servicios'''
+* [[Archivo:Movilidad_Integrada_(logo)_Órgano_Regulador_de_Transporte_(CETRAM).svg|15x15px]] CETRAM Tláhuac
+* [[Archivo:Movilidad_Integrada (logo) Red de Transporte de Pasajeros.svg|15px]] Líneas: 141, 148, 149
+'''En construcción'''
+* [[Archivo:Logo_del_Cablebús.svg|15x15px]] [[Archivo:CablebúsCDMX Línea 6.svg|15x15px]] Tláhuac
+|}
+
+=== Estaciones en construcción ===
+{| class="wikitable col7izq" width=100% style="text-align:center; font-size:90%"
+! width=15%|Estación
+! width=10%|Propuesta de iconografía
+! width=15%|Inicio de construcción
+! width=10%|Ubicación
+! width=10%|Tipo de estación
+! width=10%|Construcción
+! width=30%|Conexiones
+|-
+| '''[[Observatorio (estación del Metro de la Ciudad de México)|Observatorio]]'''
+| Domo de un observatorio astronómico
+| marzo de 2016
+| [[Álvaro Obregón (Ciudad de México)|Álvaro Obregón]]
+| Terminal y correspondencia
+| Túnel Profundo
+| '''Correspondencia'''
+* [[Archivo:MetroDF Línea 1.svg|15px]] [[Línea 1 del Metro de la Ciudad de México|Línea 1]]
+''' Otros servicios'''
+* [[Archivo:Movilidad_Integrada_(logo)_El_Insurgente.svg|15x15px]] [[Observatorio (estación del Tren Toluca-Valle de México)|Observatorio]]
+* [[Archivo:Movilidad Integrada (logo) Órgano Regulador de Transporte (CETRAM).svg|15px]] CETRAM Observatorio
+* [[Archivo:Movilidad Integrada (logo) Red de Autobuses de la CDMX.svg|15px]] Ruta 21-D
+* [[Archivo:Bus-logo.svg|15px]] [[Terminal Central de Autobuses del Poniente]]
+|-
+| '''[[Álvaro Obregón (estación)|Álvaro Obregón]]'''
+| Tres flores
+| marzo de 2016
+| [[Álvaro Obregón (Ciudad de México)|Álvaro Obregón]]
+| Paso
+| Túnel Profundo
+| 
+|-
+| '''[[Valentín Campa (estación)|Valentín Campa]]'''
+| Busto de [[Valentín Campa]]
+| marzo de 2016
+| [[Álvaro Obregón (Ciudad de México)|Álvaro Obregón]]
+| Paso
+| Túnel Profundo
+| '''Otros servicios'''
+* [[Archivo:Movilidad_Integrada (logo) Red de Transporte de Pasajeros.svg|15px]] Líneas: 112, 119
+|}
+
+== Afluencia por estación ==
+La siguiente tabla muestra cada una de las estaciones de la '''Línea 12''', el total y el promedio de pasajeros diarios durante 2022.<ref>{{Cita web|url=https://metro.cdmx.gob.mx/operacion/mas-informacion/afluencia-de-estacion-por-linea|título=Afluencia de estación por línea 2022-23|fechaacceso=2023-01-27|apellido=CDMX|nombre=Metro|sitioweb=Metro CDMX|idioma=es}}</ref>
+{| class="wikitable"
+|+
+!Estación
+!Tipo de estación
+!Ranking Local
+!Ranking General
+!Total de Pasajeros
+!A diario
+|-
+| align="center" |[[Mixcoac (estación)|Mixcoac]]
+| align="center" |Terminal / De correspondencia
+| align="center" |'''-'''
+| align="center" |'''-'''
+| align="center" |0
+| align="center" |0
+|-
+| align="center" |[[Insurgentes Sur (estación)|Insurgentes Sur]]
+| align="center" |De paso
+| align="center" |'''-'''
+| align="center" |'''-'''
+| align="center" |0
+| align="center" |0
+|-
+| align="center" |[[Hospital 20 de Noviembre (estación)|Hospital 20 de noviembre]]
+| align="center" |De paso
+| align="center" |'''-'''
+| align="center" |'''-'''
+| align="center" |0
+| align="center" |0
+|-
+| align="center" |[[Zapata (estación)|Zapata]]
+| align="center" |De correspondencia
+| align="center" |'''-'''
+| align="center" |'''-'''
+| align="center" |0
+| align="center" |0
+|-
+| align="center" |[[Parque de los venados (estación)|Parque de los venados]]
+| align="center" |De paso
+| align="center" |'''-'''
+| align="center" |'''-'''
+| align="center" |0
+| align="center" |0
+|-
+| align="center" |[[Eje central (estación)|Eje central]]
+| align="center" |De paso
+| align="center" |'''-'''
+| align="center" |'''-'''
+| align="center" |0
+| align="center" |0
+|-
+| align="center" |[[Ermita (estación)|Ermita]]
+| align="center" |De correspondencia
+| align="center" |'''-'''
+| align="center" |'''-'''
+| align="center" |0
+| align="center" |0
+|-
+| align="center" |[[Mexicaltzingo (estación del Metro de Ciudad de México)|Mexicaltzingo]]
+| align="center" |De paso
+| align="center" |'''-'''
+| align="center" |'''-'''
+| align="center" |0
+| align="center" |0
+|-
+| align="center" |[[Atlalilco (estación)|Atlalilco]]
+| align="center" |De correspondencia
+| align="center" |'''-'''
+| align="center" |'''-'''
+| align="center" |0
+| align="center" |0
+|-
+| align="center" |[[Culhuacán (estación)|Culhuacán]]
+| align="center" |De paso
+| align="center" |'''-'''
+| align="center" |'''-'''
+| align="center" |0
+| align="center" |0
+|-
+| align="center" |[[San Andrés Tomatlán (estación)|San Andrés Tomatlán]]
+| align="center" |De paso
+| align="center" |'''-'''
+| align="center" |'''-'''
+| align="center" |0
+| align="center" |0
+|-
+| align="center" |[[Lomas Estrella (estación)|Lomas Estrella]]
+| align="center" |De paso
+| align="center" |'''-'''
+| align="center" |'''-'''
+| align="center" |0
+| align="center" |0
+|-
+| align="center" |[[Calle 11 (estación)|Calle 11]]
+| align="center" |De paso
+| align="center" |'''-'''
+| align="center" |'''-'''
+| align="center" |0
+| align="center" |0
+|-
+| align="center" |[[Periférico Oriente (estación)|Periférico Oriente]]
+| align="center" |De paso
+| align="center" |'''-'''
+| align="center" |'''-'''
+| align="center" |0
+| align="center" |0
+|-
+| align="center" |[[Tezonco (estación)|Tezonco]]
+| align="center" |De paso
+| align="center" |'''-'''
+| align="center" |'''-'''
+| align="center" |0
+| align="center" |0
+|-
+| align="center" |[[Olivos (estación)|Olivos]]
+| align="center" |De paso
+| align="center" |'''-'''
+| align="center" |'''-'''
+| align="center" |0
+| align="center" |0
+|-
+| align="center" |[[Nopalera (estación)|Nopalera]]
+| align="center" |De paso
+| align="center" |'''-'''
+| align="center" |'''-'''
+| align="center" |0
+| align="center" |0
+|-
+| align="center" |[[Zapotitlán (estación)|Zapotitlán]]
+| align="center" |De paso
+| align="center" |'''-'''
+| align="center" |'''-'''
+| align="center" |0
+| align="center" |0
+|-
+| align="center" |[[Tlaltenco (estación)|Tlaltenco]]
+| align="center" |De paso
+| align="center" |'''-'''
+| align="center" |'''-'''
+| align="center" |0
+| align="center" |0
+|-
+| align="center" |[[Tláhuac (estación)|Tláhuac]]
+| align="center" |De paso
+| align="center" |'''-'''
+| align="center" |'''-'''
+| align="center" |0
+| align="center" |0
+|}
+''Nota: La '''Línea 12''', al haber estado cerrada durante todo el año 2022 por rehabilitación y reparaciones, su datos de afluencia no son contabilizados en el ranking de la afluencia por estaciones y líneas del metro, esto al registrar una afluencia de cero pasajeros en cada una de sus estaciones.''
+
+== Ampliación ==
+En diciembre de 2012 y marzo de 2013 se anunció la posible ampliación de la línea 12 hacia el poniente para conectarla con la línea 1. Esta propuesta fue aprobada el 7 de septiembre de 2013 por el secretario de Comunicaciones y Transportes, [[Gerardo Ruiz Esparza]].<ref>{{cita web |url=https://archivo.eluniversal.com.mx/finanzas-cartera/2013/impreso/sct-avala-la-ampliacion-de-la-linea-12-del-metro-104851.html |título=SCT avala la ampliación de la linea 12 del metro |fecha=6 de septiembre de 2013 |fechaacceso=4 de febrero de 2020 |autor=Noé Cruz Serrano |editorial=El Universal }}</ref>
+
+El 8 de julio de 2015 el Gobierno del Distrito Federal anunció que el consorcio conformado por Promotora y Desarrolladora Mexicana, Proacon y Desarrollo de Terracería ganó la licitación para construir la ampliación de la línea 12 de la estación Mixcoac hacia la estación [[Observatorio (estación del Metro de la Ciudad de México)|Observatorio]] de la línea 1. El tramo tendrá una longitud de 3.5 km, un costo de 19,439 millones de pesos y se construirían dos estaciones: Valentín Campa y Álvaro Obregón; y conectaría con la terminal [[Observatorio (estación del Metro de la Ciudad de México)|Observatorio]]. El consorcio constructor propuso como fecha de inicio de obra el 17 de julio de 2015 y como fecha de finalización diciembre de 2016,<ref>
+{{cita web
+|autor=Johana Robles
+|título=Y
+|fecha=8 de julio de 2015
+|ubicación=Ciudad de México, México
+|editorial=El Universal
+|url= https://www.eluniversal.com.mx/articulo/metropoli/df/2015/07/8/ya-hay-ganador-para-ampliacion-de-linea-12
+|fechaacceso=9 de julio de 2015
+}}
+</ref><ref>
+{{cita web
+ |autor        = Laura Gómez Flores
+ |título      = Asigna GDF contrato para ampliación de la Línea 12
+ |fecha        = 8 de julio de 2015
+ |ubicación   = Ciudad de México, México
+ |editorial    = La Jornada
+ |url          = http://www.jornada.unam.mx/ultimas/2015/07/08/asigna-gdf-contrato-para-ampliacion-de-la-linea-12-2543.html
+ |fechaacceso  = 9 de julio de 2015
+ |urlarchivo   = https://web.archive.org/web/20150710050745/http://www.jornada.unam.mx/ultimas/2015/07/08/asigna-gdf-contrato-para-ampliacion-de-la-linea-12-2543.html
+ |fechaarchivo = 10 de julio de 2015
+}}
+</ref> aunque la obra se vio retrasada por falta de presupuesto. 
+
+Se esperaba que la obra terminara en 2019.<ref>{{cita web
+|autor=Sandra Hernández
+|título=Ampliación de L12 del Metro podría concluir en 2019: Mancera
+|fecha=17 de noviembre de 2017
+|ubicación=Ciudad de México, México
+|editorial=El Universal
+|url=https://www.eluniversal.com.mx/metropoli/cdmx/ampliacion-de-l12-del-metro-podria-concluir-en-2019-mancera
+|fechaacceso=26 de marzo de 2018
+}}
+</ref>
+
+=== Retraso de obra ===
+El 27 de diciembre de 2018, el presidente de la República, [[Andrés Manuel López Obrador]], junto con la jefa de gobierno de la Ciudad de México [[Claudia Sheinbaum]], informó que la obra sería terminada en 3 años si se apresuran las empresas constructoras al finalizar la obra pública.<ref>{{cita web |título=Recorrido de Supervisión de la Ampliación de la Línea 12 del Metro |url=https://www.youtube.com/watch?v=ApP-iDf8-S4&t=6s |editorial=Youtube |idioma=es |fecha=27 de diciembre de 2018 |fechaacceso=2 de enero de 2019}}</ref> Sin embargo, pasó el tiempo y la ampliación no se ha inaugurado, actualmente en agosto de 2025, la obra solo llegó hasta la mitad.<ref>{{cita web |título=¡Recorrí la Ampliación de la Línea 12 del Metro CDMX y así avanzó su túnel! |url=https://www.youtube.com/watch?v=tZXLqKGi9BE |obra=SNT: Movilidad Urbana. |editorial=Youtube |idioma=es |fecha=17 de agosto de 2025 |fechaacceso=18 de agosto de 2025}}</ref>
+
+El 29 de abril de 2026, la [[Secretaría de Infraestructura, Comunicaciones y Transportes|Secretaria de Infraestructura, Comunicaciones y Transportes]] (SICT) realizó un recorrido de supervisión en las obras de la Línea 12. Durante el video publicado se menciona que la primera etapa de la obra, que consiste en la construcción del túnel, ha sido concluida según lo informado por SICT. No obstante, permanecen pendientes la segunda fase, que consiste principalmente en la obra electromecánica y la compra de aproximadamente 12 nuevos trenes, y la tercera fase, que consiste en la construcción de las estaciones y de las cocheras subterráneas en Observatorio.<ref>{{Cita web|url=https://x.com/SICTmx/status/2049656493889196306|título=Concluyó la excavación del túnel como parte de las obras de ampliación de la Línea 12}}</ref><ref>{{Cita web|url=https://www.infobae.com/mexico/2026/04/29/sict-superviso-ampliacion-de-la-linea-12-del-metro-cdmx-que-ha-pasado-con-la-obra-para-conectar-observatorio-con-mixcoac/|título=SICT supervisó ampliación de la Línea 12 del Metro CDMX: qué ha pasado con la obra para conectar Observatorio con Mixcoac|fechaacceso=2026-05-04|apellido=Coello|nombre=Luz|fecha=2026-04-29|sitioweb=infobae|idioma=es-MX}}</ref>
+
+Posteriormente, en julio de 2026, Andrés Lajous, director de la Agencia de Trenes y Transporte Público Integrado (ATTRAPI), informó que las estaciones Valentín Campa y Álvaro Obregón registraban avances del 28 % y 30 % respectivamente. Estimó que la obra concluiría en 2028, con inicio de operación de las tres nuevas estaciones (Valentín Campa, Álvaro Obregón y Observatorio) previsto para 2029.<ref>{{Cita web|url=https://www.infobae.com/mexico/2026/07/22/ampliacion-de-la-linea-12-del-metro-cdmx-estara-lista-para-2028-asegura-andres-lajous/|título=Ampliación de la Línea 12 del Metro CDMX estará lista para 2028, asegura Andrés Lajous|fechaacceso=4 de agosto de 2026|fecha=22 de julio de 2026|sitioweb=Infobae}}</ref><ref>{{Cita web|url=https://www.chilango.com/noticias/transporte/ampliacion-linea-12-del-metro-fecha-apertura-hasta-observatorio-ubicacion-estaciones/|título=Ampliación de la Línea 12 del Metro: ya hay fecha de apertura hasta Observatorio y ubicación de estaciones|fechaacceso=4 de agosto de 2026|sitioweb=Chilango}}</ref>
+
+== Fallas de construcción y reparaciones ==
+
+Semanas antes de su inauguración, se detectó un desgaste anormal de los rieles en dos curvas del tramo elevado,<ref>https://www.forbes.com.mx/linea-12-debio-ser-subterranea-pero-por-ahorrar-dinero-se-hizo-tramo-elevado/</ref> por lo que se tuvo que hacer un reperfilado y sustituir 900 metros de riel.<ref>[https://www.elfinanciero.com.mx/sociedad/desgaste-en-vias-de-linea-12-se-detecto-antes-de-inauguracion-coniisa/ Desgaste en vías de Línea 12 se detectó antes de inauguración: CONIISA] El Financiero, 11 de abril de 2014.</ref> Cabe señalar que a pesar de que la línea comenzó operaciones hasta octubre de 2012, desde el domingo 17 de junio de ese año, se ofrecieron recorridos gratuitos de manera semanal o quincenal, haciendo paradas en determinadas estaciones, tanto para conocer el trayecto como las estaciones.<ref>[https://elpasajero.metro.net/2012/06/13/dan-el-nombre-de-rosario-ibarra-a-un-tren-de-la-nueva-linea-12-del-metro-de-la-ciudad-de-mexico/ Dan el nombre de “Rosario Ibarra” a un tren de la nueva Línea 12 del Metro de la Ciudad de México] El Pasajero. 13 de junio de 2012.</ref>
+
+El 26 de julio de 2013, una porción del techo de plafón de la estación [[Hospital 20 de Noviembre (estación)|Hospital 20 de Noviembre]] colapsó y se precipitó a las vías, provocando la interrupción del servicio por algunos minutos, no se reportaron personas lesionadas sin embargo el servicio fue suspendido de la estación del incidente a la terminal [[Mixcoac (estación)|Mixcoac]]; para esta fecha, la línea tenía casi 9 meses de haber iniciado operaciones de manera oficial.<ref>[https://www.excelsior.com.mx/comunidad/2013/07/26/910771 Colapsa techo en estación Hospital 20 de Noviembre de Línea 12] Excelsior. 26 de julio de 2013.</ref> Por esas mismas fechas, el ''Sistema de Transporte Colectivo'' (''STC'') anunció el primer cierre de operaciones parcial y solicitó al consorcio constructor de la línea 12, formado por las empresas ICA, Carso y Alstom, la renivelación de los [[riel]]es entre las estaciones [[Culhuacán (estación)|Culhuacán]] y [[Calle 11 (estación)|Calle 11]]. La suspensión del servicio de trenes se realizó durante los fines de semana entre el 2 de agosto y el 30 de noviembre de 2013.<ref>{{cita web|autor =  Francisco Pazos|título = Cerrarán cuatro estaciones de Línea 12 del Metro por mantenimiento|fecha =  25 de marzo de 2013|ubicación = México, D.F.|editorial = Excelsior|url=https://www.excelsior.com.mx/comunidad/2013/07/25/910579|fechaacceso = 1 de abril de 2014}}</ref><ref>{{cita web|autor = Redacción|título = Línea 12 del Metro recortará horarios por mantenimiento|fecha = 25 de julio de 2013|ubicación = México, D.F.|editorial = Azteca Noticias|url = http://www.aztecanoticias.com.mx/notas/sociedad-y-medio-ambiente/162423/linea-12-del-metro-recortara-horarios-por-mantenimiento|fechaacceso = 1 de abril de 2014|urlarchivo = https://web.archive.org/web/20140407064413/http://www.aztecanoticias.com.mx/notas/sociedad-y-medio-ambiente/162423/linea-12-del-metro-recortara-horarios-por-mantenimiento|fechaarchivo = 7 de abril de 2014}}</ref> Semanas más tarde, el 4 de octubre de 2013, inició otro periodo de mantenimiento desde la estación terminal [[Tláhuac (estación)|Tláhuac]] hasta la estación [[Tezonco (estación)|Tezonco]].<ref>{{cita web|autor =Notimex|título = Línea 12 del Metro inicia cierre de estaciones por mantenimiento|fecha =  4 de octubre de 2013|ubicación = México, D.F.|editorial = Excelsior|url= https://www.excelsior.com.mx/comunidad/2013/10/04/921868|fechaacceso = 1 de abril de 2014}}</ref>
+
+=== Primera suspensión de operaciones ===
+
+El 17 de febrero de 2014, inició un periodo más de mantenimiento de renivelación y reajuste de los rieles, compactación del [[balasto]] y apriete y/o sustitución de los elementos de sujeción de [[riel]]es y [[durmientes]]. Durante el horario de servicio se decidió operar los trenes a una velocidad menor a los 35 [[Kilómetro por hora|Km/h]] denominada ''marcha de seguridad''. En consecuencia, se registró un incremento entre 7 y 10 minutos más en el tiempo de recorrido total.<ref name="fallas17febrero2014">{{cita web|autor =Notimex|título = Línea 12 del Metro presentará retrasos por mantenimiento|fecha =  18 de febrero de 2014|ubicación = México, D.F.|editorial = Excelsior|url= https://www.excelsior.com.mx/comunidad/2014/02/18/944369|fechaacceso = 1 de abril de 2014}}</ref><ref>{{cita web |autor        = Laura Gómez Flores |título      = Disminuirá velocidad de trenes en línea 12 por trabajos de renivelación |fecha        = 17 de febrero de 2014 |ubicación   = México, D.F. |editorial    = La Jornada |url = http://www.jornada.unam.mx/ultimas/2014/02/17/disminuira-velocidad-de-trenes-en-linea-12-por-trabajos-de-renivelacion-5031.html |fechaacceso  = 1 de abril de 2014 |urlarchivo   = https://web.archive.org/web/20140313072920/http://www.jornada.unam.mx/ultimas/2014/02/17/disminuira-velocidad-de-trenes-en-linea-12-por-trabajos-de-renivelacion-5031.html/ |fechaarchivo = 13 de marzo de 2014}}</ref> El 11 de marzo de 2014, [[Joel Ortega Cuevas]], entonces director del ''STC'', anunció la suspensión del servicio por tiempo indefinido entre la terminal [[Tláhuac (estación)|Tláhuac]] y la estación [[Culhuacán (estación)|Culhuacán]] debido a las graves fallas detectadas en el tramo elevado, lo que incrementaba las posibilidades de descarrilamiento de los trenes.<ref>{{cita web |autor        = Laura Gómez Flores |título      = Por fallas, fuera de servicio la mitad de la línea 12 del Metro |fecha        = 11 de marzo de 2014 |ubicación   = México, D.F. |editorial    = La Jornada |url          = http://www.jornada.unam.mx/ultimas/2014/03/11/suspenden-servicio-en-tramo-elevado-de-linea-12-del-metro-5599.html |fechaacceso  = 1 de abril de 2014 |urlarchivo   = https://web.archive.org/web/20140414080757/http://www.jornada.unam.mx/ultimas/2014/03/11/suspenden-servicio-en-tramo-elevado-de-linea-12-del-metro-5599.html |fechaarchivo = 14 de abril de 2014}}</ref> Algunos medios de comunicación mostraron fotografías y videos donde se apreciaban durmientes de concreto fracturados longitudinalmente, elementos de sujeción fracturados, desgaste ondulatorio en rieles y desgaste en las ruedas de acero de los trenes.<ref>{{cita web|autor = Mario Torres|título = El catálogo de fallas de la Línea 12 del Metro|fecha =  13 de marzo de 2014|ubicación = Mexico, D.F.|editorial = Televisa|url= http://noticieros.televisa.com/programas-noticiero-con-joaquin-lopez-doriga/1403/catalogo-fallas-linea-12-metro/|fechaacceso = 1 de abril de 2014}}</ref><ref>{{cita web |autor       = Yared de la Rosa |título     = Fallas en L12 por mal diseño en construcción y calidad de vías |fecha       = 19 de marzo de 2014 |ubicación  = México, D.F. |editorial   = La razón |url         = http://www.razon.com.mx/spip.php?article208929 |fechaacceso = 1 de abril de 2014}}</ref><ref>{{cita web|autor =Juan Boites|coautores=Fernando Ramírez, Saúl López|título = Anomalías en tramo elevado de la Línea 12|fecha =  18 de marzo de 2014|ubicación = México, D.F.|editorial = El Universal|url= http://fotos.eluniversal.com.mx/coleccion/muestra_fotogaleria.html?idgal=17642|fechaacceso = 1 de abril de 2014}}</ref> Como consecuencia de la suspensión del servicio, autoridades del entonces [[Gobierno del Distrito Federal]], exfuncionarios de la administración 2006-2012 y representantes del consorcio constructor, se culparon mutuamente por las fallas en la línea. Esto provocó que el 18 de marzo de 2014 la [[Asamblea Legislativa del Distrito Federal]] creara una [[Comisión parlamentaria|comisión]] para determinar las causas que originaron las fallas. Esta comisión quedó integrada por 15 diputados de todas las fracciones políticas y presidida por el diputado [[Jorge Gaviño Ambriz]] del partido [[Nueva Alianza (partido político)|Nueva Alianza]].<ref>{{cita web|autor = Kenya Ramírez|título = Lista la Comisión Investigadora de la Línea 12 en la ALDF|fecha =  18 de marzo de 2014|ubicación = México, D.F.|editorial = Excelsior|url= https://www.excelsior.com.mx/comunidad/2014/03/18/949341|fechaacceso = 1 de abril de 2014}}</ref>
+
+El 19 de marzo de 2014 el director del ''Proyecto Metro del Distrito Federal'', Enrique Horcasitas, fue removido de su cargo por [[Miguel Ángel Mancera]], bajo el argumento de garantizar una investigación transparente sobre las fallas en la línea 12.<ref>{{cita web|autor =Luis Pérez Courtade
+|autor2= Francisco Pazos|título = Mancera cesa a Horcasitas; caso Línea 12 del Metro|fecha =  20 de marzo de 2014|ubicación = México, D.F.|editorial = Excelsior|url= https://www.excelsior.com.mx/comunidad/2014/03/20/949508|fechaacceso = 2 de abril de 2014}}</ref> Posteriormente, la comisión creada por la [[Asamblea Legislativa del Distrito Federal|Asamblea Legislativa]] ordenó la comparecencia de Enrique Horcasitas –exdirector del proyecto–,<ref>{{cita web |autor = Ángel Bolaños Sánchez |título = Cita ALDF a comparecer a Enrique Horcasitas por fallas en Línea 12 |fecha = 19 de marzo de 2014 |ubicación  = México, D.F. |editorial = La Jornada |url = http://www.jornada.unam.mx/ultimas/2014/03/19/cita-aldf-a-comparecer-a-enrique-horcasitas-por-fallas-en-linea-12-9198.html |fechaacceso = 2 de abril de 2014}}</ref> Joel Ortega Cuevas y Francisco Bojórquez Hernández, –director y exdirector del metro, respectivamente–<ref>{{cita web|autor =Notimex|título = Línea 12 del Metro tiene falla sistémica: Joel Ortega|fecha =  21 de marzo de 2014|ubicación = México, D.F.|editorial = Excelsior|url= https://www.excelsior.com.mx/comunidad/2014/03/21/949905|fechaacceso = 2 de abril de 2014}}</ref><ref>{{cita web|autor =Bertha Teresa Ramírez|título = Bojórquez defiende la línea 12: "rueda y riel son compatibles"|fecha =  25 de marzo de 2014|ubicación = México, D.F.|editorial = La Jornada|url= https://www.jornada.unam.mx/2014/03/25/capital/029n1cap|fechaacceso =  2 de abril de 2014}}</ref> y de Grupo ICA, Alstom Mexicana y Grupo Carso, –consorcio constructor de la obra–,<ref>{{cita web|autor =CNNExpansión|título = Consorcio sugiere cambios en Línea 12|fecha =   31 de marzo de 2014|ubicación = México, D.F.|editorial = Cable News Network|url= http://www.cnnexpansion.com/negocios/2014/03/31/ica-carso-alstom-reparacion-linea-12|fechaacceso =  2 de abril de 2014}}</ref> DB International, ILF Baratende, Tuv Sud Rail y Hamburg Consult –consorcio certificador de la línea 12–, Construcciones y Auxiliar de Ferrocarriles –constructora del material rodante– y de Impulsora Tlaxcalteca de Industrias –supervisora de la obra–<ref>{{cita web|autor =Jonás López|título = Presentan asesores técnicos para L-12|fecha =   9 de abril de 2014|ubicación = México, D.F.|editorial = Reforma|url=http://www.reforma.com/aplicacioneslibre/preacceso/articulo/default.aspx?id=200171&v=5&urlredirect=http://www.reforma.com/aplicaciones/articulo/default.aspx?Id=200171&v=5|fechaacceso = 11 de abril de 2014|suscripción=sí}}</ref>
+
+En una entrevista ofrecida a los medios de comunicación [[Miguel Ángel Mancera]] mencionó que entregará el dictamen técnico solicitado a las empresas europeas ''Travaux du Sud-Ouest'' y ''Eurovia Travaux Ferroviaires''<ref>{{cita web|autor =Redacción|título = STC recibe primera evaluación de fallas en Línea 12|fecha =  18 de marzo de 2014|ubicación = México, D.F.|editorial = Excelsior|url= https://www.excelsior.com.mx/comunidad/2014/03/18/949266|fechaacceso = 2 de abril de 2014}}</ref> a la Contraloría General del Distrito Federal, la cual también realiza un estudio técnico asesorada por la empresa ''SGS''. [[Hiram Almeida Estrada]], titular de la contraloría, mencionó que el objetivo de estos estudios es establecer las responsabilidades correspondientes y permitir la realización de las acciones jurídico-legales que procedan.<ref>{{cita web|autor =Johana Robles|título = Contraloría inspecciona y toma muestras en la L12|fecha =  27 de marzo de 2014|ubicación = México, D.F.|editorial = El Universal|url= http://www.eluniversal.com.mx/ciudad-metropoli/2014/contraloria-inspecciona-y-toma-muestras-de-l12-998763.html|fechaacceso = 2 de abril de 2014}}</ref><ref>{{cita web|autor = Zarife Maza|título = Realizan inspección en Línea 12 bajo notario|fecha = 27 de marzo de 2014|ubicación = México, D.F.|editorial = Azteca Noticias|url = http://www.aztecanoticias.com.mx/notas/mexico/186653/realizan-inspeccion-en-linea-12-bajo-notario|fechaacceso = 2 de abril de 2014}}</ref>
+
+Semanas más tarde, el 27 de marzo la empresa ''Eurovia Travaux Ferroviaires'' anunció su retiro de los trabajos de diagnósticos que se llevaron a cabo en la línea 12 por causas desconocidas;<ref>{{Cita web |url=http://www.radioformula.com.mx/notas.asp?Idn=400259 |título=Copia archivada |fechaacceso=20 de julio de 2014 |fechaarchivo=27 de julio de 2014 |urlarchivo=https://web.archive.org/web/20140727043300/http://www.radioformula.com.mx/notas.asp?Idn=400259 |deadurl=yes }}</ref> días más tarde la empresa ferroviaria francesa ''[[Systra]]'' fue contratada por el gobierno del Distrito Federal y reemplazada por ''Eurovia Travaux Ferroviaires''. ''Systra continuó'' trabajando en conjunto con ''Travaux du Sud-Ouest'' en los diagnósticos de la mencionada línea.{{cr}} El 4 de abril de 2014 la Junta de Coordinación Política de la Cámara de Diputados creó una comisión para dar seguimiento a los recursos federales asignados a la construcción de la línea 12 del metro.<ref>{{cita web|autor =Rolando Ramos|título = Crean comisiones para Oceanografía y L12|fecha =  9 de abril de 2014|ubicación = México, D.F.|editorial = El Economista|url=http://eleconomista.com.mx/sociedad/2014/04/09/crean-comisiones-oceanografia-l12|fechaacceso = 11 de abril de 2014}}</ref> El 8 de abril de 2014 [[Joel Ortega]] compareció ante esta comisión para explicar el destino de los fondos federales asignados a la línea 12.''<ref>{{cita web|autor =Redacción|título =Comparece Joel Ortega en San Lázaro por Línea 12 del Metro|fecha =  8 de abril de 2014|ubicación = México, D.F.|editorial = Excelsior|url= https://www.excelsior.com.mx/comunidad/2014/04/08/952947|fechaacceso = 11 de abril de 2014}}</ref>
+
+=== Proyecto ejecutivo de rehabilitación (Tláhuac-Atlalilco) ===
+[[Archivo:Estación Zapata de la línea 12 del Metro de la Ciudad de México.jpg|thumb|250px|Tren arribando a la estación [[Zapata (estación)|Zapata]] de la Línea 12]]
+El 4 de septiembre de 2014, las empresas ''Systra'' y ''TSO'' entregaron el diagnóstico realizado por estas empresas durante varias semanas. Dicho diagnóstico explica las fallas detectadas en la infraestructura, así como la respectiva solución a las mismas. Se concluyó que hubo errores generales de operación, diseño y mantenimiento en toda la vía. El informe plantea 32 acciones correctivas y la sustitución de al menos 312,000 piezas solo en el tramo detenido. Algunas acciones a ejecutar son las siguientes:<ref>https://aristeguinoticias.com/0509/mexico/fallas-en-operacion-y-diseno-en-linea-12-del-metro-concluye-informe/</ref><ref>http://mexico.cnn.com/nacional/2014/09/04/la-linea-12-del-metro-con-fallas-en-operacion-diseno-y-mantenimiento</ref><ref>http://www.cnnexpansion.com/economia/2014/09/05/la-linea-12-tuvo-fallas-en-diseno-y-operacion-systra</ref>
+
+* Modificar el trazo de las curvas 1 y 2 ubicadas en los talleres de la estación [[Tláhuac (estación)|Tláhuac]], a fin de acrecentar sus radios para que los trenes puedan maniobrar con facilidad.
+* Nivelar toda la vía y amoldar los rieles para obtener el perfil con especificación "UIC60".
+* Modificar el perfil de las ruedas de los trenes para ajustarlo a la norma francesa "NF-F-03-402" con una adaptación para obtener un ancho de pestaña de 31.5 [[milímetro|mm]].
+* Sustituir aproximadamente 14,000 [[metro cúbico|m³]] de [[balasto]] por uno del tipo "C4".
+* Sustituir aproximadamente 15,000 metros de [[riel]]
+* Modificar el [[peralte]] en 15 curvas, de 160 a 100 [[milímetro|mm]].
+* Cambiar aproximadamente 15,000 piezas de fijación (agujas y grapas) por unas de la marca "Vipa".
+* Sustituir 12,500 [[traviesa]]s por unas de la marca [[Sateba]].<ref>https://www.excelsior.com.mx/comunidad/2015/10/03/1049094</ref>
+* Cambiar agujas en 26 aparatos de vía.
+* Hacer 954 soldaduras.
+* Esmerilar 3,412 soldaduras con defectos.
+
+''Systra'' y ''TSO'' supervisarán los trabajos de mantenimiento, según expusieron las autoridades del Gobierno del Distrito Federal;<ref>{{Cita web |url=http://www.diariodemexico.com.mx/rompecabezas-de-312-mil-piezas-en-reparacion-de-l12-del-metro/ |título=Copia archivada |fechaacceso=23 de septiembre de 2014 |urlarchivo=https://web.archive.org/web/20140923171606/http://www.diariodemexico.com.mx/rompecabezas-de-312-mil-piezas-en-reparacion-de-l12-del-metro/ |fechaarchivo=23 de septiembre de 2014 }}</ref> también declararon que se requerirá de un proyecto ejecutivo para rehabilitar la línea el cual deberá diseñarse por todas las partes involucradas.
+
+El 29 de septiembre de 2014, la Secretaría de Obras y Servicios del Distrito Federal anunció que la línea 12 operará completamente hasta finales de 2015, haciendo reaperturas parciales comenzando por las estaciones Culhuacán y San Andrés Tomatlán en mayo, mientras que Lomas Estrella, Calle 11 y Periférico Oriente reabrirán en junio, terminando con la reapertura desde la estación Tezonco hasta la terminal Tláhuac en noviembre de 2015.
+
+La rehabilitación del tramo afectado comenzó hasta inicios de 2015, debido a falta de recursos del año precedente según declaraciones de las autoridades del Gobierno del Distrito Federal, asimismo también declararon que los costos de la rehabilitación de la línea serán por 893 millones de [[peso mexicano|pesos]].<ref>http://www.cnnmexico.com/nacional/2015/01/28/reparar-la-linea-12-del-metro-ha-costado-1163-mdp-y-contando</ref>
+
+=== 2015 ===
+Para ese año comenzaron oficialmente los trabajos de mantenimiento mayor entre las estaciones Tláhuac y Culhuacán, de acuerdo al proyecto ejecutivo anunciado a mediados de 2014; dichos trabajos se extendieron durante todo ese año, para comenzar con reaperturas parciales durante 2015. Sin embargo, a pesar de la intención de la Secretaría de Obras y Servicios de volver a abrir estaciones de esta manera se descartó esta posibilidad, para reabrir todo el tramo rehabilitado en noviembre del mismo año como se había comprometido el Jefe de Gobierno.
+
+Del 4 al 6 de septiembre de 2015 se realizan pruebas dinámicas en el tramo [[Nopalera (estación)|Nopalera]]-[[Zapotitlán (estación)|Zapotitlan]] el cual fue rehabilitado al 100%; para esto se reemplazó el total de rieles, durmientes, grapas y balasto con materiales nuevos y sobre la base de las especificaciones de ''Systra'', asimismo las pruebas fueron realizadas con un tren modificado de igual manera sobre la base de las especificaciones de ''Systra''.<ref>http://elsemanario.com/118140/linea-12-las-pruebas-y-avances-garantizan-su-apertura-en-noviembre/</ref><ref>https://www.excelsior.com.mx/comunidad/2015/09/04/1043942</ref><ref>http://www.economiahoy.mx/nacional-eAm-mx/noticias/6986196/09/15/Las-ultimas-pruebas-de-la-Linea-12-del-metro-confirman-que-estara-lista-para-noviembre.html</ref> Los resultados de estas pruebas se obtuvieron el 7 de septiembre y fueron enviados a valoración en laboratorios franceses, aunque en el momento se confirmó que las pruebas fueron exitosas y se procedería a seguir la misma línea de rehabilitación en el resto del tramo afectado.<ref>http://www.milenio.com/df/Linea_12_del_Metro-L12_del_Metro-Metro_L12_rehabilitacion-L12_pruebas_0_584941821.html</ref>
+
+Semanas después el jefe de gobierno [[Miguel Ángel Mancera]] confirmó como fecha límite de conclusión de trabajos de rehabilitación el 30 de noviembre de 2015 y el reinicio inmediato de operaciones en toda la línea.<ref>https://www.eluniversal.com.mx/articulo/metropoli/df/2015/10/6/reabriran-l12-del-metro-el-30-de-noviembre</ref><ref>{{Cita web |url=http://www.radioformula.com.mx/notas.asp?Idn=538113&idFC=2015 |título=Copia archivada |fechaacceso=23 de octubre de 2015 |fechaarchivo=8 de octubre de 2015 |urlarchivo=https://web.archive.org/web/20151008100127/http://www.radioformula.com.mx/notas.asp?Idn=538113&idFC=2015 |deadurl=yes }}</ref> Adicionalmente, el tramo subterráneo también será sometido a correcciones y mantenimiento mayor, aunque esto se realizaría sin suspender el servicio en dicho tramo.
+
+Posteriormente el director del Sistema de Transporte Colectivo Metro en ese año, Jorge Gaviño Ambriz, declaró que el reinicio de operaciones será con 15 trenes rehabilitados y 15 sin rehabilitar, como consecuencia la línea funcionaría con velocidades de contingencia (35 km/h y 50 km/h) en tanto no concluya la rehabilitación tanto en el restante de trenes como en el tramo subterráneo, aunque no precisó una fecha para la conclusión de estos trabajos.<ref>https://www.excelsior.com.mx/comunidad/2015/10/07/1049795</ref>
+
+A mediados de octubre el jefe de gobierno [[Miguel Ángel Mancera]] consideró la reapertura del tramo comprendido entre [[Culhuacán (estación)|Culhuacán]] y [[Periférico Oriente (estación)|Periférico Oriente]] a finales de ese mes, sin embargo declaró que dependerá de la decisión de las certificadoras, y en caso de no otorgarse el visto bueno se mantendría como fecha de reinicio de operaciones a más tardar el 30 de noviembre en las 11 estaciones fuera de servicio.<ref>https://www.excelsior.com.mx/comunidad/2015/10/01/1048798</ref><ref>{{Cita web |url=http://www.jornada.unam.mx/ultimas/2015/10/19/a-final-de-mes-apertura-de-5-estaciones-de-linea-12-del-metro-3287.html |título=Copia archivada |fechaacceso=23 de octubre de 2015 |urlarchivo=https://web.archive.org/web/20151021002916/http://www.jornada.unam.mx/ultimas/2015/10/19/a-final-de-mes-apertura-de-5-estaciones-de-linea-12-del-metro-3287.html |fechaarchivo=21 de octubre de 2015 }}</ref>
+
+El 27 de octubre de 2015, el director del Sistema de Transporte Colectivo Metro, Jorge Gaviño Ambriz confirma el reinicio de operaciones en las estaciones [[Periférico Oriente (estación)|Periférico Oriente]], [[Calle 11 (estación)|Calle 11]], [[Lomas Estrella (estación)|Lomas Estrella]], [[San Andrés Tomatlán (estación)|San Andrés Tomatlán]] y [[Culhuacán (estación)|Culhuacán]] a partir del día siguiente, 28 de octubre a las 11:00 GMT -6 (17:00 GMT) y en el horario habitual de servicio del metro desde el 29 de octubre.<ref>{{Cita web |url=http://www.etcetera.com.mx/articulo/40493 |título=Copia archivada |fechaacceso=28 de octubre de 2015 |fechaarchivo=8 de diciembre de 2015 |urlarchivo=https://web.archive.org/web/20151208125404/http://www.etcetera.com.mx/articulo/40493 |deadurl=yes }}</ref><ref>{{Cita web |url=http://noticias.terra.com.mx/mexico/stc-metro-linea-12-abrira-estaciones-de-tramo-cerrado,3996b3358f3d368249ccfce57f6a9e8ej4gtf0e4.html |título=Copia archivada |fechaacceso=28 de octubre de 2015 |urlarchivo=https://web.archive.org/web/20160923102007/https://noticias.terra.com.mx/mexico/stc-metro-linea-12-abrira-estaciones-de-tramo-cerrado,3996b3358f3d368249ccfce57f6a9e8ej4gtf0e4.html |fechaarchivo=23 de septiembre de 2016 }}</ref> En tanto, la estación Periférico Oriente fungiría como terminal provisional hasta que concluyeran los trabajos en el tramo restante, de la estación [[Tezonco (estación)|Tezonco]] a la terminal [[Tláhuac (estación)|Tláhuac]], mientras el servicio gratuito con camiones RTP ahora sería ofrecido desde Periférico Oriente hasta Tláhuac.
+
+El 29 de noviembre de 2015 a las 10:00 GMT -6 (16:00 GMT) el Jefe de Gobierno del Distrito Federal, [[Miguel Ángel Mancera]] encabeza la reanudación del servicio en el tramo restante, desde la estación Tezonco a la terminal Tláhuac, con lo cual reinicia el servicio en la totalidad de la línea en el horario habitual de servicio del metro a partir del 30 de noviembre de 2015 y se retira por completo el transporte de apoyo con camiones de RTP.<ref>{{enlace roto|1=http://m.eleconomista.mx/distrito-federal/2015/11/29/miguel-angel-mancera-reabre-linea-12-metro |2=http://m.eleconomista.mx/distrito-federal/2015/11/29/miguel-angel-mancera-reabre-linea-12-metro |bot=InternetArchiveBot }}</ref><ref name="eluniversal_1">https://www.eluniversal.com.mx/articulo/metropoli/df/2015/11/29/reabre-en-su-totalidad-la-l12-no-volvera-cerrar-dice-mancera</ref>
+
+=== 2016 ===
+
+En junio de 2016 se confirmó que el Sistema de Transporte Colectivo Metro está trabajando en un proyecto bianual para llevar a cabo el mantenimiento mayor de un segundo sector de vías de la línea 12, correspondiente al tramo subterráneo de la estación [[Atlalilco (estación)|Atlalilco]] a la estación terminal [[Mixcoac (estación)|Mixcoac]]; Jorge Gaviño Ambriz, director del organismo de transporte informó que el proyecto se encuentra en desarrollo y que los trabajos de rehabilitación se llevarían a cabo por las noches con el objetivo de no afectar el servicio, asimismo las obras iniciarían en 2016 y se extenderían a 2017, demorando 13 meses aproximadamente.
+
+El mantenimiento según Gaviño, consistiría en realizar el mismo procedimiento interventivo llevado a cabo en la primera etapa del mantenimiento de la línea 12 ([[Tláhuac (estación)|Tláhuac]]-[[Atlalilco (estación)|Atlalilco]]), ejecutado durante 2014 y 2015; se reemplazarían los rieles por unos con el perfil "UIC60", colocado de [[traviesa]]s de la marca [[Sateba]], sustitución de fijaciones por unas de la marca "Vipa". y reemplazo del balasto con uno del tipo "C4", además de las recomendaciones indicadas por [[Systra]] en la primera etapa del mantenimiento.<ref>{{Cita web |url=https://www.elsoldemexico.com.mx/metropoli/277382-nuevo-parche-a-la-linea-dorada |título=Copia archivada |fechaacceso=1 de septiembre de 2016 |urlarchivo=https://web.archive.org/web/20160917012123/https://www.elsoldemexico.com.mx/metropoli/277382-nuevo-parche-a-la-linea-dorada |fechaarchivo=17 de septiembre de 2016 }}</ref><ref>https://www.eluniversal.com.mx/articulo/metropoli/cdmx/2016/06/10/presentan-proyecto-bianual-para-modificar-curvas-de-l12</ref>
+
+En agosto de 2016, Gaviño Ambriz informó que para iniciar el mantenimiento se dará prioridad a las curvas que presenten mayor desgaste ondulatorio, y que para comenzar dichos trabajos se contempla el tramo de vías ubicado entre las estaciones Atlalilco a [[Parque de los venados (estación)|Parque de los Venados]]. Las obras comenzarían en diciembre de 2016 y se extenderían en 2017, llevando a cabo los trabajos en horarios nocturnos por 3 horas y 30 minutos diariamente sin suspensión del servicio de trenes. El presupuesto considerado para esta segunda etapa de mantenimiento es por 800 millones de pesos.<ref>http://yucatan.com.mx/mexico/gobierno-mexico/invertiran-800-mdp-reparar-curvas-la-l12</ref><ref>https://www.eluniversal.com.mx/articulo/metropoli/cdmx/2016/08/29/rehabilitaran-de-nuevo-linea-12-del-metro-no-suspenderan-servicio</ref>
+
+=== 2017 ===
+
+El 19 de septiembre de 2017, [[Terremoto de Puebla de 2017|un terremoto magnitud 7.1]] azotó la [[Ciudad de México]] y algunos estados aledaños. Como consecuencia, el Sistema de Transporte Colectivo se vio obligado a suspender el servicio entre las estaciones [[Tláhuac (estación)|Tláhuac]] y [[Culhuacán (estación)|Culhuacán]]<ref>{{Cita web|url=https://twitter.com/MetroCDMX/status/910238195308212224|título=#AvisoMetro Se establece servicio provisional de #Atlalilco - #Mixcoac #L12 por ambas vías.|fechaacceso=26 de septiembre de 2017|apellido=MetroCDMX|fecha=1:24 PM - 19 Sep 2017|sitioweb=@MetroCDMX|idioma=es}}</ref> (principalmente por el descarrilamiento menor de un tren en la interestación [[Nopalera (estación)|Nopalera]]-[[Zapotitlán (estación)|Zapotitlán]] sin que hubiera personas lesionadas<ref>{{Cita web|url=http://www.radioformula.com.mx/notas.asp?Idn=713857&idFC=2017|título=Gobierno capitalino reporta descarrilamiento de tren en Línea 12. Con Paola Rojas|fechaacceso=26 de septiembre de 2017|apellido=Fórmula|nombre=Grupo|sitioweb=www.radioformula.com.mx|idioma=en|fechaarchivo=27 de septiembre de 2017|urlarchivo=https://web.archive.org/web/20170927052821/http://www.radioformula.com.mx/notas.asp?Idn=713857&idFC=2017|deadurl=yes}}</ref> y una falla del suministro eléctrico) en tanto se evaluaba el estado de las instalaciones. Algunas horas más tarde se reportó que el tren ya había sido reencauzado, pero el servicio seguía suspendido en el tramo elevado.<ref>{{Cita web|url=http://www.radioformula.com.mx/notas.asp?Idn=713890&idFC=2017|título=Reencausamos tren en Línea 12 que por sismo se salió de vías: Gaviño. Con José Cárdenas|fechaacceso=26 de septiembre de 2017|apellido=Fórmula|nombre=Grupo|sitioweb=www.radioformula.com.mx|idioma=en|fechaarchivo=27 de septiembre de 2017|urlarchivo=https://web.archive.org/web/20170927112239/http://www.radioformula.com.mx/notas.asp?Idn=713890&idFC=2017|deadurl=yes}}</ref> El 20 de septiembre el STC, mediante su cuenta oficial en Twitter, informó que el servicio de la línea 12 sería hasta la estación [[Periférico Oriente (estación)|Periférico Oriente]]<ref>{{Cita web|url=https://twitter.com/MetroCDMX/status/910443304583495681|título=Continúa servicio provisional en #L12 de  #PeriféricoOte - #Mixcoac y en #LA de #SantaMarta- #Pantitlán, por ambas vías.|fechaacceso=26 de septiembre de 2017|apellido=MetroCDMX|fecha=2:59 AM - 20 Sep 2017|sitioweb=@MetroCDMX|idioma=es}}</ref> mientras continuaban evaluando el estado del tramo suspendido, y se asignaban 50 unidades del sistema M1 para dar servicio a los usuarios en el tramo suspendido.<ref>{{Cita web|url=https://www.elfinanciero.com.mx/nacional/estaciones-de-las-lineas-12-y-a-del-metro-estaran-cerradas.html|título=Así opera el transporte este miércoles en la CDMX|fechaacceso=26 de septiembre de 2017|sitioweb=www.elfinanciero.com.mx}}</ref>
+
+El 21 de septiembre el servicio entre las estaciones [[Tezonco (estación)|Tezonco]] y [[Tláhuac (estación)|Tláhuac]] continuó suspendido. Sin embargo, se dio a conocer que, derivado de las evaluaciones, se encontraron los siguientes problemas:<ref>{{Cita noticia|título=Vecinos temen colapso de Línea 12 del Metro por sismo|url=https://www.eluniversal.com.mx/metropoli/cdmx/vecinos-temen-colapso-de-linea-12-del-metro-por-sismo|fecha=21 de septiembre de 2017|fechaacceso=26 de septiembre de 2017|periódico=El Universal|idioma=es}}</ref>
+* Daños visibles en vías.
+* Falla estructural en una columna entre las estaciones [[Olivos (estación)|Olivos]] y [[Nopalera (estación)|Nopalera]], ubicada al cruce de calle Gitana y avenida Tláhuac. En esta última vialidad cayó dicha columna en la noche del 3 de mayo de 2021.
+* Se detectó un vicio oculto en el armado de la columna antes mencionada, en el armado de los anillos en la parte baja de la columna, por lo que se procederá a revisar todas las columnas del viaducto elevado.
+* Desplazamiento en el cabezal de apoyo de una trabe colocada en las curvas 11 y 12 ([[Nopalera (estación)|Nopalera]]-[[Zapotitlán (estación)|Zapotitlán]]).
+* Rompimiento en el sistema contra incendios de la estación [[Nopalera (estación)|Nopalera]].
+
+El 22 de septiembre, después de las verificaciones correspondientes, se habilitó el servicio en las estaciones [[Tezonco (estación)|Tezonco]] y [[Olivos (estación)|Olivos]], funcionando esta última como terminal provisional.<ref>{{Cita web|url=https://twitter.com/MetroCDMX/status/911260771354578944|título=#AvisoMetro Se abren las estaciones #Tezonco y #Olivos, ampliando servicio provisional de #Mixcoac hasta #Olivos por ambas vías de #L12.|fechaacceso=26 de septiembre de 2017|apellido=MetroCDMX|fecha=9:07 AM - 22 Sep 2017|sitioweb=@MetroCDMX|idioma=es}}</ref> También se confirmó que el sistema M1 seguirá brindando servicio en el tramo suspendido. El 24 de septiembre se informó que el tramo [[Nopalera (estación)|Nopalera]]-[[Tláhuac (estación)|Tláhuac]] se mantendría cerrado al menos por 4 semanas para realizar la reparación en la columna y el cambio de elementos en las curvas 11 y 12.<ref>{{Cita noticia|título=Tramo en Línea 12 del Metro seguirá sin servicio 4 semanas más|url=https://www.eluniversal.com.mx/metropoli/cdmx/tramo-en-linea-12-del-metro-seguira-sin-servicio-4-semanas-mas|fecha=24 de septiembre de 2017|fechaacceso=26 de septiembre de 2017|periódico=El Universal|idioma=es}}</ref> El servicio de todas las estaciones de la línea se reanudó el lunes 30 de octubre, después de varias pruebas de operación.<ref>{{Cita noticia|título=Este lunes, en funcionamiento todas las estaciones de la L12|url=http://www.jornada.unam.mx/ultimas/2017/10/29/este-lunes-en-funcionamiento-todas-las-estaciones-de-la-l12-4333.html/|fechaacceso=16 de diciembre de 2017|periódico=La Jornada|idioma=es-MX|urlarchivo=https://web.archive.org/web/20171103044003/http://www.jornada.unam.mx/ultimas/2017/10/29/este-lunes-en-funcionamiento-todas-las-estaciones-de-la-l12-4333.html|fechaarchivo=3 de noviembre de 2017}}</ref>
+
+=== 2023 ===
+El 15 de enero de 2023 fue la reapertura de la línea 12 del metro en su tramo subterráneo, de las estaciones Atlalilco a Mixcoac, apenas 8 días después de la [[Colisión de trenes en el Metro de la Ciudad de México de 2023]]<ref>{{Cita web|url=https://www.sinembargo.mx/11-01-2023/4311412|título=El Metro inicia cuenta regresiva para reapertura de la Línea 12; será el 15 de enero|fechaacceso=2023-01-12|fecha=2023-01-12|sitioweb=SinEmbargo MX|idioma=es}}</ref> El 15 de julio volvieron a operar cinco estaciones de la línea, de [[Culhuacán (estación)|Culhuacán]] a [[Periférico Oriente (estación)|Periférico Oriente]].<ref>{{Cita web|url=https://www.milenio.com/politica/comunidad/linea-12-del-metro-reabren-cinco-estaciones-dos-anos-de-cierre|título=Reabren cinco estaciones de la L12 del Metro de CdMx|fechaacceso=2023-07-15|fecha=2023-07-15|sitioweb=Grupo Milenio}}</ref>
+
+== Desplome ==
+{{AP|Accidente del Metro de la Ciudad de México de 2021}}
+
+El 3 de mayo de 2021, alrededor de las 22:20 ([[tiempo universal coordinado|UTC -6]]), una viga metálica que sostiene el cajón de vías entre las estaciones [[Olivos (estación)|Olivos]] y [[Tezonco (estación)|Tezonco]] se venció por la mitad y colapsó sobre la [[Avenida Tláhuac]] junto con un tren que circulaba en ese momento, causando el descarrilamiento y la caída de dos vagones, los cuales fueron llevados a los talleres de Tláhuac. Algunos automóviles y transeúntes quedaron atrapados entre el colapso.<ref>{{Cita web|url=https://www.milenio.com/politica/comunidad/puente-metro-cae-estaciones-olivos-tezonco-linea-12|título=Puente del Metro cae en estaciones Olivos y Tezonco de la Línea 12|fechaacceso=2021-05-04|sitioweb=www.milenio.com|idioma=es-MX}}</ref><ref name=":0">{{Cita web|url=https://www.eluniversal.com.mx/metropoli/tlahuac-colapsa-estacion-olivos-de-la-linea-12-del-metro-con-todo-y-vagones|título=Tláhuac. Colapsa estación Olivos, de la Línea 12 del Metro, con todo y vagones|fechaacceso=2021-05-04|fecha=2021-05-03|sitioweb=El Universal|idioma=es}}</ref><ref>{{Cita web|url=https://www.animalpolitico.com/2021/05/metro-colapsa-puente-linea-12/|título=Colapsa puente del Metro en la Línea 12; hay al menos 50 heridos|fechaacceso=2021-05-04|fecha=2021-05-04|sitioweb=Animal Político|idioma=es}}</ref> El suceso tuvo como consecuencia preliminar un estimado de 26 fallecidos y 80 heridos.<ref>{{Cita web|url=https://elpais.com/mexico/2021-05-04/un-accidente-en-la-linea-12-de-metro-de-ciudad-de-mexico-deja-al-menos-50-heridos.html|título=Al menos 24 muertos por el derrumbe de un tramo del metro de Ciudad de México|fechaacceso=2021-05-04|sitioweb=El País|idioma=es}}</ref>
+
+El accidente provocó un nuevo cierre de operaciones en la línea 12, esta vez en la totalidad del recorrido, además de severas congestiones viales sobre avenida Tláhuac, la cual fue cerrada al paso de vehículos en la zona en tanto se retiran los escombros y se realizan los peritajes correspondientes. Esta es la tercera vez que el servicio es suspendido y es la primera en la que la suspensión es en todas las estaciones.<ref>https://www.milenio.com/politica/comunidad/metro-cdmx-linea-12-suspende-servicio-rutas-gratis-transporte</ref>
+
+A raíz del terremoto del 19 de septiembre de 2017, vecinos de las colonias San Lorenzo Tezonco y Los Olivos, así como ingenieros y especialistas reportaron fallas estructurales en las columnas que sostienen el puente donde pasa el metro; sin embargo, en redes sociales se denunció que el gobierno de la Ciudad de México había ignorado las alertas y nunca se le dio mantenimiento.<ref>{{Cita web|url=https://www.animalpolitico.com/2021/05/metro-linea-12-colapso-historia-denuncias-fallas-irregularidades/|título=Vecinos denunciaron y especialistas lo advirtieron: había fallas en Línea 12|fechaacceso=2021-05-17|fecha=2021-05-04|sitioweb=Animal Político|idioma=es}}</ref>
+
+== Detalle de fallas por material de obra ==
+
+Del sector de vías elevado de la línea 12 de 12.5 km, aproximadamente 7 km están construidos con trabes metálicas apoyadas por columnas coladas en sitio, excepto en la estación [[Periférico Oriente (estación)|Periférico Oriente]], donde toda la estructura (columnas, trabes y soportes de la estación) es metálica. Este sector de trabes metálicas es el que ha presentado mayor incidencia respecto a las fallas de la línea.
+
+Durante el cierre parcial de 2014 y 2015, se detectó que la trabe número 41 presentaba deformación y comenzaba a hundirse; un diagnóstico realizado después del [[terremoto de Puebla de 2017|Terremoto de Puebla]] en 2017 señalaba que la trabe tiene un error de diseño, siendo 17 metros más larga que el resto de elementos metálicos, esto para librar la Av. Guillermo Prieto de obstáculos y una infraestructura hidráulica que corre por debajo de la avenida; sin embargo, el exceso de longitud de este elemento era el causante de su deformación, en ese entonces se intervino la trabe en paralelo con las obras de rehabilitación de Tláhuac a Atlalilco, mediante el soldado de estructuras menores en la parte exterior de cada trabe que conformaba la ballena y el apuntalamiento de la misma, esto evitaría que la estructura se hundiera más. Para 2015 y después de la primera intervención, el hundimiento era de aproximadamente 20 centímetros, mientras que posterior al terremoto de 2017 el hundimiento se pronunció 15 centímetros más.<ref>https://www.metro.cdmx.gob.mx/comunicacion/nota/avanzan-trabajos-de-rehabilitacion-en-linea-12</ref><ref>https://lopezdoriga.com/nacional/preven-restablecer-servicio-en-toda-la-linea-12-del-metro-este-mes/</ref>
+
+La ballena fue intervenida por segunda ocasión en 2017, se construyó una estructura en forma de arco para apuntalar la estructura y al mismo tiempo, librar la Av. Guillermo Prieto, con esta solución se aseguró que la ballena reducía su hundimiento y garantizaba la seguridad y operación de la línea.
+
+Metros más adelante, la columna 69 se fisuró debido también al terremoto de 2017 y el cabezal de apoyo de la ballena quedó expuesto, por lo que fue necesario aumentar el radio de la columna de concreto, mediante el añadido de varias filas más de varilla y la reparación del cabezal.<ref>https://www.excelsior.com.mx/comunidad/este-es-el-historial-de-fallas-en-linea-12-del-metro/1446813</ref>
+
+En cuanto a la infraestructura utilizada para el rodamiento de los trenes, los rieles fueron incompatibles y de mala calidad, lo que contribuyó al acelerado desgaste que propició el primer cierre parcial de la línea entre 2014 y 2015; en el proyecto ejecutivo de rehabilitación de estos años se señaló que toda la vía debería ser renivelada y amoldada para obtener un perfil específico de deslizamiento que permitiera un encaje adecuado entre el riel y las ruedas del tren, mitigando de esta manera la vibración de toda la estructura sobre todo en las curvas, además del reemplazo de los rieles en curvas por unos de mejor calidad y mayor dureza, para garantizar la durabilidad de los mismos sin que se deformen.<ref>https://www.maspormas.com/cdmx/linea-12-nulo-mantenimiento-y-baja-calidad/</ref><ref>https://www.jornada.com.mx/2014/03/24/capital/034n1cap</ref> La nivelación y el reemplazo de los rieles hasta aquel momento solo se realizara en el sector superficial y elevado de la línea, es decir, no considerara las estaciones [[Atlalilco (estación)|Atlalilco]] a [[Mixcoac (estación)|Mixcoac]], a pesar de que el entonces director del Sistema de Transporte Colectivo, Jorge Gaviño Ámbriz, en 2016, había anunciado un proyecto ejecutivo bianual para llevar a cabo las mismas tareas de rehabilitación que el primer sector de vías de Tláhuac a Culhuacán; la rehabilitación del sector entre estas estaciones se retomó en 2021 y se realizó en paralelo con la rehabilitación del sector elevado y superficial de la línea tras el desplome próximo a la estación [[Olivos (estación)|Olivos]] ocurrida el 3 de mayo de ese año. La rehabilitación consistió en los mismos procedimientos realizados entre 2014 y 2015 desde la estación [[Tláhuac (estación)|Tláhuac]] a [[Atlalilco (estación)|Atlalilco]] y la obra se entregó en diciembre de 2022, retomando operaciones el 15 de enero de 2023.<ref>{{cita web|url=https://www.infobae.com/america/mexico/2022/12/15/linea-12-del-metro-sheinbaum-anuncio-la-fecha-de-reapertura-del-tramo-subterraneo/|título=Línea 12 del Metro: Sheinbaum anunció la fecha de reapertura del tramo subterráneo|sitio web=infobae|fecha=15 de diciembre de 2022.}}</ref>
+
+== Véase también ==
+* [[Metro de la Ciudad de México]]
+* [[Anexo:Líneas del Metro de la Ciudad de México]]
+* [[Colisión de trenes en el Metro de la Ciudad de México de 2023]]
+
+== Referencias ==
+{{listaref|3}}
+
+{{Control de autoridades}}
+[[Categoría:Línea 12 del Metro de Ciudad de México| ]]
+[[Categoría:Infraestructuras de México del siglo XXI]]
+[[Categoría:Arquitectura de México de 2012]]

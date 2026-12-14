@@ -1,0 +1,184 @@
+linea,orden_tramo_en_fuente,direccion_fuente,longitud_estacion_m,longitud_interestacion_m,fuente_url,fecha_acceso
+1,1,Pantitlán→Observatorio,150,1320,https://metro.cdmx.gob.mx/longitud-de-estacion,2026-12-14
+1,2,Pantitlán→Observatorio,150,762,https://metro.cdmx.gob.mx/longitud-de-estacion,2026-12-14
+1,3,Pantitlán→Observatorio,150,611,https://metro.cdmx.gob.mx/longitud-de-estacion,2026-12-14
+1,4,Pantitlán→Observatorio,150,595,https://metro.cdmx.gob.mx/longitud-de-estacion,2026-12-14
+1,5,Pantitlán→Observatorio,150,703,https://metro.cdmx.gob.mx/longitud-de-estacion,2026-12-14
+1,6,Pantitlán→Observatorio,150,478,https://metro.cdmx.gob.mx/longitud-de-estacion,2026-12-14
+1,7,Pantitlán→Observatorio,150,866,https://metro.cdmx.gob.mx/longitud-de-estacion,2026-12-14
+1,8,Pantitlán→Observatorio,150,698,https://metro.cdmx.gob.mx/longitud-de-estacion,2026-12-14
+1,9,Pantitlán→Observatorio,150,745,https://metro.cdmx.gob.mx/longitud-de-estacion,2026-12-14
+1,10,Pantitlán→Observatorio,150,382,https://metro.cdmx.gob.mx/longitud-de-estacion,2026-12-14
+1,11,Pantitlán→Observatorio,150,445,https://metro.cdmx.gob.mx/longitud-de-estacion,2026-12-14
+1,12,Pantitlán→Observatorio,150,458,https://metro.cdmx.gob.mx/longitud-de-estacion,2026-12-14
+1,13,Pantitlán→Observatorio,150,409,https://metro.cdmx.gob.mx/longitud-de-estacion,2026-12-14
+1,14,Pantitlán→Observatorio,150,793,https://metro.cdmx.gob.mx/longitud-de-estacion,2026-12-14
+1,15,Pantitlán→Observatorio,150,645,https://metro.cdmx.gob.mx/longitud-de-estacion,2026-12-14
+1,16,Pantitlán→Observatorio,150,501,https://metro.cdmx.gob.mx/longitud-de-estacion,2026-12-14
+1,17,Pantitlán→Observatorio,150,973,https://metro.cdmx.gob.mx/longitud-de-estacion,2026-12-14
+1,18,Pantitlán→Observatorio,150,1158,https://metro.cdmx.gob.mx/longitud-de-estacion,2026-12-14
+1,19,Pantitlán→Observatorio,150,1262,https://metro.cdmx.gob.mx/longitud-de-estacion,2026-12-14
+2,1,Cuatro Caminos→Tasqueña,150,1639,https://metro.cdmx.gob.mx/longitud-de-estacion,2026-12-14
+2,2,Cuatro Caminos→Tasqueña,150,1416,https://metro.cdmx.gob.mx/longitud-de-estacion,2026-12-14
+2,3,Cuatro Caminos→Tasqueña,150,637,https://metro.cdmx.gob.mx/longitud-de-estacion,2026-12-14
+2,4,Cuatro Caminos→Tasqueña,150,620,https://metro.cdmx.gob.mx/longitud-de-estacion,2026-12-14
+2,5,Cuatro Caminos→Tasqueña,150,462,https://metro.cdmx.gob.mx/longitud-de-estacion,2026-12-14
+2,6,Cuatro Caminos→Tasqueña,150,516,https://metro.cdmx.gob.mx/longitud-de-estacion,2026-12-14
+2,7,Cuatro Caminos→Tasqueña,150,657,https://metro.cdmx.gob.mx/longitud-de-estacion,2026-12-14
+2,8,Cuatro Caminos→Tasqueña,150,537,https://metro.cdmx.gob.mx/longitud-de-estacion,2026-12-14
+2,9,Cuatro Caminos→Tasqueña,150,587,https://metro.cdmx.gob.mx/longitud-de-estacion,2026-12-14
+2,10,Cuatro Caminos→Tasqueña,150,447,https://metro.cdmx.gob.mx/longitud-de-estacion,2026-12-14
+2,11,Cuatro Caminos→Tasqueña,150,387,https://metro.cdmx.gob.mx/longitud-de-estacion,2026-12-14
+2,12,Cuatro Caminos→Tasqueña,150,602,https://metro.cdmx.gob.mx/longitud-de-estacion,2026-12-14
+2,13,Cuatro Caminos→Tasqueña,150,745,https://metro.cdmx.gob.mx/longitud-de-estacion,2026-12-14
+2,14,Cuatro Caminos→Tasqueña,150,817,https://metro.cdmx.gob.mx/longitud-de-estacion,2026-12-14
+2,15,Cuatro Caminos→Tasqueña,150,642,https://metro.cdmx.gob.mx/longitud-de-estacion,2026-12-14
+2,16,Cuatro Caminos→Tasqueña,150,774,https://metro.cdmx.gob.mx/longitud-de-estacion,2026-12-14
+2,17,Cuatro Caminos→Tasqueña,150,490,https://metro.cdmx.gob.mx/longitud-de-estacion,2026-12-14
+2,18,Cuatro Caminos→Tasqueña,150,698,https://metro.cdmx.gob.mx/longitud-de-estacion,2026-12-14
+2,19,Cuatro Caminos→Tasqueña,150,750,https://metro.cdmx.gob.mx/longitud-de-estacion,2026-12-14
+2,20,Cuatro Caminos→Tasqueña,150,924,https://metro.cdmx.gob.mx/longitud-de-estacion,2026-12-14
+2,21,Cuatro Caminos→Tasqueña,150,748,https://metro.cdmx.gob.mx/longitud-de-estacion,2026-12-14
+2,22,Cuatro Caminos→Tasqueña,150,838,https://metro.cdmx.gob.mx/longitud-de-estacion,2026-12-14
+2,23,Cuatro Caminos→Tasqueña,150,1330,https://metro.cdmx.gob.mx/longitud-de-estacion,2026-12-14
+3,1,Indios Verdes→Universidad,150,1166,https://metro.cdmx.gob.mx/longitud-de-estacion,2026-12-14
+3,2,Indios Verdes→Universidad,150,966,https://metro.cdmx.gob.mx/longitud-de-estacion,2026-12-14
+3,3,Indios Verdes→Universidad,150,1106,https://metro.cdmx.gob.mx/longitud-de-estacion,2026-12-14
+3,4,Indios Verdes→Universidad,150,1445,https://metro.cdmx.gob.mx/longitud-de-estacion,2026-12-14
+3,5,Indios Verdes→Universidad,150,1042,https://metro.cdmx.gob.mx/longitud-de-estacion,2026-12-14
+3,6,Indios Verdes→Universidad,150,702,https://metro.cdmx.gob.mx/longitud-de-estacion,2026-12-14
+3,7,Indios Verdes→Universidad,150,251,https://metro.cdmx.gob.mx/longitud-de-estacion,2026-12-14
+3,8,Indios Verdes→Universidad,150,659,https://metro.cdmx.gob.mx/longitud-de-estacion,2026-12-14
+3,9,Indios Verdes→Universidad,150,665,https://metro.cdmx.gob.mx/longitud-de-estacion,2026-12-14
+3,10,Indios Verdes→Universidad,150,559,https://metro.cdmx.gob.mx/longitud-de-estacion,2026-12-14
+3,11,Indios Verdes→Universidad,150,653,https://metro.cdmx.gob.mx/longitud-de-estacion,2026-12-14
+3,12,Indios Verdes→Universidad,150,1119,https://metro.cdmx.gob.mx/longitud-de-estacion,2026-12-14
+3,13,Indios Verdes→Universidad,150,950,https://metro.cdmx.gob.mx/longitud-de-estacion,2026-12-14
+3,14,Indios Verdes→Universidad,150,715,https://metro.cdmx.gob.mx/longitud-de-estacion,2026-12-14
+3,15,Indios Verdes→Universidad,150,794,https://metro.cdmx.gob.mx/longitud-de-estacion,2026-12-14
+3,16,Indios Verdes→Universidad,150,1153,https://metro.cdmx.gob.mx/longitud-de-estacion,2026-12-14
+3,17,Indios Verdes→Universidad,150,908,https://metro.cdmx.gob.mx/longitud-de-estacion,2026-12-14
+3,18,Indios Verdes→Universidad,150,824,https://metro.cdmx.gob.mx/longitud-de-estacion,2026-12-14
+3,19,Indios Verdes→Universidad,150,1295,https://metro.cdmx.gob.mx/longitud-de-estacion,2026-12-14
+3,20,Indios Verdes→Universidad,150,1306,https://metro.cdmx.gob.mx/longitud-de-estacion,2026-12-14
+4,1,Santa Anita→Martín Carrera,150,758,https://metro.cdmx.gob.mx/longitud-de-estacion,2026-12-14
+4,2,Santa Anita→Martín Carrera,150,1033,https://metro.cdmx.gob.mx/longitud-de-estacion,2026-12-14
+4,3,Santa Anita→Martín Carrera,150,633,https://metro.cdmx.gob.mx/longitud-de-estacion,2026-12-14
+4,4,Santa Anita→Martín Carrera,150,1062,https://metro.cdmx.gob.mx/longitud-de-estacion,2026-12-14
+4,5,Santa Anita→Martín Carrera,150,910,https://metro.cdmx.gob.mx/longitud-de-estacion,2026-12-14
+4,6,Santa Anita→Martín Carrera,150,884,https://metro.cdmx.gob.mx/longitud-de-estacion,2026-12-14
+4,7,Santa Anita→Martín Carrera,150,645,https://metro.cdmx.gob.mx/longitud-de-estacion,2026-12-14
+4,8,Santa Anita→Martín Carrera,150,959,https://metro.cdmx.gob.mx/longitud-de-estacion,2026-12-14
+4,9,Santa Anita→Martín Carrera,150,1129,https://metro.cdmx.gob.mx/longitud-de-estacion,2026-12-14
+5,1,Politécnico→Pantitlán,150,1188,https://metro.cdmx.gob.mx/longitud-de-estacion,2026-12-14
+5,2,Politécnico→Pantitlán,150,1067,https://metro.cdmx.gob.mx/longitud-de-estacion,2026-12-14
+5,3,Politécnico→Pantitlán,150,975,https://metro.cdmx.gob.mx/longitud-de-estacion,2026-12-14
+5,4,Politécnico→Pantitlán,150,892,https://metro.cdmx.gob.mx/longitud-de-estacion,2026-12-14
+5,5,Politécnico→Pantitlán,150,969,https://metro.cdmx.gob.mx/longitud-de-estacion,2026-12-14
+5,6,Politécnico→Pantitlán,150,679,https://metro.cdmx.gob.mx/longitud-de-estacion,2026-12-14
+5,7,Politécnico→Pantitlán,150,815,https://metro.cdmx.gob.mx/longitud-de-estacion,2026-12-14
+5,8,Politécnico→Pantitlán,150,860,https://metro.cdmx.gob.mx/longitud-de-estacion,2026-12-14
+5,9,Politécnico→Pantitlán,150,1219,https://metro.cdmx.gob.mx/longitud-de-estacion,2026-12-14
+5,10,Politécnico→Pantitlán,150,1174,https://metro.cdmx.gob.mx/longitud-de-estacion,2026-12-14
+5,11,Politécnico→Pantitlán,150,1153,https://metro.cdmx.gob.mx/longitud-de-estacion,2026-12-14
+5,12,Politécnico→Pantitlán,150,1644,https://metro.cdmx.gob.mx/longitud-de-estacion,2026-12-14
+6,1,El Rosario→Martín Carrera,150,1257,https://metro.cdmx.gob.mx/longitud-de-estacion,2026-12-14
+6,2,El Rosario→Martín Carrera,150,973,https://metro.cdmx.gob.mx/longitud-de-estacion,2026-12-14
+6,3,El Rosario→Martín Carrera,150,1173,https://metro.cdmx.gob.mx/longitud-de-estacion,2026-12-14
+6,4,El Rosario→Martín Carrera,150,1072,https://metro.cdmx.gob.mx/longitud-de-estacion,2026-12-14
+6,5,El Rosario→Martín Carrera,150,660,https://metro.cdmx.gob.mx/longitud-de-estacion,2026-12-14
+6,6,El Rosario→Martín Carrera,150,755,https://metro.cdmx.gob.mx/longitud-de-estacion,2026-12-14
+6,7,El Rosario→Martín Carrera,150,1258,https://metro.cdmx.gob.mx/longitud-de-estacion,2026-12-14
+6,8,El Rosario→Martín Carrera,150,1075,https://metro.cdmx.gob.mx/longitud-de-estacion,2026-12-14
+6,9,El Rosario→Martín Carrera,150,570,https://metro.cdmx.gob.mx/longitud-de-estacion,2026-12-14
+6,10,El Rosario→Martín Carrera,150,1141,https://metro.cdmx.gob.mx/longitud-de-estacion,2026-12-14
+7,1,El Rosario→Barranca del Muerto,150,1615,https://metro.cdmx.gob.mx/longitud-de-estacion,2026-12-14
+7,2,El Rosario→Barranca del Muerto,150,1402,https://metro.cdmx.gob.mx/longitud-de-estacion,2026-12-14
+7,3,El Rosario→Barranca del Muerto,150,952,https://metro.cdmx.gob.mx/longitud-de-estacion,2026-12-14
+7,4,El Rosario→Barranca del Muerto,150,1295,https://metro.cdmx.gob.mx/longitud-de-estacion,2026-12-14
+7,5,El Rosario→Barranca del Muerto,150,1433,https://metro.cdmx.gob.mx/longitud-de-estacion,2026-12-14
+7,6,El Rosario→Barranca del Muerto,150,1163,https://metro.cdmx.gob.mx/longitud-de-estacion,2026-12-14
+7,7,El Rosario→Barranca del Muerto,150,812,https://metro.cdmx.gob.mx/longitud-de-estacion,2026-12-14
+7,8,El Rosario→Barranca del Muerto,150,1430,https://metro.cdmx.gob.mx/longitud-de-estacion,2026-12-14
+7,9,El Rosario→Barranca del Muerto,150,1005,https://metro.cdmx.gob.mx/longitud-de-estacion,2026-12-14
+7,10,El Rosario→Barranca del Muerto,150,1084,https://metro.cdmx.gob.mx/longitud-de-estacion,2026-12-14
+7,11,El Rosario→Barranca del Muerto,150,606,https://metro.cdmx.gob.mx/longitud-de-estacion,2026-12-14
+7,12,El Rosario→Barranca del Muerto,150,788,https://metro.cdmx.gob.mx/longitud-de-estacion,2026-12-14
+7,13,El Rosario→Barranca del Muerto,150,1476,https://metro.cdmx.gob.mx/longitud-de-estacion,2026-12-14
+8,1,Garibaldi/Lagunilla→Constitución de 1917,150,634,https://metro.cdmx.gob.mx/longitud-de-estacion,2026-12-14
+8,2,Garibaldi/Lagunilla→Constitución de 1917,150,456,https://metro.cdmx.gob.mx/longitud-de-estacion,2026-12-14
+8,3,Garibaldi/Lagunilla→Constitución de 1917,150,292,https://metro.cdmx.gob.mx/longitud-de-estacion,2026-12-14
+8,4,Garibaldi/Lagunilla→Constitución de 1917,150,564,https://metro.cdmx.gob.mx/longitud-de-estacion,2026-12-14
+8,5,Garibaldi/Lagunilla→Constitución de 1917,150,761,https://metro.cdmx.gob.mx/longitud-de-estacion,2026-12-14
+8,6,Garibaldi/Lagunilla→Constitución de 1917,150,1143,https://metro.cdmx.gob.mx/longitud-de-estacion,2026-12-14
+8,7,Garibaldi/Lagunilla→Constitución de 1917,150,843,https://metro.cdmx.gob.mx/longitud-de-estacion,2026-12-14
+8,8,Garibaldi/Lagunilla→Constitución de 1917,150,633,https://metro.cdmx.gob.mx/longitud-de-estacion,2026-12-14
+8,9,Garibaldi/Lagunilla→Constitución de 1917,150,968,https://metro.cdmx.gob.mx/longitud-de-estacion,2026-12-14
+8,10,Garibaldi/Lagunilla→Constitución de 1917,150,993,https://metro.cdmx.gob.mx/longitud-de-estacion,2026-12-14
+8,11,Garibaldi/Lagunilla→Constitución de 1917,150,910,https://metro.cdmx.gob.mx/longitud-de-estacion,2026-12-14
+8,12,Garibaldi/Lagunilla→Constitución de 1917,150,534,https://metro.cdmx.gob.mx/longitud-de-estacion,2026-12-14
+8,13,Garibaldi/Lagunilla→Constitución de 1917,150,789,https://metro.cdmx.gob.mx/longitud-de-estacion,2026-12-14
+8,14,Garibaldi/Lagunilla→Constitución de 1917,150,1738,https://metro.cdmx.gob.mx/longitud-de-estacion,2026-12-14
+8,15,Garibaldi/Lagunilla→Constitución de 1917,150,732,https://metro.cdmx.gob.mx/longitud-de-estacion,2026-12-14
+8,16,Garibaldi/Lagunilla→Constitución de 1917,150,717,https://metro.cdmx.gob.mx/longitud-de-estacion,2026-12-14
+8,17,Garibaldi/Lagunilla→Constitución de 1917,150,1135,https://metro.cdmx.gob.mx/longitud-de-estacion,2026-12-14
+8,18,Garibaldi/Lagunilla→Constitución de 1917,150,1137,https://metro.cdmx.gob.mx/longitud-de-estacion,2026-12-14
+9,1,Pantitlán→Tacubaya,150,1380,https://metro.cdmx.gob.mx/longitud-de-estacion,2026-12-14
+9,2,Pantitlán→Tacubaya,150,800,https://metro.cdmx.gob.mx/longitud-de-estacion,2026-12-14
+9,3,Pantitlán→Tacubaya,150,1110,https://metro.cdmx.gob.mx/longitud-de-estacion,2026-12-14
+9,4,Pantitlán→Tacubaya,150,821,https://metro.cdmx.gob.mx/longitud-de-estacion,2026-12-14
+9,5,Pantitlán→Tacubaya,150,942,https://metro.cdmx.gob.mx/longitud-de-estacion,2026-12-14
+9,6,Pantitlán→Tacubaya,150,1031,https://metro.cdmx.gob.mx/longitud-de-estacion,2026-12-14
+9,7,Pantitlán→Tacubaya,150,1000,https://metro.cdmx.gob.mx/longitud-de-estacion,2026-12-14
+9,8,Pantitlán→Tacubaya,150,1059,https://metro.cdmx.gob.mx/longitud-de-estacion,2026-12-14
+9,9,Pantitlán→Tacubaya,150,1152,https://metro.cdmx.gob.mx/longitud-de-estacion,2026-12-14
+9,10,Pantitlán→Tacubaya,150,955,https://metro.cdmx.gob.mx/longitud-de-estacion,2026-12-14
+9,11,Pantitlán→Tacubaya,150,1133,https://metro.cdmx.gob.mx/longitud-de-estacion,2026-12-14
+A,1,Pantitlán→La Paz,150,1409,https://metro.cdmx.gob.mx/longitud-de-estacion,2026-12-14
+A,2,Pantitlán→La Paz,150,1093,https://metro.cdmx.gob.mx/longitud-de-estacion,2026-12-14
+A,3,Pantitlán→La Paz,150,1456,https://metro.cdmx.gob.mx/longitud-de-estacion,2026-12-14
+A,4,Pantitlán→La Paz,150,1161,https://metro.cdmx.gob.mx/longitud-de-estacion,2026-12-14
+A,5,Pantitlán→La Paz,150,2206,https://metro.cdmx.gob.mx/longitud-de-estacion,2026-12-14
+A,6,Pantitlán→La Paz,150,1379,https://metro.cdmx.gob.mx/longitud-de-estacion,2026-12-14
+A,7,Pantitlán→La Paz,150,1100,https://metro.cdmx.gob.mx/longitud-de-estacion,2026-12-14
+A,8,Pantitlán→La Paz,150,1783,https://metro.cdmx.gob.mx/longitud-de-estacion,2026-12-14
+A,9,Pantitlán→La Paz,150,1956,https://metro.cdmx.gob.mx/longitud-de-estacion,2026-12-14
+B,1,Ciudad Azteca→Buenavista,150,574,https://metro.cdmx.gob.mx/longitud-de-estacion,2026-12-14
+B,2,Ciudad Azteca→Buenavista,150,709,https://metro.cdmx.gob.mx/longitud-de-estacion,2026-12-14
+B,3,Ciudad Azteca→Buenavista,150,596,https://metro.cdmx.gob.mx/longitud-de-estacion,2026-12-14
+B,4,Ciudad Azteca→Buenavista,150,1485,https://metro.cdmx.gob.mx/longitud-de-estacion,2026-12-14
+B,5,Ciudad Azteca→Buenavista,150,1155,https://metro.cdmx.gob.mx/longitud-de-estacion,2026-12-14
+B,6,Ciudad Azteca→Buenavista,150,436,https://metro.cdmx.gob.mx/longitud-de-estacion,2026-12-14
+B,7,Ciudad Azteca→Buenavista,150,1393,https://metro.cdmx.gob.mx/longitud-de-estacion,2026-12-14
+B,8,Ciudad Azteca→Buenavista,150,1335,https://metro.cdmx.gob.mx/longitud-de-estacion,2026-12-14
+B,9,Ciudad Azteca→Buenavista,150,784,https://metro.cdmx.gob.mx/longitud-de-estacion,2026-12-14
+B,10,Ciudad Azteca→Buenavista,150,1165,https://metro.cdmx.gob.mx/longitud-de-estacion,2026-12-14
+B,11,Ciudad Azteca→Buenavista,150,863,https://metro.cdmx.gob.mx/longitud-de-estacion,2026-12-14
+B,12,Ciudad Azteca→Buenavista,150,809,https://metro.cdmx.gob.mx/longitud-de-estacion,2026-12-14
+B,13,Ciudad Azteca→Buenavista,150,908,https://metro.cdmx.gob.mx/longitud-de-estacion,2026-12-14
+B,14,Ciudad Azteca→Buenavista,150,907,https://metro.cdmx.gob.mx/longitud-de-estacion,2026-12-14
+B,15,Ciudad Azteca→Buenavista,150,1296,https://metro.cdmx.gob.mx/longitud-de-estacion,2026-12-14
+B,16,Ciudad Azteca→Buenavista,150,498,https://metro.cdmx.gob.mx/longitud-de-estacion,2026-12-14
+B,17,Ciudad Azteca→Buenavista,150,611,https://metro.cdmx.gob.mx/longitud-de-estacion,2026-12-14
+B,18,Ciudad Azteca→Buenavista,150,474,https://metro.cdmx.gob.mx/longitud-de-estacion,2026-12-14
+B,19,Ciudad Azteca→Buenavista,150,757,https://metro.cdmx.gob.mx/longitud-de-estacion,2026-12-14
+B,20,Ciudad Azteca→Buenavista,150,521,https://metro.cdmx.gob.mx/longitud-de-estacion,2026-12-14
+12,1,Tláhuac→Mixcoac,150,1298,https://metro.cdmx.gob.mx/longitud-de-estacion,2026-12-14
+12,2,Tláhuac→Mixcoac,150,1115,https://metro.cdmx.gob.mx/longitud-de-estacion,2026-12-14
+12,3,Tláhuac→Mixcoac,150,1276,https://metro.cdmx.gob.mx/longitud-de-estacion,2026-12-14
+12,4,Tláhuac→Mixcoac,150,1360,https://metro.cdmx.gob.mx/longitud-de-estacion,2026-12-14
+12,5,Tláhuac→Mixcoac,150,490,https://metro.cdmx.gob.mx/longitud-de-estacion,2026-12-14
+12,6,Tláhuac→Mixcoac,150,1545,https://metro.cdmx.gob.mx/longitud-de-estacion,2026-12-14
+12,7,Tláhuac→Mixcoac,150,1111,https://metro.cdmx.gob.mx/longitud-de-estacion,2026-12-14
+12,8,Tláhuac→Mixcoac,150,906,https://metro.cdmx.gob.mx/longitud-de-estacion,2026-12-14
+12,9,Tláhuac→Mixcoac,150,1060,https://metro.cdmx.gob.mx/longitud-de-estacion,2026-12-14
+12,10,Tláhuac→Mixcoac,150,990,https://metro.cdmx.gob.mx/longitud-de-estacion,2026-12-14
+12,11,Tláhuac→Mixcoac,150,1671,https://metro.cdmx.gob.mx/longitud-de-estacion,2026-12-14
+12,12,Tláhuac→Mixcoac,150,1922,https://metro.cdmx.gob.mx/longitud-de-estacion,2026-12-14
+12,13,Tláhuac→Mixcoac,150,1805,https://metro.cdmx.gob.mx/longitud-de-estacion,2026-12-14
+12,14,Tláhuac→Mixcoac,150,895,https://metro.cdmx.gob.mx/longitud-de-estacion,2026-12-14
+12,15,Tláhuac→Mixcoac,150,1280,https://metro.cdmx.gob.mx/longitud-de-estacion,2026-12-14
+12,16,Tláhuac→Mixcoac,150,563,https://metro.cdmx.gob.mx/longitud-de-estacion,2026-12-14
+12,17,Tláhuac→Mixcoac,150,450,https://metro.cdmx.gob.mx/longitud-de-estacion,2026-12-14
+12,18,Tláhuac→Mixcoac,150,725,https://metro.cdmx.gob.mx/longitud-de-estacion,2026-12-14
+12,19,Tláhuac→Mixcoac,150,651,https://metro.cdmx.gob.mx/longitud-de-estacion,2026-12-14

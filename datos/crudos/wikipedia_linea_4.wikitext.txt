@@ -1,0 +1,440 @@
+{{Ficha de transporte público
+|nombre        = Línea 4<br><small>Metro de la Ciudad de México</small>
+|logo          = MetroDF Línea 4.svg
+|color_fondo   = #6BBBAE
+|color_texto   = #ffffff
+|imagen        = Metrofrayservando.JPG
+|tamaño_imagen = 300px
+|pie_imagen    = NM-73 ingresando a la estación [[Fray Servando (estación)|Fray Servando]].
+
+|ubicación       = [[Ciudad de México]]
+|área_abastecida = [[Gustavo A. Madero (Ciudad de México)|Gustavo A. Madero]] <br />[[Venustiano Carranza (Ciudad de México)|Venustiano Carranza]] <br />[[Iztacalco]]
+
+|tipo            = [[Metro (sistema de transporte)|Metro]] 
+|sistema         = [[Metro de la Ciudad de México]]
+|correspondencia =
+*{{FFCC|MMexico 1|M}} [[Candelaria (estación del Metro de Ciudad de México)|Candelaria]]
+*{{FFCC|MMexico 5|M}} [[Consulado (estación)|Consulado]]
+*{{FFCC|MMexico 6|M}} [[Martín Carrera (estación)|Martín Carrera]]
+*{{FFCC|MMexico 8|M}} [[Santa Anita (estación)|Santa Anita]]
+*{{FFCC|MMexico 9|M}} [[Jamaica (estación del Metro de Ciudad de México)|Jamaica]]
+*{{FFCC|MMexico B|M}} [[Morelos (estación)|Morelos]]
+|inauguración    = 29 de agosto de 1981 <br> ({{edad|29|08|1981}}) <br/> {{small|([[Martín Carrera (estación)|Martín Carrera]]-[[Candelaria (estación del Metro de Ciudad de México)|Candelaria]])}}
+|ampliación      = 26 de mayo de 1982 <br> ({{edad|26|05|1982}})<br>{{small|([[Candelaria (estación del Metro de Ciudad de México)|Candelaria]]-[[Santa Anita (estación)|Santa Anita]])}}
+|inicio          = [[Martín Carrera (estación)|Martín Carrera]] 
+|fin             = [[Santa Anita (estación)|Santa Anita]]
+|depósitos       = El Rosario (conectando para trenes NM-73) <br />Zaragoza (conectando con Línea 5 para mantenimiento mayor)
+
+|longitud        = 10.474 km
+|vías            = 2
+|estaciones      = 10
+|características = '''Sistema de rodaje:''' neumático<br/>'''Electrificación:''' Tercer riel a 750 Vcc<br/>'''Posición de estaciones:'''<br/>Superficie {{small|(Martín Carrera) (Candelaria)}}<br/>Viaducto Elevado {{small|(Talismán-Morelos) (Fray Servando-Santa Anita)}}
+
+|estatus         = En servicio
+|pasajeros       = 24&nbsp;744&nbsp;351 (2022)
+|flota           = [[NM-73]]AR y [[NM-73]]BR
+|operador  = Sistema de Transporte Colectivo<ref>{{cita web |url=http://www.metro.df.gob.mx/operacion/index.html |título=Copia archivada |fechaacceso=18 de enero de 2012 |urlarchivo=https://web.archive.org/web/20120128094737/http://www.metro.df.gob.mx/operacion/index.html |fechaarchivo=28 de enero de 2012 }}</ref>
+
+| mapframe = {{switcher
+| <mapframe width="290" height="240" zoom="12" latitude="19.4438" longitude="-99.1132" align="center">
+[
+  {
+    "type": "ExternalData",
+    "service": "geoline",
+    "ids": "Q2837181",
+    "properties": {
+      "stroke": "#6BB7C6",
+      "stroke-width": 4
+    }
+  },
+  {
+    "type": "Feature",
+    "geometry": {
+      "type": "Point",
+      "coordinates": [-99.104404, 19.484921]
+    },
+    "properties": {
+      "title": "Martín Carrera",
+      "marker-color": "#6BB7C6",
+      "marker-symbol": "rail-metro"
+    }
+  },
+  {
+    "type": "Feature",
+    "geometry": {
+      "type": "Point",
+      "coordinates": [-99.108009, 19.47428]
+    },
+    "properties": {
+      "title": "Talismán",
+      "marker-color": "#6BB7C6",
+      "marker-symbol": "rail-metro"
+    }
+  },
+  {
+    "type": "Feature",
+    "geometry": {
+      "type": "Point",
+      "coordinates": [-99.111958, 19.46461]
+    },
+    "properties": {
+      "title": "Bondojito",
+      "marker-color": "#6BB7C6",
+      "marker-symbol": "rail-metro"
+    }
+  },
+  {
+    "type": "Feature",
+    "geometry": {
+      "type": "Point",
+      "coordinates": [-99.113932, 19.457893]
+    },
+    "properties": {
+      "title": "Consulado",
+      "marker-color": "#6BB7C6",
+      "marker-symbol": "rail-metro"
+    }
+  },
+  {
+    "type": "Feature",
+    "geometry": {
+      "type": "Point",
+      "coordinates": [-99.116507, 19.449112]
+    },
+    "properties": {
+      "title": "Canal del Norte",
+      "marker-color": "#6BB7C6",
+      "marker-symbol": "rail-metro"
+    }
+  },
+  {
+    "type": "Feature",
+    "geometry": {
+      "type": "Point",
+      "coordinates": [-99.118266, 19.438974]
+    },
+    "properties": {
+      "title": "Morelos",
+      "marker-color": "#6BB7C6",
+      "marker-symbol": "rail-metro"
+    }
+  },
+  {
+    "type": "Feature",
+    "geometry": {
+      "type": "Point",
+      "coordinates": [-99.119511, 19.428837]
+    },
+    "properties": {
+      "title": "Candelaria",
+      "marker-color": "#6BB7C6",
+      "marker-symbol": "rail-metro"
+    }
+  },
+  {
+    "type": "Feature",
+    "geometry": {
+      "type": "Point",
+      "coordinates": [-99.120541, 19.421633]
+    },
+    "properties": {
+      "title": "Fray Servando",
+      "marker-color": "#6BB7C6",
+      "marker-symbol": "rail-metro"
+    }
+  },
+  {
+    "type": "Feature",
+    "geometry": {
+      "type": "Point",
+      "coordinates": [-99.122222, 19.409004]
+    },
+    "properties": {
+      "title": "Jamaica",
+      "marker-color": "#6BB7C6",
+      "marker-symbol": "rail-metro"
+    }
+  },
+  {
+    "type": "Feature",
+    "geometry": {
+      "type": "Point",
+      "coordinates": [-99.121699, 19.40273]
+    },
+    "properties": {
+      "title": "Santa Anita",
+      "marker-color": "#6BB7C6",
+      "marker-symbol": "rail-metro"
+    }
+  }
+]
+</mapframe>
+| Mostrar mapa interactivo
+| {{Routemap
+|title=Línea 4 del Metro de la Ciudad de México
+|title-color=#FFFFFF
+|title-bg=#6BBBAE
+|legend=metro
+|map=
+[[Archivo:MetroDF Línea 6.svg|15px|link=Línea 6 del Metro de la Ciudad de México]]! !uCONTgq\uKINTa\uCONTfq~~ ~~[[Martín Carrera (estación)|Martín Carrera]]
+uhHSTa~~[[Talismán (estación)|Talismán]]
+uhHST~~[[Bondojito (estación)|Bondojito]]
+[[Archivo:MetroDF Línea 5.svg|15px|link=Línea 5 del Metro de la Ciudad de México]]! !uCONTgq\uhINT\uCONTfq~~ ~~[[Consulado (estación)|Consulado]]
+uhHST~~[[Canal del Norte (estación)|Canal del Norte]]
+[[Archivo:MetroDF Línea B.svg|15px|link=Línea B del Metro de la Ciudad de México]]! !uCONTgq\uhINTe\uCONTfq~~ ~~[[Morelos (estación)|Morelos]]
+[[Archivo:MetroDF Línea 1.svg|15px|link=Línea 1 del Metro de la Ciudad de México]]! !uCONTgq\uINT\uCONTfq~~ ~~[[Candelaria (estación del Metro de Ciudad de México)|Candelaria]]
+uhHSTa~~[[Fray Servando (estación)|Fray Servando]]
+[[Archivo:MetroDF Línea 9.svg|15px|link=Línea 9 del Metro de la Ciudad de México]]! !uCONTgq\uhINT\uCONTfq~~ ~~[[Jamaica (estación del Metro de Ciudad de México)|Jamaica]]
+[[Archivo:MetroDF Línea 8.svg|15px|link=Línea 8 del Metro de la Ciudad de México]]! !uCONTgq\uhKINTe\uCONTfq~~ ~~[[Santa Anita (estación)|Santa Anita]]
+}}
+| Mostrar esquema
+}}
+
+|líneas_relacionadas = {{FFCC|MMexico 1|M}} {{FFCC|MMexico 2|M}} {{FFCC|MMexico 3|M}} {{FFCC|MMexico 5|M}} {{FFCC|MMexico 6|M}} {{FFCC|MMexico 7|M}} {{FFCC|MMexico 8|M}} {{FFCC|MMexico 9|M}} {{FFCC|MMexico 12|M}} {{FFCC|MMexico A|M}} {{FFCC|MMexico B|M}}
+
+|anterior=[[Línea 3 del Metro de la Ciudad de México|Línea 3]]<br/>{{small|(1970-1983)}}
+|siguiente=[[Línea 5 del Metro de la Ciudad de México|Línea 5]]<br/>{{small|(1981-1982)}}
+}}
+La '''Línea 4''' del [[Metro de la Ciudad de México]] es una de las doce [[Anexo:Líneas del Metro de la Ciudad de México|líneas del Metro]] de la [[Ciudad de México|capital de México]]. Fue inaugurada el 29 de agosto de 1981 y es la cuarta línea en incorporarse al sistema. Está integrada por diez estaciones y recorre 10.7 kilómetros. Tiene correspondencia con seis líneas del Metro y su color distintivo es el verde agua.<ref name=":0">{{Cita web|url=https://www.metro.cdmx.gob.mx/la-red/linea-4|título=Línea 4|fechaacceso=2023-12-10|sitioweb=Metro de la Ciudad de México}}</ref> Es la línea menos transitada del sistema. En 2025 registró 24.7 millones de pasajeros.<ref>{{Cita web|url=https://metro.cdmx.gob.mx/operacion/mas-informacion/afluencia-de-estacion-por-linea|título=Afluencia de estación por línea 2022-2023|fechaacceso=5 de julio de 2023|apellido=|nombre=|sitioweb=|idioma=}}</ref>
+
+== Historia ==
+
+=== Construcción ===
+El plan original de la línea 4 iba de la estación [[Candelaria (estación del Metro de Ciudad de México)|Candelaria]] de la [[Línea 1 del Metro de la Ciudad de México|línea 1]], pasaba por la estación [[Zócalo/Tenochtitlan (estación)|Zócalo]] de la [[Línea 2 del Metro de la Ciudad de México|línea 2]] y continuaba hacia el norte hasta la [[Basílica de Santa María de Guadalupe|Basílica de Guadalupe]]. Sin embargo, este trazado fue abandonado en favor de uno sobre el Eje 2 oriente, que estaba en construcción en esa época y brindaba mayores facilidades para la edificación. La construcción de la línea 4 inició el 20 de marzo de 1978. En la terminal norte, [[Martín Carrera (estación)|Martín Carrera]], se colocó un paradero de camiones para ofrecer comunicación con los municipios del [[Estado de México]].<ref name=":1">{{Cita web|url=https://www.eluniversal.com.mx/opinion/mochilazo-en-el-tiempo/el-primer-tren-elevado-en-la-cdmx-fue-de-la-linea-4-del-metro/|título=El primer tren elevado en la CDMX fue de la Línea 4 del Metro|fechaacceso=2023-12-10|sitioweb=El Universal|idioma=es}}</ref>
+
+La línea fue la primera del sistema en ser construida en viaducto elevado, mediante [[trabes]] postensadas coladas en sitio. Cada trabe de las secciones de vías cuenta con tres nervaduras y mide ocho metro de ancho en su lecho superior y cinco metros y medio en el inferior. En los tramos de estación el cajón mide 14.5 metros de ancho superior y nueve metros en la zona inferior. Cada estación cuenta con cuatro nervaduras unidas por cuatro diafragmas intermedios y dos extremos. Toda la línea descansa sobre una única fila de columnas ubicadas en la posición central, con claros que varían de 18 a 42.5 metros, excepto en las estaciones, donde los claros miden 25 metros.<ref>{{Cita web|url=http://infraestructura.ingenet.com.mx/2009/07/linea-4-ciudad-de-mexico/|título=Linea 4, Ciudad de México|fechaacceso=29 de diciembre de 2023|fecha=20 de julio de 2009|editorial=INGINET Infraestructura}}</ref> Las estaciones [[Candelaria (estación del Metro de Ciudad de México)|Candelaria]] y [[Martín Carrera (estación)|Martín Carrera]] fueron las únicas que se edificaron a niver superficial, en lugar de usar el viaducto elevado. Durante la construcción de la estación [[Talismán (estación)|Talismán]], fueron hallados los restos de un [[Mammuthus|mamut]], los cuales fueron puestos en exhibición en el interior de la propia estación.<ref>{{Cita web|url=https://www.eluniversal.com.mx/entrada-de-opinion/colaboracion/mochilazo-en-el-tiempo/nacion/sociedad/2017/05/12/la-estacion-del/|título=La estación del Metro que puede presumir un mamut|fechaacceso=2023-12-10|sitioweb=El Universal|idioma=es}}</ref>
+
+La línea 4 fue inaugurada el 29 de agosto de 1981 por el presidente de México, [[José López Portillo]], y el regente del Distrito Federal, [[Carlos Hank González]]. Contaba con siete estaciones y una longitud de 7.5 kilómetros.<ref name=":0" /> El coste de la construcción fue de 6 900 millones de pesos.<ref>{{Cita web|url=https://www.eluniversal.com.mx/galeria/metropoli/cdmx/la-ciudad-en-el-tiempo-linea-4-del-metro-la-primera-de-tipo-elevado/|título=La Ciudad en el Tiempo: Línea 4 del Metro, la primera de tipo elevado|fechaacceso=2023-12-10|sitioweb=El Universal|idioma=es}}</ref>
+
+=== Ampliación y eventos posteriores ===
+El 26 de mayo de 1982 se inauguró la única ampliación de la línea, con la incorporación de tres estaciones más hacia el sur: [[Fray Servando (estación)|Fray Servando]], [[Jamaica (estación del Metro de Ciudad de México)|Jamaica]] y [[Santa Anita (estación)|Santa Anita]]. Con esta expansión la línea completó 10 estaciones y 10.7 kilómetros de longitud.<ref name=":0" /> Tras el [[Terremoto de México de 1985|terremoto del 19 de septiembre de 1985]] la línea fue cerrada temporalmente para revisar su estructura. La línea fue reabierta al día siguiente.<ref>{{Cita web|url=https://www.jornada.com.mx/2005/09/11/mas-jesus.html|título=Cuando los ciudadanos tomaron la ciudad en sus manos|fechaacceso=2023-12-10|sitioweb=www.jornada.com.mx}}</ref>
+
+El 9 de enero de 2021 la línea fue afectada por el [[Incendio del PCCI del Metro de la Ciudad de México de 2021|incendio del Puesto Central de Control I]], que dejó a la línea inoperativa hasta el 12 de enero.<ref>{{Cita web|url=https://www.milenio.com/politica/comunidad/metro-cdmx-lineas-4-5-6-inician-12-enero-servicio|título=Metro de CdMx. Líneas 4, 5 y 6 inician hoy 12 de enero servicio|fechaacceso=2023-12-10|apellido=Stettin|nombre=Cinthya|fecha=2021-12-01|sitioweb=Grupo Milenio}}</ref> El 2 de septiembre de 2023 la línea dejó de recibir [[Título de transporte|boletos magnéticos]] como método de acceso, permitiendo el ingreso únicamente a través de la [[Tarjeta de Movilidad Integrada]]. La línea 4 fue la primera línea en descartar el acceso con boleto magnético y la segunda en adoptar el ingreso con tarjeta como método único, después de la [[Línea 12 del Metro de la Ciudad de México|línea 12]], que había sido construida con ese sistema desde su inicio.<ref>{{Cita web|url=https://cnnespanol.cnn.com/2023/09/04/metro-ciudad-mexico-eliminacion-boletos-orix/|título=El Metro en la Ciudad de México comienza proceso de eliminación de los boletos|fechaacceso=2023-09-05|apellido=Benavides|nombre=Sofía|fecha=2023-09-04|sitioweb=CNN|idioma=es}}</ref>
+
+=== Propuestas de ampliación ===
+Desde 1982 se han propuesto diversas ampliaciones para la línea 4, aunque ninguna se ha llevado a cabo. En 1982 el Plan maestro del Metro contemplaba extender la línea hacia el sur, hasta la zona de Acoxpa. Aunque las revisiones del Plan maestro en 1985 y 1988 ya no incluyeron esta propuesta. El Plan maestro del Metro de 1996 propuso expandir la línea hacia el norte en lugar del sur, llegando hasta la zona de Santa Clara.<ref name=":1" /> En 2014, el Programa nacional de infraestructura del presidente [[Enrique Peña Nieto]] proponía que la expansión de la línea al norte llegase al [[municipio de Ecatepec de Morelos]].<ref>{{Cita web|url=https://www.excelsior.com.mx/comunidad/2014/04/29/956364|título=SCT impulsa proyectos: prevén ampliar tres rutas del Metro|fechaacceso=2023-12-10|apellido=Guadarrama|nombre=José de Jesús|fecha=2014-04-29|sitioweb=Excélsior|idioma=es-MX}}</ref> En 2020, el Plan maestro del Metro, horizonte 2030, volvió a retomar la expansión hacia el sur, hasta [[Xochimilco]], descartando la prolongación hacia el norte.<ref>{{Cita web|url=https://www.milenio.com/politica/comunidad/metro-cdmx-plan-desarrollo-contempla-ampliacion-de-8-lineas-para-2040|título=Metro-CdMx: Plan Desarrollo contempla ampliación de-8 líneas-para-2040|fechaacceso=2023-12-10|apellido=Anaya|nombre=Francisco Javier Munguía|fecha=2023-01-18|sitioweb=Grupo Milenio|idioma=es-MX}}</ref> Y finalmente en noviembre de 2024 el Gobierno de CDMX en conjunto con el Estado de México anunciaron el proyecto de ampliación de la línea 4 hacía Las Américas en Ecatepec de Morelos como parte de plan de unificación de los sistemas de transporte en la capital y el área metropolitana en conjunto con la modernización/rehabilitación planeada para dicha línea.<ref>{{Cita web|url=https://www.infobae.com/mexico/2024/04/05/asi-seria-la-ampliacion-en-la-linea-4-del-metro-que-conectara-con-periferico/|título=Así sería la ampliación en la Línea 4 del Metro que conectará con Periférico|fechaacceso=2025-01-02|apellido=Flores|nombre=Claudia|fecha=2024-04-05|sitioweb=infobae|idioma=es-ES}}</ref>
+
+== Estaciones ==
+{| class="wikitable col7izq" width=70% style="text-align:center; font-size:90%"
+! width=15%|Estación<ref>{{cita web |url=https://www.metro.cdmx.gob.mx/la-red/linea-4 |título=Línea 4 del Metro de la Ciudad de México |fecha=2022 |fechaacceso=1 de agosto de 2022 |editorial=[[Metro de la Ciudad de México]] }}</ref>
+! width=10%|Iconografía
+! width=10%|Inauguración
+! width=10%|Alcaldía
+! width=10%|Tipo de estación
+! width=10%|Construcción
+! width=15%|Conexiones
+|-
+| '''[[Martín Carrera (estación)|Martín Carrera]]'''
+| Busto de [[Martín Carrera]]
+| 29 de agosto de 1981
+| [[Gustavo A. Madero (Ciudad de México)|Gustavo A. Madero]]
+| Terminal de correspondencia
+| Superficie
+| '''Correspondencia'''
+* [[Archivo:MetroDF Línea 6.svg|15px]] [[Línea 6 del Metro de la Ciudad de México|Línea 6]]
+'''Otros servicios'''
+* [[Archivo:Movilidad_Integrada_(logo)_Órgano_Regulador_de_Transporte_(CETRAM).svg|15x15px]] CETRAM Martín Carrera
+* [[Archivo:Movilidad Integrada (logo) Metrobús de la CDMX.svg|15px]] [[Archivo:Mexico City Metrobús Line 6 icon.svg|15px]] Martín Carrera
+* [[Archivo:Movilidad_Integrada_(logo)_Red_de_Transporte_de_Pasajeros.svg|15x15px]] Rutas: 33, 37
+* [[Archivo:Logo de los Servicio de Transportes Eléctricos de la Ciudad de México.svg|15x15px]] [[Archivo:Línea 5 del Trolebús de la Ciudad de México.svg|15x15px]] Martín Carrera
+* [[Archivo:Movilidad_Integrada_(logo)_Red_de_Autobuses_de_la_CDMX.svg|15x15px]] Ruta 5-A
+|-
+| '''[[Talismán (estación)|Talismán]]'''
+| Mamut
+| 29 de agosto de 1981
+| [[Gustavo A. Madero (Ciudad de México)|Gustavo A. Madero]]
+| Paso
+| Elevada
+|'''Otros servicios'''
+* [[Archivo:Movilidad_Integrada_(logo)_Red_de_Transporte_de_Pasajeros.svg|15x15px]] Ruta 37
+* [[Archivo:Movilidad_Integrada_(logo)_Red_de_Autobuses_de_la_CDMX.svg|15x15px]] Ruta 5-A
+|-
+| '''[[Bondojito (estación)|Bondojito]]'''
+| Nopalera
+| 29 de agosto de 1981
+| [[Gustavo A. Madero (Ciudad de México)|Gustavo A. Madero]]
+| Paso
+| Elevada
+| '''Otros servicios'''
+* [[Archivo:Movilidad_Integrada_(logo)_Red_de_Transporte_de_Pasajeros.svg|15x15px]] Rutas: 11-A, 12, 37
+* [[Archivo:Movilidad_Integrada_(logo)_Red_de_Autobuses_de_la_CDMX.svg|15x15px]] Ruta 5-A
+|-
+| '''[[Consulado (estación)|Consulado]]'''
+| Corte transversal de un drenaje
+| 29 de agosto de 1981
+| [[Gustavo A. Madero (Ciudad de México)|Gustavo A. Madero]]
+| Correspondencia
+| Elevada
+| '''Correspondencia'''
+* [[Archivo:MetroDF Línea 5.svg|15px]] [[Línea 5 del Metro de la Ciudad de México|Línea 5]]
+'''Otros servicios'''
+* [[Archivo:Movilidad_Integrada_(logo)_Red_de_Transporte_de_Pasajeros.svg|15x15px]] Rutas: 37, 200
+* [[Archivo:Movilidad_Integrada_(logo)_Red_de_Autobuses_de_la_CDMX.svg|15x15px]] Ruta 5-A
+|-
+| '''[[Canal del Norte (estación)|Canal del Norte]]'''
+| Corte transversal de un canal de agua
+| 29 de agosto de 1981
+| [[Venustiano Carranza (Ciudad de México)|Venustiano Carranza]]
+| Paso
+| Elevada
+|'''Otros servicios'''
+* [[Archivo:Movilidad_Integrada_(logo)_Red_de_Transporte_de_Pasajeros.svg|15x15px]] Ruta 37
+* [[Archivo:Movilidad_Integrada_(logo)_Red_de_Autobuses_de_la_CDMX.svg|15x15px]] Rutas: 5-A, 
+|-
+| '''[[Morelos (estación)|Morelos]]'''
+| Busto de [[José María Morelos]]
+| 29 de agosto de 1981
+| [[Venustiano Carranza (Ciudad de México)|Venustiano Carranza]]
+| Correspondencia
+| Elevada
+| '''Correspondencia'''
+* [[Archivo:MetroDF Línea B.svg|15px]] [[Línea B del Metro de la Ciudad de México|Línea B]]
+'''Otros servicios'''
+* [[Archivo:Movilidad_Integrada_(logo)_Red_de_Transporte_de_Pasajeros.svg|15x15px]] Rutas: 18, 37
+* [[Archivo:Movilidad_Integrada_(logo)_Red_de_Autobuses_de_la_CDMX.svg|15x15px]] Rutas: 5-A, 10-E
+|-
+| '''[[Candelaria (estación del Metro de Ciudad de México)|Candelaria/Palacio Legislativo]]'''
+| Pato en el agua
+| 29 de agosto de 1981
+| [[Venustiano Carranza (Ciudad de México)|Venustiano Carranza]]
+| Correspondencia
+| Superficie
+| '''Correspondencia'''
+* [[Archivo:MetroDF Línea 1.svg|15x15px]] [[Línea 1 del Metro de la Ciudad de México|Línea 1]] 
+'''Otros servicios'''
+* [[Archivo:Movilidad_Integrada_(logo)_Red_de_Transporte_de_Pasajeros.svg|15x15px]] Ruta 37
+* [[Archivo:Movilidad_Integrada_(logo)_Red_de_Autobuses_de_la_CDMX.svg|15x15px]] Ruta 5-A
+|-
+| '''[[Fray Servando (estación)|Fray Servando]]'''
+| Busto de [[Servando Teresa de Mier|Fray Servando]]
+| 26 de mayo de 1982
+| [[Venustiano Carranza (Ciudad de México)|Venustiano Carranza]]
+| Paso
+| Elevada
+|'''Otros servicios'''
+* [[Archivo:Movilidad_Integrada_(logo)_Red_de_Transporte_de_Pasajeros.svg|15x15px]] Ruta 37
+* [[Archivo:Movilidad_Integrada_(logo)_Red_de_Autobuses_de_la_CDMX.svg|15x15px]] Rutas: 5-A, 19-E, 19-F, 19-G, 19-H
+|-
+| '''[[Jamaica (estación del Metro de Ciudad de México)|Jamaica]]'''
+| Mazorca
+| 26 de mayo de 1982
+| [[Venustiano Carranza (Ciudad de México)|Venustiano Carranza]]
+| Correspondencia
+| Elevada
+| '''Correspondencia'''
+* [[Archivo:MetroDF Línea 9.svg|15px]] [[Línea 9 del Metro de la Ciudad de México|Línea 9]]
+'''Otros servicios'''
+* [[Archivo:Logo de los Servicio de Transportes Eléctricos de la Ciudad de México.svg|15px]] [[Archivo:Línea 2 del Trolebús de la Ciudad de México.svg|15px]] Jamaica
+* [[Archivo:Movilidad_Integrada_(logo)_Red_de_Transporte_de_Pasajeros.svg|15x15px]] Ruta 37
+|-
+| '''[[Santa Anita (estación)|Santa Anita]]'''
+| Navegante en una canoa
+| 26 de mayo de 1982
+| [[Iztacalco]]
+| Terminal de correspondencia
+| Elevada
+| '''Correspondencia'''
+* [[Archivo:MetroDF Línea 8.svg|15px]] [[Línea 8 del Metro de la Ciudad de México|Línea 8]]
+'''Otros servicios'''
+* [[Archivo:Movilidad_Integrada_(logo)_Red_de_Transporte_de_Pasajeros.svg|15x15px]] Ruta 37
+* [[Archivo:Movilidad_Integrada_(logo)_Red_de_Autobuses_de_la_CDMX.svg|15x15px]] Rutas:5-A, 14-A
+|}
+
+== Afluencia por Estación ==
+La siguiente tabla muestra cada una de las estaciones de la '''Línea 4''', el total y el promedio de pasajeros diarios durante 2025.<ref>{{Cita web|url=https://metro.cdmx.gob.mx/operacion/mas-informacion/afluencia-de-estacion-por-linea|título=Afluencia de estación por línea 2022-23|fechaacceso=2023-01-27|apellido=CDMX|nombre=Metro|sitioweb=Metro CDMX|idioma=es}}</ref>
+{| class="wikitable"
+!Estación
+!Tipo de estación
+!Ranking Local
+!Ranking General
+!Total de Pasajeros
+!A diario
+|-
+| align="center" |[[Martín Carrera (estación)|Martín Carrera]]
+| align="center" |Terminal / De correspondencia
+| align="center" |'''1°/10'''
+| align="center" |'''53°/195'''
+| align="center" |7,456,138
+| align="center" |20,428
+|-
+| align="center" |[[Fray Servando (estación)|Fray Servando]]
+| align="center" |De paso
+| align="center" |'''2°/10'''
+| align="center" |'''157°/195'''
+| align="center" |2,822,924
+| align="center" |7,734
+|-
+| align="center" |[[Candelaria (estación del Metro de Ciudad de México)|Candelaria/Palacio Legislativo]]
+| align="center" |De correspondencia
+| align="center" |'''3°/10'''
+| align="center" |'''158°/195'''
+| align="center" |2,820,944
+| align="center" |7,729
+|-
+| align="center" |[[Canal del Norte (estación)|Canal del Norte]]
+| align="center" |De paso
+| align="center" |'''4°/10'''
+| align="center" |'''168°/195'''
+| align="center" |2,407,295
+| align="center" |6,595
+|-
+| align="center" |[[Jamaica (estación del Metro de Ciudad de México)|Jamaica]]
+| align="center" |De correspondencia
+| align="center" |'''5°/10'''
+| align="center" |'''171°/195'''
+| align="center" |2,286,747
+| align="center" |6,265
+|-
+| align="center" |[[Morelos (estación)|Morelos]]
+| align="center" |De correspondencia
+| align="center" |'''6°/10'''
+| align="center" |'''175°/195'''
+| align="center" |2,244,261
+| align="center" |6,149
+|-
+| align="center" |[[Bondojito (estación)|Bondojito]]
+| align="center" |De paso
+| align="center" |'''7°/10'''
+| align="center" |'''181°/195'''
+| align="center" |1,834,368
+| align="center" |5,026
+|-
+| align="center" |[[Consulado (estación)|Consulado]]
+| align="center" |De correspondencia
+| align="center" |'''8°/10'''
+| align="center" |'''189°/195'''
+| align="center" |1,142,918
+| align="center" |3,131
+|-
+| align="center" |[[Talismán (estación)|Talismán]]
+| align="center" |De paso
+| align="center" |'''9°/10'''
+| align="center" |'''190°/195'''
+| align="center" |1,090,897
+| align="center" |2,989
+|-
+| align="center" |[[Santa Anita (estación)|Santa Anita]]
+| align="center" |Terminal / De correspondencia
+| align="center" |'''10°/10'''
+| align="center" |'''192°/195'''
+| align="center" |637,859
+| align="center" |1,748
+|}
+
+== Material rodante ==
+* Desde la inauguración en 1981 asignó las formaciones de 9 carros modelo [[MP-68]], para cubrir la ruta Martín Carrera-Santa Anita hasta finales de los 90s
+* Asignaron trenes [[NM-79]] en 1981, pero no obstante fueron retirados poco tiempo de la red y fueron movidos a la Línea 3
+* Los trenes son asignados principalmente las formaciones [[NM-73]] con 9 carros para cubrir la demanda; pero no fue así hasta al año 2004, cuando se decidió recortar los trenes de 9 carros a únicamente 6, esto fue debido a la baja afluencia de pasajeros. Son asignados de trenes de cabinas clásica y CAF.
+
+=== Enlaces de servicio con otras líneas ===
+*''Con La Línea 5:'' Entre las estaciones [[Consulado (estación)|Consulado]] y [[Canal del Norte (estación)|Canal del Norte]], dirección [[Santa Anita (estación)|Santa Anita]].
+
+== Referencias ==
+{{Listaref}}
+
+== Véase también ==
+* [[Metro de la Ciudad de México]]
+* [[Anexo:Líneas del Metro de Ciudad de México]]
+
+{{Control de autoridades}}
+[[Categoría:Línea 4 del Metro de Ciudad de México| ]]

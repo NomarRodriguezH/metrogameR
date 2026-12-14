@@ -1,0 +1,565 @@
+{{Ficha de transporte público
+|nombre          = Línea 5<br><small>Metro de la Ciudad de México</small> 
+|logo            = MetroDF Línea 5.svg
+|color_fondo     = #FFD100
+|color_texto     = #2D2926
+|imagen          = Metro Instituto del Petróleo Line 5 Platforms.jpg
+|tamaño_imagen   = 300px
+|pie_imagen      = Estación de [[Instituto del Petróleo (estación)|Instituto del Petróleo]] de la Línea 5
+
+|ubicación       = [[Ciudad de México]]
+|área_abastecida = [[Venustiano Carranza (Ciudad de México)|Venustiano Carranza]]<br>[[Gustavo A. Madero (Ciudad de México)|Gustavo A. Madero]]
+
+|tipo            = [[Metro (sistema de transporte)|Metro]]
+|sistema         = [[Metro de la Ciudad de México]]
+|correspondencia =
+*{{FFCC|MMexico 3|M}} [[La Raza (estación)|La Raza]]<br>
+*{{FFCC|MMexico 4|M}} [[Consulado (estación)|Consulado]]<br>
+*{{FFCC|MMexico 6|M}} [[Instituto del Petróleo (estación)|Instituto del Petróleo]]<br>
+*{{FFCC|MMexico B|M}} [[Oceanía (estación)|Oceanía]]<br>
+*{{FFCC|MMexico 1|M}} {{FFCC|MMexico 9|M}} {{FFCC|MMexico A|M}} [[Pantitlán (estación)|Pantitlán]]
+|inauguración    = 19 de diciembre de 1981 <br> ({{edad|19|12|1981}})<br>{{small|([[Pantitlán (estación)|Pantitlán]]-[[Consulado (estación)|Consulado]])}}
+|ampliación      = '''2 Ampliaciones'''
+*1 de julio de 1982 <br> ({{edad|1|07|1982}})<br>{{small|([[Consulado (estación)|Consulado]]-[[La Raza (estación)|La Raza]])}}
+*30 de agosto de 1982 <br> ({{edad|30|08|1982}})<br>{{small|([[La Raza (estación)|La Raza]]-[[Politécnico (estación)|Politécnico]])}}
+|inicio          =  [[Pantitlán (estación)|Pantitlán]]
+|fin             =  [[Politécnico (estación)|Politécnico]]
+|depósitos       = Talleres Zaragoza (Conectando con Línea 1) Depósito Pantitlán (Conectando Líneas 9 y A)
+
+|longitud        = 15.675 km
+|vías            = 2
+|estaciones      = 13
+|características = '''Sistema de rodaje:''' neumático<br/>'''Posición de estaciones:'''<br/>Superficie {{small|(Pantitlán)}} {{small|(Oceanía-Consulado)}} {{small|(La Raza-Politécnico)}}<br/>Cajón subterráneo {{small|(Hangares-Terminal Aérea)}} {{small|(Valle Gómez-Misterios)}}
+
+|estatus         = En servicio
+|pasajeros       = 52&nbsp;152&nbsp;815 (2025)
+|flota           = [[MP-68]]R93 y [[NM-73]]AR<ref>{{cita web |url=http://www.metro.df.gob.mx/operacion/index.html |título=Copia archivada |fechaacceso=18 de enero de 2012 |urlarchivo=https://web.archive.org/web/20120128094737/http://www.metro.df.gob.mx/operacion/index.html |fechaarchivo=28 de enero de 2012 }}</ref>
+|operador        = Sistema de Transporte Colectivo
+| mapframe = {{switcher
+| <mapframe width="290" height="240" zoom="12" latitude="19.45" longitude="-99.11" align="center">
+[
+  {
+    "type": "ExternalData",
+    "service": "geoline",
+    "ids": "Q1152238",
+    "properties": {
+      "stroke": "#FFD100",
+      "stroke-width": 4
+    }
+  },
+  {
+    "type": "Feature",
+    "geometry": {
+      "type": "Point",
+      "coordinates": [-99.07451, 19.41522]
+    },
+    "properties": {
+      "title": "Pantitlán",
+      "marker-color": "#FFD100",
+      "marker-symbol": "rail-metro"
+    }
+  },
+  {
+    "type": "Feature",
+    "geometry": {
+      "type": "Point",
+      "coordinates": [-99.088, 19.42426]
+    },
+    "properties": {
+      "title": "Hangares",
+      "marker-color": "#FFD100",
+      "marker-symbol": "rail-metro"
+    }
+  },
+  {
+    "type": "Feature",
+    "geometry": {
+      "type": "Point",
+      "coordinates": [-99.08789, 19.43385]
+    },
+    "properties": {
+      "title": "Terminal Aérea",
+      "marker-color": "#FFD100",
+      "marker-symbol": "rail-metro"
+    }
+  },
+  {
+    "type": "Feature",
+    "geometry": {
+      "type": "Point",
+      "coordinates": [-99.08671, 19.44473]
+    },
+    "properties": {
+      "title": "Oceanía",
+      "marker-color": "#FFD100",
+      "marker-symbol": "rail-metro"
+    }
+  },
+  {
+    "type": "Feature",
+    "geometry": {
+      "type": "Point",
+      "coordinates": [-99.09625, 19.45126]
+    },
+    "properties": {
+      "title": "Aragón",
+      "marker-color": "#FFD100",
+      "marker-symbol": "rail-metro"
+    }
+  },
+  {
+    "type": "Feature",
+    "geometry": {
+      "type": "Point",
+      "coordinates": [-99.10529, 19.45138]
+    },
+    "properties": {
+      "title": "Eduardo Molina",
+      "marker-color": "#FFD100",
+      "marker-symbol": "rail-metro"
+    }
+  },
+  {
+    "type": "Feature",
+    "geometry": {
+      "type": "Point",
+      "coordinates": [-99.11349, 19.4551]
+    },
+    "properties": {
+      "title": "Consulado",
+      "marker-color": "#FFD100",
+      "marker-symbol": "rail-metro"
+    }
+  },
+  {
+    "type": "Feature",
+    "geometry": {
+      "type": "Point",
+      "coordinates": [-99.1201, 19.45904]
+    },
+    "properties": {
+      "title": "Valle Gómez",
+      "marker-color": "#FFD100",
+      "marker-symbol": "rail-metro"
+    }
+  },
+  {
+    "type": "Feature",
+    "geometry": {
+      "type": "Point",
+      "coordinates": [-99.13044, 19.46319]
+    },
+    "properties": {
+      "title": "Misterios",
+      "marker-color": "#FFD100",
+      "marker-symbol": "rail-metro"
+    }
+  },
+  {
+    "type": "Feature",
+    "geometry": {
+      "type": "Point",
+      "coordinates": [-99.13653, 19.46968]
+    },
+    "properties": {
+      "title": "La Raza",
+      "marker-color": "#FFD100",
+      "marker-symbol": "rail-metro"
+    }
+  },
+  {
+    "type": "Feature",
+    "geometry": {
+      "type": "Point",
+      "coordinates": [-99.14061, 19.47894]
+    },
+    "properties": {
+      "title": "Autobuses del Norte",
+      "marker-color": "#FFD100",
+      "marker-symbol": "rail-metro"
+    }
+  },
+  {
+    "type": "Feature",
+    "geometry": {
+      "type": "Point",
+      "coordinates": [-99.14474, 19.48939]
+    },
+    "properties": {
+      "title": "Instituto del Petróleo",
+      "marker-color": "#FFD100",
+      "marker-symbol": "rail-metro"
+    }
+  },
+  {
+    "type": "Feature",
+    "geometry": {
+      "type": "Point",
+      "coordinates": [-99.14919, 19.50062]
+    },
+    "properties": {
+      "title": "Politécnico",
+      "marker-color": "#FFD100",
+      "marker-symbol": "rail-metro"
+    }
+  }
+]
+</mapframe>
+| Mostrar mapa interactivo
+| {{Routemap
+|title=Línea 5 del Metro de la Ciudad de México
+|title-color=#000000
+|title-bg=#FFD100
+|legend=metro
+|map=
+[[Archivo:MetroDF Línea 1.svg|15px|link=Línea 1 del Metro de la Ciudad de México]] [[Archivo:MetroDF Línea 9.svg|15px|link=Línea 9 del Metro de la Ciudad de México]] [[Archivo:MetroDF Línea A.svg|15px|link=Línea A del Metro de la Ciudad de México]]! !uKINTa~~[[Pantitlán (estación)|Pantitlán]]
+utSTRa
+utHST~~[[Hangares (estación)|Hangares]]
+utHST~~[[Terminal Aérea (estación)|Terminal Aérea]]
+utSTRe
+[[Archivo:MetroDF Línea B.svg|15px|link=Línea B del Metro de la Ciudad de México]]! !uINT~~[[Oceanía (estación)|Oceanía]]
+uHST~~[[Aragón (estación)|Aragón]]
+uHST~~[[Eduardo Molina (estación)|Eduardo Molina]]
+uTUNNEL1
+[[Archivo:MetroDF Línea 4.svg|15px|link=Línea 4 del Metro de la Ciudad de México]]! !uINT~~[[Consulado (estación)|Consulado]]
+utSTRa
+utHST~~[[Valle Gómez (estación)|Valle Gómez]]
+utHST~~[[Misterios (estación)|Misterios]]
+utSTRe
+[[Archivo:MetroDF Línea 3.svg|15px|link=Línea 3 del Metro de la Ciudad de México]]! !uINT~~[[La Raza (estación)|La Raza]]
+uTUNNEL1
+uHST~~[[Autobuses del Norte (estación)|Autobuses del Norte]]
+[[Archivo:MetroDF Línea 6.svg|15px|link=Línea 6 del Metro de la Ciudad de México]]! !uINT~~[[Instituto del Petróleo (estación)|Instituto del Petróleo]]
+uTUNNEL1
+uKBHFe~~[[Politécnico (estación)|Politécnico]]
+}}
+| Mostrar esquema
+}}
+
+|líneas_relacionadas = {{FFCC|MMexico 1|M}} {{FFCC|MMexico 2|M}} {{FFCC|MMexico 3|M}} {{FFCC|MMexico 4|M}} {{FFCC|MMexico 6|M}} {{FFCC|MMexico 7|M}} {{FFCC|MMexico 8|M}} {{FFCC|MMexico 9|M}} {{FFCC|MMexico 12|M}} {{FFCC|MMexico A|M}} {{FFCC|MMexico B|M}}
+|anterior=[[Línea 4 del Metro de la Ciudad de México|Línea 4]]<br/>{{small|(1981-1982)}}
+|siguiente=[[Línea 6 del Metro de la Ciudad de México|Línea 6]]<br/>{{small|(1983-1986)}}
+}}
+
+La '''Línea 5''' del [[Metro de la Ciudad de México]] es una de las doce [[Anexo:Líneas del Metro de la Ciudad de México|líneas del Metro]] de la [[Ciudad de México|capital de México]]. Fue inaugurada el 19 de diciembre de 1981 y es la quinta línea en incorporarse al sistema. Está integrada por 13 estaciones y tiene 15.6 kilómetros de longitud que abarcan las alcaldías [[Gustavo A. Madero (Ciudad de México)|Gustavo A. Madero]] y [[Venustiano Carranza (Ciudad de México)|Venustiano Carranza]]. Tiene correspondencia con siete líneas del Metro y su color distintivo es el amarillo.<ref>{{Cita web|url = http://www.metro.df.gob.mx/red/linea5.html|título = Línea 5. Politécnico - Pantitlán|autor = Sistema de Transporte Colectivo de la Ciudad de México, Metro|enlaceautor = |fecha = |idioma = |editorial = |fechaacceso = 5 de mayo de 2015|urlarchivo = https://web.archive.org/web/20080302161557/http://www.metro.df.gob.mx/red/linea5.html|fechaarchivo = 2 de marzo de 2008}}</ref> En 2025 la línea fue usada por 56.1 millones de pasajeros.<ref>{{Cita web|url=https://metro.cdmx.gob.mx/operacion/mas-informacion/afluencia-de-estacion-por-linea|título=Afluencia de estación por línea 2022-2023|fechaacceso=5 de julio de 2023|apellido=|nombre=|sitioweb=|idioma=}}</ref>
+
+== Historia ==
+
+=== Construcción ===
+Inicialmente se planeaba comenzar la construcción de la línea 5 en 1973, pero el proyecto se postergó por la falta de recursos para financiarla. El 29 de junio de 1978 inició la construcción de la línea, en el cruce de las avenidas Hangares y Economía, al noreste de la [[Colonia Federal]].<ref>{{Cita web|url=https://www.eluniversal.com.mx/opinion/mochilazo-en-el-tiempo/asi-crecio-el-transporte-publico-en-pantitlan/|título=Así creció el transporte público en Pantitlán|fechaacceso=2023-12-11|sitioweb=El Universal|idioma=es}}</ref> 
+
+La estación [[Pantitlán (estación)|Pantitlán]], así como el tramo [[Oceanía (estación)|Oceanía]]-[[Consulado (estación)|Consulado]] fue edificado en construcción superficial. Las estaciones [[Hangares (estación)|Hangares]] y [[Terminal Aérea (estación)|Terminal Aérea]] fueron construidas en nivel subterráneo. La construcción de los tramos subterráneos fue hecha mediante excavaciones a cielo abierto. Debido a la naturaleza del suelo, abundante en [[Agua subterránea|mantos freáticos]] por ser el lecho del antiguo [[Lago de Texcoco]], se requirió aislar el agua de la zona de trabajo mediante el [[Flujo electroosmótico|bombeo electrosmótico]] de líquidos y la construcción de muros paralelos a la zona de construcción antes de iniciar los trabajos de excavación. El peso de la estructura terminada debía ser equivalente al peso de la tierra retirada en la excavación para evitar que los túneles y las estaciones se hundieran en el suelo blando que quedaba por debajo.<ref>{{Cita web|url=http://infraestructura.ingenet.com.mx/2009/07/linea-5-ciudad-de-mexico/|título=Línea 5, Ciudad de México|fechaacceso=5 de enero de 2023|fecha=20 de julio de 2009|editorial=Ingenet Infraestructura}}</ref>
+
+El 19 de diciembre de 1981 fue inaugurada la línea 5, consistente de siete estaciones y 9.1 kilómetros en el tramo [[Pantitlán (estación)|Pantitlán]]-[[Consulado (estación)|Consulado]].<ref name=":0">{{Cita web|url=https://www.metro.cdmx.gob.mx/la-red/linea-5|título=Línea 5|fechaacceso=2023-12-11|sitioweb=Metro de la Ciudad de México}}</ref> El proyecto inicial contemplaba una estación adicional entre las estaciones [[Eduardo Molina (estación)|Eduardo Molina]] y Consulado, denominada «Simón Bolívar», la cual no fue edificada por falta de presupuesto.<ref>{{Cita web|url=https://www.chilango.com/general/estaciones-no-construidas-del-metro/|título=Estaciones no construidas del Metro|fechaacceso=2023-12-13|fecha=2015-07-27|sitioweb=chilango}}</ref>
+
+=== Ampliación y eventos posteriores ===
+El 1 de julio de 1982 se inauguró la primera ampliación de la línea, con la incorporación de 3 kilómetros de longitud y de tres estaciones: [[Valle Gómez (estación)|Valle Gómez]], [[Misterios (estación)|Misterios]] y [[La Raza (estación)|La Raza]]. Dos meses después, el 30 de agosto, se añadieron otras tres estaciones más: [[Autobuses del Norte (estación)|Autobuses del Norte]], [[Instituto del Petróleo (estación)|Instituto del Petróleo]] y [[Politécnico (estación)|Politécnico]]. Con esta expansión la línea completó 13 estaciones y 15.6 kilómetros de longitud, de los cuales 14.4 kilómetros son de servicio y 1.2 kilómetros de vías para maniobras.<ref name=":0" />
+
+El 4 de mayo de 2015 ocurrió [[Colisión de trenes en el Metro de la Ciudad de México de 2015|una colisión de trenes]] en la estación [[Oceanía (estación)|Oceanía]], la cual dejó doce personas lesionadas. El incidente se debió a que un regulador de tránsito permitió que un tren avanzara hacia la estación Oceanía antes de que el andén quedara libre. Y a que el conductor del convoy en movimiento no usó el pilotaje manual de la unidad ante la presencia de lluvia en la zona. Es el único accidente ocurrido en la línea en su historia.<ref>{{Cita web|url=https://animalpolitico.com/2015/05/dos-vagones-de-la-l5-del-metro-chocan-en-estacion-oceania|título=Accidente en Metro Oceanía: choque de dos vagones deja 12 heridos|fechaacceso=2023-12-23|fecha=2015-05-04|sitioweb=Animal Politico|idioma=en}}</ref><ref>{{Cita web|url=https://expansion.mx/nacional/2015/05/12/error-humano-ocasiono-el-choque-del-metro-en-oceania-investigacion|título=Un doble error humano ocasionó el choque del Metro en estación Oceanía|fechaacceso=2023-12-23|fecha=2015-05-12|sitioweb=Expansión|idioma=es}}</ref>
+
+El 9 de enero de 2021 la línea fue afectada por el [[Incendio del PCCI del Metro de la Ciudad de México de 2021|incendio del Puesto Central de Control I]], que dejó a la línea inoperativa hasta el 12 de enero.<ref>{{Cita web|url=https://www.milenio.com/politica/comunidad/metro-cdmx-lineas-4-5-6-inician-12-enero-servicio|título=Metro de CdMx. Líneas 4, 5 y 6 inician hoy 12 de enero servicio|fechaacceso=2023-12-10|apellido=Stettin|nombre=Cinthya|fecha=2021-12-01|sitioweb=Grupo Milenio}}</ref> El 21 de octubre de 2023 la línea 5 dejó de permitir la entrada con boletos magnéticos, aceptando únicamente el uso de la [[Tarjeta de Movilidad Integrada]].<ref>{{Cita web|url=https://www.infobae.com/mexico/2023/10/18/linea-5-metro-cdmx-a-partir-de-cuando-dejara-de-aceptar-boletos/|título=Línea 5 Metro CDMX: a partir de cuándo dejará de aceptar boletos|fechaacceso=2023-12-11|apellido=Coello|nombre=Luz|fecha=2023-10-18|sitioweb=infobae|idioma=es-ES}}</ref>
+
+==Estaciones==
+{| class="wikitable col7izq" width=70% style="text-align:center; font-size:90% "
+! width=15%|Estación<ref>{{cita web |url=https://www.metro.cdmx.gob.mx/la-red/linea-5 |título=Línea 5 del Metro de la Ciudad de México |fecha=2022 |fechaacceso=1 de agosto de 2022 |editorial=[[Metro de la Ciudad de México]] }}</ref>
+! width=10%|Iconografía
+! width=15%|Inauguración
+! width=10%|Alcaldía
+! width=10%|Tipo de estación
+! width=10%|Construcción
+! width=20%|Conexiones
+|-
+| '''[[Pantitlán (estación)|Pantitlán]]'''
+| Dos banderas
+| 19 de diciembre de 1981
+| [[Venustiano Carranza (Ciudad de México)|Venustiano Carranza]]
+| Terminal de correspondencia
+| Superficie
+| '''Correspondencia'''
+* [[Archivo:MetroDF Línea 1.svg|15px]] [[Línea 1 del Metro de la Ciudad de México|Línea 1]]
+* [[Archivo:MetroDF_Línea_9.svg|15x15px]] [[Línea 9 del Metro de la Ciudad de México|Línea 9]]
+* [[Archivo:MetroDF_Línea_A.svg|15x15px]] [[Línea A del Metro de la Ciudad de México|Línea A]]
+
+'''Otros servicios'''
+
+* [[Archivo:Movilidad_Integrada_(logo)_Órgano_Regulador_de_Transporte_(CETRAM).svg|15x15px]] CETRAM Pantitlán
+* [[Archivo:Movilidad_Integrada_(logo)_Metrobús_de_la_CDMX.svg|15x15px]] [[Archivo:Mexico_City_Metrobús_Line_4_icon.svg|15x15px]] Pantitlán
+
+* [[Archivo:Logo_Mexibús_Movimex.png|vínculo=Mexibús|15x15px]] [[Archivo:Mexibús_Line_III_logo.svg|15x15px]] Pantitlán
+
+* [[Archivo:Movilidad_Integrada_(logo)_Red_de_Transporte_de_Pasajeros.svg|15x15px]] Ruta 168
+* [[Archivo:Logo de los Servicio de Transportes Eléctricos de la Ciudad de México.svg|15x15px]] [[Archivo:Línea_2_del_Trolebús_de_la_Ciudad_de_México.svg|15x15px]] Pantitlán
+* [[Archivo:Movilidad_Integrada_(logo)_Red_de_Autobuses_de_la_CDMX.svg|15x15px]] Rutas: 11-B, 11-C, 19-F, 19-G
+|-
+| '''[[Hangares (estación)|Hangares]]'''
+| Avión en un hangar
+| 19 de diciembre de 1981
+| [[Venustiano Carranza (Ciudad de México)|Venustiano Carranza]]
+| Paso
+| Subterráneo
+|'''Otros servicios'''
+* [[Archivo:Movilidad_Integrada_(logo)_Red_de_Autobuses_de_la_CDMX.svg|15x15px]] Ruta 11-C
+|-
+| '''[[Terminal Aérea (estación)|Terminal Aérea]]'''
+| Avión y [[torre de control]]
+| 19 de diciembre de 1981
+| [[Venustiano Carranza (Ciudad de México)|Venustiano Carranza]]
+| Paso
+| Subterráneo
+| '''Otros servicios'''
+* [[Archivo:Movilidad_Integrada_(logo)_Metrobús_de_la_CDMX.svg|15x15px]] [[Archivo:Mexico_City_Metrobús_Line_4_icon.svg|15x15px]] Terminal 1 <small>(a distancia)</small>
+* [[Archivo:Logo de los Servicio de Transportes Eléctricos de la Ciudad de México.svg|15px]] [[Archivo:Línea 4 del Trolebús de la Ciudad de México.svg|15px]] Terminal Aérea
+* [[Archivo:Airplane silhouette.svg|15px]] [[Aeropuerto Internacional de la Ciudad de México]]
+* [[Archivo:Movilidad_Integrada_(logo)_Red_de_Transporte_de_Pasajeros.svg|15x15px]] Rutas: 43, 200
+* [[Archivo:Movilidad_Integrada_(logo)_Red_de_Autobuses_de_la_CDMX.svg|15x15px]] Ruta 20-B
+|-
+| '''[[Oceanía (estación)|Oceanía]]'''
+| Canguro
+| 19 de diciembre de 1981
+| [[Venustiano Carranza (Ciudad de México)|Venustiano Carranza]]
+| Correspondencia
+| Superficie
+| '''Correspondencia'''
+* [[Archivo:MetroDF Línea B.svg|15px]] [[Línea B del Metro de la Ciudad de México|Línea B]]
+'''Otros servicios'''
+* [[Archivo:Logo de los Servicio de Transportes Eléctricos de la Ciudad de México.svg|15px]] [[Archivo:Línea 4 del Trolebús de la Ciudad de México.svg|15px]] Oceanía
+* [[Archivo:Movilidad_Integrada_(logo)_Red_de_Transporte_de_Pasajeros.svg|15x15px]] Rutas: 43, 200
+* [[Archivo:Movilidad_Integrada_(logo)_Red_de_Autobuses_de_la_CDMX.svg|15x15px]] Rutas: 10-D, 20-B
+|-
+| '''[[Aragón (estación)|Aragón]]'''
+| Ardilla
+| 19 de diciembre de 1981
+| [[Gustavo A. Madero (Ciudad de México)|Gustavo A. Madero]]
+| Paso
+| Superficie
+|'''Otros servicios'''
+* [[Archivo:Movilidad_Integrada_(logo)_Red_de_Transporte_de_Pasajeros.svg|15x15px]] Ruta 200
+* [[Archivo:Movilidad_Integrada_(logo)_Red_de_Autobuses_de_la_CDMX.svg|15x15px]] Ruta 20-B
+|-
+| '''[[Eduardo Molina (estación)|Eduardo Molina]]'''
+| Dos manos y corriente de agua
+| 19 de diciembre de 1981
+| [[Gustavo A. Madero (Ciudad de México)|Gustavo A. Madero]]
+| Paso
+| Superficie
+|'''Otros servicios'''
+* [[Archivo:Movilidad_Integrada_(logo)_Red_de_Transporte_de_Pasajeros.svg|15x15px]] Ruta 200
+* [[Archivo:Movilidad_Integrada_(logo)_Red_de_Autobuses_de_la_CDMX.svg|15x15px]] Ruta 20-B
+|-
+| '''[[Consulado (estación)|Consulado]]'''
+| Corte transversal de un drenaje
+| 19 de diciembre de 1981
+| [[Gustavo A. Madero (Ciudad de México)|Gustavo A. Madero]]
+| Correspondencia
+| Superficie
+| '''Correspondencia'''
+* [[Archivo:MetroDF Línea 4.svg|15px]] [[Línea 4 del Metro de la Ciudad de México|Línea 4]]
+
+'''Otros servicios'''
+
+* [[Archivo:Movilidad_Integrada_(logo)_Red_de_Transporte_de_Pasajeros.svg|15x15px]] Rutas: 37
+* [[Archivo:Movilidad_Integrada_(logo)_Red_de_Autobuses_de_la_CDMX.svg|15x15px]] Ruta 5-A
+|-
+| '''[[Valle Gómez (estación)|Valle Gómez]]'''
+| Maguey
+| 1 de julio de 1982
+| [[Gustavo A. Madero (Ciudad de México)|Gustavo A. Madero]]
+| Paso
+| Subterráneo
+|'''Otros servicios'''
+* [[Archivo:Movilidad_Integrada_(logo)_Red_de_Transporte_de_Pasajeros.svg|15x15px]] Ruta 200
+* [[Archivo:Movilidad_Integrada_(logo)_Red_de_Autobuses_de_la_CDMX.svg|15x15px]] Rutas: 20-A
+|-
+| '''[[Misterios (estación)|Misterios]]'''
+| Silueta de uno de los monumentos que representan los misterios del Santo Rosario 
+| 1 de julio de 1982
+| [[Gustavo A. Madero (Ciudad de México)|Gustavo A. Madero]]
+| Paso
+| Subterráneo
+| '''Otros servicios'''
+* [[Archivo:Movilidad_Integrada_(logo)_Metrobús_de_la_CDMX.svg|15px]] [[Archivo:Mexico City Metrobús Line 7 icon.svg|15px]] Misterios
+* [[Archivo:Movilidad_Integrada_(logo)_Red_de_Transporte_de_Pasajeros.svg|15x15px]] Ruta 200
+* [[Archivo:Movilidad_Integrada_(logo)_Red_de_Autobuses_de_la_CDMX.svg|15x15px]] Ruta 20-A
+|-
+| '''[[La Raza (estación)|La Raza]]'''
+| [[Monumento a La Raza]]
+| 1 de julio de 1982
+| [[Gustavo A. Madero (Ciudad de México)|Gustavo A. Madero]]
+| Correspondencia
+| Superficie
+| '''Correspondencia'''
+* [[Archivo:MetroDF Línea 3.svg|15px]] [[Línea 3 del Metro de la Ciudad de México|Línea 3]]
+
+'''Otros servicios'''
+
+* [[Archivo:Movilidad_Integrada_(logo)_Órgano_Regulador_de_Transporte_(CETRAM).svg|15x15px]] CETRAM La Raza
+* [[Archivo:Movilidad_Integrada_(logo)_Metrobús_de_la_CDMX.svg|15x15px]] [[Archivo:Mexico_City_Metrobús_Line_1_icon.svg|15x15px]] La Raza
+* [[Archivo:Movilidad_Integrada_(logo)_Metrobús_de_la_CDMX.svg|15x15px]] [[Archivo:Mexico_City_Metrobús_Line_3_icon.svg|15x15px]] La Raza
+* [[Archivo:Logo de los Servicio de Transportes Eléctricos de la Ciudad de México.svg|15x15px]] [[Archivo:Línea_1_del_Trolebús_de_la_Ciudad_de_México.svg|15x15px]] La Raza
+* [[Archivo:Logo_Mexibús_Movimex.png|vínculo=Mexibús|15x15px]] [[Archivo:Mexibús Line IV logo.svg|16px|link=Línea 4 del Mexibús]] [[La Raza (Mexibús)|La Raza]]
+* [[Archivo:Movilidad_Integrada_(logo)_Red_de_Transporte_de_Pasajeros.svg|15x15px]] Rutas: 23, 27-A, 103
+* [[Archivo:Movilidad_Integrada_(logo)_Red_de_Autobuses_de_la_CDMX.svg|15x15px]] Rutas: 20-C, 20-D
+|-
+| '''[[Autobuses del Norte (estación)|Autobuses del Norte]]'''
+| Autobús
+| 30 de agosto de 1982
+| [[Gustavo A. Madero (Ciudad de México)|Gustavo A. Madero]]
+| Paso
+| Superficie
+| '''Otros servicios'''
+* [[Archivo:Logo de los Servicio de Transportes Eléctricos de la Ciudad de México.svg|15px]] [[Archivo:Línea 1 del Trolebús de la Ciudad de México.svg|15x15px]] [[Central del Norte (estación de trolebús)|Central del Norte]] 
+* [[Archivo:Bus-logo.svg|15px]] [[Terminal Central de Autobuses del Norte]]
+* [[Archivo:Movilidad_Integrada_(logo)_Red_de_Transporte_de_Pasajeros.svg|15x15px]] Rutas: 23, 103
+* [[Archivo:Movilidad_Integrada_(logo)_Red_de_Autobuses_de_la_CDMX.svg|15x15px]] Ruta 15-A
+|-
+| '''[[Instituto del Petróleo (estación)|Instituto del Petróleo]]'''
+| [[Torre de perforación]]
+| 30 de agosto de 1982
+| [[Gustavo A. Madero (Ciudad de México)|Gustavo A. Madero]]
+| Correspondencia
+| Superficie
+|  '''Correspondencia'''
+* [[Archivo:MetroDF Línea 6.svg|15px]] [[Línea 6 del Metro de la Ciudad de México|Línea 6]]
+'''Otros servicios'''
+* [[Archivo:Movilidad_Integrada_(logo)_Metrobús_de_la_CDMX.svg|15px]] [[Archivo:Mexico City Metrobús Line 6 icon.svg|15px]] Instituto del Petróleo
+* [[Archivo:Movilidad_Integrada_(logo)_Red_de_Transporte_de_Pasajeros.svg|15x15px]] Rutas: 23, 27-A, 103
+|-
+| '''[[Politécnico (estación)|Politécnico]]'''
+| Escudo del [[Instituto Politécnico Nacional]]
+| 30 de agosto de 1982
+| [[Gustavo A. Madero (Ciudad de México)|Gustavo A. Madero]]
+| Terminal
+| Superficie
+| '''Otros servicios'''
+* [[Archivo:Movilidad_Integrada_(logo)_Órgano_Regulador_de_Transporte_(CETRAM).svg|15x15px]] CETRAM Politécnico
+* [[Archivo:Logo de los Servicio de Transportes Eléctricos de la Ciudad de México.svg|15px]] [[Archivo:Línea 8 del Trolebús de la Ciudad de México.svg|15px]] Politécnico
+* [[Archivo:Movilidad_Integrada_(logo)_Red_de_Transporte_de_Pasajeros.svg|15x15px]] Rutas: 23, 103
+|}
+
+== Información técnica ==
+=== Afluencia por estación ===
+La siguiente tabla muestra cada una de las estaciones de la '''Línea 5''', el total y el promedio de pasajeros diarios durante 2025.<ref>{{Cita web|url=https://metro.cdmx.gob.mx/operacion/mas-informacion/afluencia-de-estacion-por-linea|título=Afluencia de estación por línea 2022-23|fechaacceso=2023-01-27|apellido=CDMX|nombre=Metro|sitioweb=Metro CDMX|idioma=es}}</ref>
+{| class="wikitable"
+!Estación
+!Tipo de estación
+!Ranking Local
+!Ranking General
+!Total de Pasajeros
+!A diario
+|-
+| align="center" |[[Pantitlán (estación)|Pantitlán]]
+| align="center" |Terminal / De correspondencia
+| align="center" |'''1°/13'''
+| align="center" |'''7°/195'''
+| align="center" |16,510,012
+| align="center" |45,233
+|-
+| align="center" |[[Politécnico (estación)|Politécnico]]
+| align="center" |Terminal
+| align="center" |'''2°/13'''
+| align="center" |'''38°/195'''
+| align="center" |8,871,305
+| align="center" |24,305
+|-
+| align="center" |[[Autobuses del Norte (estación)|Autobuses del Norte]]
+| align="center" |De paso
+| align="center" |'''3°/13'''
+| align="center" |'''67°/195'''
+| align="center" |6,556,986
+| align="center" |17,964
+|-
+| align="center" |[[Terminal Aérea (estación)|Terminal Aérea]]
+| align="center" |De paso
+| align="center" |'''4°/13'''
+| align="center" |'''100°/195'''
+| align="center" |5,310,560
+| align="center" |14,549
+|-
+| align="center" |[[La Raza (estación)|La Raza]]
+| align="center" |De correspondencia
+| align="center" |'''5°/13'''
+| align="center" |'''152°/195'''
+| align="center" |3,060,889
+| align="center" |8,386
+|-
+| align="center" |[[Oceanía (estación)|Oceanía]]
+| align="center" |De correspondencia
+| align="center" |'''6°/13'''
+| align="center" |'''163°/195'''
+| align="center" |2,666,169
+| align="center" |7,305
+|-
+| align="center" |[[Misterios (estación)|Misterios]]
+| align="center" |De paso
+| align="center" |'''7°/13'''
+| align="center" |'''170°/195'''
+| align="center" |2,400,344
+| align="center" |6,576
+|-
+| align="center" |[[Aragón (estación)|Aragón]]
+| align="center" |De paso
+| align="center" |'''8°/13'''
+| align="center" |'''176°/195'''
+| align="center" |2,242,171
+| align="center" |6,143
+|-
+| align="center" |[[Eduardo Molina (estación)|Eduardo Molina]]
+| align="center" |De paso
+| align="center" |'''9°/13'''
+| align="center" |'''178°/185'''
+| align="center" |2,189,174
+| align="center" |5,998
+|-
+| align="center" |[[Instituto del Petróleo (estación)|Instituto del Petróleo]]
+| align="center" |De correspondencia
+| align="center" |'''10°/13'''
+| align="center" |'''182°/195'''
+| align="center" |1,799,542
+| align="center" |4,930
+|-
+| align="center" |[[Hangares (estación)|Hangares]]
+| align="center" |De paso
+| align="center" |'''11°/13'''
+| align="center" |'''183°/195'''
+| align="center" |1,605,965
+| align="center" |4,400
+|-
+| align="center" |[[Consulado (estación)|Consulado]]
+| align="center" |De correspondencia
+| align="center" |'''12°/13'''
+| align="center" |'''184°/195'''
+| align="center" |1,524,877
+| align="center" |4,178
+|-
+| align="center" |[[Valle Gómez (estación)|Valle Gómez]]
+| align="center" |De paso
+| align="center" |'''13°/13'''
+| align="center" |'''186°/195'''
+| align="center" |1,414,821
+| align="center" |3,876
+|}
+
+=== Material rodante ===
+* Los primeros trenes puestos en servicio son los [[MP-68]] y [[NM-73|NM-73A]] y [[NM-73|NM-73B]] cabina [[Construcciones y Auxiliar de Ferrocarriles|CAF]] para cubrir la demanda de los usuarios hasta principios de la década de 1990 aunque en 2008 regresan a la línea donde actualmente circulan
+* Para mediados de la década de 1990 hasta principios de la década del 2000, se prestó servicio a todos los [[NM-73|NM-73B]] de 9 carros; les fueron instaladas rejillas de ventilación y moto ventiladores en el techo agregando la carrocería original que quedaban una confusión de la Serie A.
+* En la década del 2000, llegaron los trenes [[NM-79]], [[NC-82]] y [[NM-83|NM-83A]] provenientes de las Líneas 2 y 3 con la llegada de los [[NM-02]], y además que los trenes NM-73B fueron reducidos de 9 a 6 carros para las líneas de baja afluencia.
+* Para el año 2008, trajeron los 8 trenes [[MP-68|MP-68R93]] y 9 [[NM-73|NM-73AR]] provenientes de la Línea 9, porque los trenes quedaron mal organizados de la asignación de esa línea.
+* En la década de 2010, otros más MP-68R93 trajeron a la Línea 7 y sacaron todos los NM-79 y NM-83A y movidos para la Línea 7, junto con los NM-02 para cubrir la demanda de los trenes perfectos.
+
+=== Enlaces de servicio con otras líneas ===
+*''Con la Línea 6:'' Ubicado entre las estaciones Instituto del Petróleo y Politécnico, en dirección Politécnico.
+*''Con la Línea 3:'' Entre las estaciones Autobuses del Norte y La Raza, dirección Pantitlán (se cuenta con via de apartadero).
+*''Con la Línea 4:'' Entre las estaciones Valle Gómez y Consulado, dirección Pantitlán (se cuenta con via de apartadero).
+*''Con la Línea B:'' Entre las estaciones Oceanía y Aragón, dirección Politécnico.
+*''Con las Líneas 1 y A:'' Entre las estaciones Hangares y Pantitlán, las vías de apartadero y de acceso a Talleres de Zaragoza, dirección Pantitlán.
+Esta línea tiene la particularidad de poseer vías de enlace en todas sus estaciones de correspondencia, debido a que, al enlazarse con las líneas 1 y 3, hace posible el traslado rápido de trenes hacia los talleres de mantenimiento mayor (Ticoman y Zaragoza) evitando el paso por dichas líneas, consideradas de alta afluencia.
+
+== Véase también ==
+* [[Metro de la Ciudad de México]]
+* [[Anexo:Líneas del Metro de Ciudad de México]]
+
+== Referencias==
+{{listaref}}
+
+{{Control de autoridades}}
+[[Categoría:Línea 5 del Metro de Ciudad de México| ]]

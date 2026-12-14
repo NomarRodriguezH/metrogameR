@@ -1,0 +1,844 @@
+{{Ficha de transporte público
+|nombre          = Línea 1<br><small>Metro de la Ciudad de México</small>
+|color_fondo     = #F04E98
+|color_texto     = #ffffff
+|logo            = MetroDF Línea 1.svg
+|imagen          = NM-22 ingresando a la estacion Boulevard Puerto Aéreo.png 
+|tamaño_imagen   = 300px
+|pie_imagen      = NM-22 ingresando a la estación [[Boulevard Puerto Aéreo (estación)| Boulevard Puerto Aéreo]].
+
+|ubicación       = [[Ciudad de México]]
+|área_abastecida = [[Álvaro Obregón (Ciudad de México)|Álvaro Obregón]] <br/>[[Miguel Hidalgo (Ciudad de México)|Miguel Hidalgo]] <br/> [[Cuauhtémoc (Ciudad de México)|Cuauhtémoc]] <br/>[[Venustiano Carranza (Ciudad de México)|Venustiano Carranza]]
+
+|tipo            = [[Metro (sistema de transporte)|Metro]]
+|sistema         = [[Metro de la Ciudad de México]]
+|correspondencia =
+*{{FFCC|MMexico 2|M}} [[Pino Suárez (estación del Metro de Ciudad de México)|Pino Suárez]]
+*{{FFCC|MMexico 3|M}} [[Balderas (estación)|Balderas]]
+*{{FFCC|MMexico 4|M}} [[Candelaria (estación del Metro de Ciudad de México)|Candelaria]]
+*{{FFCC|MMexico 8|M}} [[Salto del Agua (estación)|Salto del Agua]]
+*{{FFCC|MMexico B|M}} [[San Lázaro (estación)|San Lázaro]]
+*{{FFCC|MMexico 7|M}} {{FFCC|MMexico 9|M}} [[Tacubaya (estación)|Tacubaya]]
+*{{FFCC|MMexico 5|M}} {{FFCC|MMexico 9|M}} {{FFCC|MMexico A|M}} [[Pantitlán (estación)|Pantitlán]]
+'''En construcción'''<br>
+*{{FFCC|MMexico 12|M}} [[Observatorio (estación del Metro de la Ciudad de México)|Observatorio]]
+|inauguración    = 4 de septiembre de 1969 <br/> ({{edad|4|09|1969}})<br>{{small|([[Chapultepec (estación)|Chapultepec]]-[[Zaragoza (estación del Metro de la Ciudad de México)|Zaragoza]])}}
+|clausura        = 9 de julio de 2022<br>{{small|([[Salto del Agua (estación)|Salto del Agua]]-[[Isabel la Católica (estación)|Isabel la Católica]])}}<br>11 de julio de 2022<br>{{small|([[Pino Suárez (estación del Metro de Ciudad de México)|Pino Suárez]]-[[Pantitlán (estación)|Pantitlán]])}}<br>9 de noviembre de 2023<br>{{small|([[Observatorio (estación del Metro de Ciudad de México)|Observatorio]]-[[Balderas (estación)|Balderas]])}}
+|reapertura      = 29 de octubre de 2023<br>{{small|([[Isabel la Católica (estación)|Isabel la Católica]]-[[Pantitlán (estación)|Pantitlán]])}} <br>13 de septiembre de 2024<br>{{small|([[Isabel la Católica (estación)|Isabel la Católica]]-[[Balderas (estación)|Balderas]])}} <br>23 de abril de 2025<br>{{small|([[Balderas (estación)|Balderas]]-[[Chapultepec (estación)|Chapultepec]])}}<br>16 de noviembre de 2025<br>{{small|([[Chapultepec (estación)|Chapultepec]]-[[Observatorio (estación del Metro de la Ciudad de México)|Observatorio]])}}
+|ampliación      =
+{{lista desplegable|título=4 ampliaciones|
+* 11 de abril de 1970 <br/> ({{edad|11|04|1970}})<br>{{small|([[Chapultepec (estación)|Chapultepec]]-[[Juanacatlán (estación)|Juanacatlán]])}}
+* 20 de noviembre de 1970 <br/> ({{edad|20|11|1970}})<br>{{small|([[Juanacatlán (estación)|Juanacatlán]]-[[Tacubaya (estación)|Tacubaya]])}}
+* 10 de junio de 1972 <br/> ({{edad|10|06|1972}})<br>{{small|([[Tacubaya (estación)|Tacubaya]]-[[Observatorio (estación del Metro de la Ciudad de México)|Observatorio]])}}
+* 22 de agosto de 1984 <br/> ({{edad|22|08|1984}})<br>{{small|([[Zaragoza (estación del Metro de la Ciudad de México)|Zaragoza]]-[[Pantitlán (estación)|Pantitlán]])}} }}
+|inicio          = [[Observatorio (estación del Metro de la Ciudad de México)|Observatorio]]
+|fin             = [[Pantitlán (estación)|Pantitlán]]
+|depósitos       = Talleres Zaragoza<br>Depósito Observatorio
+
+|longitud        = 18.828 km (16.654 km en servicio)<ref name="Línea 1 STC">{{cita web|nombre1=Sistema de Transporte Colectivo Metro|título=Línea 1|url=http://metro.cdmx.gob.mx/la-red/linea-1|idioma=español|fechaacceso=26 de diciembre de 2017}}</ref>
+|vías            = 2
+|estaciones      = 20
+|características = '''Sistema de rodaje:''' neumático<br/>'''Electrificación:''' Tercer riel a 750 Vcc<br/>'''Posición de estaciones:'''<br/>Superficie {{small|(Observatorio)}}<br/>Túnel profundo {{small|(Tacubaya)}}<br/>Cajón subterráneo {{small|(Juanacatlán-Pantitlán)}}
+
+|estatus         = En servicio
+|pasajeros       = 117&nbsp;915&nbsp;537 (2025)
+|flota           = [[NM-16]]<ref>{{cita web |url=http://www.metro.df.gob.mx/operacion/index.html |título=Copia archivada |fechaacceso=18 de enero de 2012 |urlarchivo=https://web.archive.org/web/20120128094737/http://www.metro.df.gob.mx/operacion/index.html |fechaarchivo=28 de enero de 2012 }}</ref> y [[NM-22]]
+|operador        = Sistema de Transporte Colectivo
+
+| mapframe = {{switcher
+| [[Archivo:Mexico City STC Metro Line 1.svg|300px]]
+| Mostrar mapa estático
+| <mapframe width="290" height="240" zoom="11" latitude="19.415" longitude="-99.135" align="center">
+[
+  {
+    "type": "ExternalData",
+    "service": "geoline",
+    "ids": "Q2295084",
+    "properties": {
+      "stroke": "#F04E98",
+      "stroke-width": 4
+    }
+  },
+  {
+    "type": "Feature",
+    "geometry": {
+      "type": "Point",
+      "coordinates": [-99.200363, 19.398237]
+    },
+    "properties": {
+      "title": "Observatorio",
+      "marker-color": "#F04E98",
+      "marker-symbol": "rail-metro"
+    }
+  },
+  {
+    "type": "Feature",
+    "geometry": {
+      "type": "Point",
+      "coordinates": [-99.18775, 19.40255]
+    },
+    "properties": {
+      "title": "Tacubaya",
+      "marker-color": "#F04E98",
+      "marker-symbol": "rail-metro"
+    }
+  },
+  {
+    "type": "Feature",
+    "geometry": {
+      "type": "Point",
+      "coordinates": [-99.1822, 19.4128]
+    },
+    "properties": {
+      "title": "Juanacatlán",
+      "marker-color": "#F04E98",
+      "marker-symbol": "rail-metro"
+    }
+  },
+  {
+    "type": "Feature",
+    "geometry": {
+      "type": "Point",
+      "coordinates": [-99.176288, 19.420783]
+    },
+    "properties": {
+      "title": "Chapultepec",
+      "marker-color": "#F04E98",
+      "marker-symbol": "rail-metro"
+    }
+  },
+  {
+    "type": "Feature",
+    "geometry": {
+      "type": "Point",
+      "coordinates": [-99.17064, 19.42196]
+    },
+    "properties": {
+      "title": "Sevilla",
+      "marker-color": "#F04E98",
+      "marker-symbol": "rail-metro"
+    }
+  },
+  {
+    "type": "Feature",
+    "geometry": {
+      "type": "Point",
+      "coordinates": [-99.16332, 19.4236]
+    },
+    "properties": {
+      "title": "Insurgentes",
+      "marker-color": "#F04E98",
+      "marker-symbol": "rail-metro"
+    }
+  },
+  {
+    "type": "Feature",
+    "geometry": {
+      "type": "Point",
+      "coordinates": [-99.15458, 19.42566]
+    },
+    "properties": {
+      "title": "Cuauhtémoc",
+      "marker-color": "#F04E98",
+      "marker-symbol": "rail-metro"
+    }
+  },
+  {
+    "type": "Feature",
+    "geometry": {
+      "type": "Point",
+      "coordinates": [-99.14897, 19.42712]
+    },
+    "properties": {
+      "title": "Balderas",
+      "marker-color": "#F04E98",
+      "marker-symbol": "rail-metro"
+    }
+  },
+  {
+    "type": "Feature",
+    "geometry": {
+      "type": "Point",
+      "coordinates": [-99.142213, 19.426813]
+    },
+    "properties": {
+      "title": "Salto del Agua",
+      "marker-color": "#F04E98",
+      "marker-symbol": "rail-metro"
+    }
+  },
+  {
+    "type": "Feature",
+    "geometry": {
+      "type": "Point",
+      "coordinates": [-99.13783, 19.42636]
+    },
+    "properties": {
+      "title": "Isabel La Católica",
+      "marker-color": "#F04E98",
+      "marker-symbol": "rail-metro"
+    }
+  },
+  {
+    "type": "Feature",
+    "geometry": {
+      "type": "Point",
+      "coordinates": [-99.133, 19.42592]
+    },
+    "properties": {
+      "title": "Pino Suárez",
+      "marker-color": "#F04E98",
+      "marker-symbol": "rail-metro"
+    }
+  },
+  {
+    "type": "Feature",
+    "geometry": {
+      "type": "Point",
+      "coordinates": [-99.124639, 19.425558]
+    },
+    "properties": {
+      "title": "Merced",
+      "marker-color": "#F04E98",
+      "marker-symbol": "rail-metro"
+    }
+  },
+  {
+    "type": "Feature",
+    "geometry": {
+      "type": "Point",
+      "coordinates": [-99.12091, 19.42957]
+    },
+    "properties": {
+      "title": "Candelaria",
+      "marker-color": "#F04E98",
+      "marker-symbol": "rail-metro"
+    }
+  },
+  {
+    "type": "Feature",
+    "geometry": {
+      "type": "Point",
+      "coordinates": [-99.11425, 19.42996]
+    },
+    "properties": {
+      "title": "San Lázaro",
+      "marker-color": "#F04E98",
+      "marker-symbol": "rail-metro"
+    }
+  },
+  {
+    "type": "Feature",
+    "geometry": {
+      "type": "Point",
+      "coordinates": [-99.1103, 19.4272]
+    },
+    "properties": {
+      "title": "Moctezuma",
+      "marker-color": "#F04E98",
+      "marker-symbol": "rail-metro"
+    }
+  },
+  {
+    "type": "Feature",
+    "geometry": {
+      "type": "Point",
+      "coordinates": [-99.1022, 19.4231]
+    },
+    "properties": {
+      "title": "Balbuena",
+      "marker-color": "#F04E98",
+      "marker-symbol": "rail-metro"
+    }
+  },
+  {
+    "type": "Feature",
+    "geometry": {
+      "type": "Point",
+      "coordinates": [-99.0960, 19.4197]
+    },
+    "properties": {
+      "title": "Boulevard Puerto Aéreo",
+      "marker-color": "#F04E98",
+      "marker-symbol": "rail-metro"
+    }
+  },
+  {
+    "type": "Feature",
+    "geometry": {
+      "type": "Point",
+      "coordinates": [-99.0903, 19.41635]
+    },
+    "properties": {
+      "title": "Gómez Farías",
+      "marker-color": "#F04E98",
+      "marker-symbol": "rail-metro"
+    }
+  },
+  {
+    "type": "Feature",
+    "geometry": {
+      "type": "Point",
+      "coordinates": [-99.08273, 19.41204]
+    },
+    "properties": {
+      "title": "Zaragoza",
+      "marker-color": "#F04E98",
+      "marker-symbol": "rail-metro"
+    }
+  },
+  {
+    "type": "Feature",
+    "geometry": {
+      "type": "Point",
+      "coordinates": [-99.07471, 19.4163]
+    },
+    "properties": {
+      "title": "Pantitlán",
+      "marker-color": "#F04E98",
+      "marker-symbol": "rail-metro"
+    }
+  }
+]
+</mapframe>
+| Mostrar mapa interactivo
+| {{Routemap
+|title=Línea 1 del Metro de la Ciudad de México
+|title-color=#FFFFFF
+|title-bg=#F04E98
+|legend=metro
+|map=
+uKBHFa~~[[Observatorio (estación del Metro de la Ciudad de México)|Observatorio]]
+[[Archivo:MetroDF Línea 7.svg|15px|link=Línea 7 del Metro de la Ciudad de México]] [[Archivo:MetroDF Línea 9.svg|15px|link=Línea 9 del Metro de la Ciudad de México]]! !uCONTgq\utINT\uCONTfq~~ ~~[[Tacubaya (estación)|Tacubaya]]
+utBHF~~[[Juanacatlán (estación)|Juanacatlán]]
+utBHF~~[[Chapultepec (estación)|Chapultepec]]
+utBHF~~[[Sevilla (estación del Metro de Ciudad de México)|Sevilla]]
+utBHF~~[[Insurgentes (estación)|Insurgentes]]
+utBHF~~[[Cuauhtémoc (estación del Metro de la Ciudad de México)|Cuauhtémoc]]
+[[Archivo:MetroDF Línea 3.svg|15px|link=Línea 3 del Metro de la Ciudad de México]]! !uCONTgq\utINT\uCONTfq~~ ~~[[Balderas (estación)|Balderas]]
+[[Archivo:MetroDF Línea 8.svg|15px|link=Línea 8 del Metro de la Ciudad de México]]! !uCONTgq\utINT\uCONTfq~~ ~~[[Salto del Agua (estación)|Salto del Agua]]
+utBHF~~[[Isabel La Católica (estación)|Isabel la Católica]]
+[[Archivo:MetroDF Línea 2.svg|15px|link=Línea 2 del Metro de la Ciudad de México]]! !uCONTgq\utINT\uCONTfq~~ ~~[[Pino Suárez (estación del Metro de Ciudad de México)|Pino Suárez]]
+utBHF~~[[Merced (estación)|Merced]]
+[[Archivo:MetroDF Línea 4.svg|15px|link=Línea 4 del Metro de la Ciudad de México]]! !uCONTgq\utINT\uCONTfq~~ ~~[[Candelaria (estación del Metro de Ciudad de México)|Candelaria]]
+[[Archivo:MetroDF Línea B.svg|15px|link=Línea B del Metro de la Ciudad de México]]! !uCONTgq\utINT\uCONTfq~~ ~~[[San Lázaro (estación del Metro de la Ciudad de México)|San Lázaro]]
+utBHF~~[[Moctezuma (estación)|Moctezuma]]
+utBHF~~[[Balbuena (estación)|Balbuena]]
+utBHF~~[[Boulevard Puerto Aéreo (estación)|Boulevard Puerto Aéreo]]
+utBHF~~[[Gómez Farías (estación)|Gómez Farías]]
+utBHF~~[[Zaragoza (estación del Metro de la Ciudad de México)|Zaragoza]]
+[[Archivo:MetroDF Línea 5.svg|15px|link=Línea 5 del Metro de la Ciudad de México]] [[Archivo:MetroDF Línea 9.svg|15px|link=Línea 9 del Metro de la Ciudad de México]] [[Archivo:MetroDF Línea A.svg|15px|link=Línea A del Metro de la Ciudad de México]]! !uCONTgq\uKINTe\uCONTfq~~ ~~[[Pantitlán (estación)|Pantitlán]]
+}}
+| Mostrar esquema
+}}
+|líneas_relacionadas = {{FFCC|MMexico 2|M}} {{FFCC|MMexico 3|M}} {{FFCC|MMexico 4|M}} {{FFCC|MMexico 5|M}} {{FFCC|MMexico 6|M}} {{FFCC|MMexico 7|M}} {{FFCC|MMexico 8|M}} {{FFCC|MMexico 9|M}} {{FFCC|MMexico 12|M}} {{FFCC|MMexico A|M}} {{FFCC|MMexico B|M}}
+|siguiente=[[Línea 2 del Metro de la Ciudad de México|Línea 2]]<br/>{{small|(1970-1984)}}
+}}
+La '''Línea 1 del [[Metro de la Ciudad de México]]''' es una de las doce [[Anexo:Líneas del Metro de la Ciudad de México|líneas del Metro]] de la [[Ciudad de México|capital de México]]. Fue inaugurada el 4 de septiembre de 1969 y es la primera línea en incorporarse al sistema, siendo la primera en ser construida y en inaugurarse. Está compuesta por 20 estaciones y 18.828 km kilómetros de vías. Abarca las alcaldías de [[Álvaro Obregón (Ciudad de México)|Álvaro Obregón]], [[Miguel Hidalgo (Ciudad de México)|Miguel Hidalgo]], [[Cuauhtémoc (Ciudad de México)|Cuauhtémoc]] y [[Venustiano Carranza (Ciudad de México)|Venustiano Carranza]]. Tiene correspondencia con nueve líneas del Metro y su color distintivo es el [[rosa mexicano]].<ref>{{Cita web|url=https://www.metro.cdmx.gob.mx/la-red/linea-1|título=Línea 1|fechaacceso=2023-12-09|sitioweb=Metro de la Ciudad de México}}</ref> En 2025, la Línea 1 fue la cuarta línea con mayor afluencia de la red, registrando un uso total de 117&nbsp;915&nbsp;537 pasajeros.<ref>{{Cita web|url=https://metro.cdmx.gob.mx/operacion/mas-informacion/afluencia-de-estacion-por-linea|título=Afluencia de estación por línea 2022-2023|fechaacceso=5 de julio de 2023|apellido=|nombre=|sitioweb=|idioma=}}</ref>
+
+== Historia ==
+=== Construcción ===
+Desde inicios del {{siglo|XX||s}} la [[Ciudad de México]] había experimentado un rápido crecimiento urbano impulsado por el aumento de la población en la capital. Para la década de 1950, la administración del [[Departamento del Distrito Federal]] buscaba formas de aliviar la congestión en el tráfico y mejorar el transporte público dentro de la ciudad.<ref>{{Cita web|url=https://www.eluniversal.com.mx/tendencias/de-remedio-para-el-trafico-ruta-mas-transitada-la-historia-de-la-linea-1-del-stc-metro/|título=De remedio para el tráfico a ruta más transitada: la historia de la Línea 1 del STC Metro|fechaacceso=2023-12-09|sitioweb=El Universal|idioma=es}}</ref> En la década de 1950 la [[Universidad Nacional Autónoma de México]] presentó un proyecto de monorriel para la Ciudad de México que circularía desde el [[Aeropuerto Internacional de la Ciudad de México]] hasta la [[delegación Azcapotzalco]]. El proyecto no fue aceptado por considerar que el suelo de la ciudad no era apto para la construcción del medio de transporte.<ref name=":0">{{Cita web|url=https://www.mexicodesconocido.com.mx/linea-1-del-metro-historia-y-estaciones.html|título=Línea 1 del Metro, historia y estaciones|fechaacceso=2023-11-11|apellido=Osegueda|nombre=Rodrigo|fecha=2022-08-29|sitioweb=México Desconocido|idioma=es}}</ref> 
+
+En 1960, el ingeniero [[Bernardo Quintana Arrioja]], fundador de [[Empresas ICA]], le propuso al regente del Distrito Federal, [[Ernesto P. Uruchurtu]], la construcción de un [[Metro (sistema de transporte)|sistema de metro]] para la Ciudad de México, inspirado en el existente en [[Tokio]], [[Japón]]. Uruchurtu descartó el proyecto por privilegiar al automóvil como medio de transporte para la ciudad, además de señalar su alto costo y la dificultad para realizar excavaciones en el suelo blando de la ciudad. Posteriormente, tras la llegada de [[Alfonso Corona del Rosal]] a la regencia de la capital en 1966, el proyecto fue aprobado.<ref>{{Cita noticia|título=La Ciudad de México y el Metro: historia de un amor trágico|url=https://www.washingtonpost.com/es/post-opinion/2021/05/10/metro-ciudad-de-mexico-historia-accidentes-linea-12/|periódico=Washington Post|fecha=2021-05-11|fechaacceso=2023-12-09|issn=0190-8286}}</ref><ref>{{Cita web|url=https://obras.expansion.mx/infraestructura/2022/07/19/metro-cdmx-quien-lo-construyo|título=¿A quién se le ocurrió? Esta persona fue quien construyó el Metro de la CDMX|fechaacceso=2023-12-09|fecha=2022-07-19|sitioweb=Obras}}</ref> La construcción fue financiada por el Departamento del Distrito Federal a través de un préstamo concedido por el gobierno francés. Y fue encargada al Sistema de Transporte Colectivo, organismo público creado para administrar el metro.<ref name=":1">{{Cita web|url=https://www.milenio.com/politica/comunidad/linea-1-metro-cdmx-historia-50-anos|título=Línea 1 del metro CdMx: Una historia de hace más de 50 años|fechaacceso=2023-12-09|fecha=2022-11-07|sitioweb=Grupo Milenio}}</ref> 
+
+La construcción de la línea 1 inició el 19 de junio de 1967, en el cruce de la [[avenida Chapultepec]] con la [[avenida Bucareli]], cerca de la futura estación [[Cuauhtémoc (estación del Metro de la Ciudad de México)|Cuauhtémoc]] y fue encabezada por Corona del Rosal.<ref>{{Cita web|url=https://metro.cdmx.gob.mx/comunicacion/nota/hace-52-anos-inicio-la-construccion-de-la-red-del-metro|título=Hace 52 años inició la construcción de la Red del Metro|fechaacceso=2023-12-09|sitioweb=Metro CDMX}}</ref><ref name=":2" /> La construcción fue hecha mediante excavaciones a cielo abierto. Debido a la naturaleza del suelo, abundante en [[Agua subterránea|mantos freáticos]] por ser el lecho del antiguo [[Lago de Texcoco]], se requirió aislar el agua de la zona de trabajo mediante el [[Flujo electroosmótico|bombeo electrosmótico]] de líquidos y la construcción de muros paralelos a la zona de construcción antes de iniciar los trabajos de excavación. El peso de la estructura terminada debía ser equivalente al peso de la tierra retirada en la excavación para evitar que los túneles y las estaciones se hundieran en el suelo blando que quedaba por debajo.<ref name=":3">{{Cita web|url=http://infraestructura.ingenet.com.mx/2009/07/linea-1-ciudad-de-mexico/|título=Línea 1, Ciudad de México|fechaacceso=2023-12-29|fecha=20 de julio de 2009|sitioweb=|editorial=INGENET Infraestructura}}</ref>
+
+Su ruta inicia en la [[Calzada Ignacio Zaragoza]] a la altura del monumento a [[Ignacio Zaragoza]], avanza al poniente hasta incorporarse a la avenida Emiliano Zapata, gira al sur por debajo del [[Barrio de La Candelaria]] y al poniente bajo el [[Mercado de la Merced]], continúa su avance al poniente bajo las calles San Pablo, Izazaga, Arcos de Belén y sigue al suroeste por la [[avenida Chapultepec]] hasta alcanzar el [[Bosque de Chapultepec]].<ref name=":3" /> El proyecto final consistió de 16 estaciones subterráneas colocadas a lo largo de 12.6 kilómetros. Tenía a la estación [[Zaragoza (estación del Metro de la Ciudad de México)|Zaragoza]] como terminal oriente y la estación [[Chapultepec (estación)|Chapultepec]] como terminal poniente.<ref name=":2">{{Cita web|url=https://obras.expansion.mx/infraestructura/2021/12/15/linea-1-metro-historia-cdmx|título=La historia de la primera línea del Metro que está próxima a renovarse|fechaacceso=2023-12-09|fecha=2021-12-16|sitioweb=CNN Expansion}}</ref> Además se contemplaba la edificación de una estación adicional. La estación «Archivo de la Nación» iba a ser construida cerca del [[Archivo General de la Nación (México)|Archivo General de la Nación]], entre las estaciones [[Candelaria (estación del Metro de Ciudad de México)|Candelaria]] y [[San Lázaro (estación del Metro de la Ciudad de México)|San Lázaro]], pero fue cancelada debido a que estaba ubicada en una curva cerrada, la cual imposibilitaba su construcción.<ref>{{Cita web|url=https://www.milenio.com/virales/curiosidades/metro-cdmx-estas-son-algunas-estaciones-canceladas-de-la-red|título=Metro CDMX: Estas son algunas estaciones canceladas de la red|fechaacceso=2023-12-13|fecha=2022-08-08|sitioweb=Grupo Milenio}}</ref>  
+
+El diseño de las estaciones [[Candelaria (estación del Metro de Ciudad de México)|Candelaria]], [[Merced (estación)|Merced]] y [[San Lázaro (estación del Metro de la Ciudad de México)|San Lázaro]] fue encargado al arquitecto español [[Félix Candela]].<ref>{{Cita web|url=https://www.admagazine.com/arquitectura/estaciones-de-metro-que-fueron-construidas-por-grandes-arquitectos-20200625-7027-articulos|título=Estaciones de metro que fueron construidas por grandes arquitectos|fechaacceso=2023-12-10|apellido=Nast|nombre=Condé|fecha=2020-06-25|sitioweb=Architectural Digest|idioma=es-MX}}</ref> Para el desarrollo de la iconografía se contrató al diseñador gráfico estadounidense [[Lance Wyman]], que ya había trabajado en la iconografía de los [[Juegos Olímpicos de México 1968]]. El coste total de la obra del Metro fue de 2&nbsp;530 millones de pesos.<ref>{{Cita web|url=https://www.gaceta.unam.mx/el-metro-de-la-ciudad-de-mexico-cumple-50-anos/|título=El Metro de la Ciudad de México cumple 50 años|fechaacceso=2023-12-09|fecha=2019-09-03|sitioweb=Gaceta UNAM|idioma=es-ES}}</ref> [[Archivo:010410 R458 043 FUNCIONANDO EL STC METRO SEPTIEMBRE 05 1969 (31794644485).jpg|miniaturadeimagen|izquierda|Personas en el interior de un vagón el 5 de septiembre de 1969, primer día de operaciones del Metro.|215x215px]]Durante la construcción se recuperaron más de 13 mil piezas arqueológicas. Entre las más destacadas está el [[Adoratorio de Ehécatl]] en la estación [[Pino Suárez (estación del Metro de Ciudad de México)|Pino Suárez]] y la «Coatlicue del Metro», una estatua de 1.2 metros de la diosa [[Tlaltecuhtli]] encontrada cerca de la estación [[Isabel La Católica (estación)|Isabel La Católica]]. Todos los hallazgos fueron recolectados por el [[Instituto Nacional de Antropología e Historia]].<ref>{{Cita web|url=https://www.elfinanciero.com.mx/nacional/la-linea-1-del-metro-y-el-trabajo-de-arqueologia-que-involucro-su-construccion-hace-50-anos/|título=La Línea 1 del Metro, la obra que descubrió 13 mil piezas arqueológicas|fechaacceso=2023-12-09|fecha=2019-09-04|sitioweb=El Financiero|idioma=es}}</ref>
+
+La línea 1<ref>{{Cita web|url=https://metrocd.mx/linea-1/|título=Primera línea del metro de la Ciudad de México.|fecha=22/04/2024}}</ref> fue inaugurada por el presidente Gustavo Díaz Ordaz el 4 de septiembre de 1969 y entró en servicio al día siguiente. Previo a la inauguración, se permitió el acceso a las estaciones a los pobladores de las colonias cercanas para que pudieran familiarizarse con el funcionamiento del Metro.<ref name=":1" /> Fue el segundo sistema de metro en ser construido en [[América Latina]], detrás del [[Subte de Buenos Aires]], [[Argentina]], inaugurado en 1913.<ref>{{Cita web|url=https://elmetrocdmx.com/linea-1/|título=Línea 1 del Metro CDMX - El Metro CDMX|fechaacceso=2023-12-09|fecha=2022-03-27|idioma=es}}</ref>
+
+=== Ampliaciones y eventos posteriores ===
+Tras su inauguración, se continuó trabajando en expandir la línea 1 hacia el poniente. El 11 de abril de 1970, a sólo siete meses de su apertura, se inauguró la estación [[Juanacatlán (estación)|Juanacatlán]]. El 20 de noviembre se incorporó la estación [[Tacubaya (estación)|Tacubaya]]. Y el 10 de junio de 1972 se extendió la línea hacia la avenida Río de Tacubaya con la estación [[Observatorio (estación del Metro de Ciudad de México)|Observatorio]], que desde entonces funge como terminal poniente de la línea. Con estas tres expansiones la línea pasó a tener 19 estaciones y 16.9 kilómetros de longitud.<ref name=":2" /><ref>{{Cita web|url=https://www.metro.cdmx.gob.mx/cronologia-del-metro|título=Inauguraciones y ampliaciones en orden cronológico|fechaacceso=9 de diciembre de 2023|fecha=2012|editorial=Metro de la Ciudad de México}}</ref>
+
+El 22 de agosto de 1984 fue inaugurada la última expansión de la línea, con la incorporación de la estación [[Pantitlán (estación)|Pantitlán]] como terminal oriente, construida sobre la avenida Río Churubusco. Con esta expansión la línea 1 completó su longitud de 18.8 kilómetros y 20 estaciones.<ref>{{Cita web|url=https://www.elfinanciero.com.mx/cdmx/2022/06/27/la-linea-1-del-metro-no-siempre-ha-ido-de-observatorio-a-pantitlan-esta-es-su-historia/|título=La Línea 1 del Metro no siempre ha ido de Observatorio a Pantitlán: Esta es su historia|fechaacceso=2023-11-11|fecha=2022-06-28|sitioweb=El Financiero|idioma=es}}</ref>
+
+Tras el [[Terremoto de México de 1985|terremoto del 19 de septiembre de 1985]], las seis estaciones del tramo [[Cuauhtémoc (estación del Metro de la Ciudad de México)|Cuauhtémoc]]-[[Merced (estación)|Merced]] fueron clausuradas debido al riesgo de derrumbe de los edificios aledaños a las estaciones. La estación Cuauhtémoc fue reabierta el 21 de septiembre; las estaciones [[Balderas (estación)|Balderas]] y Merced el 23 de septiembre, [[Salto del Agua (estación)|Salto del Agua]] el 26 de septiembre, [[Pino Suárez (estación del Metro de Ciudad de México)|Pino Suárez]] el 28 de septiembre, e [[Isabel La Católica (estación)|Isabel La Católica]] el 4 de noviembre.<ref>{{Cita web|url=https://www.jornada.com.mx/2005/09/11/mas-jesus.html|título=Cuando los ciudadanos tomaron la ciudad en sus manos|fechaacceso=2023-12-10|sitioweb=www.jornada.com.mx}}</ref>
+
+=== Colisión de trenes en la estación Tacubaya ===
+{{AP|Colisión de trenes en el Metro de la Ciudad de México de 2020}}
+El 10 de marzo de 2020, un [[Colisión de trenes en el Metro de la Ciudad de México de 2020|choque de dos trenes]] en la estación [[Tacubaya (estación)|Tacubaya]], en la vía con dirección a [[Observatorio (estación del Metro de la Ciudad de México)|Observatorio]], dejó 41 heridos y una persona fallecida. El accidente se produjo cuando un tren detenido en la estación Tacubaya fue impactado por detrás por un tren que llegaba al mismo destino. Una falla mecánica provocó que el freno del tren no funcionara y se deslizara pendiente abajo hasta impactar con el tren de adelante. Este fue el segundo accidente mortal en la histora del Metro y el primero ocurrido en la línea 1.<ref>{{Cita web|url=https://www.infobae.com/america/mexico/2020/03/11/tragedia-en-metro-tacubaya-un-muerto-y-41-heridos-como-saldo-preliminar/|título=Tragedia en Metro Tacubaya: un muerto y 41 heridos confirmados por la jefa de gobierno, Claudia Sheinbaum|fechaacceso=2022-05-14|fecha=11 de marzo de 2020|sitioweb=infobae|idioma=es-ES}}</ref>
+
+=== Incendio del Puesto Central de Control ===
+{{AP|Incendio del PCCI del Metro de la Ciudad de México de 2021}}
+El 9 de enero de 2021 la línea fue afectada por el [[Incendio del PCCI del Metro de la Ciudad de México de 2021|incendio del Puesto Central de Control I]], que dejó sin electricidad a seis líneas del sistema.<ref>{{Cita web|url=https://www.unotv.com/estados/ciudad-de-mexico/metro-cdmx-el-saldo-del-incendio-que-dejo-sin-servicio-seis-lineas/|título=Un muerto, 30 intoxicados y seis líneas sin servicio, el saldo del incendio en instalaciones del Metro|fechaacceso=2022-05-14|apellido=Rivera|nombre=Ricardo|fecha=2021-01-09|sitioweb=Uno TV|idioma=es-MX}}</ref> La línea 1 fue reabierta el 25 de enero.<ref>{{Cita web|url=https://www.milenio.com/politica/lineas-1-2-3-metro-reanudaran-servicio-25-enero|título=Línea 1 del Metro de CdMx reanudará servicio el 25 de enero: Sheinbaum|fechaacceso=2023-12-29|fecha=2021-01-17|sitioweb=Grupo Milenio}}</ref> El 4 de febrero, una falla eléctrica dejó sin electricidad a más del 80% de la línea causando que las estaciones y túneles estuvieran en total oscuridad. La línea volvió a operar con normalidad una hora después.<ref>{{Cita web|url=https://www.infobae.com/america/mexico/2021/02/04/volvio-a-fallar-el-metro-de-la-ciudad-de-mexico-apagon-en-la-linea-1-y-suspension-en-la-linea-3/|título=Volvió a fallar el Metro de la Ciudad de México: apagón en la línea 1 y suspensión en la línea 3|fechaacceso=2023-11-11|fecha=2021-02-04|sitioweb=infobae|idioma=es-ES}}</ref><ref>{{Cita web|url=https://www.adn40.mx/ciudad/nota/notas/2021-02-04-13-06/usuarios-del-metro-reportan-apagon-en-la-linea-1-y-retrasos|título=Usuarios del Metro reportan apagón en la Línea 1 y retrasos|fechaacceso=2023-11-11|fecha=2021-02-04|sitioweb=ADN40|idioma=es}}</ref>
+
+=== Proyecto de modernización ===
+[[Archivo:Paradero temporal por los trabajos de modernización de la Línea 1 del Metro de la Ciudad de México.jpg|miniaturadeimagen|Servicio temporal de apoyo en la modernización de la línea.|izquierda]]<blockquote>En 2022 el gobierno de la Ciudad de México anunció un plan de remodelación mayor para la línea 1 del metro, el cual contemplaba inicialmente el cierre de doce estaciones en el tramo [[Pantitlán (estación)|Pantitlán]]-[[Salto del Agua (estación)|Salto de Agua]] de julio de 2022 hasta febrero de 2023 y de ocho estaciones en el tramo [[Balderas (estación)|Balderas]]-[[Observatorio (estación del Metro de Ciudad de México)|Observatorio]] de marzo a julio de 2023.<ref>{{Cita web|url=https://www.elsoldemexico.com.mx/metropoli/cdmx/modernizacion-del-metro-cerraran-la-l1-en-2022-7252571.html|título=Modernización del Metro: Cerrarán la L1 en 2022|fechaacceso=2021-11-17|apellido=Navarro|nombre=Maleny|sitioweb=El Sol de México}}</ref><ref>{{Cita web|url=https://www.elfinanciero.com.mx/cdmx/2022/04/29/cierre-de-la-linea-1-del-metro-de-la-cdmx-esto-es-lo-que-debes-saber/|título=Cierre de la Línea 1 del Metro de la CDMX: Esto es lo que debes saber|fechaacceso=2022-05-14|sitioweb=El Financiero|idioma=es}}</ref> El proyecto planteó la sustitución de las vías antiguas, la modernización de los sistemas eléctricos y electrónicos de la línea, la adquisición de 29 trenes [[NM-22]] y la instalación del [[Sistema CBTC|sistema de control de trenes basado en comunicaciones]] (CBTC). La remodelación fue llevada a cabo por la empresa china [[CRRC Zhuzhou Locomotive]].<ref>{{Cita web|url=https://www.lanueval1.cdmx.gob.mx/informacion|título=La nueva Línea 1 del Metro CDMX¿Por qué cierra la Linea 1?|fechaacceso=2022-06-27|sitioweb=Gobierno de la ciudad de Mexico}}</ref><ref>{{Cita web|url=https://www.eluniversal.com.mx/metropoli/consorcio-cambia-subcontratista-para-l1-del-metro/|título=Consorcio cambia subcontratista para L1 del Metro|fechaacceso=2023-11-11|sitioweb=El Universal|idioma=es}}</ref> Durante este tiempo se implementaron una serie de corredores de transporte público alternativos, incluyendo rutas de [[Red de Transporte de Pasajeros de la Ciudad de México|RTP]], servicio de la [[Línea 2 del Trolebús de la Ciudad de México|Línea 2 del trolebús]] (ampliado hasta Chapultepec) y de [[Metrobús de la Ciudad de México|Metrobús]].<ref>{{Cita web|url=https://www.elsoldemexico.com.mx/metropoli/cdmx/linea-1-del-metro-estas-son-las-alternativas-ante-el-cierre-del-tramo-isabel-la-catolica-observatorio-10970535.html|título=Estación por estación: estas son las alternativas ante el cierre de la Línea 1 del Metro|fechaacceso=2023-12-09|apellido=|nombre=|sitioweb=El Sol de México}}</ref></blockquote>La primera fase de la remodelación fue inaugurada el 29 de octubre de 2023, ocho meses después de la fecha establecida inicialmente. Esta incluía la apertura total de nueve de las doce estaciones clausuradas en julio de 2022, así como la apertura parcial de las estaciones [[Pino Suárez (estación del Metro de Ciudad de México)|Pino Suárez]] e [[Isabel La Católica (estación)|Isabel la Católica]].<ref>{{Cita web|url=https://www.milenio.com/politica/comunidad/inauguran-nueva-linea-1-del-metro-cdmx-hoy-que-estaciones-reabren|título=Reabren Nueva Línea 1 del Metro de CdMx; conoce qué estacione reabren|fechaacceso=2023-10-29|apellido=Wong|nombre=Alma Paola|fecha=2023-10-29|sitioweb=Grupo Milenio|idioma=es-MX}}</ref> El 9 de noviembre fueron cerradas las ocho estaciones del tramo poniente para iniciar la segunda fase del proyecto de modernización.<ref>{{Cita web|url=https://www.nmas.com.mx/ciudad-de-mexico/segundo-tramo-linea-1-metro-cdmx-cierra-hoy-estaciones-suspenden-servicio/|título=Segundo Tramo de la Línea 1 del Metro CDMX Cierra Hoy; 8 Estaciones Suspenden Servicio|fechaacceso=2023-11-11|fecha=2023-11-09|sitioweb=N+|idioma=es-MX}}</ref><ref>{{Cita web|url=https://www.elfinanciero.com.mx/cdmx/2023/11/08/linea-1-del-metro-cdmx-cuando-cerrara-estaciones-sin-servicio-y-nuevas-rutas-del-rtp/|título=Línea 1 del Metro CDMX: Cuándo cerrará, estaciones sin servicio y nuevas rutas del RTP|fechaacceso=2023-11-11|fecha=2023-11-09|sitioweb=El Financiero|idioma=es}}</ref>
+
+El 13 de septiembre de 2024, fueron reabiertas las estaciones Salto del Agua y Balderas, después de concluir las obras de renovación de ambas estaciones que implicaron más tiempo por la complejidad de esa fracción de tramo.<ref>{{Cita web|url=https://www.maspormas.com/ciudad/la-diaria/reabren-tramo-de-la-linea-1-del-metro-de-la-cdmx/|título=Reabren tramo de la línea 1 del Metro de la CDMX|fecha=13 de septiembre de 2024|fechaacceso=13 de septiembre de 2024|sitioweb=máspormás|idioma=es}}</ref>
+
+El 23 de abril de 2025, después de posponer varias veces la fecha de conclusión de las obras y pruebas de trenes, fue reabierto el tramo de Balderas a la estación Chapultepec, teniendo ya así 17 de las 20 estaciones abiertas y en operaciones al servicio de la población.[https://www.proceso.com.mx/nacional/2025/4/23/sheinbaum-brugada-reabren-cuatro-estaciones-de-la-linea-del-metro-349968.html]<ref>{{Cita web|url=https://www.proceso.com.mx/nacional/2025/4/23/sheinbaum-brugada-reabren-cuatro-estaciones-de-la-linea-del-metro-349968.html|título=Sheinbaum y Brugada reabren cuatro estaciones de la Línea 1 del Metro|fechaacceso=2025-11-19|sitioweb=www.proceso.com.mx|idioma=español}}</ref>
+
+El 16 de noviembre de 2025, fue reinaugurado el tramo Observatorio - Chapultepec de la línea 1 del metro, terminando así la modernización completa de esta línea y abriendo al servicio en su totalidad de recorrido después de 3 años y 4 meses de obras y pruebas.<ref>{{Cita web|url=https://www.poresto.com/mexico/sucesos/2025/11/16/reabren-en-su-totalidad-la-nueva-linea-1-del-metro-en-cdmx-tras-mas-de-tres-anos-de-remodelaciones.html|título=Reabren en su totalidad la nueva Línea 1 del Metro en CDMX, tras más de tres años de remodelaciones|fecha=16 de noviembre de 2025|fechaacceso=16 de noviembre de 2025|sitioweb=poresto.net|idioma=es}}</ref>
+
+== Estaciones ==
+{| class="wikitable col7izq" width="100%" style="text-align:center; font-size:90%"
+! width="15%" |Estación<ref>{{cita web|url=https://www.metro.cdmx.gob.mx/la-red/linea-1|título=Línea 1 del Metro de la Ciudad de México|fechaacceso=1 de agosto de 2022|fecha=2022|editorial=[[Metro de la Ciudad de México]]}}</ref>
+! width="10%" |Iconografía
+! width="15%" |Inauguración
+! width="10%" |Alcaldía
+! width="10%" |Tipo de estación
+! width="10%" |Construcción
+! width="30%" |Conexiones
+|-
+| '''[[Observatorio (estación del Metro de la Ciudad de México)|Observatorio]]'''
+| Domo de un observatorio astronómico
+| 10 de junio de 1972
+| [[Álvaro Obregón (Ciudad de México)|Álvaro Obregón]]
+| Terminal
+| Superficial
+| ''' Otros servicios'''
+* [[Archivo:Movilidad Integrada (logo) El Insurgente.svg|15x15px]] [[Observatorio (estación del Tren El Insurgente)|Observatorio]]
+* [[Archivo:Movilidad Integrada (logo) Órgano Regulador de Transporte (CETRAM).svg|15px]] CETRAM Observatorio
+* [[Archivo:Movilidad Integrada (logo) Red de Autobuses de la CDMX.svg|15px]] Ruta 21-D 
+* [[Archivo:Bus-logo.svg|15px]] [[Terminal Central de Autobuses del Poniente]] 
+'''En construcción'''
+
+'''Correspondencia'''
+* [[Archivo:MetroDF_Línea_12.svg|15x15px]] [[Línea 12 del Metro de la Ciudad de México|Línea 12]]
+|-
+| '''[[Tacubaya (estación)|Tacubaya]]'''
+| Silueta de un cántaro con agua
+| 20 de noviembre de 1970
+| [[Miguel Hidalgo (Ciudad de México)|Miguel Hidalgo]]
+| Correspondencia
+| Túnel Profundo
+| '''Correspondencia'''
+* [[Archivo:MetroDF_Línea_7.svg|15px]] [[Línea 7 del Metro de la Ciudad de México|Línea 7]]
+* [[Archivo:MetroDF_Línea_9.svg|15px]] [[Línea 9 del Metro de la Ciudad de México|Línea 9]]
+'''Otros servicios'''
+* [[Archivo:Movilidad Integrada (logo) Órgano Regulador de Transporte (CETRAM).svg|15px]] CETRAM Tacubaya
+* [[Archivo:Movilidad Integrada (logo) Metrobús de la CDMX.svg|15px]] [[Archivo:Mexico City Metrobús Line 2 icon.svg|15px]] [[Anexo:Estaciones de Metrobús de la Ciudad de México|Tacubaya]] 
+* [[Archivo:Movilidad_Integrada_(logo)_Metrobús_de_la_CDMX.svg|15x15px]] [[Archivo:Mexico City Metrobús Line 7 icon.svg|15x15px]] Alameda Tacubaya
+* [[Archivo:Movilidad Integrada (logo) EcoBici.svg|15px]] Alquiler de Ecobici <small>(a distancia)</small> 
+* [[Archivo:Movilidad Integrada (logo) Red de Transporte de Pasajeros.svg|15px]] Líneas: 110, 110-B, 110-C, 112, 113-B, 115, 118, 119, [[Línea 200 (RTP)|200]]
+* [[Archivo:Movilidad Integrada (logo) Red de Autobuses de la CDMX.svg|15px]] Rutas: 1-B, 9-C, 9-E, 21-A
+|-
+| '''[[Juanacatlán (estación)|Juanacatlán]]'''
+| Mariposa
+| 11 de abril de 1970
+| [[Miguel Hidalgo (Ciudad de México)|Miguel Hidalgo]]
+| Paso
+| Subterráneo
+| '''Otros servicios'''
+* [[Archivo:Movilidad Integrada (logo) EcoBici.svg|15px]] Alquiler de Ecobici
+* [[Archivo:Movilidad Integrada (logo) Red de Transporte de Pasajeros.svg|15px]] Líneas: 13-A, 115-A
+* [[Archivo:Movilidad Integrada (logo) Red de Autobuses de la CDMX.svg|15px]] Ruta: 21-A
+|-
+| '''[[Chapultepec (estación)|Chapultepec]]'''
+| [[Chapulín]]
+| 4 de septiembre de 1969
+| [[Cuauhtémoc (Ciudad de México)|Cuauhtémoc]]
+| Paso
+| Subterráneo
+| '''Otros servicios'''
+* [[Archivo:Movilidad Integrada (logo) Órgano Regulador de Transporte (CETRAM).svg|15px]] CETRAM Chapultepec
+* [[Archivo:Movilidad Integrada (logo) Metrobús de la CDMX.svg|15px]] [[Archivo:Mexico City Metrobús Line 7 icon.svg|15px]] [[Anexo:Estaciones de Metrobús de la Ciudad de México|Chapultepec]] 
+* [[Archivo:Logo de los Servicio de Transportes Eléctricos de la Ciudad de México.svg|15px]] [[Archivo:Línea 2 del Trolebús de la Ciudad de México.svg|15px]] [[Anexo:Estaciones del Trolebús de la Ciudad de México|Chapultepec]] 
+* [[Archivo:Logo de los Servicio de Transportes Eléctricos de la Ciudad de México.svg|15px]] [[Archivo:Línea 6 del Trolebús de la Ciudad de México.svg|15px]] [[Anexo:Estaciones del Trolebús de la Ciudad de México|Chapultepec]]
+* [[Archivo:Movilidad Integrada (logo) EcoBici.svg|15px]] Alquiler de Ecobici
+* [[Archivo:Movilidad Integrada (logo) Red de Transporte de Pasajeros.svg|15px]] Líneas: 11-A, 13-A, 34-A, 115-A, [[Línea 200 (RTP)|200]]
+* [[Archivo:Movilidad Integrada (logo) Red de Autobuses de la CDMX.svg|15px]] Rutas: 7-D, 8-A, 8-B, 8-C, 8-D, 13-C, 13-E, 18-C, 18-D, 19-E, 19-F, 19-G, 19-H, 21-A
+|-
+| '''[[Sevilla (estación del Metro de Ciudad de México)|Sevilla]]'''
+| Arcos del [[Acueducto de Chapultepec]]
+| 4 de septiembre de 1969
+| [[Cuauhtémoc (Ciudad de México)|Cuauhtémoc]]
+| Paso
+| Subterráneo
+| '''Otros servicios'''
+* [[Archivo:Movilidad Integrada (logo) EcoBici.svg|15px]] Alquiler de Ecobici
+* [[Archivo:Movilidad Integrada (logo) Red de Transporte de Pasajeros.svg|15px]] Líneas: 19, 19-A, 34-A
+* [[Archivo:Movilidad Integrada (logo) Red de Autobuses de la CDMX.svg|15px]] Rutas: 13-D, 18-C, 19-E, 19-F, 19-G, 19-H
+|-
+| '''[[Insurgentes (estación)|Insurgentes]]'''
+| [[Campana de Dolores]]
+| 4 de septiembre de 1969
+| [[Cuauhtémoc (Ciudad de México)|Cuauhtémoc]]
+| Paso
+| Subterráneo
+| '''Otros servicios'''
+* [[Archivo:Movilidad Integrada (logo) Metrobús de la CDMX.svg|15px]] [[Archivo:Mexico City Metrobús Line 1 icon.svg|15px]] [[Anexo:Estaciones de Metrobús de la Ciudad de México|Insurgentes]]
+* [[Archivo:Movilidad Integrada (logo) EcoBici.svg|15px]] Alquiler de Ecobici
+* [[Archivo:Movilidad Integrada (logo) Red de Transporte de Pasajeros.svg|15px]] Línea: 34-A
+* [[Archivo:Movilidad Integrada (logo) Red de Autobuses de la CDMX.svg|15px]] Rutas: 19-E, 19-F, 19-G, 19-H
+|-
+| '''[[Cuauhtémoc (estación del Metro de la Ciudad de México)|Cuauhtémoc]]'''
+| Cabeza de águila
+| 4 de septiembre de 1969
+| [[Cuauhtémoc (Ciudad de México)|Cuauhtémoc]]
+| Paso
+| Subterráneo
+| '''Otros servicios'''
+* [[Archivo:Movilidad Integrada (logo) Metrobús de la CDMX.svg|15px]] [[Archivo:Mexico City Metrobús Line 3 icon.svg|15px]] [[Anexo:Estaciones de Metrobús de la Ciudad de México|Cuauhtémoc]]
+* [[Archivo:Movilidad Integrada (logo) EcoBici.svg|15px]] Alquiler de Ecobici
+* [[Archivo:Movilidad Integrada (logo) Red de Transporte de Pasajeros.svg|15px]] Línea: 34-A
+* [[Archivo:Movilidad Integrada (logo) Red de Autobuses de la CDMX.svg|15px]] Rutas: 19-E, 19-F, 19-G, 19-H
+|-
+| '''[[Balderas (estación)|Balderas]]'''
+| Cañón de artillería
+| 4 de septiembre de 1969
+| [[Cuauhtémoc (Ciudad de México)|Cuauhtémoc]]
+| Correspondencia
+| Subterráneo
+| '''Correspondencia'''
+* [[Archivo:MetroDF_Línea_3.svg|15px]] [[Línea 3 del Metro de la Ciudad de México|Línea 3]]
+'''Otros servicios'''
+* [[Archivo:Movilidad Integrada (logo) Metrobús de la CDMX.svg|15px]] [[Archivo:Mexico City Metrobús Line 3 icon.svg|15px]] [[Anexo:Estaciones de Metrobús de la Ciudad de México|Balderas]]
+* [[Archivo:Movilidad Integrada (logo) EcoBici.svg|15px]] Alquiler de Ecobici
+* [[Archivo:Movilidad Integrada (logo) Red de Transporte de Pasajeros.svg|15px]] Línea: 34-A
+* [[Archivo:Movilidad Integrada (logo) Red de Autobuses de la CDMX.svg|15px]] Rutas: 19-E, 19-F, 19-G, 19-H, Z1-A, Z1-C, Z1-D
+|-
+| '''[[Salto del Agua (estación)|Salto del Agua]]'''
+| [[Salto del agua|Fuente de Salto del agua]]
+| 4 de septiembre de 1969
+| [[Cuauhtémoc (Ciudad de México)|Cuauhtémoc]]
+| Correspondencia
+| Subterráneo
+| '''Correspondencia'''
+* [[Archivo:MetroDF_Línea_8.svg|15px]] [[Línea 8 del Metro de la Ciudad de México|Línea 8]]
+'''Otros servicios'''
+* [[Archivo:Logo de los Servicio de Transportes Eléctricos de la Ciudad de México.svg|15px]] [[Archivo:Línea 1 del Trolebús de la Ciudad de México.svg|15px]] [[Anexo:Estaciones del Trolebús de la Ciudad de México|Salto del Agua]]
+* [[Archivo:Movilidad Integrada (logo) EcoBici.svg|15px]] Alquiler de Ecobici
+* [[Archivo:Movilidad Integrada (logo) Red de Autobuses de la CDMX.svg|15px]] Rutas: 19-E, 19-F, 19-G, 19-H
+|-
+| '''[[Isabel la Católica (estación)|Isabel la Católica]]'''
+| Carabela
+| 4 de septiembre de 1969
+| [[Cuauhtémoc (Ciudad de México)|Cuauhtémoc]]
+| Paso
+| Subterráneo
+| '''Otros servicios'''
+* [[Archivo:Movilidad Integrada (logo) Metrobús de la CDMX.svg|15px]] [[Archivo:Mexico City Metrobús Line 4 icon.svg|15px]] [[Anexo:Estaciones de Metrobús de la Ciudad de México|Isabel la Católica]] <small>(a distancia)</small>
+* [[Archivo:Movilidad Integrada (logo) EcoBici.svg|15px]] Alquiler de Ecobici
+* [[Archivo:Movilidad Integrada (logo) Red de Autobuses de la CDMX.svg|15px]] Rutas: 19-E, 19-F, 19-G, 19-H
+|-
+| '''[[Pino Suárez (estación del Metro de Ciudad de México)|Pino Suárez]]'''
+| [[Adoratorio de Ehécatl]]
+| 4 de septiembre de 1969
+| [[Cuauhtémoc (Ciudad de México)|Cuauhtémoc]]
+| Correspondencia
+| Subterráneo
+| '''Correspondencia'''
+* [[Archivo:MetroDF_Línea_2.svg|15px]] [[Línea 2 del Metro de la Ciudad de México|Línea 2]]
+'''Otros servicios'''
+* [[Archivo:Logo del Metro de la Ciudad de México.svg|15px]] [[Pino Suárez (estación del Metro de Ciudad de México)#Pasaje Zócalo-Pino Suárez|Pasaje Zócalo-Pino Suárez]]
+* [[Archivo:Movilidad Integrada (logo) Órgano Regulador de Transporte (CETRAM).svg|15px]] CETRAM Nezahualcóyotl <small>(a distancia)</small>
+* [[Archivo:Movilidad Integrada (logo) Metrobús de la CDMX.svg|15px]] [[Archivo:Mexico City Metrobús Line 4 icon.svg|15px]] [[Anexo:Estaciones de Metrobús de la Ciudad de México|Pino Suárez]]
+* [[Archivo:Movilidad Integrada (logo) EcoBici.svg|15px]] Alquiler de Ecobici
+* [[Archivo:Movilidad Integrada (logo) Red de Transporte de Pasajeros.svg|15px]] Líneas: 2-A, 31-B, 111-A, 145-A
+* [[Archivo:Movilidad Integrada (logo) Red de Autobuses de la CDMX.svg|15px]] Rutas:17-C, 17-H, 17-I, 19-E, 19-F, 19-G, 19-H, Z4-H
+|-
+| '''[[Merced (estación)|Merced]]'''
+| Caja con manzanas
+| 4 de septiembre de 1969
+| [[Venustiano Carranza (Ciudad de México)|Venustiano Carranza]]
+| Paso
+| Subterráneo
+| '''Otros servicios'''
+* [[Archivo:Movilidad Integrada (logo) Metrobús de la CDMX.svg|15px]] [[Archivo:Mexico City Metrobús Line 4 icon.svg|15px]] [[Anexo:Estaciones de Metrobús de la Ciudad de México|La Merced]]
+* [[Archivo:Movilidad Integrada (logo) Red de Autobuses de la CDMX.svg|15px]] Ruta 5-A, Z4-E, Z4-H
+|-
+| '''[[Candelaria (estación del Metro de Ciudad de México)|Candelaria]]'''
+| Pato en un lago
+| 4 de septiembre de 1969
+| [[Venustiano Carranza (Ciudad de México)|Venustiano Carranza]]
+| Correspondencia
+| Subterráneo
+| '''Correspondencia'''
+* [[Archivo:MetroDF_Línea_4.svg|15px]] [[Línea 4 del Metro de la Ciudad de México|Línea 4]]
+'''Otros servicios'''
+* [[Archivo:Movilidad Integrada (logo) Metrobús de la CDMX.svg|15px]] [[Archivo:Mexico City Metrobús Line 4 icon.svg|15px]] [[Anexo:Estaciones de Metrobús de la Ciudad de México|Cecilio Robelo]] <small>(a distancia)</small>
+* [[Archivo:Movilidad Integrada (logo) Red de Transporte de Pasajeros.svg|15px]] Línea 37
+* [[Archivo:Movilidad Integrada (logo) Red de Autobuses de la CDMX.svg|15px]] Ruta 5-A, Z4-E
+|-
+| '''[[San Lázaro (estación)|San Lázaro]]'''
+| Locomotora de vapor
+| 4 de septiembre de 1969
+| [[Venustiano Carranza (Ciudad de México)|Venustiano Carranza]]
+| Correspondencia
+| Subterráneo
+| '''Correspondencia'''
+* [[Archivo:MetroDF_Línea_B.svg|15px]] [[Línea B del Metro de la Ciudad de México|Línea B]]
+'''Otros servicios'''
+* [[Archivo:Movilidad Integrada (logo) Órgano Regulador de Transporte (CETRAM).svg|15px]] CETRAM San Lázaro
+* [[Archivo:Movilidad Integrada (logo) Metrobús de la CDMX.svg|15px]] [[Archivo:Mexico City Metrobús Line 4 icon.svg|15px]] [[Anexo:Estaciones de Metrobús de la Ciudad de México|San Lázaro]]
+* [[Archivo:Movilidad Integrada (logo) Metrobús de la CDMX.svg|15px]] [[Archivo:Mexico City Metrobús Line 5 icon.svg|15px]] [[Anexo:Estaciones de Metrobús de la Ciudad de México|San Lázaro]]
+* [[Archivo:Movilidad Integrada (logo) Red de Autobuses de la CDMX.svg|15px]] Rutas: Z4-G, Z4-H
+* [[Archivo:Bus-logo.svg|15px]] [[Terminal de Autobuses de Pasajeros de Oriente]]
+|-
+| '''[[Moctezuma (estación)|Moctezuma]]'''
+| [[Penacho de Moctezuma]]
+| 4 de septiembre de 1969
+| [[Venustiano Carranza (Ciudad de México)|Venustiano Carranza]]
+| Paso
+| Subterráneo
+| '''Otros servicios'''
+* [[Archivo:Movilidad Integrada (logo) Metrobús de la CDMX.svg|15px]] [[Archivo:Mexico City Metrobús Line 4 icon.svg|15px]] [[Anexo:Estaciones de Metrobús de la Ciudad de México|Moctezuma]] <small>(a distancia)</small>
+* [[Archivo:Movilidad Integrada (logo) Metrobús de la CDMX.svg|15px]] [[Archivo:Mexico City Metrobús Line 5 icon.svg|15px]] [[Anexo:Estaciones de Metrobús de la Ciudad de México|Moctezuma]] <small>(a distancia)</small>
+* [[Archivo:Movilidad Integrada (logo) Red de Autobuses de la CDMX.svg|15px]] Rutas: 19-E, 19-F, 19-G, 19-H <small>(a distancia)</small>, Z4-H
+|-
+| '''[[Balbuena (estación)|Balbuena]]'''
+| Cuatro flores
+| 4 de septiembre de 1969
+| [[Venustiano Carranza (Ciudad de México)|Venustiano Carranza]]
+| Paso
+| Subterráneo
+| '''Otros servicios'''
+* [[Archivo:Movilidad Integrada (logo) Órgano Regulador de Transporte (CETRAM).svg|15px]] CETRAM Balbuena
+* [[Archivo:Movilidad Integrada (logo) Red de Autobuses de la CDMX.svg|15px]] Rutas: Z4-H <small>(a distancia)</small>, Z4-I, Z4-J <small>(a distancia)</small>
+|-
+| '''[[Bulevar Puerto Aéreo (estación)|Boulevard Puerto Aéreo]]'''
+| Puente del Boulevard Puerto Aéreo
+| 4 de septiembre de 1969
+| [[Venustiano Carranza (Ciudad de México)|Venustiano Carranza]]
+| Paso
+| Subterráneo
+| '''Otros servicios'''
+* [[Archivo:Movilidad Integrada (logo) Órgano Regulador de Transporte (CETRAM).svg|15px]] CETRAM Boulevard Puerto Aéreo
+* [[Archivo:Logo de los Servicio de Transportes Eléctricos de la Ciudad de México.svg|15px]] [[Archivo:Línea 4 del Trolebús de la Ciudad de México.svg|15px]] [[Anexo:Estaciones del Trolebús de la Ciudad de México|Boulevard Puerto Aéreo]]
+* [[Archivo:Movilidad Integrada (logo) Red de Transporte de Pasajeros.svg|15px]] Línea 43
+* [[Archivo:Movilidad Integrada (logo) Red de Autobuses de la CDMX.svg|15px]] Rutas: 20-B, 22-D
+|-
+| '''[[Gómez Farías (estación)|Gómez Farías]]'''
+| Libro abierto con el número 1857 escrito en su interior
+| 4 de septiembre de 1969
+| [[Venustiano Carranza (Ciudad de México)|Venustiano Carranza]]
+| Paso
+| Subterráneo
+| 
+|-
+| '''[[Zaragoza (estación del Metro de la Ciudad de México)|Zaragoza]]'''
+| Estatua ecuestre de [[Ignacio Zaragoza]]
+| 4 de septiembre de 1969
+| [[Venustiano Carranza (Ciudad de México)|Venustiano Carranza]]
+| Paso
+| Subterráneo
+| '''Otros servicios'''
+* [[Archivo:Movilidad Integrada (logo) Órgano Regulador de Transporte (CETRAM).svg|15px]] CETRAM Zaragoza
+* [[Archivo:Movilidad Integrada (logo) Red de Transporte de Pasajeros.svg|15px]] Líneas: 162B, 163, 163A, 163B, 164, 166, 167
+|-
+| '''[[Pantitlán (estación)|Pantitlán]]'''
+| Dos banderas
+| 22 de agosto de 1984
+| [[Venustiano Carranza (Ciudad de México)|Venustiano Carranza]]
+| Terminal de correspondencia
+| Subterráneo
+| '''Correspondencia'''
+* [[Archivo:MetroDF_Línea_5.svg|15px]] [[Línea 5 del Metro de la Ciudad de México|Línea 5]]
+* [[Archivo:MetroDF_Línea_9.svg|15px]] [[Línea 9 del Metro de la Ciudad de México|Línea 9]]
+* [[Archivo:MetroDF_Línea_A.svg|15px]] [[Línea A del Metro de la Ciudad de México|Línea A]]
+'''Otros servicios'''
+* [[Archivo:Movilidad Integrada (logo) Órgano Regulador de Transporte (CETRAM).svg|15px]] CETRAM Pantitlán
+* [[Archivo:Movilidad Integrada (logo) Metrobús de la CDMX.svg|15px]] [[Archivo:Mexico City Metrobús Line 4 icon.svg|15px]] [[Anexo:Estaciones de Metrobús de la Ciudad de México|Pantitlán]]
+* [[Archivo:Logo de los Servicio de Transportes Eléctricos de la Ciudad de México.svg|15px]] [[Archivo:Línea 2 del Trolebús de la Ciudad de México.svg|15px]] [[Anexo:Estaciones del Trolebús de la Ciudad de México|Pantitlán]]
+* [[Archivo:Logo_Mexibús_Movimex.png |15x15px|link=Mexibús]] [[Archivo:Mexibús Line III logo.svg|15x15px]] [[Anexo:Estaciones del Mexibús|Pantitlán]]
+* [[Archivo:Movilidad Integrada (logo) Red de Transporte de Pasajeros.svg|15px]] Línea [[Línea 168 (RTP)|168]]
+* [[Archivo:Movilidad Integrada (logo) Red de Autobuses de la CDMX.svg|15px]] Rutas: 11-B, 11-C, 19-F, 19-G
+|}
+
+=== Cambios de nombre ===
+{| class="wikitable" style="text-align:center; font-size:90%" width="60%"
+! width="15%" |Nombre previo
+! width="10%" |Iconografía previa
+! width="15%" |Nombre nuevo
+! width="10%" |Iconografía nueva
+! width="10%" |Fecha del cambio
+|-
+| '''Aeropuerto'''<ref>{{cita web|url=https://www.metro.cdmx.gob.mx/la-red/linea-1/boulevard-puerto-aereo|título=Boulevard Puerto Aéreo|fechaacceso=19 de agosto de 2022|editorial=Metro de la Ciudad de México}}</ref>
+| Avión
+| '''Boulevard Puerto Aéreo'''
+| Puente del Boulevard Puerto Aéreo 
+| 1997
+|}
+
+== Afluencia por estación ==
+La siguiente tabla muestra cada una de las estaciones de la '''Línea 1''', el total y el promedio de pasajeros diarios durante 2025.<ref>{{Cita web|url=https://metro.cdmx.gob.mx/operacion/mas-informacion/afluencia-de-estacion-por-linea|título=Afluencia de estación por línea 2022-23|fechaacceso=2023-01-27|apellido=CDMX|nombre=Metro|sitioweb=Metro CDMX|idioma=es}}</ref>
+{| class="wikitable"
+|+Afluencia por estación al año
+!Estación
+!Tipo de estación
+!Ranking Local
+!Ranking General
+!Total de Pasajeros
+!A diario
+|-
+|align="center"| [[Merced (estación)|Merced]]
+|align="center"| Paso
+|align="center"| '''1°/20'''
+|align="center"| '''15°/195'''
+|align="center"| 12,385,822
+|align="center"| 33,934
+|-
+| align="center" | [[Pantitlán (estación)|Pantitlán]]
+| align="center" | Terminal / De correspondencia
+| align="center" | '''2°/20'''
+| align="center" | '''18°/195'''
+| align="center" | 11,368,824
+| align="center" | 31,147
+|-
+| align="center" | [[Chapultepec (estación)|Chapultepec]]
+| align="center" | De paso
+| align="center" | '''3°/20'''
+| align="center" | '''27°/195'''
+| align="center" | 10,165,138
+| align="center" | 27,850
+|-
+| align="center" | [[Pino Suárez (estación del Metro de Ciudad de México)|Pino Suárez]]
+| align="center" | De correspondencia
+| align="center" | '''4°/20'''
+| align="center" |'''39°/195'''
+| align="center" | 8,813,407
+| align="center" | 24,146
+|-
+| align="center" | [[Zaragoza (estación del Metro de la Ciudad de México)|Zaragoza]]
+| align="center" | De paso
+| align="center" | '''5°/20'''
+| align="center" | '''41°/195'''
+| align="center" | 8,295,365
+| align="center" | 22,727
+|-
+| align="center" | [[Insurgentes (estación)|Insurgentes]]
+| align="center" | De paso
+| align="center" | '''6°/20'''
+| align="center" | '''51°/195'''
+| align="center" | 7,664,365
+| align="center" | 20,998
+|-
+| align="center" | [[Gómez Farías (estación)|Gómez Farías]]
+| align="center" | De paso
+| align="center" | '''7°/20'''
+| align="center" | '''55°/195'''
+| align="center" | 7,161,044
+| align="center" | 19,619
+|-
+| align="center" | [[San Lázaro (estación del Metro de la Ciudad de México)|San Lázaro]]
+| align="center" | De correspondencia
+| align="center" | '''8°/20'''
+| align="center" | '''58°/195'''
+| align="center" | 6,944,644
+| align="center" | 19,026
+|-
+| align="center" | [[Candelaria (estación del Metro de Ciudad de México)|Candelaria]]
+| align="center" | De correspondencia
+| align="center" | '''9°/20'''
+| align="center" | '''76°/195'''
+| align="center" | 6,064,052
+| align="center" | 16,614
+|-
+| align="center" | [[Moctezuma (estación)|Moctezuma]]
+| align="center" | De paso
+| align="center" | '''10°/20'''
+| align="center" | '''80°/195'''
+| align="center" | 5,956,135
+| align="center" | 16,318
+|-
+| align="center" | [[Bulevar Puerto Aéreo (estación)|Boulevard Puerto Aéreo]]
+| align="center" | De paso
+| align="center" | '''11°/20'''
+| align="center" | '''84°/195'''
+| align="center" | 5,919,006
+| align="center" | 16,216
+|-
+| align="center" | [[Balderas (estación)|Balderas]]
+| align="center" | De correspondencia
+| align="center" | '''12°/20'''
+| align="center" | '''89°/195'''
+| align="center" | 5,792,816
+| align="center" | 15,871
+|-
+| align="center" | [[Isabel la Católica (estación)|Isabel la Católica]]
+| align="center" | De paso
+| align="center" | '''13°/20'''
+| align="center" | '''108°/195'''
+| align="center" | 4,815,351
+| align="center" | 13,193
+|-
+| align="center" | [[Sevilla (estación del Metro de Ciudad de México)|Sevilla]]
+| align="center" | De paso
+| align="center" | '''14°/20'''
+| align="center" | '''116°/195'''
+| align="center" | 4,567,865
+| align="center" | 12,515
+|-
+| align="center" | [[Salto del Agua (estación)|Salto del Agua]]
+| align="center" | De correspondencia
+| align="center" | '''15°/20'''
+| align="center" | '''127°/195'''
+| align="center" | 4,112,807
+| align="center" | 11,268
+|-
+| align="center" | [[Cuauhtémoc (estación del Metro de la Ciudad de México)|Cuauhtémoc]]
+| align="center" | De paso
+| align="center" | '''16°/20'''
+| align="center" | '''153°/195'''
+| align="center" | 3,027,738
+| align="center" | 8,295
+|-
+| align="center" | [[Balbuena (estación)|Balbuena]]
+| align="center" | De paso
+| align="center" | '''17°/20'''
+| align="center" | '''162°/195'''
+| align="center" | 2,671,330
+| align="center" | 7,319
+|-
+| align="center" | [[Observatorio (estación del Metro de la Ciudad de México)|Observatorio]]
+| align="center" | Terminal
+| align="center" | '''18°/20'''
+| align="center" | '''187°/195'''
+| align="center" | 1,335,100
+| align="center" | 3,658
+|-
+| align="center" | [[Tacubaya (estación)|Tacubaya]]
+| align="center" | De correspondencia
+| align="center" | '''19°/20'''
+| align="center" | '''193°/195'''
+| align="center" | 627,639
+| align="center" | 1,720
+|-
+| align="center" | [[Juanacatlán (estación)|Juanacatlán]]
+| align="center" | De paso
+| align="center" | '''20°/20'''
+| align="center" | '''195°/195'''
+| align="center" | 227,089
+| align="center" | 622
+|}
+
+== Material rodante ==
+[[Archivo:Interior NM-22.jpg|izquierda|miniaturadeimagen|Interior de tren modelo NM-22 circulando en la Línea 1]]
+
+=== Histórico ===
+La línea 1 del metro inició operaciones con 26 trenes [[MP-68]] compuestos de 9 vagones que en total sumaron 150 m de longitud. Esta configuración se volvió estándar para las demás líneas de metro.
+
+Posteriormente se incorporaron trenes [[NM-73]] series A y B que dieron servicio en la línea hasta 1994.
+
+En 1985, tras la ampliación de la línea a Pantitlán, se asignaron a la línea 1 trenes modelo MP-82 fabricados por [[Alstom]] modelo [[MP-82]]. En este año, también se asignaron trenes modelo [[NM-83]] serie B fabricados por la empresa mexicana [[Concarril]].
+
+A inicios de los años noventa, daban servicio a la línea los trenes modelo [[NM-73A]], [[MP-82]] y [[NM-83]].
+
+En 1994 se asignaron 15 trenes modelo NE-92 adquiridos a [[Construcciones y Auxiliar de Ferrocarriles|CAF]]: el modelo [[NE-92]], siendo estos los primeros trenes de toda la red que se apartaron del diseño estético original de los MP-68, incorporando una estética más moderna. Estos trenes sustituyeron a los MP-82 que fueron asignados a la recién inaugurada línea 8. 
+
+En el año 2000, se incorporaron a la línea 1 4 trenes modelo [[MP-68]] rehabilitados por CAF utilizando el mismo tren motriz de los [[NE-92]]. A partir de este momento la línea 1 no sufrió cambios notables en la composición de su parque ferroviario, contando con incorporaciones de refuerzo esporádicas de trenes [[NM-79]], [[NM-83]] Serie A y [[NC-82]]. Estos últimos se asignaron definitivamente a la línea 1 tras la renovación de al totalidad de trenes de la línea 2 modelo [[NM-02]].
+
+Durante la década de 2010, la línea perdió dos trenes [[NM-83]] Serie B que fueron reasignadas a línea 9 como refuerzo.
+
+Posteriormente, durante el gobierno de Miguel Ángel Mancera, hubo un primer intento de modernización de la línea 1 con el anuncio de una licitación para adquirir 50 nuevos trenes,<ref>{{Cita web|url=https://www.radioformula.com.mx/breaking-news/2015/3/7/podrian-adquirirse-nuevos-trenes-para-l1-metro-finales-de-ano-mancera-con-enrique-munoz-270413.html|título=Podrían adquirirse nuevos trenes para L1 Metro a finales de año: Mancera. Con Enrique Muñoz|fechaacceso=2024-05-25|fecha=2015-03-07|sitioweb=Radio Fórmula|idioma=es-MX}}</ref> sin embargo, finalmente se adquirieron únicamente 10 trenes modelo  [[NM-16]] a [[Construcciones y Auxiliar de Ferrocarriles|CAF]].<ref>{{Cita web|url=https://www.ejecentral.com.mx/por-fin-l1-del-metro-de-la-cdmx-estrenara-vagones|título=¡Por fin! L1 del Metro de la CDMX estrenará vagones|fechaacceso=2024-05-25|apellido=ejecentral|nombre=Redacción|fecha=2018-07-12|sitioweb=Eje Central|idioma=es}}</ref>
+
+Finalmente, al inicio de la administración de Claudia Sheinbaum finalmente se inició la modernización total del parque ferroviario de la línea 1 junto con la renovación de toda la línea. Para este proyecto se optó por la adquisición de 29 trenes [[NM-22]] a [[CRRC Zhuzhou Locomotive]].
+
+=== Material Rodante Actual ===
+Tras su modernización, el primer tramo de la línea 1 de metro (Pantitlán-Pino Suárez) opera actualmente con dos modelos de tren, por un lado los [[NM-16]] fabricados por [[Construcciones y Auxiliar de Ferrocarriles|CAF]] y por otro los [[NM-22]] fabricados por [[CRRC Zhuzhou Locomotive|CRRC]]. Se espera que una vez terminada la modernización de la línea completa, los 29 trenes modelo [[NM-22]] de reciente adquisición, junto a los ya mencionados NM-16 compongan el parque ferroviario de la totalidad de la línea.
+
+== Véase también ==
+* [[Metro de la Ciudad de México]]
+* [[Anexo:Líneas del Metro de la Ciudad de México]]
+* [[Anexo:Afluencia del Metro de la Ciudad de México]]
+
+== Referencias ==
+{{Listaref|2}}
+
+{{Control de autoridades}}
+[[Categoría:Línea 1 del Metro de Ciudad de México| ]]

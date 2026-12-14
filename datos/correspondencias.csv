@@ -1,0 +1,29 @@
+nombre,slug,lineas,num_lineas,ids_estacion_linea,lat_media,lon_media,separacion_maxima_puntos_m
+Pantitlán,pantitlan,1;5;9;A,4,L1-01;L5-13;L9-01;LA-01,19.4155219,-99.0732982,316.7
+Chabacano,chabacano,2;8;9,3,L2-16;L8-07;L9-07,19.4093006,-99.1344475,226.7
+Tacubaya,tacubaya,1;7;9,3,L1-19;L7-10;L9-12,19.4020549,-99.187384,133.1
+Atlalilco,atlalilco,8;12,2,L8-15;L12-12,19.3544193,-99.1037763,636.4
+Balderas,balderas,1;3,2,L1-13;L3-09,19.426739,-99.1492708,72.5
+Bellas Artes,bellas-artes,2;8,2,L2-11;L8-02,19.4366953,-99.1410172,143.6
+Candelaria,candelaria,1;4,2,L1-08;L4-04,19.4291522,-99.1201679,177.9
+Centro Médico,centro-medico,3;9,2,L3-12;L9-09,19.4070072,-99.1555813,136.4
+Consulado,consulado,4;5,2,L4-07;L5-07,19.456577,-99.11372,322.8
+Deportivo 18 de Marzo,deportivo-18-de-marzo,3;6,2,L3-02;L6-09,19.4842981,-99.1254008,182.6
+El Rosario,el-rosario,6;7,2,L6-01;L7-01,19.504684,-99.1999428,38.2
+Ermita,ermita,2;12,2,L2-22;L12-14,19.3609014,-99.1422676,274.4
+Garibaldi/Lagunilla,garibaldi-lagunilla,8;B,2,L8-01;LB-03,19.4439455,-99.138435,120.0
+Guerrero,guerrero,3;B,2,L3-06;LB-02,19.4449356,-99.145666,109.5
+Hidalgo,hidalgo,2;3,2,L2-10;L3-07,19.4374646,-99.1470031,49.7
+Instituto del Petróleo,instituto-del-petroleo,5;6,2,L5-02;L6-07,19.4901918,-99.1464179,405.2
+Jamaica,jamaica,4;9,2,L4-02;L9-06,19.4100091,-99.1220467,211.3
+La Raza,la-raza,3;5,2,L3-04;L5-04,19.4692733,-99.1380109,325.5
+Martín Carrera,martin-carrera,4;6,2,L4-10;L6-11,19.4839915,-99.1059224,401.0
+Mixcoac,mixcoac,7;12,2,L7-13;L12-20,19.3759777,-99.1871565,108.8
+Morelos,morelos,4;B,2,L4-05;LB-06,19.4394154,-99.1188604,158.5
+Oceanía,oceania,5;B,2,L5-10;LB-10,19.4453577,-99.0870451,83.2
+Pino Suárez,pino-suarez,1;2,2,L1-10;L2-14,19.4251541,-99.1327902,174.0
+Salto del Agua,salto-del-agua,1;8,2,L1-12;L8-04,19.4273332,-99.142629,184.1
+San Lázaro,san-lazaro,1;B,2,L1-07;LB-07,19.4312149,-99.113611,291.0
+Santa Anita,santa-anita,4;8,2,L4-01;L8-09,19.4035075,-99.1211764,175.0
+Tacuba,tacuba,2;7,2,L2-03;L7-05,19.4588054,-99.1877,168.8
+Zapata,zapata,3;12,2,L3-16;L12-17,19.3710185,-99.1650548,120.6

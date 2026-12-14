@@ -1,0 +1,450 @@
+{{Ficha de transporte público
+|nombre          = Línea A del Metro<br><small>Metro de la Ciudad de México</small>
+|logo            = MetroDF Línea A.svg
+|color_fondo     = #981D97
+|color_texto     = #ffffff
+|imagen          = FE-07 en Agricola Oriental Linea A Mexico DF.jpg
+|tamaño_imagen   = 300px
+|pie_imagen      = Estación [[Agrícola Oriental (estación)|Agrícola Oriental]] de la línea A.
+|ubicación       = [[Ciudad de México]]<br>[[Estado de México]]
+|área_abastecida = [[Venustiano Carranza]]<br>[[Iztacalco]]<br>[[Iztapalapa]]<br>[[La Paz (Estado de México)|La Paz]]
+|tipo            = [[Metro (sistema de transporte)|Metro]] 
+|sistema         = [[Metro de la Ciudad de México]]
+|correspondencia = *{{FFCC|MMexico 1|M}} {{FFCC|MMexico 5|M}} {{FFCC|MMexico 9|M}} [[Pantitlán (estación)|Pantitlán]]
+|inauguración    = 12 de agosto de 1991 <br> ({{edad|12|08|1991}}) <br>{{small|([[Pantitlán (estación)|Pantitlán]]-[[La Paz (estación del Metro de Ciudad de México)|La Paz]])}}
+|inicio          = [[Pantitlan (estación)|Pantitlán]]
+|fin             = [[La Paz (estación del Metro de Ciudad de México)|La Paz]]
+
+|longitud        = 17,192 km
+|vías            = 2
+|estaciones      = 10
+|características = '''Sistema de rodaje:''' férreo<br/>'''Electrificación:''' Catenaria a 750 Vcc<br/>'''Posición de estaciones:'''<br/>Cajón subterráneo {{small|(Pantitlán)}}<br/>Superficie {{small|(Agrícola Oriental-La Paz)}}
+
+|pasajeros       = 88&nbsp;085&nbsp;183 (2022)
+|flota           = [[FM-86]] y [[FE-07]]
+|operador        = Sistema de Transporte Colectivo
+| mapframe = {{switcher
+| <mapframe width="290" height="240" zoom="11" latitude="19.38" longitude="-99.02" align="center">
+[
+  {
+    "type": "ExternalData",
+    "service": "geoline",
+    "ids": "Q3239049",
+    "properties": {
+      "stroke": "#981D97",
+      "stroke-width": 4
+    }
+  },
+  {
+    "type": "Feature",
+    "geometry": {
+      "type": "Point",
+      "coordinates": [-99.07194, 19.41528]
+    },
+    "properties": {
+      "title": "Pantitlán",
+      "marker-color": "#981D97",
+      "marker-symbol": "rail-metro"
+    }
+  },
+  {
+    "type": "Feature",
+    "geometry": {
+      "type": "Point",
+      "coordinates": [-99.0695, 19.40456]
+    },
+    "properties": {
+      "title": "Agrícola Oriental",
+      "marker-color": "#981D97",
+      "marker-symbol": "rail-metro"
+    }
+  },
+  {
+    "type": "Feature",
+    "geometry": {
+      "type": "Point",
+      "coordinates": [-99.05944, 19.39876]
+    },
+    "properties": {
+      "title": "Canal de San Juan",
+      "marker-color": "#981D97",
+      "marker-symbol": "rail-metro"
+    }
+  },
+  {
+    "type": "Feature",
+    "geometry": {
+      "type": "Point",
+      "coordinates": [-99.04637, 19.39127]
+    },
+    "properties": {
+      "title": "Tepalcates",
+      "marker-color": "#981D97",
+      "marker-symbol": "rail-metro"
+    }
+  },
+  {
+    "type": "Feature",
+    "geometry": {
+      "type": "Point",
+      "coordinates": [-99.03563, 19.38513]
+    },
+    "properties": {
+      "title": "Guelatao",
+      "marker-color": "#981D97",
+      "marker-symbol": "rail-metro"
+    }
+  },
+  {
+    "type": "Feature",
+    "geometry": {
+      "type": "Point",
+      "coordinates": [-99.01707, 19.3733]
+    },
+    "properties": {
+      "title": "Peñón Viejo",
+      "marker-color": "#981D97",
+      "marker-symbol": "rail-metro"
+    }
+  },
+  {
+    "type": "Feature",
+    "geometry": {
+      "type": "Point",
+      "coordinates": [-99.00566, 19.36473]
+    },
+    "properties": {
+      "title": "Acatitla",
+      "marker-color": "#981D97",
+      "marker-symbol": "rail-metro"
+    }
+  },
+  {
+    "type": "Feature",
+    "geometry": {
+      "type": "Point",
+      "coordinates": [-98.99521, 19.36025]
+    },
+    "properties": {
+      "title": "Santa Marta",
+      "marker-color": "#981D97",
+      "marker-symbol": "rail-metro"
+    }
+  },
+  {
+    "type": "Feature",
+    "geometry": {
+      "type": "Point",
+      "coordinates": [-98.97686, 19.35901]
+    },
+    "properties": {
+      "title": "Los Reyes",
+      "marker-color": "#981D97",
+      "marker-symbol": "rail-metro"
+    }
+  },
+  {
+    "type": "Feature",
+    "geometry": {
+      "type": "Point",
+      "coordinates": [-98.96093, 19.35051]
+    },
+    "properties": {
+      "title": "La Paz",
+      "marker-color": "#981D97",
+      "marker-symbol": "rail-metro"
+    }
+  }
+]
+</mapframe>
+| Mostrar mapa interactivo
+| {{Routemap
+|title=Línea A del Metro de la Ciudad de México
+|title-color=#FFFFFF
+|title-bg=#981D97
+|legend=metro
+|map=
+[[Archivo:MetroDF Línea 1.svg|15px|link=Línea 1 del Metro de la Ciudad de México]] [[Archivo:MetroDF Línea 5.svg|15px|link=Línea 5 del Metro de la Ciudad de México]] [[Archivo:MetroDF Línea 9.svg|15px|link=Línea 9 del Metro de la Ciudad de México]]! !uKINTa~~[[Pantitlán (estación)|Pantitlán]]
+utSTRe
+uHST~~[[Agrícola Oriental (estación)|Agrícola Oriental]]
+uHST~~[[Canal de San Juan (estación)|Canal de San Juan]]
+uHST~~[[Tepalcates (estación)|Tepalcates]]
+uHST~~[[Guelatao (estación)|Guelatao]]
+uHST~~[[Peñón Viejo (estación)|Peñón Viejo]]
+uHST~~[[Acatitla (estación)|Acatitla]]
+uTUNNEL1
+uHST~~[[Santa Marta (estación)|Santa Marta]]
+uHST~~[[Los Reyes (estación)|Los Reyes]]
+uTUNNEL1
+uKBHFe~~[[La Paz (estación del Metro de Ciudad de México)|La Paz]]
+}}
+| Mostrar esquema
+}}
+|líneas_relacionadas = {{FFCC|MMexico 1|M}} {{FFCC|MMexico 2|M}} {{FFCC|MMexico 3|M}} {{FFCC|MMexico 4|M}} {{FFCC|MMexico 5|M}} {{FFCC|MMexico 6|M}} {{FFCC|MMexico 7|M}} {{FFCC|MMexico 8|M}} {{FFCC|MMexico 9|M}} {{FFCC|MMexico 12|M}} {{FFCC|MMexico B|M}}
+|anterior=[[Línea 9 del Metro de la Ciudad de México|Línea 9]]<br/>{{small|(1987-1988)}}
+|siguiente=[[Línea 8 del Metro de la Ciudad de México|Línea 8]]<br/>{{small|(1994)}}
+}}
+
+La '''Línea A''' del [[Metro de la Ciudad de México]] es una de las doce [[Anexo:Líneas del Metro de la Ciudad de México|líneas del Metro]] de la [[Ciudad de México|capital de México]]. Fue inaugurada el 12 de agosto de 1991 y es la novena línea en incorporarse al sistema. Está integrada por 10 estaciones y tiene 17.2 kilómetros de longitud que abarcan las alcaldías [[Iztacalco]] e [[Iztapalapa]] de la Ciudad de México y el municipio de [[Municipio de La Paz (Estado de México)|La Paz]] en el [[Estado de México]]. Tiene correspondencia con tres líneas del Metro y su color distintivo es el morado. En 2022 la línea fue usada por 88 millones de pasajeros.<ref>{{Cita web|url=https://metro.cdmx.gob.mx/operacion/mas-informacion/afluencia-de-estacion-por-linea|título=Afluencia de estación por línea 2022-2023|fechaacceso=5 de julio de 2023|apellido=|nombre=|sitioweb=|idioma=}}</ref>
+
+== Historia ==
+
+=== Construcción ===
+El Plan maestro del Metro de 1985 contemplaba la construcción de una red de ocho líneas alimentadoras para el sistema de Metro, las cuales usarían letras en lugar de números para su identificación, utilizarían rodadura férrea en lugar de neumática y tendrían seis vagones en lugar de nueve. Del proyecto inicial sólo se construyó la línea A, la cual terminó incorporada al Metro como una línea más del sistema.<ref name="loshombesdelmetro2">{{Cita libro|autor=Sistema de Transporte Colectivo|título=Los hombres del metro|año=1997|editorial=Departamento del Distrito Federal|ISBN=968-816-138-1|páginas=97-99|capítulo=Los administradores}}</ref><ref name="lineaA">{{Cita publicación|título=Nueva línea del metro en operación|autor=Loyola Ibañez, Gustavo|publicación=Construcción y tecnología|volumen=IV|número=41|página=33|año=1991|ISSN=0187-7895}}</ref>
+
+La línea A fue inaugurada el 12 de agosto de 1991 por el presidente de México, [[Carlos Salinas de Gortari]], el regente del Distrito Federal [[Manuel Camacho Solís]], y el gobernador del Estado de México, [[Ignacio Pichardo Pagaza]]. Fue la primera línea del metro en usar trenes de rodadura férrea alimentados por [[Catenaria (ferrocarril)|catenarias]] en lugar de usar rodadura neumática. Su trazado consistía de 17.2 kilómetros de vías con diez estaciones. Fue la segunda línea en incorporar estaciones colocadas en el Estado de México, después de la estación [[Cuatro Caminos (estación del Metro de Ciudad de México)|Cuatro Caminos]] de la [[Línea 2 del Metro de la Ciudad de México|línea 2 del Metro]].<ref name="loshombesdelmetro2" /><ref name="lineaA" />
+
+Desde su inauguración hasta 2013 el acceso a la línea estaba separado del resto del sistema de Metro, requiriendo el pago de un segundo boleto para transbordar hacia la línea A. El 13 de diciembre de 2013 se suprimió el doble pago.<ref>{{Cita web|url=http://www.metro.df.gob.mx/organismo/sabiasquegracias.html|título=Con la nueva tarifa, mejor servicio para todos|fechaacceso=28 de diciembre de 2023|fecha=2013|editorial=[[Metro de la Ciudad de México]]|urlarchivo=https://web.archive.org/web/20131209102609/http://www.metro.df.gob.mx/organismo/sabiasquegracias.html|fechaarchivo=9 de diciembre de 2013}}</ref>
+
+=== Propuesta de ampliación a Chalco ===
+La ampliación de la Línea A se anunció inicialmente el 1 de diciembre del 2012 por el presidente de México, [[Enrique Peña Nieto]], como parte de varios proyectos de infraestructura de tipo ferrocarrilero en el país.<ref name="firma28">http://www.sct.gob.mx/despliega-noticias/article/listas-las-bases-de-licitacion-para-el-tren-interurbano-mexico-toluca/</ref><ref>{{cita web
+|1 = 
+|autor = José Gil Olmos
+|título = Peña y sus 13 promesas: Combate a la pobreza, paz, trenes, cadenas de televisión…
+|fecha = 1 de diciembre de 2012
+|ubicación = Ciudad de México, México
+|editorial = Proceso
+|url = http://www.proceso.com.mx/?p=326661
+|fechaacceso = 17 de diciembre de 2013
+|fechaarchivo = 21 de octubre de 2014
+|urlarchivo = https://web.archive.org/web/20141021030606/http://www.proceso.com.mx/?p=326661
+|deadurl = yes
+}}</ref> El 13 de diciembre del 2013 se presentó el proyecto de ampliación, consistente la expansión de la línea hacia los municipios de [[Municipio de Chalco de Díaz Covarrubias|Chalco]] y [[Valle de Chalco Solidaridad|Valle de Chalco]], con la incorporación de seis estaciones y dos terminales.<ref>[https://metrodecdmx.com/lineas-metro-cdmx/linea-a/ La ampliación de la Línea A]</ref>
+
+El 19 de febrero del 2016, el secretario de Comunicaciones y Transportes, [[Gerardo Ruiz Esparza]], anunció un recorte presupuestal de 12,254 millones de pesos, con lo cual se afectarían varios proyectos a cargo de la secretaría.<ref>[http://www.jornada.unam.mx/2016/02/19/economia/027n1eco Nota en el periódico mexicano ''La Jornada'' acerca del recorte presupuestal del 2016]</ref> El 3 de marzo del 2016, [[Miguel Ángel Mancera]] anunció la cancelación de la expansión de la Línea A, como resultado del recorte presupuestal.<ref>[http://www.milenio.com/df/ampliacion_Linea_A_del_Metro-L-A_del_Metro-Metro_Estado_de_Mexico-Mancera_Metro_0_694130922.html Sobre la cancelación de la ampliación de la Línea A]</ref> El 20 de marzo del 2016,  [[Miguel Ángel Mancera]], tras una reunión con las autoridades de la [[Secretaría de Hacienda y Crédito Público]], informó a los medios de comunicación la asignación de 250 millones de pesos por parte de la secretaría citada para reactivar el proyecto de ampliación.<ref>[http://www.elfinanciero.com.mx/nacional/shcp-garantiza-recursos-para-linea-a-del-metro-mancera.html Sobre la reactivación del proyecto de ampliación de la Línea A]</ref><ref>{{Cita web|url=http://www.excelsior.com.mx/comunidad/2016/03/20/1081879|título=Se reactiva ampliación de Línea A del Metro: Mancera|fechaacceso=21 de marzo de 2016|autor=Arturo Páramo|enlaceautor=|fecha=20 de marzo de 2016|idioma=|sitioweb=|editorial=Excelsior}}</ref><ref>{{Cita web|url=http://www.excelsior.com.mx/comunidad/2014/08/20/977151|título=Trazan ruta para extender Línea A|fechaacceso=21 de marzo de 2016|autor=Francisco Pazos|enlaceautor=|fecha=20 de agosto de 2014|idioma=|sitioweb=|editorial=Excelsior}}</ref>
+
+== Estaciones ==
+{| class="wikitable col7izq" width=70% style="text-align:center; font-size:90%"
+! width=15%|Estación<ref>{{cita web |url=https://www.metro.cdmx.gob.mx/la-red/linea |título=Línea A del Metro de la Ciudad de México |fecha=2022 |fechaacceso=1 de agosto de 2022 |editorial=[[Metro de la Ciudad de México]] }}</ref>
+! width=10%|Iconografía
+! width=15%|Inauguración
+! width=10%|Ubicación
+! width=10%|Tipo de estación
+! width=10%|Construcción
+! width=15%|Conexiones
+|-
+| '''[[Pantitlán (estación)|Pantitlán]]'''
+| Dos banderas
+| 12 de agosto de 1991
+| [[Iztacalco]]
+| Terminal de correspondencia
+| Subterránea
+| '''Correspondencia'''
+* [[Archivo:MetroDF_Línea_1.svg|15x15px]] [[Línea 1 del Metro de la Ciudad de México|Línea 1]]
+* [[Archivo:MetroDF_Línea_5.svg|15x15px]] [[Línea 5 del Metro de la Ciudad de México|Línea 5]]
+* [[Archivo:MetroDF_Línea_9.svg|15x15px]] [[Línea 9 del Metro de la Ciudad de México|Línea 9]]
+
+'''Otros servicios'''
+
+* [[Archivo:Movilidad_Integrada_(logo)_Órgano_Regulador_de_Transporte_(CETRAM).svg|15x15px]] CETRAM Pantitlán
+* [[Archivo:Movilidad_Integrada_(logo)_Metrobús_de_la_CDMX.svg|15x15px]] [[Archivo:Mexico_City_Metrobús_Line_4_icon.svg|15x15px]] Pantitlán
+* [[File:Logo_Mexibús_Movimex.png |15x15px|link=Mexibús]] [[Archivo:Mexibús_Line_III_logo.svg|15x15px]] Pantitlán
+* [[Archivo:Movilidad_Integrada_(logo)_Red_de_Transporte_de_Pasajeros.svg|15x15px]] Línea [[Línea 168 (RTP)|168]]
+* [[Archivo:Logo_de_los_Servicio_de_Transportes_Eléctricos_de_la_Ciudad_de_México.svg|15x15px]] [[Archivo:Línea_2_del_Trolebús_de_la_Ciudad_de_México.svg|15x15px]] Pantitlán
+* [[Archivo:Movilidad_Integrada_(logo)_Red_de_Autobuses_de_la_CDMX.svg|15x15px]] Rutas: 11-B, 11-C, 19-F, 19-G
+|-
+| '''[[Agrícola Oriental (estación)|Agrícola Oriental]]'''
+| Dos espigas de trigo
+| 12 de agosto de 1991
+| [[Iztacalco]]
+| Paso
+| Superficie
+|'''Otros servicios'''
+* [[Archivo:Movilidad_Integrada_(logo)_Red_de_Transporte_de_Pasajeros.svg|15x15px]] Líneas: 162-B, 163, 163-A, 163-B, 164, 166, 167
+* [[Archivo:Movilidad_Integrada_(logo)_Red_de_Autobuses_de_la_CDMX.svg|15x15px]] Ruta 11-G
+|-
+| '''[[Canal de San Juan (estación)|Canal de San Juan]]'''
+| Canoa sobre una corriente de agua
+| 12 de agosto de 1991
+| [[Iztacalco]]
+| Paso
+| Superficie
+| '''Otros servicios'''
+* [[Archivo:Movilidad Integrada (logo) Metrobús de la CDMX.svg|15px]] [[Archivo:Mexico City Metrobús Line 2 icon.svg|15px]] Canal de San Juan <small>(a distancia)</small>
+* [[Archivo:Movilidad_Integrada_(logo)_Red_de_Transporte_de_Pasajeros.svg|15x15px]] Líneas: 47-A, 162-B, 163, 163-A, 163-B, 164, 166, 167
+|-
+| '''[[Tepalcates (estación)|Tepalcates]]'''
+| Vasija
+| 12 de agosto de 1991
+| [[Iztapalapa]]
+| Paso
+| Superficie
+| '''Otros servicios'''
+* [[Archivo:Movilidad_Integrada_(logo)_Órgano_Regulador_de_Transporte_(CETRAM).svg|15x15px]] CETRAM Tepalcates
+* [[Archivo:Movilidad Integrada (logo) Metrobús de la CDMX.svg|15px]] [[Archivo:Mexico City Metrobús Line 2 icon.svg|15px]] [[Tepalcates (estación de Metrobús)|Tepalcates]]
+* [[Archivo:Movilidad_Integrada_(logo)_Red_de_Transporte_de_Pasajeros.svg|15x15px]] Líneas: 162-B, 163, 163-A, 163-B, 164, 166, 167
+* [[Archivo:Logo_de_los_Servicio_de_Transportes_Eléctricos_de_la_Ciudad_de_México.svg|15x15px]] [[Archivo:Línea_9_del_Trolebús_de_la_Ciudad_de_México.svg|15x15px]] Tepalcates
+* [[Archivo:Movilidad_Integrada_(logo)_Red_de_Autobuses_de_la_CDMX.svg|15x15px]] Rutas: 9-D, 9-E
+|-
+| '''[[Guelatao (estación)|Guelatao]]'''
+| [[Museo Cabeza de Juárez]]
+| 12 de agosto de 1991
+| [[Iztapalapa]]
+| Paso
+| Superficie
+|'''Otros servicios'''
+* [[Archivo:Movilidad_Integrada_(logo)_Red_de_Transporte_de_Pasajeros.svg|15x15px]] Líneas: 162-B, 163, 163-A, 163-B, 164, 166, 167
+* [[Archivo:Movilidad_Integrada_(logo)_Red_de_Autobuses_de_la_CDMX.svg|15x15px]] Ruta 9-D
+|-
+| '''[[Peñón Viejo (estación)|Peñón Viejo]]'''
+| Glifo azteca de un cerro
+| 12 de agosto de 1991
+| [[Iztapalapa]]
+| Paso
+| Superficie
+|'''Otros servicios'''
+* [[Archivo:Movilidad_Integrada_(logo)_Red_de_Transporte_de_Pasajeros.svg|15x15px]] Líneas: 162-B, 163, 163-A, 163-B, 164, 166, 167
+|-
+| '''[[Acatitla (estación)|Acatitla]]'''
+| Cañaveral
+| 12 de agosto de 1991
+| [[Iztapalapa]]
+| Paso
+| Superficie
+|'''Otros servicios'''
+* [[Archivo:Movilidad_Integrada_(logo)_Red_de_Transporte_de_Pasajeros.svg|15x15px]] Líneas: 162-B, 163, 163-A, 163-B, 164, 166, 167
+|-
+| '''[[Santa Marta (estación)|Santa Marta]]'''
+| Silueta de [[Marta de Betania|Santa Marta de Betania]]
+| 12 de agosto de 1991
+| [[Iztapalapa]]
+| Paso
+| Superficie
+| '''Otros servicios'''
+* [[Archivo:Movilidad_Integrada_(logo)_Órgano_Regulador_de_Transporte_(CETRAM).svg|15x15px]] CETRAM Santa Marta
+* [[Archivo:Logo del Cablebús.svg|15px]] [[Archivo:CablebúsCDMX Línea 2.svg|15px]] Santa Marta
+* [[Archivo:Movilidad_Integrada_(logo)_Red_de_Transporte_de_Pasajeros.svg|15x15px]] Líneas: 1-D, 52-C
+* [[Archivo:Logo_de_los_Servicio_de_Transportes_Eléctricos_de_la_Ciudad_de_México.svg|15x15px]] [[Archivo:Línea 10 del Trolebús de la Ciudad de México.svg|15x15px]] [[Archivo:Línea 11 del Trolebús de la Ciudad de México.svg|15x15px]] [[Santa Marta (estación de trolebús)|Santa Marta]]
+|-
+| '''[[Los Reyes (estación)|Los Reyes]]'''
+| Tres coronas
+| 12 de agosto de 1991
+| [[Municipio de La Paz (Estado de México)|La Paz]]
+| Paso
+| Superficie
+|
+|-
+| '''[[La Paz (estación del Metro de Ciudad de México)|La Paz]]'''
+| Paloma volando 
+| 12 de agosto de 1991
+| [[Municipio de La Paz (Estado de México)|La Paz]]
+| Terminal
+| Superficie
+|'''Otros servicios'''
+* [[Archivo:Movilidad_Integrada_(logo)_Órgano_Regulador_de_Transporte_(CETRAM).svg|15x15px]] CETRAM La Paz
+|}
+
+== Afluencia por estación ==
+De acuerdo con el registro del Metro de la Ciudad de México, la afluencia promedio de la Línea A durante el 2014<ref name="Afluencia">{{cita web|nombre1=Sistema de Transporte Colectivo|título=Afluencia total 2014|url=https://commons.wikimedia.org/wiki/File:Afluencia_Diaria_2014_-_Sistema_de_Transporte_Colectivo_Metro_Ciudad_de_M%C3%A9xico.pdf|idioma=español|fechaacceso=7 de marzo de 2015|urlarchivo=https://web.archive.org/web/20150403034721/https://commons.wikimedia.org/wiki/File:Afluencia_Diaria_2014_-_Sistema_de_Transporte_Colectivo_Metro_Ciudad_de_M%C3%A9xico.pdf|fechaarchivo=3 de abril de 2015}}</ref> fue la siguiente:
+
+{| class="wikitable" style="text-align:center"
+! Tipo de día!! Afluencia promedio
+|-
+| Día festivo || 90,740
+|-
+| Día laboral || 188,738
+|-
+| Fin de semana || 123,631
+|-
+| Anual || 167,770
+|}
+La siguiente tabla muestra cada una de las estaciones de la '''Línea A''', el total y el promedio de pasajeros diarios durante 2022.<ref>{{Cita web|url=https://metro.cdmx.gob.mx/operacion/mas-informacion/afluencia-de-estacion-por-linea|título=Afluencia de estación por línea 2022-23|fechaacceso=2023-01-27|apellido=CDMX|nombre=Metro|sitioweb=Metro CDMX|idioma=es}}</ref>
+{| class="wikitable"
+!Estación<ref>{{Cita web|url=https://metrocd.mx/linea-a/|título=Metro CDMX|fecha=22/4/2024}}</ref>
+!Tipo de estación
+!Ranking Local
+!Ranking General
+!Total de Pasajeros
+!A diario
+|-
+| align="center" |[[Pantitlán (estación)|Pantitlán]]
+| align="center" |Terminal / De correspondencia
+| align="center" |'''1°/10'''
+| align="center" |'''3°/175'''
+| align="center" |27,125,243
+| align="center" |74,315
+|-
+| align="center" |[[La Paz (estación del Metro de Ciudad de México)|La Paz]]
+| align="center" |Terminal
+| align="center" |'''2°/10'''
+| align="center" |'''13°/175'''
+| align="center" |13,185,905
+| align="center" |36,125
+|-
+| align="center" |[[Santa Marta (estación)|Santa Marta]]
+| align="center" |De paso
+| align="center" |'''3°/10'''
+| align="center" |'''17°/175'''
+| align="center" |11,469,310
+| align="center" |31,422
+|-
+| align="center" |[[Tepalcates (estación)|Tepalcates]]
+| align="center" |De paso
+| align="center" |'''4°/10'''
+| align="center" |'''41°/175'''
+| align="center" |7,449,534
+| align="center" |20,409
+|-
+| align="center" |[[Los Reyes (estación)|Los Reyes]]
+| align="center" |De paso
+| align="center" |'''5°/10'''
+| align="center" |'''58°/175'''
+| align="center" |6,187,144
+| align="center" |16,951
+|-
+| align="center" |[[Acatitla (estación)|Acatitla]]
+| align="center" |De paso
+| align="center" |'''6°/10'''
+| align="center" |'''73°/175'''
+| align="center" |5,570,877
+| align="center" |15,262
+|-
+| align="center" |[[Guelatao (estación)|Guelatao]]
+| align="center" |De paso
+| align="center" |'''7°/10'''
+| align="center" |'''84°/175'''
+| align="center" |5,190,309
+| align="center" |14,220
+|-
+| align="center" |[[Peñón Viejo (estación)|Peñón Viejo]]
+| align="center" |De paso
+| align="center" |'''8°/10'''
+| align="center" |'''96°/175'''
+| align="center" |4,421,246
+| align="center" |12,113
+|-
+| align="center" |[[Canal de San Juan (estación)|Canal de San Juan]]
+| align="center" |De paso
+| align="center" |'''9°/10'''
+| align="center" |'''105°/175'''
+| align="center" |4,134,819
+| align="center" |11,328
+|-
+| align="center" |[[Agrícola Oriental (estación)|Agrícola Oriental]]
+| align="center" |De paso
+| align="center" |'''10°/10'''
+| align="center" |'''124°/175'''
+| align="center" |3,350,796
+| align="center" |9,180
+|}
+
+== Material rodante ==
+La línea A ha tenido diferentes tipos de material rodante a lo largo de los años.
+
+* [[FM-86]]: 1991-presente
+* [[FM-95A]]: 1998-2020
+* [[FE-07]]: 2010-presente
+
+Actualmente, de los 390 trenes de la red del [[Metro de la Ciudad de México]], 17 se encuentran en servicio en la Línea A.
+
+Cabe mencionar que esta línea cuenta con una vía de enlace a los talleres Zaragoza, por la cual se introducen los trenes a ella, o para trasladarlos a dichos talleres en caso de ser necesario; sin embargo, esta no corre por medio de un túnel o plataforma reservada, sino que está situada a nivel de calle sobre la Calz. Ignacio Zaragoza; además, el mantenimiento de los trenes de esta línea se efectúa exclusivamente en los talleres de La Paz, siendo una de las únicas dos líneas del Metro que no cuentan con una vía de correspondencia propiamente dicha con otras líneas del sistema, seguida por la línea 12. Es, además, la única linea del sistema cuyas dos terminales cuentan solamente con dos andenes laterales y dos vías centrales.
+
+== Véase también ==
+* [[Metro de la Ciudad de México]]
+* [[Anexo:Líneas del Metro de Ciudad de México]]
+
+== Referencias ==
+{{Listaref|2}}
+
+{{Control de autoridades}}
+[[Categoría:Línea A del Metro de Ciudad de México| ]]

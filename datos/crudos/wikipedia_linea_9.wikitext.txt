@@ -1,0 +1,554 @@
+{{Ficha de transporte público
+|nombre          = Línea 9<br><small>Metro de la Ciudad de México</small>
+|logo            = MetroDF Línea 9.svg
+|color_fondo     = #512F2E
+|color_texto     = #ffffff
+|imagen          = Estación Pantitlán del Metro de la Ciudad de México 19.jpg
+|tamaño_imagen   = 300px
+
+|pie_imagen=Estación [[Pantitlán (estación)|Pantitlán]] de la línea 9.|ubicación       = [[Ciudad de México]]
+|área_abastecida = [[Miguel Hidalgo (Ciudad de México)|Miguel Hidalgo]] <br/>[[Cuauhtémoc (Ciudad de México)|Cuauhtémoc]] <br/>[[Venustiano Carranza (Ciudad de México)|Venustiano Carranza]] <br/>[[Iztacalco]]
+
+|tipo            = [[Metro (sistema de transporte)|Metro]] 
+|sistema         = Metro de la Ciudad de México
+|correspondencia=*{{FFCC|MMexico 3|M}} [[Centro Médico (estación)|Centro Médico]]<br>
+*{{FFCC|MMexico 4|M}} [[Jamaica (estación del Metro de Ciudad de México)|Jamaica]]<br>
+*{{FFCC|MMexico 1|M}} {{FFCC|MMexico 7|M}} [[Tacubaya (estación)|Tacubaya]]<br>
+*{{FFCC|MMexico 2|M}} {{FFCC|MMexico 8|M}} [[Chabacano (estación)|Chabacano]]<br>
+*{{FFCC|MMexico 1|M}} {{FFCC|MMexico 5|M}} {{FFCC|MMexico A|M}} [[Pantitlán (estación)|Pantitlán]]
+|inauguración    = 26 de agosto de 1987 <br> ({{edad|26|08|1987}})<br>{{small|([[Centro Médico (estación)|Centro Médico]]-[[Pantitlán (estación)|Pantitlán]])}}
+|inicio          = [[Tacubaya (estación)|Tacubaya]]
+|fin             = [[Pantitlán (estación)|Pantitlán]]
+|depósitos       = Talleres de Ticomán (conectando con trenes de las Líneas 3 y 9)
+
+|longitud        = 15.375 km
+|vías            = 2
+|estaciones      = 12
+|características = '''Sistema de rodaje:''' neumático<br/>'''Posición de estaciones:'''<br/>Túnel profundo {{small|(Tacubaya-Patriotismo)}}<br/>Cajón subterráneo {{small|(Chilpancingo-Mixiuhca)}}<br/>Viaducto Elevado {{small|(Velódromo-Pantitlán)}}
+
+|estatus='''En servicio'''<br>{{small|([[Tacubaya (estación)|Tacubaya]]-[[Pantitlán (estación)|Pantitlán]])}}
+|pasajeros       = 93&nbsp;742&nbsp;523 (2025)
+|flota           = [[NM-79]], [[NC-82]] y [[NM-83]]A y B<ref>{{cita web |url=http://www.metro.df.gob.mx/operacion/index.html |título=Copia archivada |fechaacceso=18 de enero de 2012 |urlarchivo=https://web.archive.org/web/20120128094737/http://www.metro.df.gob.mx/operacion/index.html |fechaarchivo=28 de enero de 2012 }}</ref>
+|operador        = Sistema de Transporte Colectivo
+| mapframe = {{switcher
+| <mapframe width="290" height="240" zoom="11" latitude="19.41" longitude="-99.13" align="center">
+[
+  {
+    "type": "ExternalData",
+    "service": "geoline",
+    "ids": "Q3239046",
+    "properties": {
+      "stroke": "#512F2E",
+      "stroke-width": 4
+    }
+  },
+  {
+    "type": "Feature",
+    "geometry": {
+      "type": "Point",
+      "coordinates": [-99.18792, 19.40121]
+    },
+    "properties": {
+      "title": "Tacubaya",
+      "marker-color": "#512F2E",
+      "marker-symbol": "rail-metro"
+    }
+  },
+  {
+    "type": "Feature",
+    "geometry": {
+      "type": "Point",
+      "coordinates": [-99.17875, 19.40604]
+    },
+    "properties": {
+      "title": "Patriotismo",
+      "marker-color": "#512F2E",
+      "marker-symbol": "rail-metro"
+    }
+  },
+  {
+    "type": "Feature",
+    "geometry": {
+      "type": "Point",
+      "coordinates": [-99.16853, 19.4059]
+    },
+    "properties": {
+      "title": "Chilpancingo",
+      "marker-color": "#512F2E",
+      "marker-symbol": "rail-metro"
+    }
+  },
+  {
+    "type": "Feature",
+    "geometry": {
+      "type": "Point",
+      "coordinates": [-99.15603, 19.40648]
+    },
+    "properties": {
+      "title": "Centro Médico",
+      "marker-color": "#512F2E",
+      "marker-symbol": "rail-metro"
+    }
+  },
+  {
+    "type": "Feature",
+    "geometry": {
+      "type": "Point",
+      "coordinates": [-99.14444, 19.40714]
+    },
+    "properties": {
+      "title": "Lázaro Cárdenas",
+      "marker-color": "#512F2E",
+      "marker-symbol": "rail-metro"
+    }
+  },
+  {
+    "type": "Feature",
+    "geometry": {
+      "type": "Point",
+      "coordinates": [-99.13402, 19.4085]
+    },
+    "properties": {
+      "title": "Chabacano",
+      "marker-color": "#512F2E",
+      "marker-symbol": "rail-metro"
+    }
+  },
+  {
+    "type": "Feature",
+    "geometry": {
+      "type": "Point",
+      "coordinates": [-99.12245, 19.4091]
+    },
+    "properties": {
+      "title": "Jamaica",
+      "marker-color": "#512F2E",
+      "marker-symbol": "rail-metro"
+    }
+  },
+  {
+    "type": "Feature",
+    "geometry": {
+      "type": "Point",
+      "coordinates": [-99.11264, 19.40836]
+    },
+    "properties": {
+      "title": "Mixiuhca",
+      "marker-color": "#512F2E",
+      "marker-symbol": "rail-metro"
+    }
+  },
+  {
+    "type": "Feature",
+    "geometry": {
+      "type": "Point",
+      "coordinates": [-99.10315, 19.40854]
+    },
+    "properties": {
+      "title": "Velódromo",
+      "marker-color": "#512F2E",
+      "marker-symbol": "rail-metro"
+    }
+  },
+  {
+    "type": "Feature",
+    "geometry": {
+      "type": "Point",
+      "coordinates": [-99.09134, 19.40847]
+    },
+    "properties": {
+      "title": "Ciudad Deportiva",
+      "marker-color": "#512F2E",
+      "marker-symbol": "rail-metro"
+    }
+  },
+  {
+    "type": "Feature",
+    "geometry": {
+      "type": "Point",
+      "coordinates": [-99.08247, 19.40723]
+    },
+    "properties": {
+      "title": "Puebla",
+      "marker-color": "#512F2E",
+      "marker-symbol": "rail-metro"
+    }
+  },
+  {
+    "type": "Feature",
+    "geometry": {
+      "type": "Point",
+      "coordinates": [-99.0723, 19.41537]
+    },
+    "properties": {
+      "title": "Pantitlán",
+      "marker-color": "#512F2E",
+      "marker-symbol": "rail-metro"
+    }
+  }
+]
+</mapframe>
+| Mostrar mapa interactivo
+| {{Routemap
+|title=Línea 9 del Metro de la Ciudad de México
+|title-color=#FFFFFF
+|title-bg=#512F2E
+|legend=metro
+|map=
+[[Archivo:MetroDF Línea 1.svg|15px|link=Línea 1 del Metro de la Ciudad de México]] [[Archivo:MetroDF Línea 7.svg|15px|link=Línea 7 del Metro de la Ciudad de México]]! !uKINTa~~[[Tacubaya (estación)|Tacubaya]]
+utHST~~[[Patriotismo (estación)|Patriotismo]]
+utHST~~[[Chilpancingo (estación)|Chilpancingo]]
+[[Archivo:MetroDF Línea 3.svg|15px|link=Línea 3 del Metro de la Ciudad de México]]! !utINT~~[[Centro Médico (estación)|Centro Médico]]
+utHST~~[[Lázaro Cárdenas (estación del Metro de la Ciudad de México)|Lázaro Cárdenas]]
+[[Archivo:MetroDF Línea 2.svg|15px|link=Línea 2 del Metro de la Ciudad de México]] [[Archivo:MetroDF Línea 8.svg|15px|link=Línea 8 del Metro de la Ciudad de México]]! !utINT~~[[Chabacano (estación)|Chabacano]]
+[[Archivo:MetroDF Línea 4.svg|15px|link=Línea 4 del Metro de la Ciudad de México]]! !utINT~~[[Jamaica (estación)|Jamaica]]
+utHST~~[[Mixiuhca (estación)|Mixiuhca]]
+uhHSTa~~[[Velódromo (estación)|Velódromo]]
+uhHST~~[[Ciudad Deportiva (estación)|Ciudad Deportiva]]
+uhHST~~[[Puebla (estación)|Puebla]]
+uhKINTe~~[[Pantitlán (estación)|Pantitlán]]
+}}
+| Mostrar esquema
+}}
+|líneas_relacionadas = {{FFCC|MMexico 1|M}} {{FFCC|MMexico 2|M}} {{FFCC|MMexico 3|M}} {{FFCC|MMexico 4|M}} {{FFCC|MMexico 5|M}} {{FFCC|MMexico 6|M}} {{FFCC|MMexico 7|M}} {{FFCC|MMexico 8|M}} {{FFCC|MMexico 12|M}}  {{FFCC|MMexico A|M}} {{FFCC|MMexico B|M}}
+|ampliación='''1 Ampliación'''
+29 de agosto de 1988 <br> ({{edad|29|08|1988}})<br>{{small|([[Centro Médico (estación)|Centro Médico]]-[[Tacubaya (estación)|Tacubaya]])}}
+|anterior=[[Línea 7 del Metro de la Ciudad de México|Línea 7]]<br/>{{small|(1984-1988)}}
+|siguiente=[[Línea A del Metro de la Ciudad de México|Línea A]]<br/>{{small|(1991)}}
+}}
+
+La '''Línea 9''' del [[Metro de la Ciudad de México]] es una de las doce [[Anexo:Líneas del Metro de la Ciudad de México|líneas del Metro]] de la [[Ciudad de México|capital de México]]. Fue inaugurada el 26 de agosto de 1987 y es la octava línea en incorporarse al sistema. Está integrada por 12 estaciones y tiene 15.3 kilómetros de longitud que abarcan las alcaldías [[Miguel Hidalgo (Ciudad de México)|Miguel Hidalgo]], [[Cuauhtémoc (Ciudad de México)|Cuauhtémoc]], [[Venustiano Carranza (Ciudad de México)|Venustiano Carranza]] e [[Iztacalco]]. Tiene correspondencia con ocho líneas del Metro y su color distintivo es el [[Café (color)|café]].<ref name="Metro">{{Cita web|url=https://www.metro.cdmx.gob.mx/la-red/linea-9|título=Línea 9|fechaacceso=2023-12-13|sitioweb=Metro de la Ciudad de México}}</ref> En 2025 la línea fue usada por 93.7 millones de pasajeros.<ref>{{Cita web|url=https://metro.cdmx.gob.mx/operacion/mas-informacion/afluencia-de-estacion-por-linea|título=Afluencia de estación por línea 2022-2023|fechaacceso=5 de julio de 2023|apellido=|nombre=|sitioweb=|idioma=}}</ref>
+
+== Historia ==
+=== Construcción ===
+La línea 9 fue inaugurada el 26 de agosto de 1987. Estaba integrada originalmente por nueve estaciones en el tramo [[Centro Médico (estación)|Centro Médico]]-[[Pantitlán (estación)|Pantitlán]] y por 11.6 kilómetros de longitud.<ref name="Metro" />  El plan original contemplaba una décima estación, denominada «Asturias», ubicada entre las estaciones [[Jamaica (estación del Metro de Ciudad de México)|Jamaica]] y [[Chabacano (estación)|Chabacano]], la cual fue cancelada debido a oposición vecinal.<ref name="Chilango">{{Cita web|url=https://www.chilango.com/general/estaciones-no-construidas-del-metro/|título=Estaciones no construidas del Metro|fechaacceso=2023-12-13|fecha=2015-07-27|sitioweb=chilango}}</ref>
+
+Al año siguiente, el 29 de agosto de 1988, fue inaugurada su ampliación al poniente, incorporando tres estaciones adicionales y fijando a la estación [[Tacubaya (estación)|Tacubaya]] como su terminal poniente. Con esta expansión, la línea completó 15.6 kilómetros, de los cuales 13 kilómetros son de servicio y 2.6 kilómetros para maniobras.<ref name="Metro" /> El plan original de la línea contemplaba una ampliación hasta la estación [[Observatorio (estación del Metro de Ciudad de México)|Observatorio]] de la [[Línea 1 del Metro de la Ciudad de México|línea 1]], la cual no fue llevada a cabo.<ref name="Chilango" />
+
+=== Proyecto de expansión a Observatorio ===
+En febrero de 2014 el [[Jefe de Gobierno de Ciudad de México|Jefe de Gobierno]] del Distrito Federal, [[Miguel Ángel Mancera]], anunció la propuesta de ampliar la línea 9 hacia el poniente, con la incorporación de la estación [[Observatorio (estación del Metro de Ciudad de México)|Observatorio]], dónde tendría correspondencia con la [[Línea 1 del Metro de la Ciudad de México|línea 1 del Metro]]. La intención de la propuesta era convertir la estación en el [[Centros de transferencia modal|Centro de transferencia modal]] «más grande del Distrito Federal».<ref>{{Cita web|url=https://www.maspormas.com/cdmx/linea-9-del-metro-hasta-observatorio/|título=Línea 9 del metro ¿hasta Observatorio?|fechaacceso=2023-12-13|apellido=Redacción|fecha=2014-02-24|sitioweb=Máspormás|idioma=es-ES}}</ref>
+
+El 27 de mayo de 2017 se hizo oficial el proyecto de ampliación de la línea 9, así como la extensión de la [[Línea 12 del Metro de la Ciudad de México|línea 12]] también hacia la estación Observatorio.<ref>http://www.eluniversal.com.mx/articulo/metropoli/cdmx/2017/05/27/mancera-confirma-ampliacion-de-l9-del-metro-observatorio</ref> El plan contemplaba que las líneas 1 y 9 compartieran túneles para poder intercambiar trenes de acuerdo a la demanda de cada línea.<ref>{{Cita web|url=https://www.fonadin.gob.mx/fni2/fe41/|título=Ampliación de la Línea 9 del Metro de la Ciudad de México – Fonadin2|fechaacceso=2023-12-13|idioma=es-MX}}</ref> En agosto de 2017 se emitió la licitación para realizar el estudio de obra para llevar a cabo la expansión, para el cual se asignaron $155 millones de pesos. El gobierno esperaba tener listo los estudios para llevar a cabo la expansión para el 30 de junio de 2018.<ref>{{Cita web|url=https://www.eleconomista.com.mx/politica/Consorcio-gana-contrato-de-estudios-para-ampliar-la-Linea-9-del-Metro-20170911-0048.html|título=Consorcio gana contrato de estudios para ampliar la Línea 9 del Metro|fechaacceso=12 de diciembre de 2023|fecha=11 de septiembre de 2017|editorial=[[El Economista (México)|El Economista]]}}</ref> Sin embargo, nunca se licitó el trabajo de construcción de la ampliación, de forma que nunca se ejecutó la obra.<ref>{{Cita web|url=https://www.bnamericas.com/es/noticias/mexico-lanza-tercera-licitacion-por-terminal-observatorio|título=México lanza tercera licitación por terminal Observatorio|fechaacceso=2023-12-13|sitioweb=BNamericas.com}}</ref>
+
+=== Rehabilitación de 2021 ===
+En marzo de 2021, la [[jefe de Gobierno de la Ciudad de México|jefa de Gobierno de la Ciudad de México]], [[Claudia Sheinbaum]], anunció la suspensión provisional del servicio desde el 27 de marzo al 11 de abril del mismo año para llevar a cabo tareas de mantenimiento en el sector del viaducto elevado de la línea 9, que corresponde a las estaciones [[Pantitlán (estación)|Pantitlán]], [[Puebla (estación)|Puebla]], [[Ciudad Deportiva (estación)|Ciudad Deportiva]] y [[Velódromo (estación)|Velódromo]]; esta última estación servirá como terminal provisional de la línea 9 en tanto se realizan los trabajos de mantenimiento correspondientes.<ref>https://www.elfinanciero.com.mx/cdmx/ojo-cerraran-3-estaciones-de-la-linea-9-del-metro-habra-transporte-gratuito/</ref><ref>https://www.jornada.com.mx/notas/2021/03/19/capital/cerraran-tres-estaciones-de-la-linea-9-del-metro-por-obras-de-mantenimiento/</ref>
+
+El mantenimiento tuvo como finalidad corregir el perfil y trazo de las vías, los cuales se han visto afectados por el hundimiento de las columnas que sostienen el cajón de vías elevado; se plantean las siguientes acciones a ejecutar:
+
+* Desmantelar por completo el sistema de rodamiento de los trenes (vías, barras guías electrificadas y balasto), para posteriormente colocar un relleno ligero de concreto
+* Nivelar las vías y corregir el perfil del cajón elevado para eliminar la presencia de vados.
+
+El servicio en el tramo suspendido reanudó operaciones el 7 de abril de 2021, anticipándose a la fecha oficial del 12 de abril; el Sistema de Transporte Colectivo argumentó que fue "''por un cumplimiento eficaz de los trabajos de mantenimiento''" que se pudo reducir la fecha de apertura de las estaciones.<ref>https://heraldodemexico.com.mx/nacional/2021/4/7/metro-concluye-de-manera-anticipada-trabajos-en-la-linea-9-las-12-estaciones-operan-con-normalidad-280988.html</ref>
+
+Mientras duró la rehabilitación del sector elevado de la línea 9, el servicio fue apoyado de manera provisional y gratuita con 20 autobuses de la [[Red de Transporte de Pasajeros de la Ciudad de México]] desde la estación Pantitlán a la estación Velódromo. Adicionalmente, se habilitó una alternativa más para agilizar el servicio y reducir la saturación en la terminal Pantitlán, se habilitó el recorrido del transporte de apoyo con RTP en la estación [[Hangares (estación)|Hangares]] de la [[Línea 5 del Metro de la Ciudad de México|línea 5]] para continuar el recorrido a Pantitlán. En esta alternativa los usuarios no pagaron un nuevo pasaje por el ingreso a la estación Hangares y con dicha alternativa se esperaba reducir el tiempo de traslado a 12 minutos.<ref>https://www.metro.cdmx.gob.mx/comunicacion/nota/stc-implementa-una-alternativa-mas-de-transporte-para-usuarios-de-la-linea-9</ref>
+
+En diciembre de 2023, ante un hundimiento diferencial de aproximadamente 80 centímetros detectado en el tramo elevado de la línea, el Gobierno de la Ciudad de México cerró las estaciones Pantitlán, Puebla y Ciudad Deportiva a partir del 17 de diciembre para realizar una nueva renivelación de vías, que incluyó el retiro y la sustitución de las trabes de concreto del tramo.<ref>{{Cita web|url=https://www.eluniversal.com.mx/metropoli/linea-9-todo-lo-que-tienes-que-saber-sobre-el-cierre-de-estaciones-alternativas-y-hasta-cuando-durara/|título=Línea 9: todo lo que tienes que saber sobre el cierre de estaciones, alternativas y hasta cuándo durará|fechaacceso=4 de agosto de 2026|fecha=17 de diciembre de 2023|sitioweb=El Universal}}</ref> Si bien la reapertura se anunció originalmente para mayo de 2024, la obra sufrió varios retrasos, entre ellos trabajos adicionales para reforzar la plataforma de arribo a la terminal Pantitlán, por lo que se extendió hasta el 10 de septiembre de 2024, fecha en la que se restableció el servicio en la totalidad de la línea tras casi nueve meses de cierre.<ref>{{Cita web|url=https://www.excelsior.com.mx/comunidad/reabre-metro-cdmx-linea-9-totalidad-tramo-pantitlan-cd-deportiva-funciona/1673019|título=Reabren Metro CDMX Línea 9 en su totalidad; tramo Pantitlán-Cd Deportiva ya funciona|fechaacceso=4 de agosto de 2026|fecha=10 de septiembre de 2024|sitioweb=Excélsior}}</ref><ref>{{Cita web|url=https://www.chilango.com/noticias/transporte/linea-9-del-metro-reabre-hasta-pantitlan/|título=Línea 9 del Metro reabre hasta Pantitlán|fechaacceso=4 de agosto de 2026|sitioweb=Chilango}}</ref> Durante el cierre se ofreció transporte alternativo y gratuito mediante unidades de RTP y una ampliación del servicio de Trolebús entre las líneas afectadas.
+
+== Estaciones ==
+{| class="wikitable col7izq" width=100% style="text-align:center; font-size:90% "
+! width=15%|Estación<ref>{{cita web |url=https://www.metro.cdmx.gob.mx/la-red/linea-9 |título=Línea 9 del Metro de la Ciudad de México |fecha=2022 |fechaacceso=1 de agosto de 2022 |editorial=[[Metro de la Ciudad de México]] }}</ref>
+! width=10%|Iconografía
+! width=15%|Inauguración
+! width=10%|Alcaldía
+! width=10%|Tipo de estación
+! width=10%|Construcción
+! width=30%|Conexiones
+|-
+| '''[[Tacubaya (estación)|Tacubaya]]'''
+| Cántaro
+| 29 de agosto de 1988
+| [[Miguel Hidalgo (Ciudad de México)|Miguel Hidalgo]]
+| Terminal de correspondencia
+| Túnel profundo
+| '''Correspondencia'''
+* [[Archivo:MetroDF_Línea_1.svg|15x15px]] [[Línea 1 del Metro de la Ciudad de México|Línea 1]]
+* [[Archivo:MetroDF_Línea_7.svg|15x15px]] [[Línea 7 del Metro de la Ciudad de México|Línea 7]]
+
+'''Otros servicios'''
+
+* [[Archivo:Movilidad_Integrada_(logo)_Órgano_Regulador_de_Transporte_(CETRAM).svg|15x15px]] CETRAM Tacubaya
+* [[Archivo:Movilidad_Integrada_(logo)_Metrobús_de_la_CDMX.svg|15x15px]] [[Archivo:Mexico_City_Metrobús_Line_2_icon.svg|15x15px]] Tacubaya
+* [[Archivo:Movilidad_Integrada_(logo)_Metrobús_de_la_CDMX.svg|15x15px]] [[Archivo:Mexico_City_Metrobús_Line_7_icon.svg|15x15px]] Alameda Tacubaya
+* [[Archivo:Movilidad_Integrada_(logo)_EcoBici.svg|15x15px]] Alquiler de Ecobici <small>(a distancia)</small>
+* [[Archivo:Movilidad_Integrada_(logo)_Red_de_Transporte_de_Pasajeros.svg|15x15px]] Líneas: 110, 110-B, 110-C, 112, 113-B, 115, 118, 119, [[Línea 200 (RTP)|200]]
+* [[Archivo:Movilidad_Integrada_(logo)_Red_de_Autobuses_de_la_CDMX.svg|15x15px]] Rutas: 1-B, 9-C, 9-E, 21-A
+|-
+| '''[[Patriotismo (estación)|Patriotismo]]'''
+| [[Bandera de México]]
+| 29 de agosto de 1988
+| [[Miguel Hidalgo (Ciudad de México)|Miguel Hidalgo]] y [[Cuauhtémoc (Ciudad de México)|Cuauhtémoc]]
+| De paso
+| Subterráneo y Túnel profundo
+| '''Otros servicios'''
+* [[Archivo:Movilidad_Integrada_(logo)_EcoBici.svg|15x15px]] Alquiler de Ecobici
+* [[Archivo:Movilidad Integrada (logo) Metrobús de la CDMX.svg|15px]] [[Archivo:Mexico City Metrobús Line 2 icon.svg|15px]] Patriotismo
+* [[Archivo:Movilidad_Integrada_(logo)_Red_de_Transporte_de_Pasajeros.svg|15x15px]] Rutas: 13-A, 115-A, 200
+* [[Archivo:Movilidad_Integrada_(logo)_Red_de_Autobuses_de_la_CDMX.svg|15x15px]] Rutas: 9-C, 9-E, 21-A
+|-
+| '''[[Chilpancingo (estación)|Chilpancingo]]'''
+| Avispa
+| 29 de agosto de 1988
+| [[Cuauhtémoc (Ciudad de México)|Cuauhtémoc]]
+| De paso
+| Subterráneo
+| '''Otros servicios'''
+* [[Archivo:Movilidad_Integrada_(logo)_EcoBici.svg|15x15px]] Alquiler de Ecobici
+* [[Archivo:Movilidad Integrada (logo) Metrobús de la CDMX.svg|15px]] [[Archivo:Mexico City Metrobús Line 1 icon.svg|15px]] Chilpancingo
+* [[Archivo:Movilidad_Integrada_(logo)_Red_de_Autobuses_de_la_CDMX.svg|15x15px]] Rutas: 9-C, 9-E
+|-
+| '''[[Centro Médico (estación)|Centro Médico]]'''
+| [[Caduceo]]
+| 26 de agosto de 1987
+| [[Cuauhtémoc (Ciudad de México)|Cuauhtémoc]]
+| De correspondencia
+| Subterráneo
+| '''Correspondencia'''
+* [[Archivo:MetroDF_Línea_3.svg|15x15px]] [[Línea 3 del Metro de la Ciudad de México|Línea 3]]
+'''Otros servicios'''
+* [[Archivo:Movilidad_Integrada_(logo)_EcoBici.svg|15x15px]] Alquiler de Ecobici
+* [[Archivo:Movilidad_Integrada_(logo)_Metrobús_de_la_CDMX.svg|15x15px]] [[Archivo:Mexico_City_Metrobús_Line_3_icon.svg|15x15px]] Centro Médico
+* [[Archivo:Movilidad_Integrada_(logo)_Red_de_Autobuses_de_la_CDMX.svg|15x15px]] Rutas: 9-C, 9-E
+|-
+| '''[[Lázaro Cárdenas (estación del Metro de la Ciudad de México)|Lázaro Cárdenas]]'''
+| Busto de [[Lázaro Cárdenas]]
+| 26 de agosto de 1987
+| [[Cuauhtémoc (Ciudad de México)|Cuauhtémoc]]
+| De paso
+| Subterráneo
+| '''Otros servicios'''
+* [[Archivo:Logo de los Servicio de Transportes Eléctricos de la Ciudad de México.svg|15px]] [[Archivo:Línea 1 del Trolebús de la Ciudad de México.svg|15px]] Lázaro Cárdenas
+* [[Archivo:Movilidad_Integrada_(logo)_Red_de_Autobuses_de_la_CDMX.svg|15x15px]] Rutas: 9-A, 9-C
+|-
+| '''[[Chabacano (estación)|Chabacano]]'''
+| [[Prunus armeniaca|Chabacano]]
+| 26 de agosto de 1987
+| [[Cuauhtémoc (Ciudad de México)|Cuauhtémoc]]
+| De correspondencia
+| Subterráneo
+| '''Correspondencia'''
+* [[Archivo:MetroDF Línea 2.svg|15px]] [[Línea 2 del Metro de la Ciudad de México|Línea 2]]
+* [[Archivo:MetroDF Línea 8.svg|15px]] [[Línea 8 del Metro de la Ciudad de México|Línea 8]]
+'''Otros servicios'''
+* [[Archivo:Movilidad_Integrada_(logo)_Red_de_Transporte_de_Pasajeros.svg|15x15px]] Rutas: 2-A, 31-B, 33, 111-A, 145-A
+* [[Archivo:Movilidad_Integrada_(logo)_Red_de_Autobuses_de_la_CDMX.svg|15x15px]] Rutas: 9-C, 9-E, 14-A, 17-C, 17-H, 17-I
+|-
+| '''[[Jamaica (estación del Metro de Ciudad de México)|Jamaica]]'''
+| Mazorca
+| 26 de agosto de 1987
+| [[Venustiano Carranza (Ciudad de México)|Venustiano Carranza]]
+| De correspondencia
+| Subterráneo
+| '''Correspondencia'''
+* [[Archivo:MetroDF Línea 4.svg|15px]] [[Línea 4 del Metro de la Ciudad de México|Línea 4]]
+'''Otros servicios'''
+* [[Archivo:Logo de los Servicio de Transportes Eléctricos de la Ciudad de México.svg|15x15px]] [[Archivo:Línea_2_del_Trolebús_de_la_Ciudad_de_México.svg|15x15px]] Jamaica
+* [[Archivo:Movilidad_Integrada_(logo)_Red_de_Transporte_de_Pasajeros.svg|15x15px]] Ruta 37
+|-
+| '''[[Mixiuhca (estación)|Mixiuhca]]'''
+| Mujer con un niño
+| 26 de agosto de 1987
+| [[Venustiano Carranza (Ciudad de México)|Venustiano Carranza]]
+| De paso
+| Subterráneo
+| '''Otros servicios'''
+* [[Archivo:Movilidad Integrada (logo) Metrobús de la CDMX.svg|15px]] [[Archivo:Mexico City Metrobús Line 5 icon.svg|15px]] Mixiuhca
+* [[Archivo:Logo de los Servicio de Transportes Eléctricos de la Ciudad de México.svg|15px]] [[Archivo:Línea 2 del Trolebús de la Ciudad de México.svg|15px]] Mixiuhca
+* [[Archivo:Movilidad_Integrada_(logo)_Red_de_Autobuses_de_la_CDMX.svg|15x15px]] Rutas: 9-C, 9-E, 14-A
+|-
+| '''[[Velódromo (estación)|Velódromo]]'''
+| Ciclista
+| 26 de agosto de 1987
+| [[Venustiano Carranza (Ciudad de México)|Venustiano Carranza]] e [[Iztacalco]]
+| De paso
+| Elevado
+| '''Otros servicios'''
+* [[Archivo:Logo de los Servicio de Transportes Eléctricos de la Ciudad de México.svg|15px]] [[Archivo:Línea 2 del Trolebús de la Ciudad de México.svg|15px]] Velódromo
+* [[Archivo:Movilidad_Integrada_(logo)_Red_de_Autobuses_de_la_CDMX.svg|15x15px]] Rutas: 9-E, 14-A
+|-
+| '''[[Ciudad Deportiva (estación)|Ciudad Deportiva]]'''
+| [[Juego de pelota mesoamericano|Jugador de Pelota Mesoamericano]]
+| 26 de agosto de 1987
+| [[Venustiano Carranza (Ciudad de México)|Venustiano Carranza]] e [[Iztacalco]]
+| De paso
+| Elevado
+| '''Otros servicios'''
+* [[Archivo:Logo de los Servicio de Transportes Eléctricos de la Ciudad de México.svg|15px]] [[Archivo:Línea 2 del Trolebús de la Ciudad de México.svg|15px]] Ciudad Deportiva
+* [[Archivo:Movilidad_Integrada_(logo)_Red_de_Autobuses_de_la_CDMX.svg|15x15px]] Ruta 9-E
+|-
+| '''[[Puebla (estación)|Puebla]]'''
+| Escudo de la [[Ciudad de Puebla]]
+| 26 de agosto de 1987
+| [[Venustiano Carranza (Ciudad de México)|Venustiano Carranza]] e [[Iztacalco]]
+| De paso
+| Elevado
+| '''Otros servicios'''
+* [[Archivo:Logo de los Servicio de Transportes Eléctricos de la Ciudad de México.svg|15px]] [[Archivo:Línea 2 del Trolebús de la Ciudad de México.svg|15px]] Puebla
+* [[Archivo:Movilidad_Integrada_(logo)_Red_de_Autobuses_de_la_CDMX.svg|15x15px]] Rutas: 11-B, 11-C, 19-F, 19-G
+|-
+| '''[[Pantitlán (estación)|Pantitlán]]'''
+| Dos banderas
+| 26 de agosto de 1987
+| [[Venustiano Carranza (Ciudad de México)|Venustiano Carranza]] e [[Iztacalco]]
+| Terminal de correspondencia
+| Elevado
+| '''Correspondencia'''
+* [[Archivo:MetroDF_Línea_1.svg|15x15px]] [[Línea 1 del Metro de la Ciudad de México|Línea 1]]
+* [[Archivo:MetroDF Línea 5.svg|15px]] [[Línea 5 del Metro de la Ciudad de México|Línea 5]]
+* [[Archivo:MetroDF_Línea_A.svg|15x15px]] [[Línea A del Metro de la Ciudad de México|Línea A]]
+'''Otros servicios'''
+* [[Archivo:Movilidad_Integrada_(logo)_Órgano_Regulador_de_Transporte_(CETRAM).svg|15x15px]] CETRAM Pantitlán
+* [[Archivo:Movilidad_Integrada_(logo)_Metrobús_de_la_CDMX.svg|15x15px]] [[Archivo:Mexico_City_Metrobús_Line_4_icon.svg|15x15px]] Pantitlán
+* [[File:Logo_Mexibús_Movimex.png |15x15px|link=Mexibús]] [[Archivo:Mexibús_Line_III_logo.svg|15x15px]] Pantitlán
+* [[Archivo:Movilidad_Integrada_(logo)_Red_de_Transporte_de_Pasajeros.svg|15x15px]] Ruta 168
+* [[Archivo:Logo de los Servicio de Transportes Eléctricos de la Ciudad de México.svg|15x15px]] [[Archivo:Línea_2_del_Trolebús_de_la_Ciudad_de_México.svg|15x15px]] Pantitlán
+* [[Archivo:Movilidad_Integrada_(logo)_Red_de_Autobuses_de_la_CDMX.svg|15x15px]] Rutas: 11-B, 11-C, 19-F, 19-G
+|}
+
+=== Estaciones en construcción ===
+{| class="wikitable col7izq" width=100% style="text-align:center; font-size:90% "
+! width=15%|Estación
+! width=10%|Iconografía
+! width=15%|Inicio de construcción
+! width=10%|Ubicación
+! width=10%|Tipo de estación
+! width=10%|Construcción
+! width=30%|Conexiones
+|-
+| '''[[Observatorio (estación del Metro de la Ciudad de México)|Observatorio]]'''<ref>{{cita web |url=https://www.bnamericas.com/es/noticias/mexico-lanza-tercera-licitacion-por-terminal-observatorio |título= México lanza tercera licitación por terminal Observatorio |fecha=31 de marzo de 2022 |fechaacceso=20 de octubre de 2022 |editorial=BN Américas }}</ref>
+| Domo de un observatorio astronómico
+| marzo de 2016
+| [[Álvaro Obregón (Ciudad de México)|Álvaro Obregón]]
+| Terminal de correspondencia
+| Túnel Profundo
+|  '''Otros servicios'''
+* [[Archivo:Movilidad_Integrada_(logo)_Órgano_Regulador_de_Transporte_(CETRAM).svg|15x15px]] CETRAM Observatorio
+* [[Archivo:Bus-logo.svg|15x15px]] [[Terminal Central de Autobuses del Poniente]]
+* [[Archivo:Movilidad_Integrada_(logo)_Red_de_Autobuses_de_la_CDMX.svg|15x15px]] Ruta 21-D
+* Rutas 15, 24, 46, 47, 54, 57, 66, 76 y 116 de [[Microbús]]
+* Rutas 25 , 26 y 27 del Estado de México
+'''En construcción'''
+* [[Archivo:MetroDF_Línea_1.svg|15x15px]] [[Línea 1 del Metro de la Ciudad de México|Línea 1]]
+* [[Archivo:MetroDF_Línea_12.svg|15x15px]] [[Línea 12 del Metro de la Ciudad de México|Línea 12]]
+* [[Archivo:BSicon_BAHN.svg|15x15px]] [[El Insurgente]] [[Observatorio (estación del Tren Toluca-Valle de México)|Observatorio]]
+|}
+
+== Información técnica ==
+=== Afluencia por Estación ===
+La siguiente tabla muestra cada una de las estaciones de la '''Línea 9''', el total y el promedio de pasajeros diarios durante 2025.<ref>{{Cita web|url=https://metro.cdmx.gob.mx/operacion/mas-informacion/afluencia-de-estacion-por-linea|título=Afluencia de estación por línea 2022-23|fechaacceso=2023-01-27|apellido=CDMX|nombre=Metro|sitioweb=Metro CDMX|idioma=es}}</ref>
+{| class="wikitable"
+!Estación
+!Tipo de estación
+!Ranking Local
+!Ranking General
+!Total de Pasajeros
+!A diario
+|-
+| align="center" |[[Tacubaya (estación)|Tacubaya]]
+| align="center" |Terminal / De correspondencia
+| align="center" |'''1°/12'''
+| align="center" |'''4°/195'''
+| align="center" |21,600,409
+| align="center" |59,179
+|-
+| align="center" |[[Pantitlán (estación)|Pantitlán]]
+| align="center" |Terminal / De correspondencia
+| align="center" |'''2°/12'''
+| align="center" |'''8°/195'''
+| align="center" |16,260,300
+| align="center" |44,549
+|-
+| align="center" |[[Chilpancingo (estación)|Chilpancingo]]
+| align="center" |De paso
+| align="center" |'''3°/12'''
+| align="center" |'''10°/195'''
+| align="center" |13,386,721
+| align="center" |36,676
+|-
+| align="center" |[[Puebla (estación)|Puebla]]
+| align="center" |De paso
+| align="center" |'''4°/12'''
+| align="center" |'''35°/195'''
+| align="center" |9,267,334
+| align="center" |25,390
+|-
+| align="center" |[[Mixiuhca (estación)|Mixiuhca]]
+| align="center" |De paso
+| align="center" |'''5°/12'''
+| align="center" |'''57°/195'''
+| align="center" |7,006,397
+| align="center" |19,196
+|-
+| align="center" |[[Patriotismo (estación)|Patriotismo]]
+| align="center" |De paso
+| align="center" |'''6°/12'''
+| align="center" |'''82°/195'''
+| align="center" |5,927,230
+| align="center" |16,239
+|-
+| align="center" |[[Centro Médico (estación)|Centro Médico]]
+| align="center" |De correspondencia
+| align="center" |'''7°/12'''
+| align="center" |'''112°/195'''
+| align="center" |4,740,801
+| align="center" |12,988
+|-
+| align="center" |[[Jamaica (estación del Metro de Ciudad de México)|Jamaica]]
+| align="center" |De correspondencia
+| align="center" |'''8°/12'''
+| align="center" |'''135°/195'''
+| align="center" |3,862,824
+| align="center" |10,583
+|-
+| align="center" |[[Lázaro Cárdenas (estación del Metro de la Ciudad de México)|Lázaro Cárdenas]]
+| align="center" |De paso
+| align="center" |'''9°/12'''
+| align="center" |'''137°/195'''
+| align="center" |3,806,031
+| align="center" |10,427
+|-
+| align="center" |[[Velódromo (estación)|Velódromo]]
+| align="center" |De paso
+| align="center" |'''10°/12'''
+| align="center" |'''155°/195'''
+| align="center" |2,872,354
+| align="center" |7,869
+|-
+| align="center" |[[Chabacano (estación)|Chabacano]]
+| align="center" |De correspondencia
+| align="center" |'''11°/12'''
+| align="center" |'''160°/195'''
+| align="center" |2,763,641
+| align="center" |7,572
+|-
+| align="center" |[[Ciudad Deportiva (estación)|Ciudad Deportiva]]
+| align="center" |De paso
+| align="center" |'''12°/12'''
+| align="center" |'''174°/195'''
+| align="center" |2,248,481
+| align="center" |6,160
+|}
+
+=== Material rodante ===
+* Desde la Inauguración en 1987 se asignaron trenes [[MP-68]] provenientes de la Línea 1 para atender la demanda de usuarios
+* Para inicios de los 90´s la línea se utilizaron en servicio las siguientes formaciones [[MP-68]], [[NM-73A|NM-73]] y [[NM-79]] hasta 1996
+* Para 1996 el STC asignó el primer contrato de 26 trenes, rehabilitados por [[Bombardier Transportation México]] En el modelo [[MP-68|MP-68R93]] para cubrir la ruta Pantitlán-Tacubaya hasta la introducción de los [[NM-02]] de la Línea 2.
+* En 2004 los trenes NM-73A y NM-79 circularon en Línea 9, los trenes MP-68R93 rompió el límite de los 26 a 29 trenes que incrementaron la afluencia hasta 2008
+* Los trenes MP-68R93 y NM-73A Se reasignaron a las Líneas 5, 7 y B hasta el año 2008 cuando fueron sustituidos por los [[NC-82]].
+* A mediados de 2008 llegaron los trenes NC-82 provenientes de la Línea 5 para atender los usuarios años posteres cuando fueron traídos a la Línea 3 con total de 20 trenes que circulan actualmente
+* En la década de 2010 asignaron los 2 trenes modelo [[NM-83|NM-83B]] provenientes de la Línea 1 para aumentar los trenes de la flota
+* En 2019 Llegaron más [[NM-83|NM-83B]] provenientes de la línea 1 con la llegada de los [[NM-16]] debido por la demanda de afluencia 
+* En un futuro se espera con la llegada de los 30 Trenes CRRC de la Línea 1, la Línea 9 tendrá la flota de [[NM-83|NM-83A]], [[NM-83|NM-83B]] provenientes de línea 1, así para sacar los trenes NM-79 y los NC-82 circulen en líneas 6 y 7.
+
+=== Enlaces de servicio con otras líneas ===
+*''Con la Línea 3:'' Entre las estaciones Centro Médico y Lázaro Cárdenas, dirección Pantitlán (Cuenta con una fosa de pequeña revisión).
+*''Con la Línea 8 '' Entre las estaciones Chabacano y Jamaica, dirección Tacubaya.
+
+== Véase también ==
+* [[Metro de la Ciudad de México]]
+* [[Anexo:Líneas del Metro de Ciudad de México]]
+
+== Referencias ==
+{{Listaref|2}}
+
+{{Control de autoridades}}
+[[Categoría:Línea 9 del Metro de Ciudad de México| ]]

@@ -1,0 +1,946 @@
+{{Ficha de transporte público
+|nombre            = Línea 2<br><small>Metro de la Ciudad de México</small>
+|logo              = MetroDF Línea 2.svg
+|color_fondo       = #0068c5
+|color_texto       = #ffffff
+|imagen            = Metro de la Ciudad de México - 2.jpg
+|tamaño_imagen     = 300px
+|pie_imagen        = Tren saliendo de la línea 2 en la estación [[General Anaya (estación)|General Anaya]]
+
+|ubicación         = [[Ciudad de México]]<br>[[Estado de México]]
+|área_abastecida   = [[Naucalpan de Juárez]]<br/>[[Miguel Hidalgo (Ciudad de México)|Miguel Hidalgo]] <br/>[[Cuauhtémoc (Ciudad de México)|Cuauhtémoc]] <br/>[[Benito Juárez (Ciudad de México)|Benito Juárez]] <br/>[[Iztacalco]] <br/>[[Coyoacán]]
+
+|tipo              = [[Metro (sistema de transporte)|Metro]]
+|sistema           = [[Metro de la Ciudad de México]]
+|correspondencia   =
+*{{FFCC|MMexico 1|M}} [[Pino Suárez (estación del Metro de Ciudad de México)|Pino Suárez]]<br>
+*{{FFCC|MMexico 3|M}} [[Hidalgo (estación)|Hidalgo]]<br>
+*{{FFCC|MMexico 7|M}} [[Tacuba (estación)|Tacuba]]<br>
+*{{FFCC|MMexico 8|M}} [[Bellas Artes (estación del Metro de Ciudad de México)|Bellas Artes]]<br>
+*{{FFCC|MMexico 12|M}} [[Ermita (estación)|Ermita]]<br>
+*{{FFCC|MMexico 8|M}} {{FFCC|MMexico 9|M}} [[Chabacano (estación)|Chabacano]]<br>
+|inicio            = [[Cuatro Caminos (estación Metro de Ciudad de México)|Cuatro Caminos]]
+|fin               = [[Tasqueña (estación del Metro de Ciudad de México)|Tasqueña]]
+|depósitos         = Tasqueña 
+|inauguración      = 1 de agosto de 1970 <br> ({{edad|1|08|1970}})<br>{{small|([[Pino Suárez (estación del Metro de Ciudad de México)|Pino Suárez]]-[[Tasqueña (estación del Metro de Ciudad de México)|Tasqueña]])}}
+|ampliación        = '''2 ampliaciones'''
+* 14 de septiembre de 1970 <br> ({{edad|14|09|1970}})<br>{{small|([[Pino Suárez (estación del Metro de Ciudad de México)|Pino Suárez]]-[[Tacuba (estación)|Tacuba]])}}
+* 22 de agosto de 1984 <br> ({{edad|22|08|1984}})<br>{{small|([[Tacuba (estación)|Tacuba]]-[[Cuatro Caminos (estación del Metro de Ciudad de México)|Cuatro Caminos]])}}
+
+|estatus           = En servicio
+|pasajeros         = 214&nbsp;618&nbsp;130 (2025)
+|flota             = [[NM-02]]<ref>{{cita web |url=http://www.metro.df.gob.mx/operacion/index.html |título=Copia archivada |fechaacceso=18 de enero de 2012 |urlarchivo=https://web.archive.org/web/20120128094737/http://www.metro.df.gob.mx/operacion/index.html |fechaarchivo=28 de enero de 2012 }}</ref>
+|operador          = Sistema de Transporte Colectivo
+|longitud          = {{esd|23 431 m}}
+|vías              = 2
+|estaciones        = 24
+|características   = '''Sistema de rodaje:''' neumático<br/>'''Posición de estaciones:'''<br/>Superficie {{small|(Tasqueña-San Antonio Abad)}}<br/>Cajón subterráneo {{small|(Pino Suárez-Cuatro Caminos)}}
+| mapframe = {{switcher
+| <mapframe width="290" height="240" zoom="11" latitude="19.4064" longitude="-99.15823" align="center">
+[
+  {
+    "type": "ExternalData",
+    "service": "geoline",
+    "ids": "Q1152993",
+    "properties": {
+      "stroke": "#005EB8",
+      "stroke-width": 4
+    }
+  },
+  {
+    "type": "Feature",
+    "geometry": {
+      "type": "Point",
+      "coordinates": [-99.21597, 19.45956]
+    },
+    "properties": {
+      "title": "Cuatro Caminos",
+      "marker-color": "#0164A8",
+      "marker-symbol": "rail-metro"
+    }
+  },
+  {
+    "type": "Feature",
+    "geometry": {
+      "type": "Point",
+      "coordinates": [-99.20306, 19.45868]
+    },
+    "properties": {
+      "title": "Panteones",
+      "marker-color": "#0164A8",
+      "marker-symbol": "rail-metro"
+    }
+  },
+  {
+    "type": "Feature",
+    "geometry": {
+      "type": "Point",
+      "coordinates": [-99.18821, 19.4594]
+    },
+    "properties": {
+      "title": "Tacuba",
+      "marker-color": "#0164A8",
+      "marker-symbol": "rail-metro"
+    }
+  },
+  {
+    "type": "Feature",
+    "geometry": {
+      "type": "Point",
+      "coordinates": [-99.18147, 19.45721]
+    },
+    "properties": {
+      "title": "Cuitláhuac",
+      "marker-color": "#0164A8",
+      "marker-symbol": "rail-metro"
+    }
+  },
+  {
+    "type": "Feature",
+    "geometry": {
+      "type": "Point",
+      "coordinates": [-99.17547, 19.45285]
+    },
+    "properties": {
+      "title": "Popotla",
+      "marker-color": "#0164A8",
+      "marker-symbol": "rail-metro"
+    }
+  },
+  {
+    "type": "Feature",
+    "geometry": {
+      "type": "Point",
+      "coordinates": [-99.17185, 19.44926]
+    },
+    "properties": {
+      "title": "Colegio Militar",
+      "marker-color": "#0164A8",
+      "marker-symbol": "rail-metro"
+    }
+  },
+  {
+    "type": "Feature",
+    "geometry": {
+      "type": "Point",
+      "coordinates": [-99.16737, 19.44455]
+    },
+    "properties": {
+      "title": "Normal",
+      "marker-color": "#0164A8",
+      "marker-symbol": "rail-metro"
+    }
+  },
+  {
+    "type": "Feature",
+    "geometry": {
+      "type": "Point",
+      "coordinates": [-99.16068, 19.44193]
+    },
+    "properties": {
+      "title": "San Cosme",
+      "marker-color": "#0164A8",
+      "marker-symbol": "rail-metro"
+    }
+  },
+  {
+    "type": "Feature",
+    "geometry": {
+      "type": "Point",
+      "coordinates": [-99.1541, 19.43916]
+    },
+    "properties": {
+      "title": "Revolución",
+      "marker-color": "#0164A8",
+      "marker-symbol": "rail-metro"
+    }
+  },
+  {
+    "type": "Feature",
+    "geometry": {
+      "type": "Point",
+      "coordinates": [-99.14667, 19.4374]
+    },
+    "properties": {
+      "title": "Hidalgo",
+      "marker-color": "#0164A8",
+      "marker-symbol": "rail-metro"
+    }
+  },
+  {
+    "type": "Feature",
+    "geometry": {
+      "type": "Point",
+      "coordinates": [-99.14065, 19.43614]
+    },
+    "properties": {
+      "title": "Bellas Artes",
+      "marker-color": "#0164A8",
+      "marker-symbol": "rail-metro"
+    }
+  },
+  {
+    "type": "Feature",
+    "geometry": {
+      "type": "Point",
+      "coordinates": [-99.13713, 19.43557]
+    },
+    "properties": {
+      "title": "Allende",
+      "marker-color": "#0164A8",
+      "marker-symbol": "rail-metro"
+    }
+  },
+  {
+    "type": "Feature",
+    "geometry": {
+      "type": "Point",
+      "coordinates": [-99.13225, 19.4325]
+    },
+    "properties": {
+      "title": "Zócalo/Tenochtitlan",
+      "marker-color": "#0164A8",
+      "marker-symbol": "rail-metro"
+    }
+  },
+  {
+    "type": "Feature",
+    "geometry": {
+      "type": "Point",
+      "coordinates": [-99.1330, 19.4255]
+    },
+    "properties": {
+      "title": "Pino Suárez",
+      "marker-color": "#0164A8",
+      "marker-symbol": "rail-metro"
+    }
+  },
+  {
+    "type": "Feature",
+    "geometry": {
+      "type": "Point",
+      "coordinates": [-99.13456, 19.41603]
+    },
+    "properties": {
+      "title": "San Antonio Abad",
+      "marker-color": "#0164A8",
+      "marker-symbol": "rail-metro"
+    }
+  },
+  {
+    "type": "Feature",
+    "geometry": {
+      "type": "Point",
+      "coordinates": [-99.13564, 19.4091]
+    },
+    "properties": {
+      "title": "Chabacano",
+      "marker-color": "#0164A8",
+      "marker-symbol": "rail-metro"
+    }
+  },
+  {
+    "type": "Feature",
+    "geometry": {
+      "type": "Point",
+      "coordinates": [-99.1368, 19.4008]
+    },
+    "properties": {
+      "title": "Viaducto",
+      "marker-color": "#0164A8",
+      "marker-symbol": "rail-metro"
+    }
+  },
+  {
+    "type": "Feature",
+    "geometry": {
+      "type": "Point",
+      "coordinates": [-99.1379, 19.3951]
+    },
+    "properties": {
+      "title": "Xola",
+      "marker-color": "#0164A8",
+      "marker-symbol": "rail-metro"
+    }
+  },
+  {
+    "type": "Feature",
+    "geometry": {
+      "type": "Point",
+      "coordinates": [-99.1388, 19.3878]
+    },
+    "properties": {
+      "title": "Villa de Cortés",
+      "marker-color": "#0164A8",
+      "marker-symbol": "rail-metro"
+    }
+  },
+  {
+    "type": "Feature",
+    "geometry": {
+      "type": "Point",
+      "coordinates": [-99.14022, 19.3794]
+    },
+    "properties": {
+      "title": "Nativitas",
+      "marker-color": "#0164A8",
+      "marker-symbol": "rail-metro"
+    }
+  },
+  {
+    "type": "Feature",
+    "geometry": {
+      "type": "Point",
+      "coordinates": [-99.14158, 19.36979]
+    },
+    "properties": {
+      "title": "Portales",
+      "marker-color": "#0164A8",
+      "marker-symbol": "rail-metro"
+    }
+  },
+  {
+    "type": "Feature",
+    "geometry": {
+      "type": "Point",
+      "coordinates": [-99.1429, 19.3619]
+    },
+    "properties": {
+      "title": "Ermita",
+      "marker-color": "#0164A8",
+      "marker-symbol": "rail-metro"
+    }
+  },
+  {
+    "type": "Feature",
+    "geometry": {
+      "type": "Point",
+      "coordinates": [-99.14498, 19.3533]
+    },
+    "properties": {
+      "title": "General Anaya",
+      "marker-color": "#0164A8",
+      "marker-symbol": "rail-metro"
+    }
+  },
+  {
+    "type": "Feature",
+    "geometry": {
+      "type": "Point",
+      "coordinates": [-99.13966, 19.34375]
+    },
+    "properties": {
+      "title": "Tasqueña",
+      "marker-color": "#0164A8",
+      "marker-symbol": "rail-metro"
+    }
+  }
+]
+</mapframe>
+| Mostrar mapa interactivo
+| {{Routemap
+|title=Línea 2 del Metro de la Ciudad de México
+|title-color=#FFFFFF
+|title-bg=#0164A8
+|legend=metro
+|map=
+uKBHFa~~[[Cuatro Caminos (estación Metro de Ciudad de México)|Cuatro Caminos]]
+utBHF~~[[Panteones (estación)|Panteones]]
+[[Archivo:MetroDF Línea 7.svg|15px|link=Línea 7 del Metro de la Ciudad de México]]! !uCONTgq\utINT\uCONTfq~~ ~~[[Tacuba (estación)|Tacuba]]
+utBHF~~[[Cuitláhuac (estación)|Cuitláhuac]]
+utBHF~~[[Popotla (estación)|Popotla]]
+utBHF~~[[Colegio Militar (estación)|Colegio Militar]]
+utBHF~~[[Normal (estación)|Normal]]
+utBHF~~[[San Cosme (estación)|San Cosme]]
+utBHF~~[[Revolución (estación)|Revolución]]
+[[Archivo:MetroDF Línea 3.svg|15px|link=Línea 3 del Metro de la Ciudad de México]]! !uCONTgq\utINT\uCONTfq~~ ~~[[Hidalgo (estación)|Hidalgo]]
+[[Archivo:MetroDF Línea 8.svg|15px|link=Línea 8 del Metro de la Ciudad de México]]! !uCONTgq\utINT\uCONTfq~~ ~~[[Bellas Artes (estación del Metro de Ciudad de México)|Bellas Artes]]
+utBHF~~[[Allende (estación)|Allende]]
+utBHF~~[[Zócalo/Tenochtitlan (estación)|Zócalo/Tenochtitlan]]
+[[Archivo:MetroDF Línea 1.svg|15px|link=Línea 1 del Metro de la Ciudad de México]]! !uCONTgq\utINT\uCONTfq~~ ~~[[Pino Suárez (estación del Metro de Ciudad de México)|Pino Suárez]]
+utSTRe
+uHST~~[[San Antonio Abad (estación)|San Antonio Abad]]
+[[Archivo:MetroDF Línea 8.svg|15px|link=Línea 8 del Metro de la Ciudad de México]] [[Archivo:MetroDF Línea 9.svg|15px|link=Línea 9 del Metro de la Ciudad de México]]! !uCONTgq\uINT\uCONTfq~~ ~~[[Chabacano (estación)|Chabacano]]
+uHST~~[[Viaducto (estación)|Viaducto]]
+uHST~~[[Xola (estación)|Xola]]
+uHST~~[[Villa de Cortés (estación)|Villa de Cortés]]
+uHST~~[[Nativitas (estación)|Nativitas]]
+uHST~~[[Portales (estación del Metro de Ciudad de México)|Portales]]
+uTUNNEL1
+uTUNNEL1
+[[Archivo:MetroDF Línea 12.svg|15px|link=Línea 12 del Metro de la Ciudad de México]]! !uCONTgq\uINT\uCONTfq~~ ~~[[Ermita (estación)|Ermita]]
+uHST~~[[General Anaya (estación)|General Anaya]]
+uKBHFe~~[[Tasqueña (estación del Metro de Ciudad de México)|Tasqueña]]
+}}
+| Mostrar esquema
+}}
+|líneas_relacionadas =
+{{FFCC|MMexico 1|M}} {{FFCC|MMexico 3|M}} {{FFCC|MMexico 4|M}} {{FFCC|MMexico 5|M}} {{FFCC|MMexico 6|M}} {{FFCC|MMexico 7|M}} {{FFCC|MMexico 8|M}} {{FFCC|MMexico 9|M}} {{FFCC|MMexico 12|M}} {{FFCC|MMexico A|M}} {{FFCC|MMexico B|M}}
+
+|anterior=[[Línea 1 del Metro de la Ciudad de México|Línea 1]]<br/>{{small|(1969-1984)}}
+|siguiente=[[Línea 3 del Metro de la Ciudad de México|Línea 3]]<br/>{{small|(1970-1983)}}
+}}
+
+
+La '''Línea 2''' del [[Metro de la Ciudad de México]] es una de las doce [[Anexo:Líneas del Metro de la Ciudad de México|líneas del Metro]] de la [[Ciudad de México|capital de México]]. Fue inaugurada el 1 de agosto de 1970 y es la segunda línea en incorporarse al sistema. Está integrada por 24 estaciones y 23.431 kilómetros de vías. Abarca las alcaldías de [[Miguel Hidalgo (Ciudad de México)|Miguel Hidalgo]], [[Cuauhtémoc (Ciudad de México)|Cuauhtémoc]], [[Benito Juárez (Ciudad de México)|Benito Juárez]], [[Iztacalco]] y [[Coyoacán]] de la [[Ciudad de México]] y el municipio de [[Municipio de Naucalpan de Juárez|Naucalpan de Juárez]] en el [[Estado de México]]. Tiene correspondencia con seis líneas del Metro y su color distintivo es el azul rey.<ref>{{Cita web|url=https://metro.cdmx.gob.mx/la-red/linea-2|título=Línea 2|fechaacceso=2023-12-10|sitioweb=Metro de la Ciudad de México}}</ref> En 2025 fue la línea con mayor afluencia de la red, registrando un uso total de 214,618,130 pasajeros.<ref name="Sin_nombre-pEun-12">{{cita web|url=https://metro.cdmx.gob.mx/operacion/mas-informacion/afluencia-de-estacion-por-linea|título=Afluencia de estación por línea 2022-2023|fechaacceso=5 de julio de 2023|autor=|enlaceautor=|fecha=|sitioweb=|editor=|editorial=|idioma=|urlarchivo=|fechaarchivo=}}</ref>
+
+==Historia==
+=== Construcción e inicio de operaciones ===
+[[Archivo:Metro de la Ciudad de México 4.webm|miniaturadeimagen|derecha|Video de los trenes del metro en operación en la estación General Anaya de la Línea 2.]]
+La construcción de la línea 2 del Metro de la Ciudad de México estuvo contemplada en el proyecto inicial de la red, junto a la línea 1 y la 3.<ref>{{Cita web|url=http://www.gob.mx/agn/articulos/agn-recuerda-la-inauguracion-del-metro-via-el-nacional|título=AGN recuerda la inauguración del Metro, vía El Nacional|fechaacceso=2023-12-09|sitioweb=gob.mx|editorial=[[Archivo General de la Nación (México)|Archivo General de la Nación]]}}</ref> Fue planeada por el ingeniero [[Bernardo Quintana Arrioja]], fundador de [[Empresas ICA]]; financiada por el Departamento del Distrito Federal a través de un préstamo concedido por el gobierno francés; y fue encargada al Sistema de Transporte Colectivo, organismo público creado para administrar el metro.<ref>{{Cita noticia|título=La Ciudad de México y el Metro: historia de un amor trágico|url=https://www.washingtonpost.com/es/post-opinion/2021/05/10/metro-ciudad-de-mexico-historia-accidentes-linea-12/|periódico=Washington Post|fecha=2021-05-11|fechaacceso=2023-12-09|issn=0190-8286}}</ref><ref>{{Cita web|url=https://obras.expansion.mx/infraestructura/2022/07/19/metro-cdmx-quien-lo-construyo|título=¿A quién se le ocurrió? Esta persona fue quien construyó el Metro de la CDMX|fechaacceso=2023-12-09|fecha=2022-07-19|sitioweb=Obras}}</ref>
+
+El proyecto original empezaba en la zona de [[Tacuba]], al poniente de la ciudad, avanzaba por la [[Calzada México-Tacuba]] hasta llegar al [[Centro Histórico de la Ciudad de México]] para desviarse hacia el sur y terminar su recorrido en la [[Plaza Tlaxcoaque]]. Posteriormente la ruta propuesta se extendió al sur, sobre la [[Calzada de Tlalpan]], tras decidirse prescindir del [[Tranvías en la Ciudad de México|tranvía]] que circulaba sobre esa misma ruta.<ref name=":2" />
+
+El tramo [[Tacuba (estación)|Tacuba]]-[[Pino Suárez (estación del Metro de Ciudad de México)|Pino Suárez]] consistió de doce estaciones subterráneas, construidas mediante excavaciones a cielo abierto. Debido a la naturaleza del suelo, abundante en [[Agua subterránea|mantos freáticos]] por ser el lecho del antiguo [[Lago de Texcoco]], se requirió aislar el agua de la zona de trabajo mediante el [[Flujo electroosmótico|bombeo electrosmótico]] de líquidos y la construcción de muros paralelos a la zona de construcción antes de iniciar los trabajos de excavación. El peso de la estructura terminada debía ser equivalente al peso de la tierra retirada en la excavación para evitar que los túneles y las estaciones se hundieran en el suelo blando que quedaba por debajo. El tramo [[San Antonio Abad (estación)|San Antonio Abad]]-[[Tasqueña (estación del Metro de Ciudad de México)|Tasqueña]] contaba con diez estaciones superficiales, edificadas con muretes de concreto reforzado desplantados sobre zapatas corridas.<ref name=":3">{{Cita web|url=http://infraestructura.ingenet.com.mx/2009/07/linea-2-ciudad-de-mexico/|título=Línea 2, Ciudad de México|fechaacceso=29 de diciembre de 2023|fecha=20 de julio de 2009|editorial=Ingenet Infraestructura}}</ref>
+
+El trazado original sobre el Centro histórico contemplaba la construcción de la estación «Catedral», ubicada detrás de la [[Catedral Metropolitana de la Ciudad de México]], sin embargo, las complicaciones del terreno llevaron a que la estación fuera cancelada. En la misma zona también se planeó la estación «Salvador» colocada sobre la calle República de El Salvador, la cual también fue cancelada debido a que el espacio planeado para su construcción ya estaba ocupado por dos colectores de agua. Las estaciones canceladas fueron reemplazadas por la estación [[Zócalo/Tenochtitlan (estación)|Zócalo]], ubicada frente a [[Palacio Nacional (México)|Palacio Nacional]]; y la estación [[Allende (estación)|Allende]], en la esquina de Tacuba y Motolinía. Las excavaciones hechas para la construcción de la estación «Salvador» fueron reutilizadas para crear un paso peatonal subterráneo que conectase las estaciones Zócalo y Pino Suárez.<ref name=":2">{{Cita web|url=https://www.eluniversal.com.mx/opinion/mochilazo-en-el-tiempo/la-construccion-del-metro-dio-lugar-hallazgos-arqueologicos-en-el-centro-historico/|título=La construcción del Metro dio lugar a hallazgos arqueológicos en el Centro Histórico|fechaacceso=2023-12-10|sitioweb=El Universal|idioma=es}}</ref>
+
+La línea 2 fue inaugurada el 1 de agosto de 1970. Su primera etapa estaba constituida por once estaciones y 11.3 kilómetros de longitud entre la estación [[Tasqueña (estación del Metro de Ciudad de México)|Tasqueña]] al sur de la ciudad y la estación [[Pino Suárez (estación del Metro de Ciudad de México)|Pino Suárez]], cerca del Centro Histórico. Seis semanas después, el 14 de septiembre, se inauguró la expansión de la línea hacia el noroeste, con la incorporación de 11 estaciones y 8.1 kilómetros adicionales, hasta la estación [[Tacuba (estación)|Tacuba]].<ref>{{Cita web|url=https://mr.travelbymexico.com/976-linea-2-del-metro/|título=Línea 2 del Metro de la CDMX|fechaacceso=2023-12-09|apellido=Valero|nombre=Osmar|fecha=2012-05-21|sitioweb=Mexico Real|idioma=es}}</ref><ref name=":0">{{Cita web|url=https://www.metro.cdmx.gob.mx/cronologia-del-metro|título=Inauguraciones y ampliaciones en orden cronológico|fechaacceso=9 de diciembre de 2023|fecha=2012|editorial=Metro de la Ciudad de México}}</ref> Su construcción destacó por incorporar mosaicos para decorar el interior de múltiples estaciones.<ref>{{Cita web|url=https://mr.travelbymexico.com/9327-linea-dos-del-metro-de-la-cdmx-breve-historia/|título=Línea Dos del Metro de la CDMX: breve historia.|fechaacceso=2023-12-10|fecha=2023-10-28|sitioweb=Mexico Real}}</ref>
+
+El 14 de agosto de 1972 ocurrió un descarrilamiento en la estación Tasqueña. Este fue el primer accidente en la historia del Metro de la Ciudad de México.<ref name=":1">{{Cita web|url=https://www.milenio.com/estados/los-percances-en-la-historia-del-metro-del-df|título=Accidentes en el Metro de la CDMX a lo largo de la historia|fechaacceso=2023-12-10|fecha=2023-07-01|sitioweb=Grupo Milenio|idioma=es-MX}}</ref>
+
+=== Accidente en la estación Viaducto ===
+{{AP|Colisión de trenes en la Ciudad de México de 1975}}
+El 20 de octubre de 1975 un tren detenido en la estación [[Viaducto (estación)|Viaducto]] fue impactado por detrás por otro tren que venía de la estación [[Chabacano (estación)|Chabacano]]. El incidente causó la muerte de 31 personas y dejó 71 heridos. Este evento fue el primer accidente mortal del Metro de la Ciudad de México y es el más mortífero en su historia. A consecuencia de este accidente se instaló el sistema de pilotaje automático en la red.<ref>{{cita web|url=http://www.eluniversal.com.mx/primera/31830.html|título=La tragedia olvidada|fecha=20 de octubre de 2008|fechaacceso=16 de enero de 2011|fechaarchivo=25 de enero de 2010|urlarchivo=https://web.archive.org/web/20100125103640/http://www.eluniversal.com.mx/primera/31830.html|deadurl=yes}}</ref>
+
+=== Ampliación a Cuatro Caminos y eventos posteriores ===
+El 7 de mayo de 1984 el gobierno del [[Ciudad de México|Distrito Federal]] y del [[Estado de México]] acordaron expandir la línea 2 hacia el [[Municipio de Naucalpan de Juárez|municipio de Naucalpan]], en el Estado de México para facilitar el traslado hacia la Ciudad de México desde su área conurbana.<ref>{{Cita web|url=http://sitramytem.edomex.gob.mx/cuatro_caminos|título=Cuatro Caminos|fechaacceso=9 de diciembre de 2023|fecha=2021|editorial=Gobierno del Estado de México|urlarchivo=https://web.archive.org/web/20210615135837/http://sitramytem.edomex.gob.mx/cuatro_caminos|fechaarchivo=15 de junio de 2021}}</ref> La ampliación consistió de dos estaciones subterráneas y cuatro kilómetros de vías adicionales.<ref name=":3" /> Fue inaugurada el 22 de agosto de ese año. Con esta ampliación la línea alcanzó su longitud final de 23.4 kilómetros, con 20.7 kilómetros de vías de servicio y 2.7 kilómetros para maniobras. También esta amplación estableció la estación [[Cuatro Caminos (estación del Metro de Ciudad de México)|Cuatro Caminos]] como la terminal norponiente de la línea.<ref name=":0" />
+
+Tras el [[Terremoto de México de 1985|terremoto del 19 de septiembre de 1985]], la línea 2 sufrió daños en 14 de sus estaciones y dejó de operar el tramo Tasqueña-Pino Suárez. Al día siguiente del sismo volvió a dar servicio en ocho estaciones, desde Tasqueña hasta Viaducto. El 26 de septiembre se reabrieron las estaciones San Antonio Abad y Chabacano, y el 28 de septiembre la estación Pino Suárez fue reabierta al público. El retraso en la apertura de las estaciones se debió principalmente al riesgo de colapso de los edificios aledaños a las estaciones.<ref>{{Cita web|url=https://www.jornada.com.mx/2005/09/11/mas-jesus.html|título=Cuando los ciudadanos tomaron la ciudad en sus manos|fechaacceso=2023-12-10|sitioweb=www.jornada.com.mx}}</ref>
+
+El 16 de diciembre de 1986, una loza que formaba parte del techo de la estación [[Ermita (estación)|Ermita]] se desprendió y dañó el parabrisas de un tren, sin dejar heridos. El 5 de junio de 1995, ocurrió un choque entre dos trenes en la estación Ermita, el hecho fue causado porque uno de los conductores operaba el tren en modo manual. El choque dejó cuatro personas heridas.<ref name=":1" />
+
+El 9 de enero de 2021 la línea fue afectada por el [[Incendio del PCCI del Metro de la Ciudad de México de 2021|incendio del Puesto Central de Control I]], que dejó a la línea inoperativa durante un mes, hasta el 8 de febrero.<ref>{{Cita web|url=https://www.unotv.com/estados/ciudad-de-mexico/linea-2-de-metro-de-la-cdmx-tras-incendio-en-el-centro-de-control/|título=Así fue la reapertura de la Línea 2 del Metro de la CDMX|fechaacceso=2023-12-29|autor=Aarón Segoviano y Agustín Velasco|fecha=2021-02-08|sitioweb=Uno TV}}</ref>
+
+==Estaciones==
+{| class="wikitable col7izq" width="75%" style="text-align:center; font-size:90% "
+! width="10%" |Estación<ref>{{cita web|url=https://www.metro.cdmx.gob.mx/la-red/linea-2|título=Línea 2 del Metro de la Ciudad de México|fechaacceso=1 de agosto de 2022|fecha=2022|editorial=[[Metro de la Ciudad de México]]}}</ref>
+! width="10%" |Iconografía
+! width="10%" |Inauguración
+! width="10%" |Ubicación
+! width="10%" |Tipo de estación
+! width="10%" |Construcción
+! width="15%" |Conexiones
+|-
+| '''[[Cuatro Caminos (estación del Metro de Ciudad de México)|Cuatro Caminos]]'''
+| Silueta de la antigua cúpula del [[Toreo de Cuatro Caminos]]
+| 22 de agosto de 1984
+| [[Naucalpan de Juárez|Naucalpan]]
+| Terminal
+| Subterránea
+| '''Otros servicios'''
+* [[Archivo:Movilidad_Integrada_(logo)_Órgano_Regulador_de_Transporte_(CETRAM).svg|15px]] CETRAM Cuatro Caminos
+* [[Archivo:Movilidad_Integrada_(logo)_Red_de_Transporte_de_Pasajeros.svg|15px]] Líneas: 18, [[Línea 57A (RTP)|57-A]], [[Línea 57C (RTP)|57-C]]
+* [[Archivo:Movilidad_Integrada_(logo)_Red_de_Autobuses_de_la_CDMX.svg|15px]] Rutas: 1-A, 16-B
+'''En construcción'''
+
+* [[Archivo:Logo_Mexicable_Movimex.png|vínculo=Mexicable|15x15px]] [[Archivo:MexicableEDOMEX Línea 3.svg|15x15px]] Cuatro Caminos
+|-
+| '''[[Panteones (estación)|Panteones]]'''
+| Cruz de una tumba
+| 22 de agosto de 1984
+| [[Miguel Hidalgo (Ciudad de México)|Miguel Hidalgo]]
+| Paso
+| Subterránea
+| '''Otros servicios'''
+* [[Archivo:Movilidad_Integrada_(logo)_Red_de_Transporte_de_Pasajeros.svg|15px]] Línea: 18
+* [[Archivo:Movilidad_Integrada_(logo)_Red_de_Autobuses_de_la_CDMX.svg|15px]] Ruta: 16-B
+|-
+| '''[[Tacuba (estación)|Tacuba]]'''
+| Tres flores
+| 14 de septiembre de 1970
+| [[Miguel Hidalgo (Ciudad de México)|Miguel Hidalgo]]
+| Correspondencia
+| Subterránea
+| '''Correspondencia'''
+* [[Archivo:MetroDF Línea 7.svg|15px]] [[Línea 7 del Metro de la Ciudad de México|Línea 7]]
+'''Otros servicios'''
+* [[Archivo:Movilidad_Integrada_(logo)_Órgano_Regulador_de_Transporte_(CETRAM).svg|15px]] CETRAM Tacuba
+* [[Archivo:Movilidad_Integrada_(logo)_EcoBici.svg|15x15px]] Alquiler de Ecobici
+* [[Archivo:Movilidad_Integrada_(logo)_Red_de_Transporte_de_Pasajeros.svg|15px]] Líneas: 18, 59, 107
+* [[Archivo:Movilidad_Integrada_(logo)_Red_de_Autobuses_de_la_CDMX.svg|15px]] Rutas: 11-A, 16-B, 16-D, 19-H, 23-A, 23-B, 23-C, 23-D
+|-
+| '''[[Cuitláhuac (estación)|Cuitláhuac]]'''
+| [[Chimalli]]
+| 14 de septiembre de 1970
+| [[Miguel Hidalgo (Ciudad de México)|Miguel Hidalgo]]
+| Paso
+| Subterránea
+| '''Otros servicios'''
+* [[Archivo:Logo de los Servicio de Transportes Eléctricos de la Ciudad de México.svg|15px]] [[Archivo:Línea 6 del Trolebús de la Ciudad de México.svg|15x15px]]  Calz. México-Tacuba
+* [[Archivo:Movilidad_Integrada_(logo)_EcoBici.svg|15x15px]] Alquiler de Ecobici <small>(a distancia)</small>
+* [[Archivo:Movilidad_Integrada_(logo)_Red_de_Transporte_de_Pasajeros.svg|15px]] Líneas: 18, 19, 107, 107-B
+*[[Archivo:Movilidad_Integrada_(logo)_Red_de_Autobuses_de_la_CDMX.svg|15px]] Rutas: 16-B, 16-D
+|-
+| '''[[Popotla (estación)|Popotla]]'''
+| [[Árbol de la Noche Victoriosa|Árbol de la Noche Triste]]
+| 14 de septiembre de 1970
+| [[Miguel Hidalgo (Ciudad de México)|Miguel Hidalgo]]
+| Paso
+| Subterránea
+| '''Otros servicios'''
+* [[Archivo:Movilidad_Integrada_(logo)_EcoBici.svg|15x15px]] Alquiler de Ecobici
+* [[Archivo:Movilidad_Integrada_(logo)_Red_de_Transporte_de_Pasajeros.svg|15px]] Línea: 18
+* [[Archivo:Movilidad_Integrada_(logo)_Red_de_Autobuses_de_la_CDMX.svg|15px]] Rutas: 16-B, 16-D
+|-
+| '''[[Colegio Militar (estación)|Colegio Militar]]'''
+| Escudo del [[Heroico Colegio Militar]]
+| 14 de septiembre de 1970
+| [[Miguel Hidalgo (Ciudad de México)|Miguel Hidalgo]]
+| Paso
+| Subterránea
+| '''Otros servicios'''
+* [[Archivo:Movilidad_Integrada_(logo)_EcoBici.svg|15x15px]] Alquiler de Ecobici
+* [[Archivo:Movilidad_Integrada_(logo)_Red_de_Autobuses_de_la_CDMX.svg|15px]] Ruta: 16-B
+|-
+| '''[[Normal (estación)|Normal]]'''
+| Fachada del antiguo edificio principal de la Benemérita Escuela Nacional de Maestros
+| 14 de septiembre de 1970
+| [[Miguel Hidalgo (Ciudad de México)|Miguel Hidalgo]]
+| Paso
+| Subterránea
+| '''Otros servicios'''
+* [[Archivo:Movilidad_Integrada_(logo)_EcoBici.svg|15x15px]] Alquiler de Ecobici
+* [[Archivo:Movilidad_Integrada_(logo)_Red_de_Transporte_de_Pasajeros.svg|15px]] Líneas: 19, 19-A, [[Línea 200 (RTP)|200]]
+* [[Archivo:Movilidad_Integrada_(logo)_Red_de_Autobuses_de_la_CDMX.svg|15px]] Rutas: 16-A, 16-B
+|-
+| '''[[San Cosme (estación)|San Cosme]]'''
+| Ventana de la [[Casa de los Mascarones]]
+| 14 de septiembre de 1970
+| [[Cuauhtémoc (Ciudad de México)|Cuauhtémoc]]
+| Paso
+| Subterránea
+| '''Otros servicios'''
+* [[Archivo:Movilidad_Integrada_(logo)_EcoBici.svg|15x15px]] Alquiler de Ecobici
+* [[Archivo:Movilidad_Integrada_(logo)_Red_de_Transporte_de_Pasajeros.svg|15px]] Línea: 59-A
+* [[Archivo:Movilidad_Integrada_(logo)_Red_de_Autobuses_de_la_CDMX.svg|15px]] Rutas: 12-B, 12-D, 16-A, 16-B
+|-
+| '''[[Revolución (estación)|Revolución]]'''
+| [[Monumento a la Revolución (México)|Monumento a la Revolución]]
+| 14 de septiembre de 1970
+| [[Cuauhtémoc (Ciudad de México)|Cuauhtémoc]]
+| Paso
+| Subterránea
+| '''Otros servicios'''
+* [[Archivo:Movilidad_Integrada_(logo)_Metrobús_de_la_CDMX.svg|15px]] [[Archivo:Mexico City Metrobús Line 1 icon.svg|15x15px]] [[Anexo:Estaciones de Metrobús de la Ciudad de México|Revolución]]
+* [[Archivo:Movilidad_Integrada_(logo)_Metrobús_de_la_CDMX.svg|15px]] [[Archivo:Mexico City Metrobús Line 4 icon.svg|15px]] [[Anexo:Estaciones de Metrobús de la Ciudad de México|México Tenochtitlan]]
+* [[Archivo:Movilidad_Integrada_(logo)_EcoBici.svg|15x15px]] Alquiler de Ecobici
+* [[Archivo:Movilidad_Integrada_(logo)_Red_de_Autobuses_de_la_CDMX.svg|15px]] Rutas: 12-D, 16-A, 16-B
+|-
+| '''[[Hidalgo (estación)|Hidalgo]]'''
+| Busto de [[Miguel Hidalgo y Costilla|Miguel Hidalgo]]
+| 14 de septiembre de 1970
+| [[Cuauhtémoc (Ciudad de México)|Cuauhtémoc]]
+| Correspondencia
+| Subterránea
+| '''Correspondencia'''
+* [[Archivo:MetroDF Línea 3.svg|15px]] [[Línea 3 del Metro de la Ciudad de México|Línea 3]]
+'''Otros servicios'''
+* [[Archivo:Movilidad_Integrada_(logo)_Metrobús_de_la_CDMX.svg|15px]] [[Archivo:Mexico City Metrobús Line 3 icon.svg|15px]] [[Anexo:Estaciones de Metrobús de la Ciudad de México|Hidalgo]]
+* [[Archivo:Movilidad_Integrada_(logo)_Metrobús_de_la_CDMX.svg|15px]] [[Archivo:Mexico City Metrobús Line 4 icon.svg|15px]] [[Anexo:Estaciones de Metrobús de la Ciudad de México|Hidalgo]]
+* [[Archivo:Movilidad_Integrada_(logo)_Metrobús_de_la_CDMX.svg|15px]] [[Archivo:Mexico City Metrobús Line 7 icon.svg|15px]] [[Anexo:Estaciones de Metrobús de la Ciudad de México|Hidalgo]]
+* [[Archivo:Movilidad_Integrada_(logo)_EcoBici.svg|15x15px]] Alquiler de Ecobici <small>(a distancia)</small>
+* [[Archivo:Movilidad_Integrada_(logo)_Red_de_Transporte_de_Pasajeros.svg|15px]] Línea: 27-A
+* [[Archivo:Logo de los Servicio de Transportes Eléctricos de la Ciudad de México.svg|15px]] [[Archivo:Línea 5 del Trolebús de la Ciudad de México.svg|15px]] [[Anexo:Estaciones del Trolebús de la Ciudad de México|Metro Hidalgo]]
+* [[Archivo:Movilidad_Integrada_(logo)_Red_de_Autobuses_de_la_CDMX.svg|15px]] Ruta: 16-A
+|-
+| '''[[Bellas Artes (estación del Metro de Ciudad de México)|Bellas Artes]]'''
+| Fachada del [[Palacio de Bellas Artes (Ciudad de México)|Palacio de Bellas Artes]]
+| 14 de septiembre de 1970
+| [[Cuauhtémoc (Ciudad de México)|Cuauhtémoc]]
+| Correspondencia
+| Subterránea
+| '''Correspondencia'''
+* [[Archivo:MetroDF Línea 8.svg|15px]] [[Línea 8 del Metro de la Ciudad de México|Línea 8]]
+'''Otros servicios'''
+* [[Archivo:Movilidad_Integrada_(logo)_Metrobús_de_la_CDMX.svg|15px]] [[Archivo:Mexico City Metrobús Line 4 icon.svg|15px]] [[Anexo:Estaciones de Metrobús de la Ciudad de México|Bellas Artes]]
+* [[Archivo:Logo de los Servicio de Transportes Eléctricos de la Ciudad de México.svg|15px]] [[Archivo:Línea 1 del Trolebús de la Ciudad de México.svg|15px]] [[Anexo:Estaciones del Trolebús de la Ciudad de México|Bellas Artes]]
+* [[Archivo:Logo de los Servicio de Transportes Eléctricos de la Ciudad de México.svg|15px]] [[Archivo:Línea 5 del Trolebús de la Ciudad de México.svg|15x15px]] [[Anexo:Estaciones del Trolebús de la Ciudad de México|Av. Hidalgo]] <small>(a distancia)</small>
+* [[Archivo:Movilidad_Integrada_(logo)_EcoBici.svg|15px]] Alquiler de Ecobici
+* [[Archivo:Movilidad_Integrada_(logo)_Red_de_Autobuses_de_la_CDMX.svg|15px]] Ruta: 16-A
+|-
+| '''[[Allende (estación)|Allende]]'''
+| Busto de [[Ignacio Allende]]
+| 14 de septiembre de 1970
+| [[Cuauhtémoc (Ciudad de México)|Cuauhtémoc]]
+| Paso
+| Subterránea
+|'''Otros servicios'''
+* [[Archivo:Movilidad_Integrada_(logo)_EcoBici.svg|15x15px]] Alquiler de Ecobici <small>(a distancia)</small>
+|-
+| '''[[Zócalo/Tenochtitlan (estación)|Zócalo/Tenochtitlan]]'''
+| [[Escudo de México]]
+| 14 de septiembre de 1970
+| [[Cuauhtémoc (Ciudad de México)|Cuauhtémoc]]
+| Paso
+| Subterránea
+| '''Otros servicios'''
+* [[Archivo:Logo del Metro de la Ciudad de México.svg|15px]] [[Pino Suárez (estación del Metro de Ciudad de México)#Pasaje Z%C3%B3calo-Pino Su%C3%A1rez|Pasaje Zócalo-Pino Suárez]]
+* [[Archivo:Movilidad_Integrada_(logo)_Metrobús_de_la_CDMX.svg|15x15px]] [[Archivo:Mexico_City_Metrobús_Line_4_icon.svg|15x15px]] [[Anexo:Estaciones de Metrobús de la Ciudad de México|Museo de la Ciudad]] <small>(a distancia)</small>
+* [[Archivo:Movilidad_Integrada_(logo)_Metrobús_de_la_CDMX.svg|15x15px]] [[Archivo:Mexico_City_Metrobús_Line_4_icon.svg|15x15px]] [[Anexo:Estaciones de Metrobús de la Ciudad de México|20 de Noviembre]] <small>(a distancia)</small>
+* [[Archivo:Movilidad_Integrada_(logo)_EcoBici.svg|15x15px]] Alquiler de Ecobici
+|-
+| '''[[Pino Suárez (estación del Metro de Ciudad de México)|Pino Suárez]]'''
+| [[Adoratorio de Ehécatl]]
+| 1 de agosto de 1970
+| [[Cuauhtémoc (Ciudad de México)|Cuauhtémoc]]
+| Correspondencia
+| Subterránea
+| '''Correspondencia'''
+* [[Archivo:MetroDF Línea 1.svg|15x15px]] [[Línea 1 del Metro de la Ciudad de México|Línea 1]]
+'''Otros servicios'''
+* [[Archivo:Logo_del_Metro_de_la_Ciudad_de_México.svg|15x15px]] [[Pino Suárez (estación del Metro de Ciudad de México)#Pasaje Z%C3%B3calo-Pino Su%C3%A1rez|Pasaje Zócalo-Pino Suárez]]
+* [[Archivo:Movilidad_Integrada_(logo)_Órgano_Regulador_de_Transporte_(CETRAM).svg|15x15px]] CETRAM Calle Nezahualcóyotl <small>(a distancia)</small>
+* [[Archivo:Movilidad_Integrada_(logo)_Metrobús_de_la_CDMX.svg|15x15px]] [[Archivo:Mexico_City_Metrobús_Line_4_icon.svg|15x15px]] [[Anexo:Estaciones de Metrobús de la Ciudad de México|Pino Suárez]]
+* [[Archivo:Movilidad_Integrada_(logo)_EcoBici.svg|15x15px]] Alquiler de Ecobici
+* [[Archivo:Movilidad_Integrada_(logo)_Red_de_Transporte_de_Pasajeros.svg|15x15px]] Líneas: 2-A, 31-B, 111-A, 145-A
+* [[Archivo:Movilidad_Integrada_(logo)_Red_de_Autobuses_de_la_CDMX.svg|15x15px]] Rutas:17-C, 17-H, 17-I, 19-E, 19-F, 19-G, 19-H
+|-
+| '''[[San Antonio Abad (estación)|San Antonio Abad]]'''
+| Silueta de [[Antonio Abad|San Antonio Abad]]
+| 1 de agosto de 1970
+| [[Cuauhtémoc (Ciudad de México)|Cuauhtémoc]]
+| Paso
+| Superficie
+| '''Otros servicios'''
+* [[Archivo:Logo de los Servicio de Transportes Eléctricos de la Ciudad de México.svg|15px]] [[Archivo:Línea 2 del Trolebús de la Ciudad de México.svg|15x15px]] [[Anexo:Estaciones del Trolebús de la Ciudad de México|5 de Febrero]] <small>(a distancia)</small>
+* [[Archivo:Movilidad_Integrada_(logo)_EcoBici.svg|15x15px]] Alquiler de Ecobici
+* [[Archivo:Movilidad_Integrada_(logo)_Red_de_Transporte_de_Pasajeros.svg|15px]] Líneas: 2-A, 31-B, 111-A, 145-A
+* [[Archivo:Movilidad_Integrada_(logo)_Red_de_Autobuses_de_la_CDMX.svg|15px]] Rutas: 14-A, 17-C, 17-H, 17-I
+|-
+| '''[[Chabacano (estación)|Chabacano]]'''
+| [[Prunus armeniaca|Chabacano]]
+| 1 de agosto de 1970
+| [[Cuauhtémoc (Ciudad de México)|Cuauhtémoc]]
+| Correspondencia
+| Superficie
+| '''Correspondencia'''
+* [[Archivo:MetroDF Línea 8.svg|15px]] [[Línea 8 del Metro de la Ciudad de México|Línea 8]]
+* [[Archivo:MetroDF Línea 9.svg|15px]] [[Línea 9 del Metro de la Ciudad de México|Línea 9]]
+'''Otros servicios'''
+* [[Archivo:Logo de los Servicio de Transportes Eléctricos de la Ciudad de México.svg|15px]] [[Archivo:Línea 2 del Trolebús de la Ciudad de México.svg|15x15px]] [[Anexo:Estaciones del Trolebús de la Ciudad de México|José Antonio Torres]] <small>(a distancia)</small>
+* [[Archivo:Movilidad_Integrada_(logo)_EcoBici.svg|15x15px]] Alquiler de Ecobici
+* [[Archivo:Movilidad_Integrada_(logo)_Red_de_Transporte_de_Pasajeros.svg|15px]] Líneas: 2-A, 31-B, 33, 111-A, 145-A
+* [[Archivo:Movilidad_Integrada_(logo)_Red_de_Autobuses_de_la_CDMX.svg|15px]] Rutas: 9-C, 9-E, 14-A, 17-C, 17-H, 17-I
+|-
+| '''[[Viaducto (estación)|Viaducto]]'''
+| Trébol carretero
+| 1 de agosto de 1970
+| [[Iztacalco]]
+| Paso
+| Superficie
+| '''Otros servicios'''
+* [[Archivo:Movilidad_Integrada_(logo)_EcoBici.svg|15x15px]] Alquiler de Ecobici
+* [[Archivo:Movilidad_Integrada_(logo)_Red_de_Transporte_de_Pasajeros.svg|15px]] Líneas: 2-A, 31-B, 111-A, 145-A
+* [[Archivo:Movilidad_Integrada_(logo)_Red_de_Autobuses_de_la_CDMX.svg|15px]] Rutas: 17-C, 17-H, 17-I
+|-
+| '''[[Xola (estación)|Xola]]'''
+| Palmera
+| 1 de agosto de 1970
+| [[Benito Juárez (Ciudad de México)|Benito Juárez]]
+| Paso
+| Superficie
+| '''Otros servicios'''
+* [[Archivo:Movilidad_Integrada_(logo)_Metrobús_de_la_CDMX.svg|15x15px]] [[Archivo:Mexico City Metrobús Line 2 icon.svg|15x15px]] [[Anexo:Estaciones de Metrobús de la Ciudad de México|Xola]] <small>(a distancia)</small>
+* [[Archivo:Movilidad_Integrada_(logo)_EcoBici.svg|15x15px]] Alquiler de Ecobici <small>(a distancia)</small>
+* [[Archivo:Movilidad_Integrada_(logo)_Red_de_Transporte_de_Pasajeros.svg|15px]] Líneas: 2-A, 31-B, 111-A, 145-A
+* [[Archivo:Movilidad_Integrada_(logo)_Red_de_Autobuses_de_la_CDMX.svg|15px]] Rutas: 17-C, 17-H, 17-I
+|-
+| '''[[Villa de Cortés (estación)|Villa de Cortés]]'''
+| [[Yelmo]]
+| 1 de agosto de 1970
+| [[Benito Juárez (Ciudad de México)|Benito Juárez]]
+| Paso
+| Superficie
+| '''Otros servicios'''
+* [[Archivo:Logo de los Servicio de Transportes Eléctricos de la Ciudad de México.svg|15px]] [[Archivo:Línea 9 del Trolebús de la Ciudad de México.svg|15px]] [[Anexo:Estaciones del Trolebús de la Ciudad de México|Villa de Cortés]]
+* [[Archivo:Movilidad_Integrada_(logo)_EcoBici.svg|15x15px]] Alquiler de Ecobici
+* [[Archivo:Movilidad_Integrada_(logo)_Red_de_Transporte_de_Pasajeros.svg|15px]] Líneas: 2-A, 31-B, 111-A, 145-A
+* [[Archivo:Movilidad_Integrada_(logo)_Red_de_Autobuses_de_la_CDMX.svg|15px]] Rutas: 17-C, 17-H, 17-I
+|-
+| '''[[Nativitas (estación)|Nativitas]]'''
+| [[Trajinera]]
+| 1 de agosto de 1970
+| [[Benito Juárez (Ciudad de México)|Benito Juárez]]
+| Paso
+| Superficie
+| '''Otros servicios'''
+* [[Archivo:Movilidad_Integrada_(logo)_EcoBici.svg|15x15px]] Alquiler de Ecobici
+* [[Archivo:Movilidad_Integrada_(logo)_Red_de_Transporte_de_Pasajeros.svg|15px]] Líneas: 2-A, 31-B, 111-A, 145-A
+* [[Archivo:Movilidad_Integrada_(logo)_Red_de_Autobuses_de_la_CDMX.svg|15px]] Rutas: 17-C, 17-H, 17-I
+|-
+| '''[[Portales (estación Metro de Ciudad de México)|Portales]]'''
+| Portal de tres arcos
+| 1 de agosto de 1970
+| [[Benito Juárez (Ciudad de México)|Benito Juárez]]
+| Paso
+| Superficie
+| '''Otros servicios'''
+* [[Archivo:Movilidad_Integrada_(logo)_EcoBici.svg|15x15px]] Alquiler de Ecobici
+* [[Archivo:Movilidad_Integrada_(logo)_Red_de_Transporte_de_Pasajeros.svg|15px]] Líneas: 2-A, 31-B, 111-A, 145-A
+* [[Archivo:Movilidad_Integrada_(logo)_Red_de_Autobuses_de_la_CDMX.svg|15px]] Rutas: 6-A, 17-C, 17-H, 17-I
+|-
+| '''[[Ermita (estación)|Ermita]]'''
+| Ermita de la Santa Cruz
+| 1 de agosto de 1970
+| [[Benito Juárez (Ciudad de México)|Benito Juárez]]
+| Correspondencia
+| Superficie
+| '''Correspondencia'''
+* [[Archivo:MetroDF Línea 12.svg|15px]] [[Línea 12 del Metro de la Ciudad de México|Línea 12]]
+'''Otros servicios'''
+* [[Archivo:Logo de los Servicio de Transportes Eléctricos de la Ciudad de México.svg|15px]] [[Archivo:Línea 3 del Trolebús de la Ciudad de México.svg|15x15px]] [[Anexo:Estaciones del Trolebús de la Ciudad de México|Balboa]] <small>(a distancia)</small>
+* [[Archivo:Logo de los Servicio de Transportes Eléctricos de la Ciudad de México.svg|15px]] [[Archivo:Línea 13 del Trolebús de la Ciudad de México.svg|15x15px]] [[Anexo:Estaciones del Trolebús de la Ciudad de México|Ermita]]
+* [[Archivo:Movilidad_Integrada_(logo)_EcoBici.svg|15x15px]] Alquiler de Ecobici <small>(a distancia)</small>
+* [[Archivo:Movilidad_Integrada_(logo)_Red_de_Transporte_de_Pasajeros.svg|15px]] Líneas: 2-A, 31-B, 52-C, 111-A, 145-A
+* [[Archivo:Movilidad_Integrada_(logo)_Red_de_Autobuses_de_la_CDMX.svg|15px]] Rutas: 17-C, 17-H, 17-I
+|-
+| '''[[General Anaya (estación)|General Anaya]]'''
+| Monumento a [[Pedro María Anaya]]
+| 1 de agosto de 1970
+| [[Coyoacán]]
+| Paso
+| Superficie
+| '''Otros servicios'''
+* [[Archivo:Movilidad_Integrada_(logo)_Red_de_Transporte_de_Pasajeros.svg|15px]] Líneas: 2-A, 31-B, 111-A, 116-A, 145-A
+* [[Archivo:Movilidad_Integrada_(logo)_Red_de_Autobuses_de_la_CDMX.svg|15px]] Rutas: 17-C, 17-H, 17-I
+|-
+| '''[[Tasqueña (estación del Metro de Ciudad de México)|Tasqueña]]'''
+| Luna
+| 1 de agosto de 1970
+| [[Coyoacán]]
+| Terminal
+| Superficie
+| '''Otros servicios'''
+* [[Archivo:Movilidad_Integrada_(logo)_Órgano_Regulador_de_Transporte_(CETRAM).svg|15px]] CETRAM Tasqueña
+* [[Archivo:Logo de los Servicio de Transportes Eléctricos de la Ciudad de México.svg|15px]] [[Archivo:Logo de la línea 1 del tren ligero de la Ciudad de México.svg|15px]] [[Tasqueña (estación del tren ligero)|Tasqueña]]
+* [[Archivo:Logo de los Servicio de Transportes Eléctricos de la Ciudad de México.svg|15px]] [[Archivo:Línea 1 del Trolebús de la Ciudad de México.svg|15px]] [[Anexo:Estaciones del Trolebús de la Ciudad de México|Tasqueña]]
+* [[Archivo:Logo de los Servicio de Transportes Eléctricos de la Ciudad de México.svg|15px]] [[Archivo:Línea 7 del Trolebús de la Ciudad de México.svg|15px]] [[Anexo:Estaciones del Trolebús de la Ciudad de México|Tasqueña]]
+* [[Archivo:Logo de los Servicio de Transportes Eléctricos de la Ciudad de México.svg|15px]] [[Archivo:Línea 12 del Trolebús de la Ciudad de México.svg|15x15px]] [[Anexo:Estaciones del Trolebús de la Ciudad de México|Tasqueña]]
+* [[Archivo:Movilidad_Integrada_(logo)_Red_de_Transporte_de_Pasajeros.svg|15px]] Líneas: 2-A, 17-F, 31-B, 81-A, 111-A, 143, 145-A
+* [[Archivo:Movilidad_Integrada_(logo)_Red_de_Autobuses_de_la_CDMX.svg|15px]] Rutas: 2-A, 2-F, 17-C, 17-H, 17-I, 25-A, 25-B, 25-C, 25-D, Z3-A, Z3-B, Z3-C, Z3-D, Z3-E, Z3-F, Z3-G, Z3-H
+* [[Archivo:Bus-logo.svg|15px]] [[Terminal Central de Autobuses del Sur]]
+|}
+
+=== Cambios de nombre ===
+{| class="wikitable" style="text-align:center; font-size:90% " width="60%"
+! width="15%" |Nombre previo
+! width="10%" |Iconografía previa
+! width="15%" |Nombre nuevo
+! width="10%" |Iconografía nueva
+! width="10%" |Fecha del cambio
+|-
+| '''Zócalo'''<ref>{{cita web |url=https://www.infobae.com/america/mexico/2021/07/14/zocalo-tenochtitlan-el-nuevo-nombre-la-estacion-del-metro-en-el-centro-historico-de-cdmx/ |título=Zócalo-Tenochtitlan: el nuevo nombre la estación del metro en el Centro Histórico de CDMX |fecha=14 de julio de 2021 |fechaacceso=19 de agosto de 2022 |editorial=[[Infobae]] }}</ref>
+| [[Escudo de México]]
+| '''Zócalo-Tenochtitlan'''
+| [[Escudo de México]]
+| 14 de julio de 2021
+|}
+
+== Afluencia por estación ==
+
+La siguiente tabla muestra cada una de las estaciones de la '''Línea 2''', el total y el promedio de pasajeros diarios durante 2025.<ref>{{Cita web|url=https://metro.cdmx.gob.mx/operacion/mas-informacion/afluencia-de-estacion-por-linea|título=Afluencia de estación por línea 2022-23|fechaacceso=2023-01-27|apellido=CDMX|nombre=Metro|sitioweb=Metro CDMX|idioma=es}}</ref>
+{| class="wikitable"
+|+
+!Estación
+!Tipo de estación
+!Ranking Local
+!Ranking General
+!Total de Pasajeros
+!A diario
+|-
+| align="center" |[[Cuatro Caminos (estación del Metro de Ciudad de México)|Cuatro Caminos]]
+| align="center" |Terminal
+| align="center" |'''1°/24'''
+| align="center" |'''1°/195'''
+| align="center" | 34,816,623
+| align="center" | 95,388
+|-
+| align="center" |[[Tasqueña (estación del Metro de Ciudad de México)|Tasqueña]]
+| align="center" |Terminal
+| align="center" |'''2°/24'''
+| align="center" |'''6°/195'''
+| align="center" | 21,560,705
+| align="center" | 59,070
+|-
+| align="center" |[[Zócalo/Tenochtitlan (estación)|Zócalo/Tenochtitlan]]
+| align="center" |De paso
+| align="center" |'''3°/24'''
+| align="center" |'''12°/195'''
+| align="center" | 13,776,200
+| align="center" | 37,743
+|-
+| align="center" |[[Tacuba (estación)|Tacuba]]
+| align="center" |De correspondencia
+| align="center" |'''4°/24'''
+| align="center" |'''21°/195'''
+| align="center" | 9,405,769
+| align="center" | 25,769
+|-
+| align="center" |[[Normal (estación)|Normal]]
+| align="center" |De paso
+| align="center" |'''5°/24'''
+| align="center" |'''25°/195'''
+| align="center" | 8,928,050
+| align="center" | 24,460
+|-
+| align="center" |[[Pino Suárez (estación del Metro de Ciudad de México)|Pino Suárez]]
+| align="center" |De correspondencia
+| align="center" |'''6°/24'''
+| align="center" |'''30°/195'''
+| align="center" | 8,301,870
+| align="center" | 22,744
+|-
+| align="center" |[[Hidalgo (estación)|Hidalgo]]
+| align="center" |De correspondencia
+| align="center" |'''7°/24'''
+| align="center" |'''31°/195'''
+| align="center" | 8,294,412
+| align="center" | 22,724
+|-
+| align="center" |[[Bellas Artes (estación del Metro de Ciudad de México)|Bellas Artes]]
+| align="center" |De correspondencia
+| align="center" |'''8°/24'''
+| align="center" |'''37°/195'''
+| align="center" | 7,832,811
+| align="center" | 21,459
+|-
+| align="center" |[[Chabacano (estación)|Chabacano]]
+| align="center" |De correspondencia
+| align="center" |'''9°/24'''
+| align="center" |'''43°/195'''
+| align="center" | 7,309,103
+| align="center" | 20,024
+|-
+| align="center" |[[Revolución (estación)|Revolución]]
+| align="center" |De paso
+| align="center" |'''10°/24'''
+| align="center" |'''48°/195'''
+| align="center" | 6,895,149
+| align="center" | 18,890
+|-
+| align="center" |[[Allende (estación)|Allende]]
+| align="center" |De paso
+| align="center" |'''11°/24'''
+| align="center" |'''59°/195'''
+| align="center" | 6,166,534
+| align="center" | 16,894
+|-
+| align="center" |[[San Cosme (estación)|San Cosme]]
+| align="center" |De paso
+| align="center" |'''12°/24'''
+| align="center" |'''70°/195'''
+| align="center" | 5,704,555
+| align="center" | 15,628
+|-
+| align="center" |[[Portales (estación Metro de Ciudad de México)|Portales]]
+| align="center" |De paso
+| align="center" |'''13°/24'''
+| align="center" |'''74°/195'''
+| align="center" | 5,532,672
+| align="center" | 15,158
+|-
+| align="center" |[[San Antonio Abad (estación)|San Antonio Abad]]
+| align="center" |De paso
+| align="center" |'''14°/24'''
+| align="center" |'''78°/195'''
+| align="center" | 5,451,709
+| align="center" | 14,936
+|-
+| align="center" |[[General Anaya (estación)|General Anaya]]
+| align="center" |De paso
+| align="center" |'''15°/24'''
+| align="center" |'''81°/195'''
+| align="center" | 5,342,957
+| align="center" | 14,638
+|-
+| align="center" |[[Ermita (estación)|Ermita]]
+| align="center" |De correspondencia
+| align="center" |'''16°/24'''
+| align="center" |'''82°/175'''
+| align="center" | 5,295,033
+| align="center" | 14,506
+|-
+| align="center" |[[Xola (estación)|Xola]]
+| align="center" |De paso
+| align="center" |'''17°/24'''
+| align="center" |'''83°/195'''
+| align="center" | 5,211,609
+| align="center" | 14,278
+|-
+| align="center" |[[Cuitláhuac (estación)|Cuitláhuac]]
+| align="center" |De paso
+| align="center" |'''18°/24'''
+| align="center" |'''90°/195'''
+| align="center" | 4,750,532
+| align="center" | 13,015
+|-
+| align="center" |[[Nativitas (estación)|Nativitas]]
+| align="center" |De paso
+| align="center" |'''19°/24'''
+| align="center" |'''91°/195'''
+| align="center" | 4,735,197
+| align="center" | 12,973
+|-
+| align="center" |[[Viaducto (estación)|Viaducto]]
+| align="center" |De paso
+| align="center" |'''20°/24'''
+| align="center" |'''100°/195'''
+| align="center" | 4,313,392
+| align="center" | 11,817
+|-
+| align="center" |[[Villa de Cortés (estación)|Villa de Cortés]]
+| align="center" |De paso
+| align="center" |'''21°/24'''
+| align="center" |'''104°/195'''
+| align="center" | 4,149,960
+| align="center" | 11,369
+|-
+| align="center" |[[Colegio Militar (estación)|Colegio Militar]]
+| align="center" |De paso
+| align="center" |'''22°/24'''
+| align="center" |'''109°/195'''
+| align="center" | 3,949,244
+| align="center" | 10,819
+|-
+| align="center" |[[Panteones (estación)|Panteones]]
+| align="center" |De paso
+| align="center" |'''23°/24'''
+| align="center" |'''121°/195'''
+| align="center" | 3,469,997
+| align="center" | 9,506
+|-
+| align="center" |[[Popotla (estación)|Popotla]]
+| align="center" |De paso
+| align="center" |'''24°/24'''
+| align="center" |'''140°/195'''
+| align="center" | 2,484,958
+| align="center" | 6,808
+|}
+
+== Material rodante ==
+* Al igual que en la [[Línea 1 del Metro de la Ciudad de México|Línea 1]], el STC asignó 26 formaciones [[MP-68]].
+* En 1975 ocurrió [[Colision de trenes en Mexico, D.F. de 1975|un accidente]] en la estación [[Viaducto (estación)|Viaducto]], lo cual dio de baja temporalmente las formaciones involucradas en el siniestro, pero se reconstruyeron. De ahí también fueron los primeros trenes en instalárseles el [[Piloto automático|Sistema de Pilotaje Automático]] a 135 khz (1970-1985). Asimismo se introdujeron las formaciones [[NM-73]] Series A y B.
+* Para 1981 se agregaron cinco trenes [[NM-79]], provenientes de la [[Línea 3 del Metro de la Ciudad de México|Línea 3]] (1981-1985) en función de refuerzo por alta afluencia.
+* Las formaciones francesas [[Alstom]] modelo [[MP-82]] se introdujeron en 1985, tras la ampliación hasta [[Cuatro Caminos]] (1985-1988).
+* Para ese año también se incluyeron las formaciones [[NM-83|NM-83A]] fabricadas por la empresa mexicana [[Concarril]], con un  total de 30 trenes fabricados que dieron servicio hasta la introducción del modelo NM-02 (1985-2006).
+* También llegaron las formaciones canadienses fabricadas por [[Bombardier]] en modelo [[NC-82]] , debido a la sustitución de los [[MP-68]] y [[MP-82]]. Y en el 2005 se reasignaron a otras líneas, con la llegada del nuevo modelo [[NM-02]] (1987-2006). 
+* Para 2002 el STC compró 45 trenes nuevos, fabricados en conjunto por las empresas [[CAF]] y [[Bombardier]] con el modelo [[NM-02]]. Estas formaciones de nueva generación poseen pasillo de intercomunicación de goma (el cual en mantenimiento se reemplazó por un pasillo reforzado con aluminio), aviso de estaciones y recomendaciones pregrabadas. Todo esto es debido a la alta afluencia de pasajeros (2004-presente).
+
+== Enlaces de servicio con otras líneas ==
+La línea 2 tiene conexión de servicio con las siguientes líneas y estaciones:
+
+* Con la Línea 1 en la interestación [[Pino Suárez (estación del Metro de Ciudad de México)|Pino Suárez]] - [[San Antonio Abad (estación)|San Antonio Abad]], dirección Cuatro Caminos
+* Con la Línea 3 en la interestación [[Hidalgo (estación)|Hidalgo]] - [[Bellas Artes (estación del Metro de Ciudad de México)|Bellas artes]], dirección Cuatro Caminos
+* Con la Línea 7 en la interestación [[Panteones (estación)|Panteones]] -[[Tacuba (estación)|Tacuba]], dirección Tasqueña
+
+== Véase también ==
+*[[Metro de la Ciudad de México]]
+*[[Colisión de trenes en México, D.F. de 1975]]
+*[[Anexo:Líneas del Metro de Ciudad de México]]
+
+==Referencias==
+{{Listaref|2}}
+
+{{Control de autoridades}}
+[[Categoría:Línea 2 del Metro de Ciudad de México| ]]

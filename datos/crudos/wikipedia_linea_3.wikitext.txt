@@ -1,0 +1,861 @@
+{{Ficha de transporte público
+|nombre        = Línea 3<br><small>Metro de la Ciudad de México</small>
+|logo          = MetroDF Línea 3.svg
+|color_fondo   = #AF9800
+|color_texto   = #ffffff
+|imagen = Metro zapata.jpg
+|tamaño_imagen = 300px
+|pie_imagen    = Estación [[Zapata (estación)|Zapata]] de la Línea 3.
+|tipo          = [[Metro (sistema de transporte)|Metro]]
+|sistema       = [[Metro de la Ciudad de México]]
+|inicio        =  [[Indios Verdes (estación de metro)|Indios Verdes]]
+|fin           =  [[Universidad (estación del Metro de la Ciudad de México)|Universidad]]
+|área_abastecida     = [[Gustavo A. Madero (Ciudad de México)|Gustavo A. Madero]] <br />[[Cuauhtémoc (Ciudad de México)|Cuauhtémoc]] <br />[[Benito Juárez (Ciudad de México)|Benito Juárez]] <br />[[Álvaro Obregón (Ciudad de México)|Álvaro Obregón]] <br />[[Coyoacán]]
+|ubicación     = Ciudad de México
+|estaciones    = 21
+|estatus       = En servicio
+|inauguración  = 20 de noviembre de 1970 <br> ({{edad|20|11|1970}})<br/>{{small|([[Tlatelolco (estación)|Tlatelolco]]-[[Hospital General (estación)|Hospital General]])}}
+|operador      = Sistema de Transporte Colectivo
+|pasajeros     = 173&nbsp;346&nbsp;316 (2025)
+|características = '''Sistema de rodaje:''' neumático<br/>'''Posición de estaciones:'''<br/>Superficie {{small|(Indios Verdes-Potrero) (Universidad)}}<br/>Cajón subterráneo {{small|(La Raza-Coyoacán)}}<br/>Túnel profundo {{small|(Viveros/Derechos Humanos-Copilco)}}
+|depósitos       = Talleres de Ticomán (conectando con trenes de las Líneas 3 y 9)
+|flota           = [[NM-79]], [[NM-83]]A y [[NE-92]]<ref>{{cita web |url=http://www.metro.df.gob.mx/operacion/index.html |título=Copia archivada |fechaacceso=18 de enero de 2012 |urlarchivo=https://web.archive.org/web/20120128094737/http://www.metro.df.gob.mx/operacion/index.html |fechaarchivo=28 de enero de 2012 }}</ref>
+|longitud        = 23.609 km
+|vías            = 2
+| mapframe = {{switcher
+| <mapframe width="290" height="240" zoom="11" latitude="19.41" longitude="-99.15" align="center">
+[
+  {
+    "type": "ExternalData",
+    "service": "geoline",
+    "ids": "Q945935",
+    "properties": {
+      "stroke": "#AE9D27",
+      "stroke-width": 4
+    }
+  },
+  {
+    "type": "Feature",
+    "geometry": {
+      "type": "Point",
+      "coordinates": [-99.11951, 19.49523]
+    },
+    "properties": {
+      "title": "Indios Verdes",
+      "marker-color": "#AE9D27",
+      "marker-symbol": "rail-metro"
+    }
+  },
+  {
+    "type": "Feature",
+    "geometry": {
+      "type": "Point",
+      "coordinates": [-99.12551, 19.48518]
+    },
+    "properties": {
+      "title": "Deportivo 18 de Marzo",
+      "marker-color": "#AE9D27",
+      "marker-symbol": "rail-metro"
+    }
+  },
+  {
+    "type": "Feature",
+    "geometry": {
+      "type": "Point",
+      "coordinates": [-99.13212, 19.47708]
+    },
+    "properties": {
+      "title": "Potrero",
+      "marker-color": "#AE9D27",
+      "marker-symbol": "rail-metro"
+    }
+  },
+  {
+    "type": "Feature",
+    "geometry": {
+      "type": "Point",
+      "coordinates": [-99.13966, 19.46854]
+    },
+    "properties": {
+      "title": "La Raza",
+      "marker-color": "#AE9D27",
+      "marker-symbol": "rail-metro"
+    }
+  },
+  {
+    "type": "Feature",
+    "geometry": {
+      "type": "Point",
+      "coordinates": [-99.14314, 19.45506]
+    },
+    "properties": {
+      "title": "Tlatelolco",
+      "marker-color": "#AE9D27",
+      "marker-symbol": "rail-metro"
+    }
+  },
+  {
+    "type": "Feature",
+    "geometry": {
+      "type": "Point",
+      "coordinates": [-99.14517, 19.44491]
+    },
+    "properties": {
+      "title": "Guerrero",
+      "marker-color": "#AE9D27",
+      "marker-symbol": "rail-metro"
+    }
+  },
+  {
+    "type": "Feature",
+    "geometry": {
+      "type": "Point",
+      "coordinates": [-99.14686, 19.43744]
+    },
+    "properties": {
+      "title": "Hidalgo",
+      "marker-color": "#AE9D27",
+      "marker-symbol": "rail-metro"
+    }
+  },
+  {
+    "type": "Feature",
+    "geometry": {
+      "type": "Point",
+      "coordinates": [-99.14764, 19.43361]
+    },
+    "properties": {
+      "title": "Juárez",
+      "marker-color": "#AE9D27",
+      "marker-symbol": "rail-metro"
+    }
+  },
+  {
+    "type": "Feature",
+    "geometry": {
+      "type": "Point",
+      "coordinates": [-99.149, 19.42711]
+    },
+    "properties": {
+      "title": "Balderas",
+      "marker-color": "#AE9D27",
+      "marker-symbol": "rail-metro"
+    }
+  },
+  {
+    "type": "Feature",
+    "geometry": {
+      "type": "Point",
+      "coordinates": [-99.15039, 19.41945]
+    },
+    "properties": {
+      "title": "Niños Héroes/Poder Judicial CDMX",
+      "marker-color": "#AE9D27",
+      "marker-symbol": "rail-metro"
+    }
+  },
+  {
+    "type": "Feature",
+    "geometry": {
+      "type": "Point",
+      "coordinates": [-99.1533, 19.41363]
+    },
+    "properties": {
+      "title": "Hospital General",
+      "marker-color": "#AE9D27",
+      "marker-symbol": "rail-metro"
+    }
+  },
+  {
+    "type": "Feature",
+    "geometry": {
+      "type": "Point",
+      "coordinates": [-99.15515, 19.40731]
+    },
+    "properties": {
+      "title": "Centro Médico",
+      "marker-color": "#AE9D27",
+      "marker-symbol": "rail-metro"
+    }
+  },
+  {
+    "type": "Feature",
+    "geometry": {
+      "type": "Point",
+      "coordinates": [-99.15605, 19.39591]
+    },
+    "properties": {
+      "title": "Etiopía/Plaza de la Transparencia",
+      "marker-color": "#AE9D27",
+      "marker-symbol": "rail-metro"
+    }
+  },
+  {
+    "type": "Feature",
+    "geometry": {
+      "type": "Point",
+      "coordinates": [-99.15722, 19.38601]
+    },
+    "properties": {
+      "title": "Eugenia",
+      "marker-color": "#AE9D27",
+      "marker-symbol": "rail-metro"
+    }
+  },
+  {
+    "type": "Feature",
+    "geometry": {
+      "type": "Point",
+      "coordinates": [-99.15938, 19.3791]
+    },
+    "properties": {
+      "title": "División del Norte",
+      "marker-color": "#AE9D27",
+      "marker-symbol": "rail-metro"
+    }
+  },
+  {
+    "type": "Feature",
+    "geometry": {
+      "type": "Point",
+      "coordinates": [-99.16478, 19.37071]
+    },
+    "properties": {
+      "title": "Zapata",
+      "marker-color": "#AE9D27",
+      "marker-symbol": "rail-metro"
+    }
+  },
+  {
+    "type": "Feature",
+    "geometry": {
+      "type": "Point",
+      "coordinates": [-99.17085, 19.36133]
+    },
+    "properties": {
+      "title": "Coyoacán",
+      "marker-color": "#AE9D27",
+      "marker-symbol": "rail-metro"
+    }
+  },
+  {
+    "type": "Feature",
+    "geometry": {
+      "type": "Point",
+      "coordinates": [-99.1751, 19.35434]
+    },
+    "properties": {
+      "title": "Viveros/Derechos Humanos",
+      "marker-color": "#AE9D27",
+      "marker-symbol": "rail-metro"
+    }
+  },
+  {
+    "type": "Feature",
+    "geometry": {
+      "type": "Point",
+      "coordinates": [-99.18076, 19.34623]
+    },
+    "properties": {
+      "title": "Miguel Ángel de Quevedo",
+      "marker-color": "#AE9D27",
+      "marker-symbol": "rail-metro"
+    }
+  },
+  {
+    "type": "Feature",
+    "geometry": {
+      "type": "Point",
+      "coordinates": [-99.17709, 19.33605]
+    },
+    "properties": {
+      "title": "Copilco",
+      "marker-color": "#AE9D27",
+      "marker-symbol": "rail-metro"
+    }
+  },
+  {
+    "type": "Feature",
+    "geometry": {
+      "type": "Point",
+      "coordinates": [-99.17387, 19.32448]
+    },
+    "properties": {
+      "title": "Universidad",
+      "marker-color": "#AE9D27",
+      "marker-symbol": "rail-metro"
+    }
+  }
+]
+</mapframe>
+| Mostrar mapa interactivo
+| {{Routemap
+|title=Línea 3 del Metro de la Ciudad de México
+|title-color=#FFFFFF
+|title-bg=#AE9D27
+|legend=metro
+|map=
+uKBHFa~~[[Indios Verdes (estación)|Indios Verdes]]
+[[Archivo:MetroDF Línea 6.svg|15px|link=Línea 6 del Metro de la Ciudad de México]]! !uCONTgq\utINT\uCONTfq~~ ~~[[Deportivo 18 de Marzo (estación)|Deportivo 18 de Marzo]]
+utBHF~~[[Potrero (estación)|Potrero]]
+[[Archivo:MetroDF Línea 5.svg|15px|link=Línea 5 del Metro de la Ciudad de México]]! !uCONTgq\utINT\uCONTfq~~ ~~[[La Raza (estación)|La Raza]]
+utBHF~~[[Tlatelolco (estación)|Tlatelolco]]
+[[Archivo:MetroDF Línea B.svg|15px|link=Línea B del Metro de la Ciudad de México]]! !uCONTgq\utINT\uCONTfq~~ ~~[[Guerrero (estación)|Guerrero]]
+[[Archivo:MetroDF Línea 2.svg|15px|link=Línea 2 del Metro de la Ciudad de México]]! !uCONTgq\utINT\uCONTfq~~ ~~[[Hidalgo (estación)|Hidalgo]]
+utBHF~~[[Juárez (estación)|Juárez]]
+[[Archivo:MetroDF Línea 1.svg|15px|link=Línea 1 del Metro de la Ciudad de México]]! !uCONTgq\utINT\uCONTfq~~ ~~[[Balderas (estación)|Balderas]]
+utBHF~~[[Niños Héroes-Poder Judicial CDMX (estación)|Niños Héroes/Poder Judicial CDMX]]
+utBHF~~[[Hospital General (estación)|Hospital General]]
+[[Archivo:MetroDF Línea 9.svg|15px|link=Línea 9 del Metro de la Ciudad de México]]! !uCONTgq\utINT\uCONTfq~~ ~~[[Centro Médico (estación)|Centro Médico]]
+utBHF~~[[Etiopía-Plaza de la Transparencia (estación)|Etiopía/Plaza de la Transparencia]]
+utBHF~~[[Eugenia (estación)|Eugenia]]
+utBHF~~[[División del Norte (estación)|División del Norte]]
+[[Archivo:MetroDF Línea 12.svg|15px|link=Línea 12 del Metro de la Ciudad de México]]! !uCONTgq\utINT\uCONTfq~~ ~~[[Zapata (estación)|Zapata]]
+utBHF~~[[Coyoacán (estación)|Coyoacán]]
+utBHF~~[[Viveros-Derechos Humanos (estación)|Viveros/Derechos Humanos]]
+utBHF~~[[Miguel Ángel de Quevedo (estación)|Miguel Ángel de Quevedo]]
+utBHF~~[[Copilco (estación)|Copilco]]
+uKBHFe~~[[Universidad (estación del Metro de la Ciudad de México)|Universidad]]
+}}
+| Mostrar esquema
+}}
+|líneas_relacionadas =
+{{FFCC|MMexico 1|M}} {{FFCC|MMexico 2|M}} {{FFCC|MMexico 4|M}} {{FFCC|MMexico 5|M}} {{FFCC|MMexico 6|M}} {{FFCC|MMexico 7|M}} {{FFCC|MMexico 8|M}} {{FFCC|MMexico 9|M}} {{FFCC|MMexico 12|M}} {{FFCC|MMexico A|M}} {{FFCC|MMexico B|M}}
+|correspondencia=
+*{{FFCC|MMexico 1|M}} [[Balderas (estación)|Balderas]]
+*{{FFCC|MMexico 2|M}} [[Hidalgo (estación)|Hidalgo]]
+*{{FFCC|MMexico 5|M}} [[La Raza (estación)|La Raza]]
+*{{FFCC|MMexico 6|M}} [[Deportivo 18 de Marzo (estación)|Deportivo 18 de Marzo]]
+*{{FFCC|MMexico 9|M}} [[Centro Médico (estación)|Centro Médico]]
+*{{FFCC|MMexico 12|M}} [[Zapata (estación)|Zapata]]
+*{{FFCC|MMexico B|M}} [[Guerrero (estación)|Guerrero]]
+|ampliación= {{lista desplegable|título=5 Ampliaciones|
+*25 de agosto de 1978 <br> ({{edad|25|08|1978}})<br/>{{small|([[Tlatelolco (estación)|Tlatelolco]]-[[La Raza (estación)|La Raza]])}}
+*1 de diciembre de 1979 <br> ({{edad|1|12|1979}})<br/>{{small|([[La Raza (estación)|La Raza]]-[[Indios Verdes (estación de metro)|Indios Verdes]])}}
+*7 de junio de 1980 <br> ({{edad|7|06|1980}})<br/>{{small|([[Hospital General (estación)|Hospital General]]-[[Centro Médico (estación)|Centro Médico]])}}
+*25 de agosto de 1980 <br> ({{edad|25|08|1980}})<br/>{{small|([[Centro Médico (estación)|Centro Médico]]-[[Zapata (estación)|Zapata]])}}
+*30 de agosto de 1983 <br> ({{edad|30|08|1983}})<br/>{{small|([[Zapata (estación)|Zapata]]-[[Universidad (estación del Metro de la Ciudad de México)|Universidad]])}} }}
+
+|anterior=[[Línea 2 del Metro de la Ciudad de México|Línea 2]]<br/>{{small|(1970-1984)}}
+|siguiente=[[Línea 4 del Metro de la Ciudad de México|Línea 4]]<br/>{{small|(1981-1982)}}
+}}
+
+
+La '''Línea 3''' del [[Metro de la Ciudad de México]] es una de las doce [[Anexo:Líneas del Metro de la Ciudad de México|líneas del Metro]] de la [[Ciudad de México|capital de México]]. Fue inaugurada el 20 de noviembre de 1970 y es la tercera línea en incorporarse al sistema. Está integrada por 21 estaciones y 23.6 kilómetros de vías. Abarca las alcaldías [[Gustavo A. Madero (Ciudad de México)|Gustavo A. Madero]], [[Cuauhtémoc (Ciudad de México)|Cuauhtémoc]], [[Benito Juárez (Ciudad de México)|Benito Juárez]], [[Álvaro Obregón (Ciudad de México)|Álvaro Obregón]] y [[Coyoacán]]. Tiene correspondencia con siete líneas del Metro y su color distintivo es el [[Verde oliva|verde olivo]].<ref name=":0">{{Cita web|url=https://www.metro.cdmx.gob.mx/la-red/linea-3|título=Línea 3|fechaacceso=2023-12-10|sitioweb=Metro de la Ciudad de México}}</ref> En 2025 fue la segunda línea con mayor afluencia de la red, con 173,346,316 pasajeros.<ref>{{Cita web|url=https://metro.cdmx.gob.mx/operacion/mas-informacion/afluencia-de-estacion-por-linea|título=Afluencia de estación por línea 2022-2023|fechaacceso=5 de julio de 2023|apellido=|nombre=|sitioweb=|idioma=}}</ref>
+
+== Historia ==
+
+=== Construcción ===
+La construcción de la línea 3 del Metro de la Ciudad de México estuvo contemplada en el proyecto inicial de la red, junto a la línea 1 y la 2.<ref>{{Cita web|url=http://www.gob.mx/agn/articulos/agn-recuerda-la-inauguracion-del-metro-via-el-nacional|título=AGN recuerda la inauguración del Metro, vía El Nacional|fechaacceso=2023-12-09|sitioweb=gob.mx|editorial=[[Archivo General de la Nación (México)|Archivo General de la Nación]]}}</ref> Fue planeada por el ingeniero [[Bernardo Quintana Arrioja]], fundador de [[Empresas ICA]]; financiada por el [[Departamento del Distrito Federal]] a través de un préstamo concedido por el gobierno francés; y fue encargada al Sistema de Transporte Colectivo, organismo público creado para administrar el metro.<ref>{{Cita noticia|título=La Ciudad de México y el Metro: historia de un amor trágico|url=https://www.washingtonpost.com/es/post-opinion/2021/05/10/metro-ciudad-de-mexico-historia-accidentes-linea-12/|periódico=Washington Post|fecha=2021-05-11|fechaacceso=2023-12-09|issn=0190-8286}}</ref><ref>{{Cita web|url=https://obras.expansion.mx/infraestructura/2022/07/19/metro-cdmx-quien-lo-construyo|título=¿A quién se le ocurrió? Esta persona fue quien construyó el Metro de la CDMX|fechaacceso=2023-12-09|fecha=2022-07-19|sitioweb=Obras}}</ref>
+
+El proyecto original de la línea 3 contemplaba conectar la [[Basílica de Santa María de Guadalupe|Basílica de Guadalupe]], en el norte de la ciudad, con la zona de [[Churubusco]] al sur. Sin embargo, el trazado norte de la ruta fue descartado porque interferiría con el funcionamiento de los drenajes alimentadores del [[Gran Canal del Desagüe (Ciudad de México)|Gran Canal del Desagüe]], una de las principales obras de ingeniería que previenen la inundación de la Ciudad de México. La conexión con la Basílica de Gudalupe fue reemplazada por un trazado hacia la zona de [[Conjunto Urbano Nonoalco Tlatelolco|Tlatelolco]]. Varias de las estaciones planeadas inicialmente cambiaron de nombre al ejecutarse el proyecto. La estación «Martínez de la Torre» pasó a llamarse [[Guerrero (estación)|Guerrero]] y la estación «Morelos» fue rebautizada como [[Juárez (estación)|Juárez]].<ref name=":1">{{Cita web|url=https://www.eluniversal.com.mx/opinion/mochilazo-en-el-tiempo/la-linea-3-no-iba-pasar-por-tlatelolco-cuando-la-ampliaron-al-norte/|título=La línea 3 no iba a pasar por Tlatelolco cuando la ampliaron al norte|fechaacceso=2023-12-10|sitioweb=El Universal|idioma=es}}</ref>
+
+La construcción fue hecha mediante excavaciones a cielo abierto. Debido a la naturaleza del suelo, abundante en [[Agua subterránea|mantos freáticos]] por ser el lecho del antiguo [[Lago de Texcoco]], se requirió aislar el agua de la zona de trabajo mediante el [[Flujo electroosmótico|bombeo electrosmótico]] de líquidos y la construcción de muros paralelos a la zona de construcción antes de iniciar los trabajos de excavación. El peso de la estructura terminada debía ser equivalente al peso de la tierra retirada en la excavación para evitar que los túneles y las estaciones se hundieran en el suelo blando que quedaba por debajo.<ref name=":3" />
+
+El 19 de junio de 1968 inició la construcción de la línea 3 en la estación [[Balderas (estación)|Balderas]]. El 20 de noviembre de 1970 fue inaugurada la línea 3 con una longitud de 5.4 kilómetros y siete estaciones en el tramo [[Tlatelolco (estación)|Tlatelolco]]-[[Hospital General (estación)|Hospital General]].<ref name=":0" /> La construcción de la estación Tlatelolco requirió la demolición de 760 metros cuadrados de construcción del [[Conjunto Urbano Nonoalco Tlatelolco]].<ref name=":1" /> También, durante la excavación de la línea fue hallado el «Hombre de Balderas», un cráneo de hace 12 mil años, bautizado en honor a la avenida Balderas, zona dónde fue hallado.<ref>{{Cita web|url=https://www.eluniversal.com.mx/opinion/mochilazo-en-el-tiempo/la-construccion-del-metro-dio-lugar-hallazgos-arqueologicos-en-el-centro-historico/|título=La construcción del Metro dio lugar a hallazgos arqueológicos en el Centro Histórico|fechaacceso=2023-12-10|sitioweb=El Universal|idioma=es}}</ref>
+
+=== Ampliaciones ===
+Inicialmente la línea 3 fue expandida hacia el norte. El 25 de agosto de 1978 se inauguró la primera extensión de la línea 3, con la inclusión de la estación [[La Raza (estación)|La Raza]].<ref name=":0" /> El proyecto inicial de la línea contemplaba la estación «San Simón», ubicada entre las estaciones Tlatelolco y La Raza, la cual no fue edificada, generando que el trayecto entre las dos estaciones construidas sea uno de los más largos del Metro de la Ciudad de México.<ref name=":2">{{Cita web|url=https://www.chilango.com/general/estaciones-no-construidas-del-metro/|título=Estaciones no construidas del Metro|fechaacceso=2023-12-13|fecha=2015-07-27|sitioweb=chilango}}</ref>
+
+El 1 de diciembre de 1979 se amplió la línea con tres estaciones superficiales: [[Potrero (estación)|Potrero]], [[Deportivo 18 de Marzo (estación)|Basílica]] e [[Indios Verdes (estación de metro)|Indios Verdes]]. Esta última estación se estableció como la terminal norte de la línea.<ref name=":0" /> Las tres estaciones fueron edificadas en cajón superficial, adicionalmente se aproyechó la construcción para colocar un cajón subterráneo al sur de la estación Basílica, con la intención de usarlo para la futura construcción de la [[Línea 6 del Metro de la Ciudad de México|línea 6]]. Para la [[Línea 8 del Metro de la Ciudad de México|línea 8]] fue hecho otro cajón subterráneo, ubicado bajo la Calzada Ticomán, aunque nunca llegó a ser usado.<ref name=":3">{{Cita web|url=http://infraestructura.ingenet.com.mx/2009/07/linea-3-ciudad-de-mexico/|título=Línea 3, Ciudad de México|fechaacceso=29 de diciembre de 2023|fecha=20 de julio de 2009|editorial=INGENET Infraestructura}}</ref> El proyecto original de la línea contemplaba la construcción de la estación «Zacatenco», al norte de la estación Basílica. Además planteaba edificar la estación Indios Verdes más al norte. Sin embargo, con el traslado del proyecto de la estación Indios Verdes a su ubicación definitiva, junto a la Calzada Ticomán, la estación Zacatenco fue cancelada debido a la cercanía entre las estaciones.<ref name=":2" /> El coste de este primer grupo de ampliaciones fue de 3 500 millones de pesos.<ref>{{Cita web|url=https://www.eluniversal.com.mx/cultura/menos-de-dos-minutos-de-espera-la-novedad-con-la-que-se-inauguro-en-1976-el-tramo-indios-verdes-la-raza-de-la-linea-3-del-metro/|título=Menos de dos minutos de espera, la novedad con la que se inauguró en 1976 el tramo Indios Verdes-La Raza de la línea 3 del metro|fechaacceso=2023-12-10|sitioweb=El Universal|idioma=es}}</ref>
+
+Posteriormente inició la expansión de la línea hacia el sur. El 7 de junio de 1980 se inauguró la estación [[Centro Médico (estación)|Centro Médico]], dos meses después, el 25 de agosto, fueron abiertas otras cuatro estaciones más: [[Etiopía-Plaza de la Transparencia (estación)|Etiopía]], [[Eugenia (estación)|Eugenia]], [[División del Norte (estación del Metro de Ciudad de México)|División del Norte]] y [[Zapata (estación)|Zapata]]. La estación Etiopía inicialmente iba a ser llamada «Narvarte». También se contemplaba edificar la estación «Obrero Mundial», entre las estaciones Centro Médico y Etiopía, aunque nunca fue construida.<ref name=":1" />
+
+El 30 de agosto de 1983 fueron inauguradas las últimas cinco estaciones de la línea 3: [[Coyoacán (estación)|Coyoacán]], [[Viveros-Derechos Humanos (estación)|Viveros]], [[Miguel Ángel de Quevedo (estación)|Miguel Ángel de Quevedo]], [[Copilco (estación)|Copilco]] y [[Universidad (estación del Metro de Ciudad de México)|Universidad]].<ref name=":0" /> Las primeras tres fueron construidas mediante túneles, la estación Copilco fue edificada por excavación a cielo abierto y la estación Universidad fue hecha a nivel de calle.<ref name=":3" /> La estación Coyoacán inicialmente iba a ser nombrada «Centro Bancomer», en referencia a la sede central del banco [[Bancomer]], ubicada cerca de la estación. Sin embargo, su nombre fue cambiado poco antes de la inauguración de la estación para evitar hacer referencia a nombres comerciales en las estaciones del Metro. El nombre escogido fue cuestionado porque hace referencia a la delegación [[Coyoacán]], a pesar de no estar ubicada en esa demarcación.<ref>{{Cita web|url=https://www.milenio.com/politica/comunidad/metro-cdmx-por-que-la-estacion-coyoacan-no-esta-de-la-alcaldia|título=Metro CdMx: ¿Por qué la estación Coyoacán está en Benito Juárez?|fechaacceso=2023-12-13|fecha=2022-08-19|sitioweb=Grupo Milenio}}</ref> El proyecto inicial de la ampliación contemplaba construir la estación «Popocatépetl», entre Zapata y Coyoacán, la cual no fue llevada a cabo por la cercanía entre las estaciones.<ref name=":2" /> Con esta última expansión, la línea 3 completó 23.6 kilómetros de vías, de los cuales 21.2 kilómetros son de servicio y 2.4 kilómetros son de maniobras. También se estableció a la estación Universidad como la terminal sur de la línea.<ref name=":0" />
+
+Tras el [[Terremoto de México de 1985|terremoto del 19 de septiembre de 1985]], fueron clausuradas temporalmente las estaciones [[Balderas (estación)|Balderas]] y [[Juárez (estación)|Juárez]] por el riesgo de colapso de los edificios aledaños. El 23 de septiembre fue reabierta la estación Balderas y al día siguiente la estación Juárez.<ref>{{Cita web|url=https://www.jornada.com.mx/2005/09/11/mas-jesus.html|título=Cuando los ciudadanos tomaron la ciudad en sus manos|fechaacceso=2023-12-10|sitioweb=www.jornada.com.mx}}</ref>
+
+=== Incendio del Puesto Central de Control ===
+{{AP|Incendio del PCCI del Metro de la Ciudad de México de 2021}}El 9 de enero de 2021 la línea fue afectada por el [[Incendio del PCCI del Metro de la Ciudad de México de 2021|incendio del Puesto Central de Control I]], que dejó sin electricidad a seis líneas del sistema.<ref>{{Cita web|url=https://www.unotv.com/estados/ciudad-de-mexico/metro-cdmx-el-saldo-del-incendio-que-dejo-sin-servicio-seis-lineas/|título=Un muerto, 30 intoxicados y seis líneas sin servicio, el saldo del incendio en instalaciones del Metro|fechaacceso=2022-05-14|apellido=Rivera|nombre=Ricardo|fecha=2021-01-09|sitioweb=Uno TV|idioma=es-MX}}</ref> La línea 3 se mantuvo sin servicio hasta el 1 de febrero. Durante el tiempo que estuvo fuera de servicio, se estableció una red de transporte con diversos servicios, incluidos [[Metrobús de la Ciudad de México|Metrobús]], [[Trolebús de la Ciudad de México|Trolebús]] y [[Red de Transporte de Pasajeros de la Ciudad de México|RTP]].<ref>{{Cita web|url=https://www.jornada.com.mx/noticia/2021/02/02/capital/reanudo-operaciones-la-linea-3-del-metro-7993|título=Reanudó operaciones la línea 3 del Metro|fechaacceso=2023-12-14|fecha=2021-02-02|sitioweb=La Jornada}}</ref>
+
+=== Choque de trenes en la interestación Potrero-La Raza ===
+{{AP|Colisión de trenes en el Metro de la Ciudad de México de 2023}}
+El 7 de enero de 2023, poco después de las 9 de la mañana, se presentó un [[Colisión de trenes en el Metro de la Ciudad de México de 2023|choque de 2 trenes]] en la interestación [[Potrero (estación)|Potrero]]-[[La Raza (estación)|La Raza]], donde un tren que se dirigía a la estación La Raza en dirección a [[Universidad (estación del Metro de Ciudad de México)|Universidad]], le dio alcance a otro tren que se encontraba dentro del primer túnel de la línea que inicia en la estación Potrero, cuyo tren se dirigía a la estación La Raza y que por indicaciones del puesto de control se encontraba detenido. Este incidente provocó la muerte de una persona y lesionó a 59 personas, entre ellos el chofer de la unidad siniestrada con la cual se impactó.<ref>{{Cita web|url=https://www.proceso.com.mx/nacional/cdmx/2023/1/7/reportan-choque-de-trenes-en-la-linea-del-metro-de-la-cdmx-video-299895.html|título=Reportan choque de trenes en la Línea 3 del Metro de la CDMX (Video)|fechaacceso=2023-01-08|sitioweb=www.proceso.com.mx|idioma=español}}</ref>
+
+Por este incidente se suspendió de manera parcial la línea 3 del metro, en el tramo [[Indios Verdes (estación de metro)|Indios Verdes]] a [[Guerrero (estación)|Guerrero]], desde aquel día y hasta el 10 de enero. En una rueda de prensa ofrecida por la jefa de gobierno capitalino, [[Claudia Sheinbaum]], para actualizar la cifras provocadas por el accidente, se mencionó que la Línea 3 partiría de manera parcial dese la estación Tlatelolco, hasta la estación Universidad, ofreciéndose el servicio emergente con unidades de la [[Red de Transporte de Pasajeros de la Ciudad de México|Red de Transporte de Pasajeros (RTP)]] junto con el [[Metrobús (Ciudad de México)|Metrobús]], el [[Trolebús]] y el [[Mexibús]], de forma gratuita para el traslado de usuarios que se dirigen principalmente al Centro Histórico de la [[Ciudad de México]].<ref>{{Cita web|url=https://www.excelsior.com.mx/comunidad/choque-metro-linea-3-alternativas-metrobus-trolebus-mexibus/1562921|título=Metrobús, Trolebús y Mexibús... así las alternativas tras choque en línea 3|fechaacceso=2023-01-08|fecha=2023-01-07|sitioweb=Excélsior|idioma=es}}</ref>
+
+== Estaciones ==
+{| class="wikitable col7izq" width=100% style="text-align:center; font-size:90% "
+! width=20%|Estación<ref>{{cita web |url=https://www.metro.cdmx.gob.mx/la-red/linea-3 |título=Línea 3 del Metro de la Ciudad de México |fecha=2022 |fechaacceso=1 de agosto de 2022 |editorial=[[Metro de la Ciudad de México]] }}</ref>
+! width=10%|Iconografía
+! width=15%|Inauguración
+! width=10%|Alcaldía
+! width=10%|Tipo de estación
+! width=10%|Construcción
+! width=25%|Conexiones
+|-
+| '''[[Indios Verdes (estación de metro)|Indios Verdes]]'''
+| [[Monumento a los Indios Verdes]]
+| 1 de diciembre de 1979
+| [[Gustavo A. Madero (Ciudad de México)|Gustavo A. Madero]]
+| Terminal
+| Superficie
+| '''Otros servicios'''
+* [[Archivo:Movilidad_Integrada_(logo)_Órgano_Regulador_de_Transporte_(CETRAM).svg|15x15px]] CETRAM Indios Verdes
+* [[Archivo:Movilidad_Integrada_(logo)_Metrobús_de_la_CDMX.svg|15px]] [[Archivo:Mexico City Metrobús Line 1 icon.svg|15px]] [[Indios Verdes (estación del Metrobús)|Indios Verdes]]
+* [[Archivo:Movilidad_Integrada_(logo)_Metrobús_de_la_CDMX.svg|15px]] [[Archivo:Mexico City Metrobús Line 7 icon.svg|15px]] [[Indios Verdes (estación del Metrobús)|Indios Verdes]]
+* [[Archivo:Logo del Cablebús.svg|15px]] [[Archivo:CablebúsCDMX Línea 1.svg|17x17px]] [[Indios Verdes (estación de Cablebús)|Indios Verdes]]
+* [[File:Logo_Mexibús_Movimex.png |16px|link=Mexibús]] [[Archivo:Mexibús Line IV logo.svg|16px|link=Línea 4 del Mexibús]] [[Indios Verdes (Mexibús)|Indios Verdes]]
+* [[Archivo:Logo_Mexicable_Movimex.png|15px|link=Mexicable]] [[File:Línea 2 del Mexicable.jpg|15px|link=Línea 2 del Mexicable]] Indios Verdes 
+* [[Archivo:Movilidad_Integrada_(logo)_Red_de_Transporte_de_Pasajeros.svg|15x15px]] Líneas: 101, 101-A, 101-B, 101-D, 102, 108
+|-
+| '''[[Deportivo 18 de Marzo (estación)|Deportivo 18 de Marzo]]'''
+| [[Juego de pelota mesoamericano|Jugador de Pelota Mesoamericano]]
+| 1 de diciembre de 1979
+| [[Gustavo A. Madero (Ciudad de México)|Gustavo A. Madero]]
+| Correspondencia
+| Superficie
+| '''Correspondencia'''
+* [[Archivo:MetroDF Línea 6.svg|15px]] [[Línea 6 del Metro de la Ciudad de México|Línea 6]]
+'''Otros servicios'''
+* [[Archivo:Movilidad_Integrada_(logo)_Órgano_Regulador_de_Transporte_(CETRAM).svg|15x15px]] CETRAM Deportivo 18 de Marzo
+* [[Archivo:Movilidad_Integrada_(logo)_Metrobús_de_la_CDMX.svg|15px]] [[Archivo:Mexico City Metrobús Line 1 icon.svg|15px]] [[Deportivo 18 de Marzo (estación del Metrobús)|Deportivo 18 de Marzo]]
+* [[Archivo:Movilidad_Integrada_(logo)_Metrobús_de_la_CDMX.svg|15px]] [[Archivo:Mexico City Metrobús Line 6 icon.svg|15px]] [[Deportivo 18 de Marzo (estación del Metrobús)|Deportivo 18 de Marzo]]
+* [[Archivo:Movilidad_Integrada_(logo)_Red_de_Autobuses_de_la_CDMX.svg|15x15px]] Ruta: 15-B
+|-
+| '''[[Potrero (estación)|Potrero]]'''
+| Caballo en un corral
+| 1 de diciembre de 1979
+| [[Gustavo A. Madero (Ciudad de México)|Gustavo A. Madero]]
+| Paso
+| Superficie
+| '''Otros servicios'''
+* [[Archivo:Movilidad_Integrada_(logo)_Órgano_Regulador_de_Transporte_(CETRAM).svg|15x15px]] CETRAM Potrero
+* [[Archivo:Movilidad_Integrada_(logo)_Metrobús_de_la_CDMX.svg|15px]] [[Archivo:Mexico City Metrobús Line 1 icon.svg|15px]] [[Potrero (estación del Metrobús)|Potrero]]
+* [[Archivo:Movilidad_Integrada_(logo)_Red_de_Transporte_de_Pasajeros.svg|15x15px]] Líneas: 25, 104
+* [[Archivo:Movilidad_Integrada_(logo)_Red_de_Autobuses_de_la_CDMX.svg|15x15px]] Ruta: 15-C
+|-
+| '''[[La Raza (estación)|La Raza]]'''
+| [[Monumento a La Raza]]
+| 25 de agosto de 1978
+| [[Gustavo A. Madero (Ciudad de México)|Gustavo A. Madero]]
+| Correspondencia
+| Subterránea
+| '''Correspondencia'''
+* [[Archivo:MetroDF Línea 5.svg|15px]] [[Línea 5 del Metro de la Ciudad de México|Línea 5]]
+'''Otros servicios'''
+* [[Archivo:Movilidad_Integrada_(logo)_Órgano_Regulador_de_Transporte_(CETRAM).svg|15x15px]] CETRAM La Raza
+* [[Archivo:Movilidad_Integrada_(logo)_Metrobús_de_la_CDMX.svg|15px]] [[Archivo:Mexico City Metrobús Line 1 icon.svg|15px]] [[La Raza (estación del Metrobús)|La Raza]]
+* [[Archivo:Movilidad_Integrada_(logo)_Metrobús_de_la_CDMX.svg|15px]] [[Archivo:Mexico City Metrobús Line 3 icon.svg|15px]] [[La Raza (estación del Metrobús)|La Raza]]
+* [[Archivo:Logo de los Servicio de Transportes Eléctricos de la Ciudad de México.svg|15px]] [[Archivo:Línea 1 del Trolebús de la Ciudad de México.svg|15px]] La Raza
+* [[Archivo:Movilidad_Integrada_(logo)_Red_de_Transporte_de_Pasajeros.svg|15x15px]] Líneas: 23, 27-A, 103
+* [[Archivo:Movilidad_Integrada_(logo)_Red_de_Autobuses_de_la_CDMX.svg|15x15px]] Rutas: 20-C, 20-D
+
+* [[File:Logo_Mexibús_Movimex.png |16px|link=Mexibús]] [[Archivo:Mexibús Line IV logo.svg|16px|link=Línea 4 del Mexibús]] [[La Raza (Mexibús)|La Raza]]
+|-
+| '''[[Tlatelolco (estación)|Tlatelolco]]'''
+| [[Torre Insignia]]
+| 20 de noviembre de 1970
+| [[Cuauhtémoc (Ciudad de México)|Cuauhtémoc]]
+| Paso
+| Subterránea
+| '''Otros servicios'''
+* [[Archivo:Movilidad_Integrada_(logo)_Metrobús_de_la_CDMX.svg|15px]] [[Archivo:Mexico City Metrobús Line 3 icon.svg|15px]] Tlatelolco
+* [[Archivo:Movilidad_Integrada_(logo)_Red_de_Autobuses_de_la_CDMX.svg|15x15px]] Rutas: 10-D, 10-E
+|-
+| '''[[Guerrero (estación)|Guerrero]]'''
+| Busto de [[Vicente Guerrero]]
+| 20 de noviembre de 1970
+| [[Cuauhtémoc (Ciudad de México)|Cuauhtémoc]]
+| Correspondencia
+| Subterránea
+| '''Correspondencia'''
+* [[Archivo:MetroDF Línea B.svg|15px]] [[Línea B del Metro de la Ciudad de México|Línea B]]
+'''Otros servicios'''
+* [[Archivo:Movilidad_Integrada_(logo)_Metrobús_de_la_CDMX.svg|15px]] [[Archivo:Mexico City Metrobús Line 3 icon.svg|15px]] Guerrero
+* [[Archivo:Movilidad_Integrada_(logo)_Red_de_Autobuses_de_la_CDMX.svg|15x15px]] Rutas: 10-E, 11-C
+|-
+| '''[[Hidalgo (estación)|Hidalgo]]'''
+| Busto de [[Miguel Hidalgo y Costilla|Miguel Hidalgo]]
+| 20 de noviembre de 1970
+| [[Cuauhtémoc (Ciudad de México)|Cuauhtémoc]]
+| Correspondencia
+| Subterránea
+| '''Correspondencia'''
+* [[Archivo:MetroDF Línea 2.svg|15x15px]] [[Línea 2 del Metro de la Ciudad de México|Línea 2]]
+'''Otros servicios'''
+* [[Archivo:Movilidad_Integrada_(logo)_Metrobús_de_la_CDMX.svg|15x15px]] [[Archivo:Mexico_City_Metrobús_Line_3_icon.svg|15x15px]] Hidalgo
+* [[Archivo:Movilidad_Integrada_(logo)_Metrobús_de_la_CDMX.svg|15x15px]] [[Archivo:Mexico_City_Metrobús_Line_4_icon.svg|15x15px]] Hidalgo
+* [[Archivo:Movilidad_Integrada_(logo)_Metrobús_de_la_CDMX.svg|15x15px]] [[Archivo:Mexico_City_Metrobús_Line_7_icon.svg|15x15px]] Hidalgo
+* [[Archivo:Movilidad_Integrada_(logo)_Red_de_Transporte_de_Pasajeros.svg|15x15px]] Línea: 27-A
+* [[Archivo:Logo de los Servicio de Transportes Eléctricos de la Ciudad de México.svg|15x15px]] [[Archivo:Línea_5_del_Trolebús_de_la_Ciudad_de_México.svg|15x15px]] Metro Hidalgo
+* [[Archivo:Movilidad_Integrada_(logo)_Red_de_Autobuses_de_la_CDMX.svg|15x15px]] Ruta: 16-A
+|-
+| '''[[Juárez (estación)|Juárez]]'''
+| Busto de [[Benito Juárez]]
+| 20 de noviembre de 1970
+| [[Cuauhtémoc (Ciudad de México)|Cuauhtémoc]]
+| Paso
+| Subterránea
+| '''Otros servicios'''
+* [[Archivo:Movilidad_Integrada_(logo)_EcoBici.svg|15x15px]] Alquiler de Ecobici
+* [[Archivo:Movilidad_Integrada_(logo)_Metrobús_de_la_CDMX.svg|15x15px]] [[Archivo:Mexico_City_Metrobús_Line_3_icon.svg|15x15px]] Juárez
+* [[Archivo:Movilidad_Integrada_(logo)_Metrobús_de_la_CDMX.svg|15x15px]] [[Archivo:Mexico_City_Metrobús_Line_4_icon.svg|15x15px]] Juárez
+|-
+| '''[[Balderas (estación)|Balderas]]'''
+| Cañón de artillería
+| 20 de noviembre de 1970
+| [[Cuauhtémoc (Ciudad de México)|Cuauhtémoc]]
+| Correspondencia
+| Subterránea
+| '''Correspondencia'''
+* [[Archivo:MetroDF Línea 1.svg|15x15px]] [[Línea 1 del Metro de la Ciudad de México|Línea 1]]
+'''Otros servicios'''
+* [[Archivo:Movilidad_Integrada_(logo)_EcoBici.svg|15x15px]] Alquiler de Ecobici
+* [[Archivo:Movilidad_Integrada_(logo)_Metrobús_de_la_CDMX.svg|15x15px]] [[Archivo:Mexico_City_Metrobús_Line_3_icon.svg|15x15px]] Balderas
+* [[Archivo:Movilidad_Integrada_(logo)_Red_de_Transporte_de_Pasajeros.svg|15x15px]] Línea: 34-A
+* [[Archivo:Movilidad_Integrada_(logo)_Red_de_Autobuses_de_la_CDMX.svg|15x15px]] Rutas: 19-E, 19-F, 19-G, 19-H
+|-
+| '''[[Niños Héroes-Poder Judicial CDMX (estación)|Niños Héroes/Poder Judicial CDMX]]'''
+| [[Kepi]] militar con las siglas del Poder Judicial de la Ciudad de México
+| 20 de noviembre de 1970
+| [[Cuauhtémoc (Ciudad de México)|Cuauhtémoc]]
+| Paso
+| Subterránea
+|'''Otros servicios'''
+* [[Archivo:Movilidad_Integrada_(logo)_EcoBici.svg|15x15px]] Alquiler de Ecobici
+|-
+| '''[[Hospital General (estación)|Hospital General]]'''
+| [[Cruz Roja|Símbolo de la Cruz Roja]]
+| 7 de junio de 1980
+| [[Cuauhtémoc (Ciudad de México)|Cuauhtémoc]]
+| Paso
+| Subterránea
+| '''Otros servicios'''
+* [[Archivo:Movilidad_Integrada_(logo)_EcoBici.svg|15x15px]] Alquiler de Ecobici
+* [[Archivo:Movilidad_Integrada_(logo)_Metrobús_de_la_CDMX.svg|15px]] [[Archivo:Mexico City Metrobús Line 3 icon.svg|15px]] Hospital General
+* [[Archivo:Logo de los Servicio de Transportes Eléctricos de la Ciudad de México.svg|15px]] [[Archivo:Línea 2 del Trolebús de la Ciudad de México.svg|15px]] Dr. Lucio
+* [[Archivo:Logo de los Servicio de Transportes Eléctricos de la Ciudad de México.svg|15px]] [[Archivo:Línea 2 del Trolebús de la Ciudad de México.svg|15px]] Cuauhtémoc
+* [[Archivo:Movilidad_Integrada_(logo)_Red_de_Autobuses_de_la_CDMX.svg|15x15px]] Rutas:19-F
+|-
+| '''[[Centro Médico (estación)|Centro Médico]]'''
+| [[Caduceo]]
+| 25 de agosto de 1980
+| [[Cuauhtémoc (Ciudad de México)|Cuauhtémoc]]
+| Correspondencia
+| Subterránea
+| '''Correspondencia'''
+* [[Archivo:MetroDF Línea 9.svg|15px]] [[Línea 9 del Metro de la Ciudad de México|Línea 9]]
+'''Otros servicios'''
+* [[Archivo:Movilidad_Integrada_(logo)_EcoBici.svg|15x15px]] Alquiler de Ecobici
+* [[Archivo:Movilidad_Integrada_(logo)_Metrobús_de_la_CDMX.svg|15px]] [[Archivo:Mexico City Metrobús Line 3 icon.svg|15px]] Centro Médico
+* [[Archivo:Movilidad_Integrada_(logo)_Red_de_Autobuses_de_la_CDMX.svg|15x15px]] Rutas: 9-C, 9-E
+|-
+| '''[[Etiopía-Plaza de la Transparencia (estación)|Etiopía/Plaza de la Trasparencia]]'''
+| León con el símbolo del [[Instituto Nacional de Transparencia, Acceso a la Información y Protección de Datos Personales|InfoDF]]
+| 25 de agosto de 1980
+| [[Benito Juárez (Ciudad de México)|Benito Juárez]]
+| Paso
+| Subterránea
+| '''Otros servicios'''
+* [[Archivo:Movilidad_Integrada_(logo)_EcoBici.svg|15x15px]] Alquiler de Ecobici
+* [[Archivo:Movilidad_Integrada_(logo)_Metrobús_de_la_CDMX.svg|15px]] [[Archivo:Mexico City Metrobús Line 2 icon.svg|15x15px]] Etiopía-Plaza de la Trasparencia
+* [[Archivo:Movilidad_Integrada_(logo)_Metrobús_de_la_CDMX.svg|15px]] [[Archivo:Mexico City Metrobús Line 3 icon.svg|15px]] Etiopía-Plaza de la Trasparencia
+|-
+| '''[[Eugenia (estación)|Eugenia]]'''
+| Cigüeña
+| 25 de agosto de 1980
+| [[Benito Juárez (Ciudad de México)|Benito Juárez]]
+| Paso
+| Subterránea
+| '''Otros servicios'''
+* [[Archivo:Movilidad_Integrada_(logo)_EcoBici.svg|15x15px]] Alquiler de Ecobici
+* [[Archivo:Movilidad_Integrada_(logo)_Metrobús_de_la_CDMX.svg|15px]] [[Archivo:Mexico City Metrobús Line 3 icon.svg|15px]] Eugenia
+|-
+| '''[[División del Norte (estación del Metro de la Ciudad de México)|División del Norte]]'''
+| Estatua ecuestre de [[Pancho Villa]]
+| 25 de agosto de 1980
+| [[Benito Juárez (Ciudad de México)|Benito Juárez]]
+| Paso
+| Subterránea
+| '''Otros servicios'''
+* [[Archivo:Movilidad_Integrada_(logo)_EcoBici.svg|15x15px]] Alquiler de Ecobici
+* [[Archivo:Movilidad_Integrada_(logo)_Metrobús_de_la_CDMX.svg|15px]] [[Archivo:Mexico City Metrobús Line 3 icon.svg|15px]] División del Norte
+|-
+| '''[[Zapata (estación)|Zapata]]'''
+| Busto de [[Emiliano Zapata]]
+| 25 de agosto de 1980
+| [[Benito Juárez (Ciudad de México)|Benito Juárez]]
+| Correspondencia
+| Subterránea
+| '''Correspondencia'''
+* [[Archivo:MetroDF Línea 12.svg|15px]] [[Línea 12 del Metro de la Ciudad de México|Línea 12]]
+'''Otros servicios'''
+* [[Archivo:Movilidad_Integrada_(logo)_Órgano_Regulador_de_Transporte_(CETRAM).svg|15x15px]] CETRAM Zapata
+* [[Archivo:Movilidad_Integrada_(logo)_EcoBici.svg|15x15px]] Alquiler de Ecobici
+* [[Archivo:Logo de los Servicio de Transportes Eléctricos de la Ciudad de México.svg|15px]] [[Archivo:Línea 3 del Trolebús de la Ciudad de México.svg|15px]] Zapata
+* [[Archivo:Movilidad_Integrada_(logo)_Red_de_Transporte_de_Pasajeros.svg|15x15px]] Líneas: 1-D, 52-C, 120, 121-A
+* [[Archivo:Movilidad_Integrada_(logo)_Red_de_Autobuses_de_la_CDMX.svg|15x15px]] Ruta: 6-A
+|-
+| '''[[Coyoacán (estación)|Coyoacán]]'''
+| [[Coyote]]
+| 30 de agosto de 1983
+| [[Benito Juárez (Ciudad de México)|Benito Juárez]]
+| Paso
+| Subterránea
+|'''Otros servicios'''
+* [[Archivo:Movilidad_Integrada_(logo)_Red_de_Transporte_de_Pasajeros.svg|15x15px]] Línea: [[Línea 200 (RTP)|200]]
+|-
+| '''[[Viveros-Derechos Humanos (estación)|Viveros/Derechos Humanos]]'''
+| Plantas y símbolo de la [[Comisión de Derechos Humanos de la Ciudad de México|CDHCM]]
+| 30 de agosto de 1983
+| [[Álvaro Obregón (Ciudad de México)|Álvaro Obregón]] y [[Coyoacán]]
+| Paso
+| Subterráneo y Túnel profundo
+|'''Otros servicios'''
+* [[Archivo:Movilidad_Integrada_(logo)_Red_de_Transporte_de_Pasajeros.svg|15x15px]] Ruta 116-A 
+|-
+| '''[[Miguel Ángel de Quevedo (estación)|Miguel Ángel de Quevedo]]'''
+| Árbol
+| 30 de agosto de 1983
+| [[Álvaro Obregón (Ciudad de México)|Álvaro Obregón]] y [[Coyoacán]]
+| Paso
+| Túnel Profundo
+| '''Otros servicios'''
+* [[Archivo:Logo de los Servicio de Transportes Eléctricos de la Ciudad de México.svg|15px]] [[Archivo:Línea 7 del Trolebús de la Ciudad de México.svg|15px]] Ma. Quevedo
+* [[Archivo:Movilidad_Integrada_(logo)_Red_de_Transporte_de_Pasajeros.svg|15x15px]] Rutas: 34-B
+|-
+| '''[[Copilco (estación)|Copilco]]'''
+| Motivo olmeca
+| 30 de agosto de 1983
+| [[Coyoacán]]
+| Paso
+| Túnel Profundo
+|'''Otros servicios'''
+* [[Archivo:Movilidad_Integrada_(logo)_Red_de_Transporte_de_Pasajeros.svg|15x15px]] Líneas: 123-A, 125, [[Línea 126 (RTP)|126]], 128
+|-
+| '''[[Universidad (estación del Metro de la Ciudad de México)|Universidad]]'''
+| Escudo de la [[Universidad Nacional Autónoma de México]]
+| 30 de agosto de 1983
+| [[Coyoacán]]
+| Terminal
+| Superficial
+|'''Otros servicios'''
+* [[Archivo:Movilidad_Integrada_(logo)_Órgano_Regulador_de_Transporte_(CETRAM).svg|15x15px]] [[CETRAM Universidad]]
+* [[Archivo:Logo de los Servicio de Transportes Eléctricos de la Ciudad de México.svg|15px]] [[Archivo:Línea 14 del Trolebús de la Ciudad de México.svg|15x15px]] Universidad
+* [[Archivo:Movilidad_Integrada_(logo)_Red_de_Transporte_de_Pasajeros.svg|15x15px]] Líneas: 17-E, 123-A, 125, 128, 134-C, 134-D, 162-D
+* [[Archivo:Movilidad_Integrada_(logo)_Red_de_Autobuses_de_la_CDMX.svg|15x15px]] Ruta 2-E
+* [[Archivo:Bus-logo.svg|15x15px]] [[Pumabús]]
+'''En construcción'''
+
+* [[Archivo:Logo_del_Cablebús.svg|15x15px]] [[Archivo:CablebúsCDMX Línea 4.svg|15x15px]] Universidad
+|}
+
+=== Cambios de nombre ===
+{| class="wikitable" style="text-align:center; font-size:90% " width="65%"
+! width="15%" |Nombre previo
+! width="10%" |Iconografía previa
+! width="15%" |Nombre nuevo
+! width="10%" |Iconografía nueva
+! width="15%" |Fecha del cambio
+|-
+| '''Basílica'''<ref>{{cita web |url=https://metro.cdmx.gob.mx/la-red/linea-3/deportivo-18-de-marzo |título=Deportivo 18 de marzo |fechaacceso=19 de agosto de 2022 |editorial=Metro de la Ciudad de México }}</ref>
+| [[Basílica de Santa María de Guadalupe|Basílica de Guadalupe]]
+| '''Deportivo 18 de marzo'''
+| [[Juego de pelota mesoamericano|Jugador de Pelota Mesoamericano]]
+| 1998
+|-
+| '''Etiopía'''<ref>{{cita web |url=https://metro.cdmx.gob.mx/la-red/linea-3/etiopia-plaza-de-la-transparencia |título=Etiopía-Plaza de la Transparencia |fechaacceso=19 de agosto de 2022 |editorial=Metro de la Ciudad de México }}</ref>
+| León
+| '''Etiopía/Plaza de la Transparencia'''
+| León con el símbolo del InfoDF
+| 9 de abril de 2009
+|-
+| '''Viveros'''<ref>{{cita web |url=https://metro.cdmx.gob.mx/la-red/linea-3/viveros-derechos-humanos |título=Viveros-Derechos Humanos |fechaacceso=19 de agosto de 2022 |editorial=Metro de la Ciudad de México }}</ref>
+| Plantas
+| '''Viveros/Derechos Humanos'''
+| Plantas y símbolo de la CNDH 
+| 9 de abril de 2009
+|-
+| '''Niños Héroes'''<ref>{{cita web |url=https://metro.cdmx.gob.mx/la-red/linea-3/ninos-heroes |título=Niños Héroes-Poder Judicial CDMX |fechaacceso=19 de agosto de 2022 |editorial=Metro de la Ciudad de México }}</ref>
+| Kepi militar
+| '''Niños Héroes/Poder Judicial CDMX'''
+| Kepi militar con las siglas del Poder Judicial de la Ciudad de México
+| 26 de agosto de 2019
+|}
+
+== Afluencia por estación ==
+La siguiente tabla muestra cada una de las estaciones de la '''Línea 3''', el total y el promedio de pasajeros diarios durante 2025.<ref>{{Cita web|url=https://metro.cdmx.gob.mx/operacion/mas-informacion/afluencia-de-estacion-por-linea|título=Afluencia de estación por línea 2022-23|fechaacceso=2023-01-27|apellido=CDMX|nombre=Metro|sitioweb=Metro CDMX|idioma=es}}</ref>
+{| class="wikitable"
+!Estación
+!Tipo de estación
+!Ranking Local
+!Ranking General
+!Total de Pasajeros
+!A diario
+|-
+| align="center" |[[Indios Verdes (estación de metro)|Indios Verdes]]
+| align="center" |Terminal
+| align="center" |'''1°/21'''
+| align="center" |'''3°/195'''
+| align="center" |32,192,712
+| align="center" |88,199
+|-
+| align="center" |[[Universidad (estación del Metro de la Ciudad de México)|Universidad]]
+| align="center" |Terminal
+| align="center" |'''2°/21'''
+| align="center" |'''8°/195'''
+| align="center" |18,716,988
+| align="center" |51,279
+|-
+| align="center" |[[Copilco (estación)|Copilco]]
+| align="center" |De paso
+| align="center" |'''3°/21'''
+| align="center" |'''21°/195'''
+| align="center" |10,927,105
+| align="center" |29,937
+|-
+| align="center" |[[Miguel Ángel de Quevedo (estación)|Miguel Ángel de Quevedo]]
+| align="center" |De paso
+| align="center" |'''4°/21'''
+| align="center" |'''23°/195'''
+| align="center" |10,652,452
+| align="center" |29,185
+|-
+| align="center" |[[La Raza (estación)|La Raza]]
+| align="center" |De correspondencia
+| align="center" |'''5°/21'''
+| align="center" |'''28°/195'''
+| align="center" |9,968,302
+| align="center" |27,310
+|-
+| align="center" |[[Deportivo 18 de Marzo (estación)|Deportivo 18 de Marzo]]
+| align="center" |De correspondencia
+| align="center" |'''6°/21'''
+| align="center" |'''36°/195'''
+| align="center" |9,234,945
+| align="center" |25,301
+|-
+| align="center" |[[Coyoacán (estación)|Coyoacán]]
+| align="center" |De paso
+| align="center" |'''7°/21'''
+| align="center" |'''37°/195'''
+| align="center" |8,898,251
+| align="center" |24,379
+|-
+| align="center" |[[Etiopía-Plaza de la Transparencia (estación)|Etiopía/Plaza de la Trasparencia]]
+| align="center" |De paso
+| align="center" |'''8°/21'''
+| align="center" |'''50°/195'''
+| align="center" |7,756,400
+| align="center" |21,250
+|-
+| align="center" |[[Niños Héroes-Poder Judicial CDMX (estación)|Niños Héroes/Poder Judicial CDMX]]
+| align="center" |De paso
+| align="center" |'''9°/21'''
+| align="center" |'''70°/195'''
+| align="center" |6,277,869
+| align="center" |17,200
+|-
+| align="center" |[[Viveros-Derechos Humanos (estación)|Viveros/Derechos Humanos]]
+| align="center" |De paso
+| align="center" |'''10°/21'''
+| align="center" |'''72°/195'''
+| align="center" |6,227,564
+| align="center" |17,062
+|-
+| align="center" |[[Hospital General (estación)|Hospital General]]
+| align="center" |De paso
+| align="center" |'''11°/21'''
+| align="center" |'''88°/195'''
+| align="center" |5,797,040
+| align="center" |15,882
+|-
+| align="center" |[[Zapata (estación)|Zapata]]
+| align="center" |De correspondencia
+| align="center" |'''12°/21'''
+| align="center" |'''91°/195'''
+| align="center" |5,618,774
+| align="center" |15,394
+|-
+| align="center" |[[Hidalgo (estación)|Hidalgo]]
+| align="center" |De correspondencia
+| align="center" |'''13°/21'''
+| align="center" |'''92°/195'''
+| align="center" |5,616,272
+| align="center" |15,387
+|-
+| align="center" |[[Centro Médico (estación)|Centro Médico]]
+| align="center" |De correspondencia
+| align="center" |'''14°/21'''
+| align="center" |'''96°/195'''
+| align="center" |5,541,559
+| align="center" |15,182
+|-
+| align="center" |[[Tlatelolco (estación)|Tlatelolco]]
+| align="center" |De paso
+| align="center" |'''15°/21'''
+| align="center" |'''101°/195'''
+| align="center" |5,254,493
+| align="center" |14,396
+|-
+| align="center" |[[Juárez (estación)|Juárez]]
+| align="center" |De paso
+| align="center" |'''16°/21'''
+| align="center" |'''113°/195'''
+| align="center" |4,729,441
+| align="center" |12,957
+|-
+| align="center" |[[División del Norte (estación del Metro de la Ciudad de México)|División del Norte]]
+| align="center" |De paso
+| align="center" |'''17°/21'''
+| align="center" |'''117°/195'''
+| align="center" |4,557,795
+| align="center" |12,487
+|-
+| align="center" |[[Potrero (estación)|Potrero]]
+| align="center" |De paso
+| align="center" |'''18°/21'''
+| align="center" |'''119°/195'''
+| align="center" |4,524,829
+| align="center" |12,397
+|-
+| align="center" |[[Eugenia (estación)|Eugenia]]
+| align="center" |De paso
+| align="center" |'''19°/21'''
+| align="center" |'''126°/195'''
+| align="center" |4,182,163
+| align="center" |11,458
+|-
+| align="center" |[[Balderas (estación)|Balderas]]
+| align="center" |De correspondencia
+| align="center" |'''20°/21'''
+| align="center" |'''130°/195'''
+| align="center" |4,027,517
+| align="center" |11,314
+|-
+| align="center" |[[Guerrero (estación)|Guerrero]]
+| align="center" |De correspondencia
+| align="center" |'''21°/21'''
+| align="center" |'''164°/195'''
+| align="center" |2,643,845
+| align="center" |7,243
+|}
+[[Archivo:Estación Juárez del Metro de la Ciudad de México 09.jpg|miniaturadeimagen|Estación Juárez del Metro de la Ciudad de México]]
+
+== Información técnica ==
+=== Material rodante ===
+* Al igual que en las Líneas 1 y 2, el STC asignó 5 formaciones modelo [[MP-68]], las cuales estuvieron en servicio por diez años tras la ampliación hasta [[Zapata (estación)|Zapata]]
+* Se introdujeron también las formaciones modelo [[NM-73]], pero solo estuvieron en servicio en la línea por un periodo de 3 años
+* Para los 80s la empresa [[Bombardier Transportation México|Concarril]] fabricó para el STC las formaciones Modelo [[NM-79]] en un pedido total de 58 trenes, (algunas de estas formaciones dieron servicio un tiempo en línea 4) pero hasta ese momento este es el modelo que ha estado presente en Línea 3.
+* Para los 90s se rehabilitaron algunas formaciones [[NM-79]] (Siguiendo el estándar de los MP-68 R93 Y R96 con algunas adaptaciones como en tono de cierre de puertas y aviso de próxima estación con bocinas ELTEC, así como indicadores del número de tren y destino con luces similares a los avisos LED)
+* Años más tarde llegaron las formaciones [[NM-83|NM-83A]] provenientes de la Línea 2 las cuales fueron reasignadas a esta línea ante la llegada del modelo [[NM-02]], Esto con el fin de reforzar la capacidad de la línea además de que también contraria con los mismos trenes NM-79.
+* En 2004 llegaron los trenes [[NC-82]] provenientes de la Línea 2 brindando servicio por un corto tiempo hasta que se destinaron finalmente dichas formaciones a la Línea 9.
+* Por lo que en la actualidad, están en servicio en la línea las formaciones [[NM-79]], [[NM-83|NM-83A]] y [[NE-92]] provenientes de la Línea 1 en un número considerable para sortear la alta afluencia de la línea.
+
+=== Enlaces de servicio con otras líneas ===
+* ''Con la Línea 5'': Se ubica en la interestación [[Potrero (estación)|Potrero]] - [[La Raza (estación)|La Raza]], en dirección Universidad.
+* ''Con la Línea 2'': En la interestación Hidalgo - Guerrero, dirección Indios Verdes.
+* ''Con la Línea 1'': En la interestación Balderas - Juárez, dirección Indios Verdes, junto con una pequeña zona de revisión.
+* ''Con la Línea 9'': En la interestación Etiopía - Centro Médico, dirección Indios Verdes.
+* ''Con la Línea 12'': Existe una vía de enlace en el cruce de Av. Popocatépetl y Av. Universidad, dirección Indios Verdes. Este enlace jamás se completó, debido a que la vía de la Línea 12 terminó por ser férrea.
+
+== Véase también ==
+* [[Metro de la Ciudad de México]]
+* [[Anexo:Líneas del Metro de Ciudad de México]]
+
+== Referencias ==
+{{listaref|2}}
+
+{{Control de autoridades}}
+[[Categoría:Línea 3 del Metro de Ciudad de México| ]]

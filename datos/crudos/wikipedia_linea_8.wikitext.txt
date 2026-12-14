@@ -1,0 +1,739 @@
+{{Ficha de transporte público
+|nombre        = Línea 8<br><small>Metro de la Ciudad de México</small> 
+|logo          = MetroDF Línea 8.svg
+|color_fondo   = #009A44
+|color_texto   = #ffffff
+|imagen        = MetroSanJuanLetranPlatformDF.JPG
+|tamaño_imagen = 
+|pie_imagen    = Estación [[San Juan de Letrán (estación)|San Juan de Letrán]] de la Línea 8.
+
+|ubicación       = [[Ciudad de México]]
+|área_abastecida = [[Cuauhtémoc (Ciudad de México)|Cuauhtémoc]] <br/>[[Venustiano Carranza (Ciudad de México)|Venustiano Carranza]] <br/> [[Iztacalco]]<br/>[[Iztapalapa]]
+
+|tipo            = [[Metro (sistema de transporte)|Metro]]
+|sistema         = [[Metro de la Ciudad de México]]
+|inauguración    = {{fecha|20|07|1994|e}} {{small|([[Garibaldi/Lagunilla (estación)|Garibaldi]]-[[Constitución de 1917 (estación)|Constitución de 1917]])}}
+|inicio          = [[Garibaldi/Lagunilla (estación)|Garibaldi/Lagunilla]]
+|fin             = [[Constitución de 1917 (estación)|Constitución de 1917]]
+
+|longitud        = 20.08 km 
+|vías            = 2
+|estaciones      = 19
+|operador        = Sistema de Transporte Colectivo
+|características = '''Sistema de rodaje:''' neumático<br/>'''Posición de estaciones:'''<br/>Superficie {{small|(Coyuya-Aculco) (Constitución de 1917)}}<br/>Cajón subterráneo {{small|(Garibaldi-Lagunilla-Santa Anita) (Escuadrón 201-UAM-I)}}
+
+|pasajeros       = 116&nbsp;828&nbsp;306 (2025)
+|flota           = [[NM-79]] y [[MP-82]]<ref>{{cita web |url=http://www.metro.df.gob.mx/operacion/index.html |título=Copia archivada |fechaacceso=18 de enero de 2012 |urlarchivo=https://web.archive.org/web/20120128094737/http://www.metro.df.gob.mx/operacion/index.html |fechaarchivo=28 de enero de 2012 }}</ref>
+| mapframe = {{switcher
+| <mapframe width="290" height="240" zoom="11" latitude="19.40" longitude="-99.11" align="center">
+[
+  {
+    "type": "ExternalData",
+    "service": "geoline",
+    "ids": "Q1149545",
+    "properties": {
+      "stroke": "#009A44",
+      "stroke-width": 4
+    }
+  },
+  {
+    "type": "Feature",
+    "geometry": {
+      "type": "Point",
+      "coordinates": [-99.13872, 19.44392]
+    },
+    "properties": {
+      "title": "Garibaldi/Lagunilla",
+      "marker-color": "#009A44",
+      "marker-symbol": "rail-metro"
+    }
+  },
+  {
+    "type": "Feature",
+    "geometry": {
+      "type": "Point",
+      "coordinates": [-99.14053, 19.43616]
+    },
+    "properties": {
+      "title": "Bellas Artes",
+      "marker-color": "#009A44",
+      "marker-symbol": "rail-metro"
+    }
+  },
+  {
+    "type": "Feature",
+    "geometry": {
+      "type": "Point",
+      "coordinates": [-99.14133, 19.43128]
+    },
+    "properties": {
+      "title": "San Juan de Letrán",
+      "marker-color": "#009A44",
+      "marker-symbol": "rail-metro"
+    }
+  },
+  {
+    "type": "Feature",
+    "geometry": {
+      "type": "Point",
+      "coordinates": [-99.14189, 19.42767]
+    },
+    "properties": {
+      "title": "Salto del Agua",
+      "marker-color": "#009A44",
+      "marker-symbol": "rail-metro"
+    }
+  },
+  {
+    "type": "Feature",
+    "geometry": {
+      "type": "Point",
+      "coordinates": [-99.14322, 19.42144]
+    },
+    "properties": {
+      "title": "Doctores",
+      "marker-color": "#009A44",
+      "marker-symbol": "rail-metro"
+    }
+  },
+  {
+    "type": "Feature",
+    "geometry": {
+      "type": "Point",
+      "coordinates": [-99.14405, 19.41318]
+    },
+    "properties": {
+      "title": "Obrera",
+      "marker-color": "#009A44",
+      "marker-symbol": "rail-metro"
+    }
+  },
+  {
+    "type": "Feature",
+    "geometry": {
+      "type": "Point",
+      "coordinates": [-99.13377, 19.41021]
+    },
+    "properties": {
+      "title": "Chabacano",
+      "marker-color": "#009A44",
+      "marker-symbol": "rail-metro"
+    }
+  },
+  {
+    "type": "Feature",
+    "geometry": {
+      "type": "Point",
+      "coordinates": [-99.12626, 19.40667]
+    },
+    "properties": {
+      "title": "La Viga",
+      "marker-color": "#009A44",
+      "marker-symbol": "rail-metro"
+    }
+  },
+  {
+    "type": "Feature",
+    "geometry": {
+      "type": "Point",
+      "coordinates": [-99.12062, 19.40413]
+    },
+    "properties": {
+      "title": "Santa Anita",
+      "marker-color": "#009A44",
+      "marker-symbol": "rail-metro"
+    }
+  },
+  {
+    "type": "Feature",
+    "geometry": {
+      "type": "Point",
+      "coordinates": [-99.11349, 19.39834]
+    },
+    "properties": {
+      "title": "Coyuya",
+      "marker-color": "#009A44",
+      "marker-symbol": "rail-metro"
+    }
+  },
+  {
+    "type": "Feature",
+    "geometry": {
+      "type": "Point",
+      "coordinates": [-99.11209, 19.38825]
+    },
+    "properties": {
+      "title": "Iztacalco",
+      "marker-color": "#009A44",
+      "marker-symbol": "rail-metro"
+    }
+  },
+  {
+    "type": "Feature",
+    "geometry": {
+      "type": "Point",
+      "coordinates": [-99.10951, 19.37915]
+    },
+    "properties": {
+      "title": "Apatlaco",
+      "marker-color": "#009A44",
+      "marker-symbol": "rail-metro"
+    }
+  },
+  {
+    "type": "Feature",
+    "geometry": {
+      "type": "Point",
+      "coordinates": [-99.10767, 19.37331]
+    },
+    "properties": {
+      "title": "Aculco",
+      "marker-color": "#009A44",
+      "marker-symbol": "rail-metro"
+    }
+  },
+  {
+    "type": "Feature",
+    "geometry": {
+      "type": "Point",
+      "coordinates": [-99.10954, 19.3649]
+    },
+    "properties": {
+      "title": "Escuadrón 201",
+      "marker-color": "#009A44",
+      "marker-symbol": "rail-metro"
+    }
+  },
+  {
+    "type": "Feature",
+    "geometry": {
+      "type": "Point",
+      "coordinates": [-99.10131, 19.35596]
+    },
+    "properties": {
+      "title": "Atlalilco",
+      "marker-color": "#009A44",
+      "marker-symbol": "rail-metro"
+    }
+  },
+  {
+    "type": "Feature",
+    "geometry": {
+      "type": "Point",
+      "coordinates": [-99.09356, 19.35775]
+    },
+    "properties": {
+      "title": "Iztapalapa",
+      "marker-color": "#009A44",
+      "marker-symbol": "rail-metro"
+    }
+  },
+  {
+    "type": "Feature",
+    "geometry": {
+      "type": "Point",
+      "coordinates": [-99.08569, 19.35599]
+    },
+    "properties": {
+      "title": "Cerro de la Estrella",
+      "marker-color": "#009A44",
+      "marker-symbol": "rail-metro"
+    }
+  },
+  {
+    "type": "Feature",
+    "geometry": {
+      "type": "Point",
+      "coordinates": [-99.0748, 19.351]
+    },
+    "properties": {
+      "title": "UAM-I",
+      "marker-color": "#009A44",
+      "marker-symbol": "rail-metro"
+    }
+  },
+  {
+    "type": "Feature",
+    "geometry": {
+      "type": "Point",
+      "coordinates": [-99.06374, 19.34593]
+    },
+    "properties": {
+      "title": "Constitución de 1917",
+      "marker-color": "#009A44",
+      "marker-symbol": "rail-metro"
+    }
+  }
+]
+</mapframe>
+| Mostrar mapa interactivo
+| {{Routemap
+|title=Línea 8 del Metro de la Ciudad de México
+|title-color=#FFFFFF
+|title-bg=#009A44
+|legend=metro
+|map=
+[[Archivo:MetroDF Línea B.svg|15px|link=Línea B del Metro de la Ciudad de México]]! !uKINTa~~[[Garibaldi/Lagunilla (estación)|Garibaldi/Lagunilla]]
+[[Archivo:MetroDF Línea 2.svg|15px|link=Línea 2 del Metro de la Ciudad de México]]! !utINT~~[[Bellas Artes (estación del Metro de Ciudad de México)|Bellas Artes]]
+utHST~~[[San Juan de Letrán (estación)|San Juan de Letrán]]
+[[Archivo:MetroDF Línea 1.svg|15px|link=Línea 1 del Metro de la Ciudad de México]]! !utINT~~[[Salto del Agua (estación)|Salto del Agua]]
+utHST~~[[Doctores (estación)|Doctores]]
+utHST~~[[Obrera (estación)|Obrera]]
+[[Archivo:MetroDF Línea 2.svg|15px|link=Línea 2 del Metro de la Ciudad de México]] [[Archivo:MetroDF Línea 9.svg|15px|link=Línea 9 del Metro de la Ciudad de México]]! !utINT~~[[Chabacano (estación)|Chabacano]]
+utHST~~[[La Viga (estación)|La Viga]]
+[[Archivo:MetroDF Línea 4.svg|15px|link=Línea 4 del Metro de la Ciudad de México]]! !utINT~~[[Santa Anita (estación)|Santa Anita]]
+utSTRe
+uHST~~[[Coyuya (estación)|Coyuya]]
+uHST~~[[Iztacalco (estación)|Iztacalco]]
+uHST~~[[Apatlaco (estación)|Apatlaco]]
+uHST~~[[Aculco (estación)|Aculco]]
+utSTRa
+utHST~~[[Escuadrón 201 (estación)|Escuadrón 201]]
+[[Archivo:MetroDF Línea 12.svg|15px|link=Línea 12 del Metro de la Ciudad de México]]! !utINT~~[[Atlalilco (estación)|Atlalilco]]
+utHST~~[[Iztapalapa (estación)|Iztapalapa]]
+utHST~~[[Cerro de la Estrella (estación)|Cerro de la Estrella]]
+utHST~~[[UAM-I (estación)|UAM-I]]
+utSTRe
+uKBHFe~~[[Constitución de 1917 (estación)|Constitución de 1917]]
+}}
+| Mostrar esquema
+}}
+|líneas_relacionadas = {{FFCC|MMexico 1|M}} {{FFCC|MMexico 2|M}} {{FFCC|MMexico 3|M}} {{FFCC|MMexico 4|M}} {{FFCC|MMexico 5|M}} {{FFCC|MMexico 6|M}} {{FFCC|MMexico 7|M}} {{FFCC|MMexico 9|M}} {{FFCC|MMexico 12|M}} {{FFCC|MMexico A|M}} {{FFCC|MMexico B|M}}
+|correspondencia=*{{FFCC|MMexico 2|M}} [[Bellas Artes (estación del Metro de Ciudad de México)|Bellas Artes]]<br>
+*{{FFCC|MMexico 4|M}} [[Santa Anita (estación)|Santa Anita]]<br>
+*{{FFCC|MMexico 12|M}} [[Atlalilco (estación)|Atlalilco]]<br>
+*{{FFCC|MMexico 1|M}} [[Salto del Agua (estación)|Salto del Agua]]
+*{{FFCC|MMexico B|M}} [[Garibaldi/Lagunilla (estación)|Garibaldi/Lagunilla]]
+*{{FFCC|MMexico 2|M}} {{FFCC|MMexico 9|M}} [[Chabacano (estación)|Chabacano]]<br>
+|anterior=[[Línea A del Metro de la Ciudad de México|Línea A]]<br/>{{small|(1991)}}
+|siguiente=[[Línea B del Metro de la Ciudad de México|Línea B]]<br/>{{small|(1999-2000)}}
+}}
+
+La '''Línea 8''' del [[Metro de la Ciudad de México]] es una de las doce [[Anexo:Líneas del Metro de la Ciudad de México|líneas del Metro]] de la [[Ciudad de México|capital de México]]. Fue inaugurada el 20 de julio de 1994 y es la décima línea en incorporarse al sistema. Está integrada por 19 estaciones y tiene 15.6 kilómetros de longitud que abarcan las alcaldías [[Cuauhtémoc (Ciudad de México)|Cuauhtémoc]], [[Venustiano Carranza (Ciudad de México)|Venustiano Carranza]], [[Iztacalco]] e [[Iztapalapa]]. Tiene correspondencia con cinco líneas del Metro y su color distintivo es el verde oscuro.<ref name="Metro">{{Cita web|url=https://www.metro.cdmx.gob.mx/la-red/linea-8|título=Línea 8|fechaacceso=2023-12-12|sitioweb=Metro de la Ciudad de México}}</ref> En 2025 la línea fue usada por 116.8 millones de pasajeros.<ref name="Afluencia">{{cita web|url=https://metro.cdmx.gob.mx/afluencia-estacion-por-linea_2021|título=Afluencia de estación por línea 2021|fechaacceso=14 de mayo de 2022|autor=|enlaceautor=|fecha=|sitioweb=|editor=|editorial=|idioma=|urlarchivo=https://web.archive.org/web/20220307203941/https://metro.cdmx.gob.mx/afluencia-estacion-por-linea_2021|fechaarchivo=7 de marzo de 2022}}</ref>
+
+== Historia ==
+El proyecto original de la línea 8 contemplaba iniciar al norte en la estación [[Indios Verdes (estación de metro)|Indios Verdes]], pasar por la [[Basílica de Santa María de Guadalupe|Basílica de Guadalupe]] en la estación [[La Villa-Basílica (estación)|La Villa]], cruzar el [[Centro Histórico de la Ciudad de México]] en la estación [[Zócalo/Tenochtitlan (estación)|Zócalo]] y terminar al oriente de la ciudad en la estación [[Pantitlán (estación)|Pantitlán]]. Su construcción inició el 29 de noviembre de 1983 en la calle 20 de noviembre, entre la [[Plaza Tlaxcoaque]] y la [[Plaza de la Constitución (Ciudad de México)|Plaza de la Constitución]].<ref name="LopezCorona">{{Cita web|url=https://conarquemx.wordpress.com/2016/12/05/arqueologia-en-el-metro-de-la-ciudad-de-mexico-parte-ii/|título=Arqueología en el metro de la Ciudad de México (parte II)|fechaacceso=2023-12-12|apellido=López Corona|nombre=Estela|fecha=2016-12-05|sitioweb=CONARQUEmx}}</ref><ref name="Abacha">{{Cita web|url=https://abachainforma.com.mx/linea-8-del-metro-un-conflicto-diferente/|título=Línea 8 del Metro, un conflicto diferente|fechaacceso=2023-12-12|fecha=2021-06-28|idioma=es}}</ref>
+
+El [[Instituto Nacional de Antropología e Historia]] (INAH) se opuso a la construcción de la línea 8 debido a que los trabajos de excavación en el Centro Histórico podían afectar a los edificios de la zona y destruir los vestigios arqueológicos ubicados a lo largo de la ruta. El 9 de diciembre los investigadores del INAH realizaron una manifestación frente al sitio de construcción de la línea, la cual terminó en una trifulca con los trabajadores. El 14 de diciembre el director del INAH, [[Enrique Florescano]], revocó definitivamente el permiso de construcción de la línea por afectar al patrimonio del Centro Histórico de la Ciudad de México.<ref name="LopezCorona" /><ref name="Abacha" />
+
+Nueve meses después de la suspensión, en septiembre de 1984, el INAH y el [[Departamento del Distrito Federal]] acordaron reiniciar la construcción de la línea 8, modificando su trazado para circular sobre el [[Eje Central Lázaro Cárdenas|Eje Central]] en lugar de cruzar por el Centro Histórico. Adicionalmente, el tramo norte fue recortado a la estación [[Garibaldi/Lagunilla (estación)|Garibaldi]] por motivos presupuestales y su tramo sur también fue modificado para extenderse hacia la delegación [[Iztapalapa]].<ref name="LopezCorona" /><ref name="Abacha" /> La construcción de las estaciones subterráneas se hizo a cielo abierto, con el uso de piezas de concreto reforzado prefabricadas. En el tramo sur no se requirió de apoyos adicionales para la excavación debido a los materiales rocosos de la [[Sierra de Santa Catarina]].<ref>{{Cita web|url=http://infraestructura.ingenet.com.mx/2009/07/linea-8-ciudad-de-mexico/|título=Línea 8, Ciudad de México|fechaacceso=5 de enero de 2023|fecha=20 de julio de 2009|editorial=Ingenet Infraestructura}}</ref>
+
+La línea 8 fue inaugurada el 20 de julio de 1994, con 19 estaciones en 20 kilómetros, de los cuales 17.6 kilómetros son de servicio y 2.4 kilómetros de maniobras.<ref name="Metro" />
+
+Los acabados arquitectónicos utilizados en sus interiores son: Losetas de barro esmaltado, loseta de basaltín y piso de mármol tipo Santo Tomás. Los muros de las estaciones subterráneas están recubiertos con bases de resinas de arenas minerales sílicas y de cuarzo, con mamparas de lámina porcelanizada, mosaico veneciano y pintura. Las superficiales también cuentan con muros de block prismático. Las pasarelas de correspondencia tienen mamparas de mármol travertino.<ref name="DDF">{{Cita libro|apellidos=Departamento del Distrito Federal|nombre=|enlaceautor=|título=Línea 8 Primera Etapa Garibaldi-Constitución de 1917|url=|fechaacceso=|año=1994|editorial=Comisión de Vialidad y Transporte Urbano|isbn=|editor=|ubicación=|página=|idioma=Español|capítulo=3. Estaciones}}</ref>
+
+== Estaciones ==
+{| class="wikitable col7izq" width=70% style="text-align:center; font-size:90% "
+! width=15%|Estación<ref>{{cita web |url=https://www.metro.cdmx.gob.mx/la-red/linea-6 |título=Línea 6 del Metro de la Ciudad de México |fecha=2022 |fechaacceso=1 de agosto de 2022 |editorial=[[Metro de la Ciudad de México]] }}</ref>
+! width=10%|Iconografía
+! width=15%|Inauguración
+! width=10%|Alcaldía
+! width=10%|Tipo de estación
+! width=10%|Construcción
+! width=15%|Conexiones
+|-
+| '''[[Garibaldi/Lagunilla (estación)|Garibaldi/Lagunilla]]'''
+| Guitarra y [[sarape]]
+| 20 de julio de 1994
+| [[Cuauhtémoc (Ciudad de México)|Cuauhtémoc]]
+| Terminal de correspondencia
+| Subterránea
+| '''Correspondencia'''
+* [[Archivo:MetroDF Línea B.svg|15px]] [[Línea B del Metro de la Ciudad de México|Línea B]]
+'''Otros servicios'''
+* [[Archivo:Movilidad_Integrada_(logo)_Metrobús_de_la_CDMX.svg|15x15px]] [[Archivo:Mexico_City_Metrobús_Line_7_icon.svg|15x15px]] Garibaldi
+*[[Archivo:Logo de los Servicio de Transportes Eléctricos de la Ciudad de México.svg|15px]] [[Archivo:Línea 5 del Trolebús de la Ciudad de México.svg|15px]] Garibaldi
+* [[Archivo:Movilidad_Integrada_(logo)_Red_de_Transporte_de_Pasajeros.svg|15x15px]] Rutas: 18, 27-A
+* [[Archivo:Movilidad_Integrada_(logo)_Red_de_Autobuses_de_la_CDMX.svg|15x15px]] Rutas: 10-E, 11-C
+|-
+| '''[[Bellas Artes (estación del Metro de Ciudad de México)|Bellas Artes]]'''
+| [[Palacio de Bellas Artes (Ciudad de México)|Palacio de Bellas Artes]]
+| 20 de julio de 1994
+| [[Cuauhtémoc (Ciudad de México)|Cuauhtémoc]]
+| Correspondencia
+| Subterránea
+| '''Correspondencia'''
+* [[Archivo:MetroDF Línea 2.svg|15px]] [[Línea 2 del Metro de la Ciudad de México|Línea 2]]
+
+'''Otros servicios'''
+
+* [[Archivo:Movilidad_Integrada_(logo)_EcoBici.svg|15x15px]] Alquiler de Ecobici
+* [[Archivo:Movilidad_Integrada_(logo)_Metrobús_de_la_CDMX.svg|15x15px]] [[Archivo:Mexico_City_Metrobús_Line_4_icon.svg|15x15px]] Bellas Artes
+* [[Archivo:Logo_de_los_Servicio_de_Transportes_Eléctricos_de_la_Ciudad_de_México.svg|15x15px]] [[Archivo:Línea_1_del_Trolebús_de_la_Ciudad_de_México.svg|15x15px]] Bellas Artes
+* [[Archivo:Movilidad_Integrada_(logo)_Red_de_Autobuses_de_la_CDMX.svg|15x15px]] Ruta 16-A
+|-
+| '''[[San Juan de Letrán (estación)|San Juan de Letrán]]'''
+| [[Torre Latinoamericana]]
+| 20 de julio de 1994
+| [[Cuauhtémoc (Ciudad de México)|Cuauhtémoc]]
+| Paso
+| Subterránea
+| '''Otros servicios'''
+* [[Archivo:Movilidad_Integrada_(logo)_EcoBici.svg|15x15px]] Alquiler de Ecobici
+* [[Archivo:Movilidad_Integrada_(logo)_Metrobús_de_la_CDMX.svg|15x15px]] [[Archivo:Mexico_City_Metrobús_Line_4_icon.svg|15x15px]] Eje Central
+* [[Archivo:Logo de los Servicio de Transportes Eléctricos de la Ciudad de México.svg|15px]] [[Archivo:Línea 1 del Trolebús de la Ciudad de México.svg|15px]] República de Uruguay
+|-
+| '''[[Salto del Agua (estación)|Salto del Agua]]'''
+| [[Salto del agua|Fuente del Salto del Agua]]
+| 20 de julio de 1994
+| [[Cuauhtémoc (Ciudad de México)|Cuauhtémoc]]
+| Correspondencia
+| Subterránea
+| '''Correspondencia'''
+* [[Archivo:MetroDF Línea 1.svg|15px]] [[Línea 1 del Metro de la Ciudad de México|Línea 1]] 
+
+'''Otros servicios'''
+
+* [[Archivo:Movilidad_Integrada_(logo)_EcoBici.svg|15x15px]] Alquiler de Ecobici
+* [[Archivo:Logo_de_los_Servicio_de_Transportes_Eléctricos_de_la_Ciudad_de_México.svg|15x15px]] [[Archivo:Línea_1_del_Trolebús_de_la_Ciudad_de_México.svg|15x15px]] Salto del Agua
+* [[Archivo:Movilidad_Integrada_(logo)_Red_de_Autobuses_de_la_CDMX.svg|15x15px]] Rutas: 19-E, 19-F, 19-G, 19-H
+|-
+| '''[[Doctores (estación)|Doctores]]'''
+| Dos doctores
+| 20 de julio de 1994
+| [[Cuauhtémoc (Ciudad de México)|Cuauhtémoc]]
+| Paso
+| Subterránea
+| '''Otros servicios'''
+* [[Archivo:Logo de los Servicio de Transportes Eléctricos de la Ciudad de México.svg|15px]] [[Archivo:Línea 1 del Trolebús de la Ciudad de México.svg|15px]] Doctores
+|-
+| '''[[Obrera (estación)|Obrera]]'''
+| Casco de seguridad y dos engranajes
+| 20 de julio de 1994
+| [[Cuauhtémoc (Ciudad de México)|Cuauhtémoc]]
+| Paso
+| Subterránea
+| '''Otros servicios'''
+* [[Archivo:Logo de los Servicio de Transportes Eléctricos de la Ciudad de México.svg|15px]] [[Archivo:Línea 1 del Trolebús de la Ciudad de México.svg|15px]] Obrera
+|-
+| '''[[Chabacano (estación)|Chabacano]]'''
+| [[Prunus armeniaca|Chabacano]]
+| 20 de julio de 1994
+| [[Cuauhtémoc (Ciudad de México)|Cuauhtémoc]]
+| Correspondencia
+| Subterránea
+| '''Correspondencia'''
+* [[Archivo:MetroDF Línea 2.svg|15px]] [[Línea 2 del Metro de la Ciudad de México|Línea 2]]
+* [[Archivo:MetroDF_Línea_9.svg|15x15px]] [[Línea 9 del Metro de la Ciudad de México|Línea 9]]
+
+'''Otros servicios'''
+
+* [[Archivo:Movilidad_Integrada_(logo)_Red_de_Transporte_de_Pasajeros.svg|15x15px]] Rutas: 2-A, 31-B, 33, 111-A, 145-A
+* [[Archivo:Movilidad_Integrada_(logo)_Red_de_Autobuses_de_la_CDMX.svg|15x15px]] Rutas: 9-C, 9-E, 14-A, 17-C, 17-H, 17-I
+|-
+| '''[[La Viga (estación)|La Viga]]'''
+| Dos pescados
+| 20 de julio de 1994
+| [[Venustiano Carranza (Ciudad de México)|Venustiano Carranza]]
+| Paso
+| Subterránea
+|'''Otros servicios'''
+* [[Archivo:Movilidad_Integrada_(logo)_Red_de_Autobuses_de_la_CDMX.svg|15x15px]] Ruta 5-A
+|-
+| '''[[Santa Anita (estación)|Santa Anita]]'''
+| Navegante en una canoa
+| 20 de julio de 1994
+| [[Iztacalco]]
+| Correspondencia
+| Subterránea
+| '''Correspondencia'''
+* [[Archivo:MetroDF Línea 4.svg|15px]] [[Línea 4 del Metro de la Ciudad de México|Línea 4]]
+
+'''Otros servicios'''
+
+* [[Archivo:Movilidad_Integrada_(logo)_Red_de_Transporte_de_Pasajeros.svg|15x15px]] Ruta 37
+* [[Archivo:Movilidad_Integrada_(logo)_Red_de_Autobuses_de_la_CDMX.svg|15x15px]] Rutas: 5-A, 14-A
+|-
+| '''[[Coyuya (estación)|Coyuya]]'''
+| Pie con cascabeles en el tobillo
+| 20 de julio de 1994
+| [[Iztacalco]]
+| Paso
+| Superficie
+| '''Otros servicios'''
+* [[Archivo:Movilidad_Integrada_(logo)_Órgano_Regulador_de_Transporte_(CETRAM).svg|15x15px]] CETRAM Coyuya
+* [[Archivo:Movilidad Integrada (logo) Metrobús de la CDMX.svg|15px]] [[Archivo:Mexico City Metrobús Line 2 icon.svg|15px]] [[Metro Coyuya (estación del Metrobús)|Metro Coyuya]]
+* [[Archivo:Movilidad Integrada (logo) Metrobús de la CDMX.svg|15px]] [[Archivo:Mexico City Metrobús Line 5 icon.svg|15px]] [[Metro Coyuya (estación del Metrobús)|Metro Coyuya]]
+* [[Archivo:Movilidad_Integrada_(logo)_Red_de_Autobuses_de_la_CDMX.svg|15x15px]] Ruta 14-A
+|-
+| '''[[Iztacalco (estación)|Iztacalco]]'''
+| Entrada del [[Templo y exconvento de San Matías Apóstol de Iztacalco|Convento de San Matías Apóstol]]
+| 20 de julio de 1994
+| [[Iztacalco]]
+| Paso
+| Superficie
+| '''Otros servicios'''
+* [[Archivo:Logo de los Servicio de Transportes Eléctricos de la Ciudad de México.svg|15px]] [[Archivo:Línea 9 del Trolebús de la Ciudad de México.svg|15px]] Iztacalco
+|-
+| '''[[Apatlaco (estación)|Apatlaco]]'''
+| Baño termal en una casa
+| 20 de julio de 1994
+| [[Iztapalapa]]
+| Paso
+| Superficie
+| '''Otros servicios'''
+* [[Archivo:Movilidad Integrada (logo) Metrobús de la CDMX.svg|15px]] [[Archivo:Mexico City Metrobús Line 5 icon.svg|15px]] Apatlaco
+* [[Archivo:Logo de los Servicio de Transportes Eléctricos de la Ciudad de México.svg|15px]] [[Archivo:Línea 9 del Trolebús de la Ciudad de México.svg|15px]] Metro Apatlaco
+|-
+| '''[[Aculco (estación)|Aculco]]'''
+| Ola
+| 20 de julio de 1994
+| [[Iztapalapa]]
+| Paso
+| Superficie
+| '''Otros servicios'''
+* [[Archivo:Movilidad Integrada (logo) Metrobús de la CDMX.svg|15px]] [[Archivo:Mexico City Metrobús Line 5 icon.svg|15px]] Aculco
+|-
+| '''[[Escuadrón 201 (estación)|Escuadrón 201]]'''
+| Emblema del [[Escuadrón 201]]
+| 20 de julio de 1994
+| [[Iztapalapa]]
+| Paso
+| Subterránea
+| '''Otros servicios'''
+* [[Archivo:Movilidad Integrada (logo) Metrobús de la CDMX.svg|15px]] [[Archivo:Mexico City Metrobús Line 5 icon.svg|15px]] Escuadrón 201
+|-
+| '''[[Atlalilco (estación)|Atlalilco]]'''
+| Pozo de agua
+| 20 de julio de 1994
+| [[Iztapalapa]]
+| Correspondencia
+| Subterránea
+| '''Correspondencia'''
+* [[Archivo:MetroDF Línea 12.svg|15px]] [[Línea 12 del Metro de la Ciudad de México|Línea 12]]
+
+'''Otros servicios'''
+
+* [[Archivo:Movilidad Integrada (logo) Metrobús de la CDMX.svg|15px]] [[Archivo:Mexico City Metrobús Line 5 icon.svg|15px]] Ermita/Iztapalapa <small>(a distancia)</small>
+* [[Archivo:Movilidad_Integrada_(logo)_Red_de_Transporte_de_Pasajeros.svg|15x15px]] Rutas: 1-D, 52-C
+* [[Archivo:Movilidad_Integrada_(logo)_Red_de_Autobuses_de_la_CDMX.svg|15x15px]] Ruta 6-A
+* [[Archivo:Logo_de_los_Servicio_de_Transportes_Eléctricos_de_la_Ciudad_de_México.svg|15x15px]] [[Archivo:Línea_13_del_Trolebús_de_la_Ciudad_de_México.svg|15x15px]] Atlalilco
+|-
+| '''[[Iztapalapa (estación)|Iztapalapa]]'''
+| Sol
+| 20 de julio de 1994
+| [[Iztapalapa]]
+| Paso
+| Subterránea
+|'''Otros servicios'''
+* [[Archivo:Movilidad_Integrada_(logo)_Red_de_Transporte_de_Pasajeros.svg|15x15px]] Rutas: 1-D, 52-C
+* [[Archivo:Movilidad_Integrada_(logo)_Red_de_Autobuses_de_la_CDMX.svg|15x15px]] Ruta 6-A
+* [[Archivo:Logo_de_los_Servicio_de_Transportes_Eléctricos_de_la_Ciudad_de_México.svg|15x15px]] [[Archivo:Línea_13_del_Trolebús_de_la_Ciudad_de_México.svg|15x15px]] Iztapalapa
+|-
+| '''[[Cerro de la Estrella (estación)|Cerro de la Estrella]]'''
+| Cerro con tres cruces y estrella de fondo
+| 20 de julio de 1994
+| [[Iztapalapa]]
+| Paso
+| Subterránea
+|'''Otros servicios'''
+* [[Archivo:Movilidad_Integrada_(logo)_Red_de_Transporte_de_Pasajeros.svg|15x15px]] Rutas: 1-D, 52-C
+* [[Archivo:Logo_de_los_Servicio_de_Transportes_Eléctricos_de_la_Ciudad_de_México.svg|15x15px]] [[Archivo:Línea_13_del_Trolebús_de_la_Ciudad_de_México.svg|15x15px]] Cerro de la Estrella
+|-
+| '''[[UAM-I (estación)|UAM-I]]'''
+| Emblema de la [[Universidad Autónoma Metropolitana]]
+| 20 de julio de 1994
+| [[Iztapalapa]]
+| Paso
+| Subterránea
+|'''Otros servicios'''
+* [[Archivo:Movilidad_Integrada_(logo)_Red_de_Transporte_de_Pasajeros.svg|15x15px]] Rutas: 1-D, 52-C
+* [[Archivo:Logo_de_los_Servicio_de_Transportes_Eléctricos_de_la_Ciudad_de_México.svg|15x15px]] [[Archivo:Línea_13_del_Trolebús_de_la_Ciudad_de_México.svg|15x15px]] UAM-I
+|-
+| '''[[Constitución de 1917 (estación)|Constitución de 1917]]'''
+| Pluma y papel con el número 1917 escrito
+| 20 de julio de 1994
+| [[Iztapalapa]]
+| Terminal
+| Superficie
+| '''Otros servicios'''
+* [[Archivo:Movilidad_Integrada_(logo)_Órgano_Regulador_de_Transporte_(CETRAM).svg|15x15px]] CETRAM Constitución de 1917
+* [[Archivo:Logo del Cablebús.svg|15px]] [[Archivo:CablebúsCDMX Línea 2.svg|15px]] Constitución de 1917
+* [[Archivo:Logo de los Servicio de Transportes Eléctricos de la Ciudad de México.svg|15px]] [[Archivo:Línea 10 del Trolebús de la Ciudad de México.svg|15px]] [[Constitución de 1917 (estación)|Constitución de 1917]]
+* [[Archivo:Logo_de_los_Servicio_de_Transportes_Eléctricos_de_la_Ciudad_de_México.svg|15x15px]] [[Archivo:Línea_13_del_Trolebús_de_la_Ciudad_de_México.svg|15x15px]]  Constitución de 1917
+* [[Archivo:Movilidad_Integrada_(logo)_Red_de_Transporte_de_Pasajeros.svg|15x15px]] Rutas: 1-D, 47-A, 57-A, 57-C, 159, 161, 161-C, 161-D, 161-E, 161-F, 162, 165-A
+* [[Archivo:Movilidad_Integrada_(logo)_Red_de_Autobuses_de_la_CDMX.svg|15x15px]] Ruta 4-B
+|}
+
+=== Cambios de nombre ===
+{| class="wikitable" style="text-align:center; font-size:90% " width="70%"
+! width="15%" |Nombre previo
+! width="15%" |Iconografía previa
+! width="15%" |Nombre nuevo
+! width="15%" |Iconografía nueva
+! width="10%" |Fecha del cambio
+|-
+| '''La Purísima'''<ref>{{cita web |url=https://metro.cdmx.gob.mx/la-red/linea-8/uam-i |título=UAM-I |fechaacceso=19 de agosto de 2022 |editorial=Metro de la Ciudad de México }}</ref>
+| Busto de la Virgen María
+| '''UAM-I'''
+| Emblema de la [[Universidad Autónoma Metropolitana]]
+| 1995
+|-
+| '''Garibaldi'''<ref>{{cita web |url=https://metro.cdmx.gob.mx/la-red/linea-8/garibaldi |título=Garibaldi |fechaacceso=19 de agosto de 2022 |editorial=Metro de la Ciudad de México }}</ref>
+| Guitarra y sarape
+| '''Garibaldi/Lagunilla'''
+| Guitarra y sarape
+| 9 de abril de 2009
+|}
+
+== Información técnica ==
+
+=== Afluencia por estación ===
+La siguiente tabla muestra cada una de las estaciones de la '''Línea 8''', el total y el promedio de pasajeros diarios durante 2025.<ref>{{Cita web|url=https://metro.cdmx.gob.mx/operacion/mas-informacion/afluencia-de-estacion-por-linea|título=Afluencia de estación por línea 2022-23|fechaacceso=2023-01-27|apellido=CDMX|nombre=Metro|sitioweb=Metro CDMX|idioma=es}}</ref>
+{| class="wikitable"
+!Estación
+!Tipo de estación
+!Ranking Local
+!Ranking General
+!Total de Pasajeros
+!A diario
+|-
+| align="center" |[[Constitución de 1917 (estación)|Constitución de 1917]]
+| align="center" |Terminal
+| align="center" |'''1°/19'''
+| align="center" |'''2°/195'''
+| align="center" |33,195,227
+| align="center" |90,946
+|-
+| align="center" |[[Coyuya (estación)|Coyuya]]
+| align="center" |De paso
+| align="center" |'''2°/19'''
+| align="center" |'''40°/195'''
+| align="center" |8,518,725
+| align="center" |23,339
+|-
+| align="center" |[[San Juan de Letrán (estación)|San Juan Letrán]]
+| align="center" |De paso
+| align="center" |'''3°/19'''
+| align="center" |'''45°/195'''
+| align="center" |7,997,697
+| align="center" |21,911
+|-
+| align="center" |[[UAM-I (estación)|UAM-I]]
+| align="center" |De paso
+| align="center" |'''4°/19'''
+| align="center" |'''52°/195'''
+| align="center" |7,589,526
+| align="center" |20,793
+|-
+| align="center" |[[Escuadrón 201 (estación)|Escuadrón 201]]
+| align="center" |De paso
+| align="center" |'''5°/19'''
+| align="center" |'''68°/195'''
+| align="center" |6,476,990
+| align="center" |17,745
+|-
+| align="center" |[[Bellas Artes (estación del Metro de Ciudad de México)|Bellas Artes]]
+| align="center" |De correspondencia
+| align="center" |'''6°/19'''
+| align="center" |'''73°/195'''
+| align="center" |6,164,816
+| align="center" |16,890
+|-
+| align="center" |[[Garibaldi/Lagunilla (estación)|Garibaldi/Lagunilla]]
+| align="center" |Terminal / De correspondencia
+| align="center" |'''7°/19'''
+| align="center" |'''78°/195'''
+| align="center" |5,985,794
+| align="center" |16,399
+|-
+| align="center" |[[Iztacalco (estación)|Iztacalco]]
+| align="center" |De paso
+| align="center" |'''8°/19'''
+| align="center" |'''95°/195'''
+| align="center" |5,544,801
+| align="center" |15,191
+|-
+| align="center" |[[Atlalilco (estación)|Atlalilco]]
+| align="center" |De correspondencia
+| align="center" |'''9°/19'''
+| align="center" |'''115°/195'''
+| align="center" |4,569,903
+| align="center" |12,520
+|-
+| align="center" |[[Salto del Agua (estación)|Salto del Agua]]
+| align="center" |De correspondencia
+| align="center" |'''10°/19'''
+| align="center" |'''120°/195'''
+| align="center" |4,438,497
+| align="center" |12,160
+|-
+| align="center" |[[Obrera (estación)|Obrera]]
+| align="center" |De paso
+| align="center" |'''11°/19'''
+| align="center" |'''128°/195'''
+| align="center" |4,080,264
+| align="center" |11,179
+|-
+| align="center" |[[Apatlaco (estación)|Apatlaco]]
+| align="center" |De paso
+| align="center" |'''12°/19'''
+| align="center" |'''129°/195'''
+| align="center" |4,059,013
+| align="center" |11,121
+|-
+| align="center" |[[Cerro de la Estrella (estación)|Cerro de la Estrella]]
+| align="center" |De paso
+| align="center" |'''13°/19'''
+| align="center" |'''144°/195'''
+| align="center" |3,578,601
+| align="center" |9,804
+|-
+| align="center" |[[Doctores (estación)|Doctores]]
+| align="center" |De paso
+| align="center" |'''14°/19'''
+| align="center" |'''145°/195'''
+| align="center" |3,542,109
+| align="center" |9,704
+|-
+| align="center" |[[Iztapalapa (estación)|Iztapalapa]]
+| align="center" |De paso
+| align="center" |'''15°/19'''
+| align="center" |'''148°/195'''
+| align="center" |3,332,124
+| align="center" |9,129
+|-
+| align="center" |[[Aculco (estación)|Aculco]]
+| align="center" |De paso
+| align="center" |'''16°/19'''
+| align="center" |'''161°/195'''
+| align="center" |2,733,499
+| align="center" |7,489
+|-
+| align="center" |[[La Viga (estación)|La Viga]]
+| align="center" |De paso
+| align="center" |'''17°/19'''
+| align="center" |'''173°/195'''
+| align="center" |2,269,090
+| align="center" |6,217
+|-
+| align="center" |[[Santa Anita (estación)|Santa Anita]]
+| align="center" |De correspondencia
+| align="center" |'''18°/19'''
+| align="center" |'''185°/195'''
+| align="center" |1,478,304
+| align="center" |4,050
+|-
+| align="center" |[[Chabacano (estación)|Chabacano]]
+| align="center" |De correspondencia
+| align="center" |'''19°/19'''
+| align="center" |'''188°/195'''
+| align="center" |1,273,326
+| align="center" |3,489
+|}
+
+=== Enlaces de servicio con otras líneas. ===
+* ''Con la Línea 9 '' Entre las estaciones Chabacano y La Viga, dirección Garibaldi/Lagunilla<ref>{{Cita web|url=https://www.metrobus.cdmx.gob.mx/storage/app/uploads/public/603/c69/a38/603c69a3833e2277504504.pdf|título=Mapa del Metrobús Movilidad Integrada, CDMX Marzo 2021|fechaacceso=26 de marzo de 2021|fechaarchivo=9 de marzo de 2021|urlarchivo=https://web.archive.org/web/20210309205810/https://www.metrobus.cdmx.gob.mx/storage/app/uploads/public/603/c69/a38/603c69a3833e2277504504.pdf|deadurl=yes}}</ref>
+
+== Véase también ==
+* [[Metro de la Ciudad de México]]
+* [[Anexo:Líneas del Metro de Ciudad de México]]
+
+== Referencias ==
+{{listaref|2}}
+
+==Enlaces externos==
+{{commonscat|Line 8 of Mexico City Metro}}
+
+{{Control de autoridades}}
+[[Categoría:Línea 8 del Metro de Ciudad de México| ]]

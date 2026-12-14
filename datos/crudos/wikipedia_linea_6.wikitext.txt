@@ -1,0 +1,479 @@
+{{Ficha de transporte público
+|nombre          = Línea 6<br><small>Metro de la Ciudad de México</small>
+|logo            = MetroDF Línea 6.svg
+|color_fondo     = #DA291C
+|color_texto     = #ffffff
+|imagen          = La Villa Basilica platforms 01.jpg
+|tamaño_imagen   = 300px
+|pie_imagen      = Estación [[La Villa-Basílica (estación)|La Villa-Basílica]] de la Línea 6.
+
+|ubicación       = [[Ciudad de México]]
+|área_abastecida = [[Azcapotzalco]] <br/>[[Gustavo A. Madero (Ciudad de México)|Gustavo A. Madero]]
+
+|tipo            = [[Metro (sistema de transporte)|Metro]]
+|sistema         = [[Metro de la Ciudad de México]]
+|correspondencia =
+*{{FFCC|MMexico 3|M}} [[Deportivo 18 de Marzo (estación)|Deportivo 18 de Marzo]]<br>
+*{{FFCC|MMexico 4|M}} [[Martín Carrera (estación)|Martín Carrera]]<br>
+*{{FFCC|MMexico 5|M}} [[Instituto del Petróleo (estación)|Instituto del Petróleo]]<br>
+*{{FFCC|MMexico 7|M}} [[El Rosario (estación)|El Rosario]]<br>
+|inauguración    = 21 de diciembre de 1983 <br> ({{edad|21|12|1983}})<br>{{small|([[El Rosario (estación)|El Rosario]]-[[Instituto del Petróleo (estación)|Instituto del Petróleo]])}}
+|ampliación      = 8 de julio de 1986 ({{edad|8|07|1986}})<br>{{small|([[Instituto del Petróleo (estación)|Instituto del Petróleo]]-[[Martín Carrera (estación)|Martín Carrera]])}}
+|inicio          = [[El Rosario (estación)|El Rosario]]
+|fin             = [[Martín Carrera (estación)|Martín Carrera]]
+
+|longitud        = 13.947 km
+|vías            = 2
+|estaciones      = 11
+|características = '''Sistema de rodaje:''' neumático<br/>'''Posición de estaciones:'''<br/>Superficie {{small|(El Rosario)}}<br/>Cajón subterráneo {{small|(Tezozómoc-Martín Carrera)}}
+
+|estatus         = En servicio
+|pasajeros       = 38&nbsp;507&nbsp;505 (2025)
+|flota           = [[NM-73]]AR, [[NM-73]]BR, [[NM-73]]B, [[NC-82]] y [[NM-83]]A<ref>{{cita web |url=http://www.metro.df.gob.mx/operacion/index.html |título=Copia archivada |fechaacceso=18 de enero de 2012 |urlarchivo=https://web.archive.org/web/20120128094737/http://www.metro.df.gob.mx/operacion/index.html |fechaarchivo=28 de enero de 2012 }}</ref>
+|operador        = Sistema de Transporte Colectivo
+| mapframe = {{switcher
+| <mapframe width="290" height="240" zoom="11" latitude="19.49" longitude="-99.15" align="center">
+[
+  {
+    "type": "ExternalData",
+    "service": "geoline",
+    "ids": "Q3238990",
+    "properties": {
+      "stroke": "#DA291C",
+      "stroke-width": 4
+    }
+  },
+  {
+    "type": "Feature",
+    "geometry": {
+      "type": "Point",
+      "coordinates": [-99.19978, 19.50456]
+    },
+    "properties": {
+      "title": "El Rosario",
+      "marker-color": "#DA291C",
+      "marker-symbol": "rail-metro"
+    }
+  },
+  {
+    "type": "Feature",
+    "geometry": {
+      "type": "Point",
+      "coordinates": [-99.19603, 19.49493]
+    },
+    "properties": {
+      "title": "Tezozómoc",
+      "marker-color": "#DA291C",
+      "marker-symbol": "rail-metro"
+    }
+  },
+  {
+    "type": "Feature",
+    "geometry": {
+      "type": "Point",
+      "coordinates": [-99.18629, 19.4909]
+    },
+    "properties": {
+      "title": "UAM-Azcapotzalco",
+      "marker-color": "#DA291C",
+      "marker-symbol": "rail-metro"
+    }
+  },
+  {
+    "type": "Feature",
+    "geometry": {
+      "type": "Point",
+      "coordinates": [-99.17396, 19.49066]
+    },
+    "properties": {
+      "title": "Ferrería/Arena Ciudad de México",
+      "marker-color": "#DA291C",
+      "marker-symbol": "rail-metro"
+    }
+  },
+  {
+    "type": "Feature",
+    "geometry": {
+      "type": "Point",
+      "coordinates": [-99.16299, 19.48865]
+    },
+    "properties": {
+      "title": "Norte 45",
+      "marker-color": "#DA291C",
+      "marker-symbol": "rail-metro"
+    }
+  },
+  {
+    "type": "Feature",
+    "geometry": {
+      "type": "Point",
+      "coordinates": [-99.15613, 19.48979]
+    },
+    "properties": {
+      "title": "Vallejo",
+      "marker-color": "#DA291C",
+      "marker-symbol": "rail-metro"
+    }
+  },
+  {
+    "type": "Feature",
+    "geometry": {
+      "type": "Point",
+      "coordinates": [-99.14812, 19.49103]
+    },
+    "properties": {
+      "title": "Instituto del Petróleo",
+      "marker-color": "#DA291C",
+      "marker-symbol": "rail-metro"
+    }
+  },
+  {
+    "type": "Feature",
+    "geometry": {
+      "type": "Point",
+      "coordinates": [-99.13507, 19.48807]
+    },
+    "properties": {
+      "title": "Lindavista",
+      "marker-color": "#DA291C",
+      "marker-symbol": "rail-metro"
+    }
+  },
+  {
+    "type": "Feature",
+    "geometry": {
+      "type": "Point",
+      "coordinates": [-99.12503, 19.48341]
+    },
+    "properties": {
+      "title": "Deportivo 18 de Marzo",
+      "marker-color": "#DA291C",
+      "marker-symbol": "rail-metro"
+    }
+  },
+  {
+    "type": "Feature",
+    "geometry": {
+      "type": "Point",
+      "coordinates": [-99.11844, 19.4816]
+    },
+    "properties": {
+      "title": "La Villa-Basílica",
+      "marker-color": "#DA291C",
+      "marker-symbol": "rail-metro"
+    }
+  },
+  {
+    "type": "Feature",
+    "geometry": {
+      "type": "Point",
+      "coordinates": [-99.10693, 19.48276]
+    },
+    "properties": {
+      "title": "Martín Carrera",
+      "marker-color": "#DA291C",
+      "marker-symbol": "rail-metro"
+    }
+  }
+]
+</mapframe>
+| Mostrar mapa interactivo
+| {{Routemap
+|title=Línea 6 del Metro de la Ciudad de México
+|title-color=#FFFFFF
+|title-bg=#DA291C
+|legend=metro
+|map=
+[[Archivo:MetroDF Línea 7.svg|15px|link=Línea 7 del Metro de la Ciudad de México]]! !uKINTa~~[[El Rosario (estación)|El Rosario]]
+utSTRa
+utHST~~[[Tezozómoc (estación)|Tezozómoc]]
+utHST~~[[UAM-Azcapotzalco (estación)|UAM-Azcapotzalco]]
+utHST~~[[Ferrería/Arena Ciudad de México (estación)|Ferrería/Arena Ciudad de México]]
+utHST~~[[Norte 45 (estación)|Norte 45]]
+utHST~~[[Vallejo (estación)|Vallejo]]
+[[Archivo:MetroDF Línea 5.svg|15px|link=Línea 5 del Metro de la Ciudad de México]]! !utINT~~[[Instituto del Petróleo (estación)|Instituto del Petróleo]]
+utHST~~[[Lindavista (estación)|Lindavista]]
+[[Archivo:MetroDF Línea 3.svg|15px|link=Línea 3 del Metro de la Ciudad de México]]! !utINT~~[[Deportivo 18 de marzo (estación)|Deportivo 18 de Marzo]]
+utHST~~[[La Villa-Basílica (estación)|La Villa-Basílica]]
+[[Archivo:MetroDF Línea 4.svg|15px|link=Línea 4 del Metro de la Ciudad de México]]! !utKINTe~~[[Martín Carrera (estación)|Martín Carrera]]
+}}
+| Mostrar esquema
+}}
+|líneas_relacionadas = {{FFCC|MMexico 1|M}} {{FFCC|MMexico 2|M}} {{FFCC|MMexico 3|M}} {{FFCC|MMexico 4|M}} {{FFCC|MMexico 5|M}} {{FFCC|MMexico 7|M}} {{FFCC|MMexico 8|M}} {{FFCC|MMexico 9|M}} {{FFCC|MMexico 12|M}} {{FFCC|MMexico A|M}} {{FFCC|MMexico B|M}}
+|anterior=[[Línea 5 del Metro de la Ciudad de México|Línea 5]]<br/>{{small|(1981-1982)}}|siguiente=[[Línea 7 del Metro de la Ciudad de México|Línea 7]]<br/>{{small|(1984-1988)}}}}
+
+La '''Línea 6''' del [[Metro de la Ciudad de México]] es una de las doce [[Anexo:Líneas del Metro de la Ciudad de México|líneas del Metro]] de la [[Ciudad de México|capital de México]]. Fue inaugurada el 21 de diciembre de 1983 y es la sexta línea en incorporarse al sistema. Está integrada por 11 estaciones y tiene 13.9 kilómetros de longitud que abarcan las alcaldías [[Azcapotzalco]] y [[Gustavo A. Madero (Ciudad de México)|Gustavo A. Madero]]. Tiene correspondencia con cuatro líneas del Metro y su color distintivo es el rojo.<ref name="dup-0-71">{{Cita web|url=https://www.metro.cdmx.gob.mx/la-red/linea-6|título=Línea 6|fechaacceso=2023-12-11|sitioweb=Metro de la Ciudad de México}}</ref> En 2025 fue la segunda línea menos transitada, con 38.5 millones de pasajeros.<ref name="Sin_nombre-pEun-122">{{cita web|url=https://metro.cdmx.gob.mx/operacion/mas-informacion/afluencia-de-estacion-por-linea|título=Afluencia de estación por línea 2022-2023|fechaacceso=5 de julio de 2023|autor=|enlaceautor=|fecha=|sitioweb=|editor=|editorial=|idioma=|urlarchivo=|fechaarchivo=}}</ref>
+
+== Historia ==
+La línea 6 fue construida mediante cajones subterráneos colocados por excavaciones a cielo abierto, con el uso de muros Milán, troquetes tubulares y celosía de tabletas prefabricadas. A diferencia de las líneas previas, la línea 6 fue construida con vías cimentadas sobre loza de concreto, en lugar de usar [[balasto]]. Este tipo de soporte ofrece menor coste de mantenimiento y una marcha más silenciosa para los trenes. Su uso fue posible debido a que la zona poniente de la Ciudad de México no es afectada por los hundimientos diferenciales que fuerzan al uso del balasto en las líneas previas del sistema.<ref>{{Cita web|url=http://infraestructura.ingenet.com.mx/2009/07/linea-6-ciudad-de-mexico/|título=Línea 6, Ciudad de México|fechaacceso=5 de enero de 2024|fecha=20 de julio de 2009|editorial=Ingenet Infraestructura}}</ref>
+
+La línea 6 fue inaugurada el 21 de diciembre de 1983. Estaba integrada por siete estaciones en el tramo [[El Rosario (estación)|El Rosario]]-[[Instituto del Petróleo (estación)|Instituto del Petróleo]] y contaba con 9.2 kilómetros de longitud. El 8 de julio de 1986 fue inaugurada su única ampliación, con la incorporación de cuatro estaciones hasta la terminal oriente, [[Martín Carrera (estación)|Martín Carrera]]. Con esta expansión la línea completó 13.9 kilómetros.<ref name="dup-0-71" />
+
+El 9 de enero de 2021 la línea fue afectada por el [[Incendio del PCCI del Metro de la Ciudad de México de 2021|incendio del Puesto Central de Control I]], que dejó a la línea inoperativa hasta el 12 de enero.<ref>{{Cita web|url=https://www.milenio.com/politica/comunidad/metro-cdmx-lineas-4-5-6-inician-12-enero-servicio|título=Metro de CdMx. Líneas 4, 5 y 6 inician hoy 12 de enero servicio|fechaacceso=2023-12-10|apellido=Stettin|nombre=Cinthya|fecha=2021-12-01|sitioweb=Grupo Milenio}}</ref>El 2 de septiembre de 2023 la línea 6 dejó de permitir la entrada con boletos magnéticos, aceptando únicamente el uso de la [[Tarjeta de Movilidad Integrada]].<ref>{{Cita web|url=https://cnnespanol.cnn.com/2023/09/04/metro-ciudad-mexico-eliminacion-boletos-orix/|título=El Metro en la Ciudad de México comienza proceso de eliminación de los boletos|fechaacceso=2023-09-05|apellido=Benavides|nombre=Sofía|fecha=2023-09-04|sitioweb=CNN|idioma=es}}</ref>
+
+== Estaciones ==
+{| class="wikitable col7izq" width=70% style="text-align:center; font-size:90% "
+! width=15%|Estación<ref>{{cita web |url=https://www.metro.cdmx.gob.mx/la-red/linea-6 |título=Línea 6 del Metro de la Ciudad de México |fecha=2022 |fechaacceso=1 de agosto de 2022 |editorial=[[Metro de la Ciudad de México]] }}</ref>
+! width=10%|Iconografía
+! width=15%|Inauguración
+! width=10%|Alcaldía
+! width=10%|Tipo de estación
+! width=10%|Construcción
+! width=15%|Conexiones
+|-
+| '''[[El Rosario (estación)|El Rosario]]'''
+| Rosario
+| 21 de diciembre de 1983
+| [[Azcapotzalco]]
+| Terminal de correspondencia
+| Superficial
+| '''Correspondencia'''
+* [[Archivo:MetroDF Línea 7.svg|15px]] [[Línea 7 del Metro de la Ciudad de México|Línea 7]]
+'''Otros servicios'''
+* [[Archivo:Movilidad_Integrada_(logo)_Órgano_Regulador_de_Transporte_(CETRAM).svg|15x15px]] CETRAM El Rosario
+* [[Archivo:Movilidad_Integrada_(logo)_Metrobús_de_la_CDMX.svg|15px]] [[Archivo:Mexico City Metrobús Line 6 icon.svg|15px]] El Rosario
+* [[Archivo:Logo de los Servicio de Transportes Eléctricos de la Ciudad de México.svg|15px]] [[Archivo:Línea 4 del Trolebús de la Ciudad de México.svg|15px]] El Rosario
+* [[Archivo:Logo de los Servicio de Transportes Eléctricos de la Ciudad de México.svg|15px]] [[Archivo:Línea 6 del Trolebús de la Ciudad de México.svg|15px]] El Rosario
+* [[Archivo:Movilidad_Integrada_(logo)_Red_de_Transporte_de_Pasajeros.svg|15x15px]] Rutas: 19, 19-A, 59, 59-A, 107
+'''En construcción'''
+* [[Archivo:Logo_Mexibús_Movimex.png|vínculo=Mexibús|15x15px]] [[Archivo:MexibúsZMVM_Línea_5.svg|15x15px]] El Rosario
+|-
+| '''[[Tezozómoc (estación)|Tezozómoc]]'''
+| Cabeza de perfil de [[Tezozómoc]]
+| 21 de diciembre de 1983
+| [[Azcapotzalco]]
+| Paso
+| Subterránea
+|
+|-
+| '''[[UAM-Azcapotzalco (estación)|UAM-Azcapotzalco]]'''
+| Hormiga
+| 21 de diciembre de 1983
+| [[Azcapotzalco]]
+| Paso
+| Subterránea
+|'''Otros servicios'''
+* [[Archivo:Movilidad_Integrada_(logo)_Red_de_Transporte_de_Pasajeros.svg|15x15px]] Rutas: 59-A, 107, 107-B
+|-
+| '''[[Ferrería/Arena Ciudad de México (estación)|Ferrería/Arena Ciudad de México]]'''
+| Fachada de la [[Arena Ciudad de México]]
+| 21 de diciembre de 1983
+| [[Azcapotzalco]]
+| Paso
+| Subterránea
+| '''Otros servicios'''
+* [[Archivo:Ferrocarril Suburbano.svg|15px]] [[Archivo:Logo del Sistema 1 del Tren suburbano del valle de México.svg|15x15px]] [[Fortuna (estación)|Fortuna]]
+* [[Archivo:Movilidad_Integrada_(logo)_El_Insurgente.svg|15x15px]] [[Fortuna (estación)|Fortuna]]
+* [[Archivo:Movilidad_Integrada_(logo)_Red_de_Transporte_de_Pasajeros.svg|15x15px]] Rutas: 19, 19-A, 107-B
+|-
+| '''[[Norte 45 (estación)|Norte 45]]'''
+| [[Rosa de los vientos]]
+| 21 de diciembre de 1983
+| [[Azcapotzalco]]
+| Paso
+| Subterránea
+|
+|-
+| '''[[Vallejo (estación)|Vallejo]]'''
+| Fábrica
+| 21 de diciembre de 1983
+| [[Azcapotzalco]]
+| Paso
+| Subterránea
+| 
+|-
+| '''[[Instituto del Petróleo (estación)|Instituto del Petróleo]]'''
+| [[Torre de perforación]]
+| 21 de diciembre de 1983
+| [[Gustavo A. Madero (Ciudad de México)|Gustavo A. Madero]]
+| Correspondencia
+| Subterránea
+| '''Correspondencia'''
+* [[Archivo:MetroDF Línea 5.svg|15px]] [[Línea 5 del Metro de la Ciudad de México|Línea 5]]
+'''Otros servicios'''
+* [[Archivo:Movilidad_Integrada_(logo)_Metrobús_de_la_CDMX.svg|15x15px]] [[Archivo:Mexico_City_Metrobús_Line_6_icon.svg|15x15px]] Instituto del Petróleo
+* [[Archivo:Logo de los Servicio de Transportes Eléctricos de la Ciudad de México.svg|15x15px]] [[Archivo:Línea_1_del_Trolebús_de_la_Ciudad_de_México.svg|15x15px]] Instituto del Petróleo
+* [[Archivo:Movilidad_Integrada_(logo)_Red_de_Transporte_de_Pasajeros.svg|15x15px]] Rutas: 23, 27-A, 103
+|-
+| '''[[Lindavista (estación)|Lindavista]]'''
+| Fachada de la Iglesia de San Cayetano
+| 8 de julio de 1986
+| [[Gustavo A. Madero (D.F.)|Gustavo A. Madero]]
+| Paso
+| Subterránea
+|'''Otros servicios'''
+* [[Archivo:Movilidad_Integrada_(logo)_Red_de_Transporte_de_Pasajeros.svg|15x15px]] Ruta 104
+|-
+| '''[[Deportivo 18 de Marzo (estación)|Deportivo 18 de Marzo]]'''
+| [[Juego de pelota mesoamericano|Jugador de Pelota Mesoamericano]]
+| 8 de julio de 1986
+| [[Gustavo A. Madero (Ciudad de México)|Gustavo A. Madero]]
+| Correspondencia
+| Subterránea
+| '''Correspondencia'''
+* [[Archivo:MetroDF Línea 3.svg|15px]] [[Línea 3 del Metro de la Ciudad de México|Línea 3]]
+'''Otros servicios'''
+* [[Archivo:Movilidad_Integrada_(logo)_Órgano_Regulador_de_Transporte_(CETRAM).svg|15x15px]] CETRAM Deportivo 18 de Marzo
+* [[Archivo:Movilidad_Integrada_(logo)_Metrobús_de_la_CDMX.svg|15x15px]] [[Archivo:Mexico_City_Metrobús_Line_1_icon.svg|15x15px]] Deportivo 18 de Marzo
+* [[Archivo:Movilidad_Integrada_(logo)_Metrobús_de_la_CDMX.svg|15x15px]] [[Archivo:Mexico_City_Metrobús_Line_6_icon.svg|15x15px]] Deportivo 18 de Marzo
+* [[Archivo:Movilidad_Integrada_(logo)_Red_de_Autobuses_de_la_CDMX.svg|15x15px]] Ruta 15-B
+|-
+| '''[[La Villa-Basílica (estación)|La Villa-Basílica]]'''
+| [[Nuestra Señora de Guadalupe (México)|Virgen de Guadalupe]] y [[Basílica de Santa María de Guadalupe|Basílica de Guadalupe]]
+| 8 de julio de 1986
+| [[Gustavo A. Madero (Ciudad de México)|Gustavo A. Madero]]
+| Paso
+| Subterránea
+| 
+|-
+| '''[[Martín Carrera (estación)|Martín Carrera]]'''
+| Busto de [[Martín Carrera]]
+| 8 de julio de 1986
+| [[Gustavo A. Madero (Ciudad de México)|Gustavo A. Madero]]
+| Terminal de correspondencia
+| Subterránea
+| '''Correspondencia'''
+* [[Archivo:MetroDF Línea 4.svg|15px]] [[Línea 4 del Metro de la Ciudad de México|Línea 4]]
+'''Otros servicios'''
+* [[Archivo:Movilidad_Integrada_(logo)_Órgano_Regulador_de_Transporte_(CETRAM).svg|15x15px]] CETRAM Martín Carrera
+* [[Archivo:Movilidad_Integrada_(logo)_Metrobús_de_la_CDMX.svg|15x15px]] [[Archivo:Mexico_City_Metrobús_Line_6_icon.svg|15x15px]] Martín Carrera
+* [[Archivo:Movilidad_Integrada_(logo)_Red_de_Transporte_de_Pasajeros.svg|15x15px]] Rutas: 33, 37
+* [[Archivo:Logo de los Servicio de Transportes Eléctricos de la Ciudad de México.svg|15x15px]] [[Archivo:Línea_5_del_Trolebús_de_la_Ciudad_de_México.svg|15x15px]] Martín Carrera
+* [[Archivo:Movilidad_Integrada_(logo)_Red_de_Autobuses_de_la_CDMX.svg|15x15px]] Ruta 5-A
+|}
+
+=== Cambios de nombre ===
+{| class="wikitable" style="text-align:center; font-size:90% " width="65%"
+! width="15%" |Nombre previo
+! width="10%" |Iconografía previa
+! width="15%" |Nombre nuevo
+! width="10%" |Iconografía nueva
+! width="15%" |Fecha del cambio
+|-
+| '''Basílica'''<ref>{{cita web |url=https://metro.cdmx.gob.mx/la-red/linea-3/deportivo-18-de-marzo |título=Deportivo 18 de marzo |fechaacceso=19 de agosto de 2022 |editorial=Metro de la Ciudad de México }}</ref>
+| [[Basílica de Guadalupe]]
+| '''Deportivo 18 de marzo'''
+| [[Juego de pelota mesoamericano|Jugador de Pelota Mesoamericano]]
+| 24 de septiembre de 1996
+|-
+| '''La Villa'''<ref name="BI" />
+| [[Nuestra Señora de Guadalupe (México)|Virgen de Guadalupe]]
+| '''La Villa/Basílica'''
+| [[Nuestra Señora de Guadalupe (México)|Virgen de Guadalupe]] y [[Basílica de Guadalupe]]
+| 24 de septiembre de 1996
+|-
+| '''Ferrería'''<ref>{{cita web |url=https://www.eluniversal.com.mx/entrada-de-opinion/colaboracion/mochilazo-en-el-tiempo/nacion/sociedad/2017/07/14/por-que-algunas |título=¿Por qué algunas estaciones del Metro cambiaron de nombre? |fecha=14 de julio de 2017 |fechaacceso=19 de agosto de 2022 |editorial=[[El Universal (México)|El Universal]] }}</ref>
+| Vaca
+| '''Ferrería/Arena Ciudad de México'''
+| Fachada de la [[Arena Ciudad de México]]
+| 2012
+|-
+| '''Azcapotzalco'''<ref name="BI">{{cita web |url=https://businessinsider.mx/metro-cdmx-195-estaciones-historia_politica/ |título=El Metro de la CDMX tiene 195 estaciones —esta es la historia de algunas de ellas |fecha=4 de enero de 2022 |fechaacceso=19 de agosto de 2022 |editorial=[[Business Insider]] }}</ref>
+| Hormiga
+| '''UAM-Azcapotzalco'''
+| Hormiga
+| 2015
+|}
+
+== Información técnica ==
+=== Afluencia por Estación ===
+La siguiente tabla muestra cada una de las estaciones de la '''Línea 6''', el total y el promedio de pasajeros diarios durante 2022.<ref>{{Cita web|url=https://metro.cdmx.gob.mx/operacion/mas-informacion/afluencia-de-estacion-por-linea|título=Afluencia de estación por línea 2022-23|fechaacceso=2023-01-27|apellido=CDMX|nombre=Metro|sitioweb=Metro CDMX|idioma=es}}</ref>
+{| class="wikitable"
+!Estación
+!Tipo de estación
+!Ranking Local
+!Ranking General
+!Total de Pasajeros
+!A diario
+|-
+| align="center" |[[Martín Carrera (estación)|Martín Carrera]]
+| align="center" |Terminal / De correspondencia
+| align="center" |'''1°/11'''
+| align="center" |'''48°/195'''
+| align="center" |7,893,776
+| align="center" |21,627
+|-
+| align="center" |[[Ferrería/Arena Ciudad de México (estación)|Ferrería/Arena Ciudad de México]]
+| align="center" |De paso
+| align="center" |'''2°/11'''
+| align="center" |'''66°/195'''
+| align="center" |6,637,584
+| align="center" |18,185
+|-
+| align="center" |[[El Rosario (estación)|El Rosario]]
+| align="center" |Terminal / De correspondencia
+| align="center" |'''3°/11'''
+| align="center" |'''103°/195'''
+| align="center" |5,038,702
+| align="center" |13,805
+|-
+| align="center" |[[Lindavista (estación)|Lindavista]]
+| align="center" |De paso
+| align="center" |'''4°/11'''
+| align="center" |'''104°/195'''
+| align="center" |5,037,606
+| align="center" |13,802
+|-
+| align="center" |[[La Villa-Basílica (estación)|La Villa-Basílica]]
+| align="center" |De paso
+| align="center" |'''5°/11'''
+| align="center" |'''136°/195'''
+| align="center" |3,835,393
+| align="center" |10,508
+|-
+| align="center" |[[UAM-Azcapotzalco (estación)|UAM-Azcapotzalco]]
+| align="center" |De paso
+| align="center" |'''7°/11'''
+| align="center" |'''167°/195'''
+| align="center" |2,442,376
+| align="center" |6,691
+|-
+| align="center" |[[Vallejo (estación)|Vallejo]]
+| align="center" |De paso
+| align="center" |'''6°/11'''
+| align="center" |'''169°/195'''
+| align="center" |2,402,503
+| align="center" |6,582
+|-
+| align="center" |[[Norte 45 (estación)|Norte 45]]
+| align="center" |De paso
+| align="center" |'''8°/11'''
+| align="center" |'''179°/195'''
+| align="center" |1,918,380
+| align="center" |5,256
+|-
+| align="center" |[[Tezozómoc (estación)|Tezozómoc]]
+| align="center" |De paso
+| align="center" |'''9°/11'''
+| align="center" |'''180°/195'''
+| align="center" |1,846,251
+| align="center" |5,058
+|-
+| align="center" |[[Instituto del Petróleo (estación)|Instituto del Petróleo]]
+| align="center" |De correspondencia
+| align="center" |'''10°/11'''
+| align="center" |'''191°/195'''
+| align="center" |967,604
+| align="center" |2,651
+|-
+| align="center" |[[Deportivo 18 de Marzo (estación)|Deportivo 18 de Marzo]]
+| align="center" |De correspondencia
+| align="center" |'''11°/11'''
+| align="center" |'''194°/195'''
+| align="center" |487,330
+| align="center" |1,335
+|}
+
+=== Enlaces de servicio con otras líneas ===
+* ''Con la Línea 7'': Entre la estación terminal El Rosario, las vías de apartadero y de acceso a Talleres.
+* ''Con la Línea 5'': Entre la estación Instituto del Petróleo y Lindavista, en dirección El Rosario.
+
+== Véase también ==
+* [[Metro de la Ciudad de México]]
+* [[Anexo:Líneas del Metro de Ciudad de México]]
+
+== Referencias ==
+{{listaref|2}}
+
+{{Control de autoridades}}
+[[Categoría:Línea 6 del Metro de Ciudad de México| ]]
