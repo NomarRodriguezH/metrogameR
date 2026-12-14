@@ -27,3 +27,15 @@ Formato: fecha · decisión · motivo · fuente.
   (puerto 22 cerrado; `ssh.github.com:443` cierra la conexión) · Prueba directa en la sesión.
 - 2026-12-14 · Modo de entregas por paquetes de git: la nube no se conecta a GitHub y la sesión de
   Windows integra y sube · Decisión del dueño · `flujo-de-trabajo.md` §10.
+- 2026-12-14 · Plan de 20 fases aprobado · Decisión del dueño · `plan-de-fases.md`.
+- 2026-12-14 · Cada entrega incluye los planos de la red (`red.png`, `vista-ciudad.png` y
+  `perfiles.png`) generados desde datos · Pedido del dueño · `tools/evidencia/`.
+- 2026-12-14 · Ciudad lejana por bandas: solo edificios altos más alfombra urbana más cielo de
+  respaldo; en el horizonte se comprime también la altura para conservar el ángulo real · Copiar
+  la ciudad es inviable; la silueta la definen unos cuantos cientos de torres ·
+  `vista-ciudad-por-linea.md` §6 y https://create.roblox.com/docs/workspace/streaming/slim
+- 2026-12-14 · Clasificación de vista desde el andén (abierta, híbrida, cubierta, trinchera,
+  cerrada) y perfil vertical por tipo de construcción · Pedido del dueño (estaciones híbridas
+  como las de la Línea 5; alturas como en la Línea 9) · `vista-ciudad-por-linea.md` §2–§3.
+- 2026-12-14 · Tráfico *low poly* en el cliente, sin servidor ni física · Pedido del dueño
+  (exterior vivo) · `vista-ciudad-por-linea.md` §4.

@@ -1,0 +1,457 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="3600" height="3860" viewBox="0 0 3600 3860" font-family="DejaVu Sans, sans-serif">
+<rect width="3600" height="3860" fill="#fff"/>
+<text x="40" y="80" font-size="52" font-weight="bold">Perfil vertical de las 12 líneas</text>
+<text x="42" y="130" font-size="26" fill="#444">Altura del riel respecto a la calle por tipo de construcción (provisional) · rampas con pendiente máxima 7 % neumática / 4 % férrea · altura exagerada ×27 respecto a la distancia</text>
+<text x="42" y="170" font-size="22" fill="#666">Arriba de la línea de calle se ve la ciudad; abajo es túnel. Fuente: datos/estaciones.csv (tipo de construcción y distancias reales).</text>
+<rect x="260.0" y="365.0" width="3280" height="108" fill="#f1ece4"/>
+<line x1="260.0" y1="365.0" x2="3540" y2="365.0" stroke="#8a7f70" stroke-width="2"/>
+<rect x="30" y="305.0" width="70" height="44" rx="8" fill="#F04E98"/><text x="65" y="337.0" font-size="30" font-weight="bold" fill="#fff" text-anchor="middle">1</text><text x="110" y="337.0" font-size="20" fill="#333">neumática</text>
+<polyline points="249.9,386.6 270.1,386.6 442.2,386.6 462.4,386.6 572.9,386.6 593.0,386.6 672.5,386.6 692.7,386.6 777.5,386.6 797.7,386.6 889.4,386.6 909.5,386.6 971.2,386.6 991.4,386.6 1113.2,386.6 1133.3,386.6 1229.0,386.6 1249.1,386.6 1338.5,386.6 1358.7,386.6 1412.0,386.6 1432.1,386.6 1491.1,386.6 1511.2,386.6 1577.5,386.6 1597.6,386.6 1652.2,386.6 1672.4,386.6 1778.2,386.6 1798.4,386.6 1891.7,386.6 1911.9,386.6 1968.1,386.6 1988.3,386.6 2118.8,386.6 2138.9,386.6 2198.8,386.6 2235.3,455.0 2295.1,455.0 2315.3,455.0 2377.8,455.0 2425.8,365.0 2488.3,365.0 2508.4,365.0" fill="none" stroke="#F04E98" stroke-width="7" stroke-linejoin="round"/>
+<circle cx="260.0" cy="386.6" r="7" fill="#fff" stroke="#222" stroke-width="3"/>
+<text x="260.0" y="412.6" font-size="15" text-anchor="start" transform="rotate(-35 260.0 412.6)" fill="#222">Pantitlán</text>
+<circle cx="452.3" cy="386.6" r="7" fill="#fff" stroke="#222" stroke-width="3"/>
+<text x="452.3" y="412.6" font-size="15" text-anchor="start" transform="rotate(-35 452.3 412.6)" fill="#222">Zaragoza</text>
+<circle cx="583.0" cy="386.6" r="7" fill="#fff" stroke="#222" stroke-width="3"/>
+<text x="583.0" y="412.6" font-size="15" text-anchor="start" transform="rotate(-35 583.0 412.6)" fill="#222">Gómez Farías</text>
+<circle cx="682.6" cy="386.6" r="7" fill="#fff" stroke="#222" stroke-width="3"/>
+<text x="682.6" y="412.6" font-size="15" text-anchor="start" transform="rotate(-35 682.6 412.6)" fill="#222">Boulevard Puerto Aéreo</text>
+<circle cx="787.6" cy="386.6" r="7" fill="#fff" stroke="#222" stroke-width="3"/>
+<text x="787.6" y="412.6" font-size="15" text-anchor="start" transform="rotate(-35 787.6 412.6)" fill="#222">Balbuena</text>
+<circle cx="899.5" cy="386.6" r="7" fill="#fff" stroke="#222" stroke-width="3"/>
+<text x="899.5" y="412.6" font-size="15" text-anchor="start" transform="rotate(-35 899.5 412.6)" fill="#222">Moctezuma</text>
+<circle cx="981.3" cy="386.6" r="7" fill="#fff" stroke="#222" stroke-width="3"/>
+<text x="981.3" y="412.6" font-size="15" text-anchor="start" transform="rotate(-35 981.3 412.6)" fill="#222">San Lázaro</text>
+<circle cx="1123.3" cy="386.6" r="7" fill="#fff" stroke="#222" stroke-width="3"/>
+<text x="1123.3" y="412.6" font-size="15" text-anchor="start" transform="rotate(-35 1123.3 412.6)" fill="#222">Candelaria</text>
+<circle cx="1239.0" cy="386.6" r="7" fill="#fff" stroke="#222" stroke-width="3"/>
+<text x="1239.0" y="412.6" font-size="15" text-anchor="start" transform="rotate(-35 1239.0 412.6)" fill="#222">Merced</text>
+<circle cx="1348.6" cy="386.6" r="7" fill="#fff" stroke="#222" stroke-width="3"/>
+<text x="1348.6" y="412.6" font-size="15" text-anchor="start" transform="rotate(-35 1348.6 412.6)" fill="#222">Pino Suárez</text>
+<circle cx="1422.0" cy="386.6" r="7" fill="#fff" stroke="#222" stroke-width="3"/>
+<text x="1422.0" y="412.6" font-size="15" text-anchor="start" transform="rotate(-35 1422.0 412.6)" fill="#222">Isabel la Católica</text>
+<circle cx="1501.2" cy="386.6" r="7" fill="#fff" stroke="#222" stroke-width="3"/>
+<text x="1501.2" y="412.6" font-size="15" text-anchor="start" transform="rotate(-35 1501.2 412.6)" fill="#222">Salto del Agua</text>
+<circle cx="1587.5" cy="386.6" r="7" fill="#fff" stroke="#222" stroke-width="3"/>
+<text x="1587.5" y="412.6" font-size="15" text-anchor="start" transform="rotate(-35 1587.5 412.6)" fill="#222">Balderas</text>
+<circle cx="1662.3" cy="386.6" r="7" fill="#fff" stroke="#222" stroke-width="3"/>
+<text x="1662.3" y="412.6" font-size="15" text-anchor="start" transform="rotate(-35 1662.3 412.6)" fill="#222">Cuauhtémoc</text>
+<circle cx="1788.3" cy="386.6" r="7" fill="#fff" stroke="#222" stroke-width="3"/>
+<text x="1788.3" y="412.6" font-size="15" text-anchor="start" transform="rotate(-35 1788.3 412.6)" fill="#222">Insurgentes</text>
+<circle cx="1901.8" cy="386.6" r="7" fill="#fff" stroke="#222" stroke-width="3"/>
+<text x="1901.8" y="412.6" font-size="15" text-anchor="start" transform="rotate(-35 1901.8 412.6)" fill="#222">Sevilla</text>
+<circle cx="1978.2" cy="386.6" r="7" fill="#fff" stroke="#222" stroke-width="3"/>
+<text x="1978.2" y="412.6" font-size="15" text-anchor="start" transform="rotate(-35 1978.2 412.6)" fill="#222">Chapultepec</text>
+<circle cx="2128.8" cy="386.6" r="7" fill="#fff" stroke="#222" stroke-width="3"/>
+<text x="2128.8" y="412.6" font-size="15" text-anchor="start" transform="rotate(-35 2128.8 412.6)" fill="#222">Juanacatlán</text>
+<circle cx="2305.2" cy="455.0" r="7" fill="#fff" stroke="#222" stroke-width="3"/>
+<text x="2305.2" y="481.0" font-size="15" text-anchor="start" transform="rotate(-35 2305.2 481.0)" fill="#222">Tacubaya</text>
+<circle cx="2498.4" cy="365.0" r="7" fill="#fff" stroke="#222" stroke-width="3"/>
+<text x="2498.4" y="349.0" font-size="15" text-anchor="start" transform="rotate(-35 2498.4 349.0)" fill="#222">Observatorio</text>
+<rect x="260.0" y="665.0" width="3280" height="108" fill="#f1ece4"/>
+<line x1="260.0" y1="665.0" x2="3540" y2="665.0" stroke="#8a7f70" stroke-width="2"/>
+<rect x="30" y="605.0" width="70" height="44" rx="8" fill="#0068C5"/><text x="65" y="637.0" font-size="30" font-weight="bold" fill="#fff" text-anchor="middle">2</text><text x="110" y="637.0" font-size="20" fill="#333">neumática</text>
+<polyline points="249.9,686.6 270.1,686.6 491.0,686.6 511.2,686.6 702.2,686.6 722.4,686.6 803.5,686.6 823.7,686.6 910.6,686.6 930.7,686.6 987.2,686.6 1007.4,686.6 1084.1,686.6 1104.3,686.6 1186.3,686.6 1206.4,686.6 1285.3,686.6 1305.4,686.6 1387.3,686.6 1407.5,686.6 1468.2,686.6 1488.4,686.6 1536.2,686.6 1556.3,686.6 1636.7,686.6 1656.8,686.6 1758.6,686.6 1778.7,686.6 1828.3,686.6 1839.8,665.0 1889.4,665.0 1909.6,665.0 1992.7,665.0 2012.9,665.0 2118.1,665.0 2138.3,665.0 2203.6,665.0 2223.7,665.0 2318.6,665.0 2338.8,665.0 2440.1,665.0 2460.2,665.0 2584.8,665.0 2605.0,665.0 2705.0,665.0 2725.1,665.0 2838.9,665.0 2859.1,665.0 3041.6,665.0 3061.7,665.0" fill="none" stroke="#0068C5" stroke-width="7" stroke-linejoin="round"/>
+<circle cx="260.0" cy="686.6" r="7" fill="#fff" stroke="#222" stroke-width="3"/>
+<text x="260.0" y="712.6" font-size="15" text-anchor="start" transform="rotate(-35 260.0 712.6)" fill="#222">Cuatro Caminos</text>
+<circle cx="501.1" cy="686.6" r="7" fill="#fff" stroke="#222" stroke-width="3"/>
+<text x="501.1" y="712.6" font-size="15" text-anchor="start" transform="rotate(-35 501.1 712.6)" fill="#222">Panteones</text>
+<circle cx="712.3" cy="686.6" r="7" fill="#fff" stroke="#222" stroke-width="3"/>
+<text x="712.3" y="712.6" font-size="15" text-anchor="start" transform="rotate(-35 712.3 712.6)" fill="#222">Tacuba</text>
+<circle cx="813.6" cy="686.6" r="7" fill="#fff" stroke="#222" stroke-width="3"/>
+<text x="813.6" y="712.6" font-size="15" text-anchor="start" transform="rotate(-35 813.6 712.6)" fill="#222">Cuitláhuac</text>
+<circle cx="920.6" cy="686.6" r="7" fill="#fff" stroke="#222" stroke-width="3"/>
+<text x="920.6" y="712.6" font-size="15" text-anchor="start" transform="rotate(-35 920.6 712.6)" fill="#222">Popotla</text>
+<circle cx="997.3" cy="686.6" r="7" fill="#fff" stroke="#222" stroke-width="3"/>
+<text x="997.3" y="712.6" font-size="15" text-anchor="start" transform="rotate(-35 997.3 712.6)" fill="#222">Colegio Militar</text>
+<circle cx="1094.2" cy="686.6" r="7" fill="#fff" stroke="#222" stroke-width="3"/>
+<text x="1094.2" y="712.6" font-size="15" text-anchor="start" transform="rotate(-35 1094.2 712.6)" fill="#222">Normal</text>
+<circle cx="1196.3" cy="686.6" r="7" fill="#fff" stroke="#222" stroke-width="3"/>
+<text x="1196.3" y="712.6" font-size="15" text-anchor="start" transform="rotate(-35 1196.3 712.6)" fill="#222">San Cosme</text>
+<circle cx="1295.4" cy="686.6" r="7" fill="#fff" stroke="#222" stroke-width="3"/>
+<text x="1295.4" y="712.6" font-size="15" text-anchor="start" transform="rotate(-35 1295.4 712.6)" fill="#222">Revolución</text>
+<circle cx="1397.4" cy="686.6" r="7" fill="#fff" stroke="#222" stroke-width="3"/>
+<text x="1397.4" y="712.6" font-size="15" text-anchor="start" transform="rotate(-35 1397.4 712.6)" fill="#222">Hidalgo</text>
+<circle cx="1478.3" cy="686.6" r="7" fill="#fff" stroke="#222" stroke-width="3"/>
+<text x="1478.3" y="712.6" font-size="15" text-anchor="start" transform="rotate(-35 1478.3 712.6)" fill="#222">Bellas Artes</text>
+<circle cx="1546.3" cy="686.6" r="7" fill="#fff" stroke="#222" stroke-width="3"/>
+<text x="1546.3" y="712.6" font-size="15" text-anchor="start" transform="rotate(-35 1546.3 712.6)" fill="#222">Allende</text>
+<circle cx="1646.8" cy="686.6" r="7" fill="#fff" stroke="#222" stroke-width="3"/>
+<text x="1646.8" y="712.6" font-size="15" text-anchor="start" transform="rotate(-35 1646.8 712.6)" fill="#222">Zócalo/Tenochtitlan</text>
+<circle cx="1768.7" cy="686.6" r="7" fill="#fff" stroke="#222" stroke-width="3"/>
+<text x="1768.7" y="712.6" font-size="15" text-anchor="start" transform="rotate(-35 1768.7 712.6)" fill="#222">Pino Suárez</text>
+<circle cx="1899.5" cy="665.0" r="7" fill="#fff" stroke="#222" stroke-width="3"/>
+<text x="1899.5" y="649.0" font-size="15" text-anchor="start" transform="rotate(-35 1899.5 649.0)" fill="#222">San Antonio Abad</text>
+<circle cx="2002.8" cy="665.0" r="7" fill="#fff" stroke="#222" stroke-width="3"/>
+<text x="2002.8" y="649.0" font-size="15" text-anchor="start" transform="rotate(-35 2002.8 649.0)" fill="#222">Chabacano</text>
+<circle cx="2128.2" cy="665.0" r="7" fill="#fff" stroke="#222" stroke-width="3"/>
+<text x="2128.2" y="649.0" font-size="15" text-anchor="start" transform="rotate(-35 2128.2 649.0)" fill="#222">Viaducto</text>
+<circle cx="2213.6" cy="665.0" r="7" fill="#fff" stroke="#222" stroke-width="3"/>
+<text x="2213.6" y="649.0" font-size="15" text-anchor="start" transform="rotate(-35 2213.6 649.0)" fill="#222">Xola</text>
+<circle cx="2328.7" cy="665.0" r="7" fill="#fff" stroke="#222" stroke-width="3"/>
+<text x="2328.7" y="649.0" font-size="15" text-anchor="start" transform="rotate(-35 2328.7 649.0)" fill="#222">Villa de Cortés</text>
+<circle cx="2450.1" cy="665.0" r="7" fill="#fff" stroke="#222" stroke-width="3"/>
+<text x="2450.1" y="649.0" font-size="15" text-anchor="start" transform="rotate(-35 2450.1 649.0)" fill="#222">Nativitas</text>
+<circle cx="2594.9" cy="665.0" r="7" fill="#fff" stroke="#222" stroke-width="3"/>
+<text x="2594.9" y="649.0" font-size="15" text-anchor="start" transform="rotate(-35 2594.9 649.0)" fill="#222">Portales</text>
+<circle cx="2715.0" cy="665.0" r="7" fill="#fff" stroke="#222" stroke-width="3"/>
+<text x="2715.0" y="649.0" font-size="15" text-anchor="start" transform="rotate(-35 2715.0 649.0)" fill="#222">Ermita</text>
+<circle cx="2849.0" cy="665.0" r="7" fill="#fff" stroke="#222" stroke-width="3"/>
+<text x="2849.0" y="649.0" font-size="15" text-anchor="start" transform="rotate(-35 2849.0 649.0)" fill="#222">General Anaya</text>
+<circle cx="3051.6" cy="665.0" r="7" fill="#fff" stroke="#222" stroke-width="3"/>
+<text x="3051.6" y="649.0" font-size="15" text-anchor="start" transform="rotate(-35 3051.6 649.0)" fill="#222">Tasqueña</text>
+<rect x="260.0" y="965.0" width="3280" height="108" fill="#f1ece4"/>
+<line x1="260.0" y1="965.0" x2="3540" y2="965.0" stroke="#8a7f70" stroke-width="2"/>
+<rect x="30" y="905.0" width="70" height="44" rx="8" fill="#AF9800"/><text x="65" y="937.0" font-size="30" font-weight="bold" fill="#fff" text-anchor="middle">3</text><text x="110" y="937.0" font-size="20" fill="#333">neumática</text>
+<polyline points="249.9,965.0 270.1,965.0 427.4,965.0 447.6,965.0 577.1,965.0 597.3,965.0 663.2,965.0 674.7,986.6 740.6,986.6 760.7,986.6 960.2,986.6 980.4,986.6 1117.6,986.6 1137.7,986.6 1229.6,986.6 1249.8,986.6 1292.7,986.6 1312.9,986.6 1395.6,986.6 1415.8,986.6 1501.7,986.6 1521.9,986.6 1605.7,986.6 1625.9,986.6 1710.9,986.6 1731.0,986.6 1883.5,986.6 1903.7,986.6 2030.3,986.6 2050.4,986.6 2139.9,986.6 2160.1,986.6 2278.7,986.6 2298.9,986.6 2450.9,986.6 2471.1,986.6 2519.6,986.6 2542.6,1029.8 2591.1,1029.8 2611.2,1029.8 2660.6,1029.8 2674.0,1055.0 2723.3,1055.0 2743.5,1055.0 2921.4,1055.0 2941.5,1055.0 3004.6,1055.0 3052.6,965.0 3115.7,965.0 3135.9,965.0" fill="none" stroke="#AF9800" stroke-width="7" stroke-linejoin="round"/>
+<circle cx="260.0" cy="965.0" r="7" fill="#fff" stroke="#222" stroke-width="3"/>
+<text x="260.0" y="949.0" font-size="15" text-anchor="start" transform="rotate(-35 260.0 949.0)" fill="#222">Indios Verdes</text>
+<circle cx="437.5" cy="965.0" r="7" fill="#fff" stroke="#222" stroke-width="3"/>
+<text x="437.5" y="949.0" font-size="15" text-anchor="start" transform="rotate(-35 437.5 949.0)" fill="#222">Deportivo 18 de Marzo</text>
+<circle cx="587.2" cy="965.0" r="7" fill="#fff" stroke="#222" stroke-width="3"/>
+<text x="587.2" y="949.0" font-size="15" text-anchor="start" transform="rotate(-35 587.2 949.0)" fill="#222">Potrero</text>
+<circle cx="750.7" cy="986.6" r="7" fill="#fff" stroke="#222" stroke-width="3"/>
+<text x="750.7" y="1012.6" font-size="15" text-anchor="start" transform="rotate(-35 750.7 1012.6)" fill="#222">La Raza</text>
+<circle cx="970.3" cy="986.6" r="7" fill="#fff" stroke="#222" stroke-width="3"/>
+<text x="970.3" y="1012.6" font-size="15" text-anchor="start" transform="rotate(-35 970.3 1012.6)" fill="#222">Tlatelolco</text>
+<circle cx="1127.7" cy="986.6" r="7" fill="#fff" stroke="#222" stroke-width="3"/>
+<text x="1127.7" y="1012.6" font-size="15" text-anchor="start" transform="rotate(-35 1127.7 1012.6)" fill="#222">Guerrero</text>
+<circle cx="1239.7" cy="986.6" r="7" fill="#fff" stroke="#222" stroke-width="3"/>
+<text x="1239.7" y="1012.6" font-size="15" text-anchor="start" transform="rotate(-35 1239.7 1012.6)" fill="#222">Hidalgo</text>
+<circle cx="1302.8" cy="986.6" r="7" fill="#fff" stroke="#222" stroke-width="3"/>
+<text x="1302.8" y="1012.6" font-size="15" text-anchor="start" transform="rotate(-35 1302.8 1012.6)" fill="#222">Juárez</text>
+<circle cx="1405.7" cy="986.6" r="7" fill="#fff" stroke="#222" stroke-width="3"/>
+<text x="1405.7" y="1012.6" font-size="15" text-anchor="start" transform="rotate(-35 1405.7 1012.6)" fill="#222">Balderas</text>
+<circle cx="1511.8" cy="986.6" r="7" fill="#fff" stroke="#222" stroke-width="3"/>
+<text x="1511.8" y="1012.6" font-size="15" text-anchor="start" transform="rotate(-35 1511.8 1012.6)" fill="#222">Niños Héroes/Poder Judicial CDMX</text>
+<circle cx="1615.8" cy="986.6" r="7" fill="#fff" stroke="#222" stroke-width="3"/>
+<text x="1615.8" y="1012.6" font-size="15" text-anchor="start" transform="rotate(-35 1615.8 1012.6)" fill="#222">Hospital General</text>
+<circle cx="1720.9" cy="986.6" r="7" fill="#fff" stroke="#222" stroke-width="3"/>
+<text x="1720.9" y="1012.6" font-size="15" text-anchor="start" transform="rotate(-35 1720.9 1012.6)" fill="#222">Centro Médico</text>
+<circle cx="1893.6" cy="986.6" r="7" fill="#fff" stroke="#222" stroke-width="3"/>
+<text x="1893.6" y="1012.6" font-size="15" text-anchor="start" transform="rotate(-35 1893.6 1012.6)" fill="#222">Etiopía/Plaza de la Transparencia</text>
+<circle cx="2040.3" cy="986.6" r="7" fill="#fff" stroke="#222" stroke-width="3"/>
+<text x="2040.3" y="1012.6" font-size="15" text-anchor="start" transform="rotate(-35 2040.3 1012.6)" fill="#222">Eugenia</text>
+<circle cx="2150.0" cy="986.6" r="7" fill="#fff" stroke="#222" stroke-width="3"/>
+<text x="2150.0" y="1012.6" font-size="15" text-anchor="start" transform="rotate(-35 2150.0 1012.6)" fill="#222">División del Norte</text>
+<circle cx="2288.8" cy="986.6" r="7" fill="#fff" stroke="#222" stroke-width="3"/>
+<text x="2288.8" y="1012.6" font-size="15" text-anchor="start" transform="rotate(-35 2288.8 1012.6)" fill="#222">Zapata</text>
+<circle cx="2461.0" cy="986.6" r="7" fill="#fff" stroke="#222" stroke-width="3"/>
+<text x="2461.0" y="1012.6" font-size="15" text-anchor="start" transform="rotate(-35 2461.0 1012.6)" fill="#222">Coyoacán</text>
+<circle cx="2601.2" cy="1029.8" r="7" fill="#fff" stroke="#222" stroke-width="3"/>
+<text x="2601.2" y="1055.8" font-size="15" text-anchor="start" transform="rotate(-35 2601.2 1055.8)" fill="#222">Viveros/Derechos Humanos</text>
+<circle cx="2733.4" cy="1055.0" r="7" fill="#fff" stroke="#222" stroke-width="3"/>
+<text x="2733.4" y="1081.0" font-size="15" text-anchor="start" transform="rotate(-35 2733.4 1081.0)" fill="#222">Miguel Ángel de Quevedo</text>
+<circle cx="2931.4" cy="1055.0" r="7" fill="#fff" stroke="#222" stroke-width="3"/>
+<text x="2931.4" y="1081.0" font-size="15" text-anchor="start" transform="rotate(-35 2931.4 1081.0)" fill="#222">Copilco</text>
+<circle cx="3125.8" cy="965.0" r="7" fill="#fff" stroke="#222" stroke-width="3"/>
+<text x="3125.8" y="949.0" font-size="15" text-anchor="start" transform="rotate(-35 3125.8 949.0)" fill="#222">Universidad</text>
+<rect x="260.0" y="1265.0" width="3280" height="108" fill="#f1ece4"/>
+<line x1="260.0" y1="1265.0" x2="3540" y2="1265.0" stroke="#8a7f70" stroke-width="2"/>
+<rect x="30" y="1205.0" width="70" height="44" rx="8" fill="#6BBBAE"/><text x="65" y="1237.0" font-size="30" font-weight="bold" fill="#fff" text-anchor="middle">4</text><text x="110" y="1237.0" font-size="20" fill="#333">neumática</text>
+<polyline points="249.9,1232.6 270.1,1232.6 369.8,1232.6 389.9,1232.6 530.3,1232.6 550.5,1232.6 585.9,1232.6 603.1,1265.0 638.6,1265.0 658.7,1265.0 722.0,1265.0 739.2,1232.6 802.5,1232.6 822.6,1232.6 944.0,1232.6 964.1,1232.6 1083.0,1232.6 1103.2,1232.6 1185.6,1232.6 1205.7,1232.6 1341.5,1232.6 1361.6,1232.6 1428.4,1232.6 1445.7,1265.0 1512.5,1265.0 1532.7,1265.0" fill="none" stroke="#6BBBAE" stroke-width="7" stroke-linejoin="round"/>
+<circle cx="260.0" cy="1232.6" r="7" fill="#fff" stroke="#222" stroke-width="3"/>
+<text x="260.0" y="1216.6" font-size="15" text-anchor="start" transform="rotate(-35 260.0 1216.6)" fill="#222">Santa Anita</text>
+<circle cx="379.9" cy="1232.6" r="7" fill="#fff" stroke="#222" stroke-width="3"/>
+<text x="379.9" y="1216.6" font-size="15" text-anchor="start" transform="rotate(-35 379.9 1216.6)" fill="#222">Jamaica</text>
+<circle cx="540.4" cy="1232.6" r="7" fill="#fff" stroke="#222" stroke-width="3"/>
+<text x="540.4" y="1216.6" font-size="15" text-anchor="start" transform="rotate(-35 540.4 1216.6)" fill="#222">Fray Servando</text>
+<circle cx="648.6" cy="1265.0" r="7" fill="#fff" stroke="#222" stroke-width="3"/>
+<text x="648.6" y="1249.0" font-size="15" text-anchor="start" transform="rotate(-35 648.6 1249.0)" fill="#222">Candelaria</text>
+<circle cx="812.5" cy="1232.6" r="7" fill="#fff" stroke="#222" stroke-width="3"/>
+<text x="812.5" y="1216.6" font-size="15" text-anchor="start" transform="rotate(-35 812.5 1216.6)" fill="#222">Morelos</text>
+<circle cx="954.1" cy="1232.6" r="7" fill="#fff" stroke="#222" stroke-width="3"/>
+<text x="954.1" y="1216.6" font-size="15" text-anchor="start" transform="rotate(-35 954.1 1216.6)" fill="#222">Canal del Norte</text>
+<circle cx="1093.1" cy="1232.6" r="7" fill="#fff" stroke="#222" stroke-width="3"/>
+<text x="1093.1" y="1216.6" font-size="15" text-anchor="start" transform="rotate(-35 1093.1 1216.6)" fill="#222">Consulado</text>
+<circle cx="1195.7" cy="1232.6" r="7" fill="#fff" stroke="#222" stroke-width="3"/>
+<text x="1195.7" y="1216.6" font-size="15" text-anchor="start" transform="rotate(-35 1195.7 1216.6)" fill="#222">Bondojito</text>
+<circle cx="1351.5" cy="1232.6" r="7" fill="#fff" stroke="#222" stroke-width="3"/>
+<text x="1351.5" y="1216.6" font-size="15" text-anchor="start" transform="rotate(-35 1351.5 1216.6)" fill="#222">Talismán</text>
+<circle cx="1522.6" cy="1265.0" r="7" fill="#fff" stroke="#222" stroke-width="3"/>
+<text x="1522.6" y="1249.0" font-size="15" text-anchor="start" transform="rotate(-35 1522.6 1249.0)" fill="#222">Martín Carrera</text>
+<rect x="260.0" y="1565.0" width="3280" height="108" fill="#f1ece4"/>
+<line x1="260.0" y1="1565.0" x2="3540" y2="1565.0" stroke="#8a7f70" stroke-width="2"/>
+<rect x="30" y="1505.0" width="70" height="44" rx="8" fill="#FFD100"/><text x="65" y="1537.0" font-size="30" font-weight="bold" fill="#fff" text-anchor="middle">5</text><text x="110" y="1537.0" font-size="20" fill="#333">neumática</text>
+<polyline points="249.9,1565.0 270.1,1565.0 430.8,1565.0 450.9,1565.0 594.6,1565.0 614.7,1565.0 747.0,1565.0 767.1,1565.0 818.4,1565.0 829.9,1586.6 881.2,1586.6 901.3,1586.6 1046.0,1586.6 1066.1,1586.6 1101.4,1586.6 1112.9,1565.0 1148.2,1565.0 1168.3,1565.0 1278.0,1565.0 1298.1,1565.0 1413.8,1565.0 1434.0,1565.0 1592.5,1565.0 1612.7,1565.0 1683.8,1565.0 1695.3,1586.6 1766.5,1586.6 1786.6,1586.6 1953.4,1586.6 1973.5,1586.6 2078.0,1586.6 2089.5,1565.0 2194.0,1565.0 2214.1,1565.0" fill="none" stroke="#FFD100" stroke-width="7" stroke-linejoin="round"/>
+<circle cx="260.0" cy="1565.0" r="7" fill="#fff" stroke="#222" stroke-width="3"/>
+<text x="260.0" y="1549.0" font-size="15" text-anchor="start" transform="rotate(-35 260.0 1549.0)" fill="#222">Politécnico</text>
+<circle cx="440.9" cy="1565.0" r="7" fill="#fff" stroke="#222" stroke-width="3"/>
+<text x="440.9" y="1549.0" font-size="15" text-anchor="start" transform="rotate(-35 440.9 1549.0)" fill="#222">Instituto del Petróleo</text>
+<circle cx="604.6" cy="1565.0" r="7" fill="#fff" stroke="#222" stroke-width="3"/>
+<text x="604.6" y="1549.0" font-size="15" text-anchor="start" transform="rotate(-35 604.6 1549.0)" fill="#222">Autobuses del Norte</text>
+<circle cx="757.1" cy="1565.0" r="7" fill="#fff" stroke="#222" stroke-width="3"/>
+<text x="757.1" y="1549.0" font-size="15" text-anchor="start" transform="rotate(-35 757.1 1549.0)" fill="#222">La Raza</text>
+<circle cx="891.3" cy="1586.6" r="7" fill="#fff" stroke="#222" stroke-width="3"/>
+<text x="891.3" y="1612.6" font-size="15" text-anchor="start" transform="rotate(-35 891.3 1612.6)" fill="#222">Misterios</text>
+<circle cx="1056.0" cy="1586.6" r="7" fill="#fff" stroke="#222" stroke-width="3"/>
+<text x="1056.0" y="1612.6" font-size="15" text-anchor="start" transform="rotate(-35 1056.0 1612.6)" fill="#222">Valle Gómez</text>
+<circle cx="1158.2" cy="1565.0" r="7" fill="#fff" stroke="#222" stroke-width="3"/>
+<text x="1158.2" y="1549.0" font-size="15" text-anchor="start" transform="rotate(-35 1158.2 1549.0)" fill="#222">Consulado</text>
+<circle cx="1288.1" cy="1565.0" r="7" fill="#fff" stroke="#222" stroke-width="3"/>
+<text x="1288.1" y="1549.0" font-size="15" text-anchor="start" transform="rotate(-35 1288.1 1549.0)" fill="#222">Eduardo Molina</text>
+<circle cx="1423.9" cy="1565.0" r="7" fill="#fff" stroke="#222" stroke-width="3"/>
+<text x="1423.9" y="1549.0" font-size="15" text-anchor="start" transform="rotate(-35 1423.9 1549.0)" fill="#222">Aragón</text>
+<circle cx="1602.6" cy="1565.0" r="7" fill="#fff" stroke="#222" stroke-width="3"/>
+<text x="1602.6" y="1549.0" font-size="15" text-anchor="start" transform="rotate(-35 1602.6 1549.0)" fill="#222">Oceanía</text>
+<circle cx="1776.6" cy="1586.6" r="7" fill="#fff" stroke="#222" stroke-width="3"/>
+<text x="1776.6" y="1612.6" font-size="15" text-anchor="start" transform="rotate(-35 1776.6 1612.6)" fill="#222">Terminal Aérea</text>
+<circle cx="1963.5" cy="1586.6" r="7" fill="#fff" stroke="#222" stroke-width="3"/>
+<text x="1963.5" y="1612.6" font-size="15" text-anchor="start" transform="rotate(-35 1963.5 1612.6)" fill="#222">Hangares</text>
+<circle cx="2204.1" cy="1565.0" r="7" fill="#fff" stroke="#222" stroke-width="3"/>
+<text x="2204.1" y="1549.0" font-size="15" text-anchor="start" transform="rotate(-35 2204.1 1549.0)" fill="#222">Pantitlán</text>
+<rect x="260.0" y="1865.0" width="3280" height="108" fill="#f1ece4"/>
+<line x1="260.0" y1="1865.0" x2="3540" y2="1865.0" stroke="#8a7f70" stroke-width="2"/>
+<rect x="30" y="1805.0" width="70" height="44" rx="8" fill="#DA291C"/><text x="65" y="1837.0" font-size="30" font-weight="bold" fill="#fff" text-anchor="middle">6</text><text x="110" y="1837.0" font-size="20" fill="#333">neumática</text>
+<polyline points="249.9,1865.0 270.1,1865.0 348.6,1865.0 360.1,1886.6 438.7,1886.6 458.8,1886.6 590.3,1886.6 610.4,1886.6 765.5,1886.6 785.6,1886.6 930.5,1886.6 950.6,1886.6 1042.9,1886.6 1063.1,1886.6 1164.1,1886.6 1184.3,1886.6 1353.9,1886.6 1374.0,1886.6 1511.0,1886.6 1531.1,1886.6 1612.5,1886.6 1632.7,1886.6 1780.6,1886.6 1800.7,1886.6" fill="none" stroke="#DA291C" stroke-width="7" stroke-linejoin="round"/>
+<circle cx="260.0" cy="1865.0" r="7" fill="#fff" stroke="#222" stroke-width="3"/>
+<text x="260.0" y="1849.0" font-size="15" text-anchor="start" transform="rotate(-35 260.0 1849.0)" fill="#222">El Rosario</text>
+<circle cx="448.7" cy="1886.6" r="7" fill="#fff" stroke="#222" stroke-width="3"/>
+<text x="448.7" y="1912.6" font-size="15" text-anchor="start" transform="rotate(-35 448.7 1912.6)" fill="#222">Tezozómoc</text>
+<circle cx="600.4" cy="1886.6" r="7" fill="#fff" stroke="#222" stroke-width="3"/>
+<text x="600.4" y="1912.6" font-size="15" text-anchor="start" transform="rotate(-35 600.4 1912.6)" fill="#222">UAM Azcapotzalco</text>
+<circle cx="775.5" cy="1886.6" r="7" fill="#fff" stroke="#222" stroke-width="3"/>
+<text x="775.5" y="1912.6" font-size="15" text-anchor="start" transform="rotate(-35 775.5 1912.6)" fill="#222">Ferrería/Arena Ciudad de México</text>
+<circle cx="940.5" cy="1886.6" r="7" fill="#fff" stroke="#222" stroke-width="3"/>
+<text x="940.5" y="1912.6" font-size="15" text-anchor="start" transform="rotate(-35 940.5 1912.6)" fill="#222">Norte 45</text>
+<circle cx="1053.0" cy="1886.6" r="7" fill="#fff" stroke="#222" stroke-width="3"/>
+<text x="1053.0" y="1912.6" font-size="15" text-anchor="start" transform="rotate(-35 1053.0 1912.6)" fill="#222">Vallejo</text>
+<circle cx="1174.2" cy="1886.6" r="7" fill="#fff" stroke="#222" stroke-width="3"/>
+<text x="1174.2" y="1912.6" font-size="15" text-anchor="start" transform="rotate(-35 1174.2 1912.6)" fill="#222">Instituto del Petróleo</text>
+<circle cx="1364.0" cy="1886.6" r="7" fill="#fff" stroke="#222" stroke-width="3"/>
+<text x="1364.0" y="1912.6" font-size="15" text-anchor="start" transform="rotate(-35 1364.0 1912.6)" fill="#222">Lindavista</text>
+<circle cx="1521.1" cy="1886.6" r="7" fill="#fff" stroke="#222" stroke-width="3"/>
+<text x="1521.1" y="1912.6" font-size="15" text-anchor="start" transform="rotate(-35 1521.1 1912.6)" fill="#222">Deportivo 18 de Marzo</text>
+<circle cx="1622.6" cy="1886.6" r="7" fill="#fff" stroke="#222" stroke-width="3"/>
+<text x="1622.6" y="1912.6" font-size="15" text-anchor="start" transform="rotate(-35 1622.6 1912.6)" fill="#222">La Villa/Basílica</text>
+<circle cx="1790.6" cy="1886.6" r="7" fill="#fff" stroke="#222" stroke-width="3"/>
+<text x="1790.6" y="1912.6" font-size="15" text-anchor="start" transform="rotate(-35 1790.6 1912.6)" fill="#222">Martín Carrera</text>
+<rect x="260.0" y="2165.0" width="3280" height="108" fill="#f1ece4"/>
+<line x1="260.0" y1="2165.0" x2="3540" y2="2165.0" stroke="#8a7f70" stroke-width="2"/>
+<rect x="30" y="2105.0" width="70" height="44" rx="8" fill="#E87722"/><text x="65" y="2137.0" font-size="30" font-weight="bold" fill="#fff" text-anchor="middle">7</text><text x="110" y="2137.0" font-size="20" fill="#333">neumática</text>
+<polyline points="249.9,2165.0 270.1,2165.0 357.8,2165.0 405.8,2255.0 493.6,2255.0 513.7,2255.0 696.2,2255.0 716.3,2255.0 840.3,2255.0 860.4,2255.0 1037.4,2255.0 1057.6,2255.0 1250.3,2255.0 1270.4,2255.0 1428.3,2255.0 1448.4,2255.0 1545.6,2255.0 1565.8,2255.0 1768.8,2255.0 1789.0,2255.0 1926.0,2255.0 1946.1,2255.0 2093.3,2255.0 2113.5,2255.0 2200.8,2255.0 2220.9,2255.0 2322.2,2255.0 2342.3,2255.0 2543.8,2255.0 2563.9,2255.0" fill="none" stroke="#E87722" stroke-width="7" stroke-linejoin="round"/>
+<circle cx="260.0" cy="2165.0" r="7" fill="#fff" stroke="#222" stroke-width="3"/>
+<text x="260.0" y="2149.0" font-size="15" text-anchor="start" transform="rotate(-35 260.0 2149.0)" fill="#222">El Rosario</text>
+<circle cx="503.6" cy="2255.0" r="7" fill="#fff" stroke="#222" stroke-width="3"/>
+<text x="503.6" y="2281.0" font-size="15" text-anchor="start" transform="rotate(-35 503.6 2281.0)" fill="#222">Aquiles Serdán</text>
+<circle cx="706.3" cy="2255.0" r="7" fill="#fff" stroke="#222" stroke-width="3"/>
+<text x="706.3" y="2281.0" font-size="15" text-anchor="start" transform="rotate(-35 706.3 2281.0)" fill="#222">Camarones</text>
+<circle cx="850.3" cy="2255.0" r="7" fill="#fff" stroke="#222" stroke-width="3"/>
+<text x="850.3" y="2281.0" font-size="15" text-anchor="start" transform="rotate(-35 850.3 2281.0)" fill="#222">Refinería</text>
+<circle cx="1047.5" cy="2255.0" r="7" fill="#fff" stroke="#222" stroke-width="3"/>
+<text x="1047.5" y="2281.0" font-size="15" text-anchor="start" transform="rotate(-35 1047.5 2281.0)" fill="#222">Tacuba</text>
+<circle cx="1260.3" cy="2255.0" r="7" fill="#fff" stroke="#222" stroke-width="3"/>
+<text x="1260.3" y="2281.0" font-size="15" text-anchor="start" transform="rotate(-35 1260.3 2281.0)" fill="#222">San Joaquín</text>
+<circle cx="1438.3" cy="2255.0" r="7" fill="#fff" stroke="#222" stroke-width="3"/>
+<text x="1438.3" y="2281.0" font-size="15" text-anchor="start" transform="rotate(-35 1438.3 2281.0)" fill="#222">Polanco</text>
+<circle cx="1555.7" cy="2255.0" r="7" fill="#fff" stroke="#222" stroke-width="3"/>
+<text x="1555.7" y="2281.0" font-size="15" text-anchor="start" transform="rotate(-35 1555.7 2281.0)" fill="#222">Auditorio</text>
+<circle cx="1778.9" cy="2255.0" r="7" fill="#fff" stroke="#222" stroke-width="3"/>
+<text x="1778.9" y="2281.0" font-size="15" text-anchor="start" transform="rotate(-35 1778.9 2281.0)" fill="#222">Constituyentes</text>
+<circle cx="1936.0" cy="2255.0" r="7" fill="#fff" stroke="#222" stroke-width="3"/>
+<text x="1936.0" y="2281.0" font-size="15" text-anchor="start" transform="rotate(-35 1936.0 2281.0)" fill="#222">Tacubaya</text>
+<circle cx="2103.4" cy="2255.0" r="7" fill="#fff" stroke="#222" stroke-width="3"/>
+<text x="2103.4" y="2281.0" font-size="15" text-anchor="start" transform="rotate(-35 2103.4 2281.0)" fill="#222">San Pedro de los Pinos</text>
+<circle cx="2210.8" cy="2255.0" r="7" fill="#fff" stroke="#222" stroke-width="3"/>
+<text x="2210.8" y="2281.0" font-size="15" text-anchor="start" transform="rotate(-35 2210.8 2281.0)" fill="#222">San Antonio</text>
+<circle cx="2332.3" cy="2255.0" r="7" fill="#fff" stroke="#222" stroke-width="3"/>
+<text x="2332.3" y="2281.0" font-size="15" text-anchor="start" transform="rotate(-35 2332.3 2281.0)" fill="#222">Mixcoac</text>
+<circle cx="2553.9" cy="2255.0" r="7" fill="#fff" stroke="#222" stroke-width="3"/>
+<text x="2553.9" y="2281.0" font-size="15" text-anchor="start" transform="rotate(-35 2553.9 2281.0)" fill="#222">Barranca del Muerto</text>
+<rect x="260.0" y="2465.0" width="3280" height="108" fill="#f1ece4"/>
+<line x1="260.0" y1="2465.0" x2="3540" y2="2465.0" stroke="#8a7f70" stroke-width="2"/>
+<rect x="30" y="2405.0" width="70" height="44" rx="8" fill="#009A44"/><text x="65" y="2437.0" font-size="30" font-weight="bold" fill="#fff" text-anchor="middle">8</text><text x="110" y="2437.0" font-size="20" fill="#333">neumática</text>
+<polyline points="249.9,2486.6 270.1,2486.6 357.3,2486.6 377.5,2486.6 439.3,2486.6 459.4,2486.6 497.6,2486.6 517.7,2486.6 591.8,2486.6 611.9,2486.6 716.3,2486.6 736.5,2486.6 890.8,2486.6 911.0,2486.6 1020.7,2486.6 1040.8,2486.6 1125.6,2486.6 1145.8,2486.6 1208.5,2486.6 1220.0,2465.0 1282.7,2465.0 1302.8,2465.0 1437.2,2465.0 1457.4,2465.0 1579.7,2465.0 1599.8,2465.0 1671.7,2465.0 1691.8,2465.0 1740.0,2465.0 1751.5,2486.6 1799.7,2486.6 1819.9,2486.6 2053.3,2486.6 2073.4,2486.6 2167.2,2486.6 2187.4,2486.6 2291.0,2486.6 2311.1,2486.6 2460.4,2486.6 2480.6,2486.6 2551.1,2486.6 2562.6,2465.0 2633.2,2465.0 2653.3,2465.0" fill="none" stroke="#009A44" stroke-width="7" stroke-linejoin="round"/>
+<circle cx="260.0" cy="2486.6" r="7" fill="#fff" stroke="#222" stroke-width="3"/>
+<text x="260.0" y="2512.6" font-size="15" text-anchor="start" transform="rotate(-35 260.0 2512.6)" fill="#222">Garibaldi/Lagunilla</text>
+<circle cx="367.4" cy="2486.6" r="7" fill="#fff" stroke="#222" stroke-width="3"/>
+<text x="367.4" y="2512.6" font-size="15" text-anchor="start" transform="rotate(-35 367.4 2512.6)" fill="#222">Bellas Artes</text>
+<circle cx="449.4" cy="2486.6" r="7" fill="#fff" stroke="#222" stroke-width="3"/>
+<text x="449.4" y="2512.6" font-size="15" text-anchor="start" transform="rotate(-35 449.4 2512.6)" fill="#222">San Juan de Letrán</text>
+<circle cx="507.6" cy="2486.6" r="7" fill="#fff" stroke="#222" stroke-width="3"/>
+<text x="507.6" y="2512.6" font-size="15" text-anchor="start" transform="rotate(-35 507.6 2512.6)" fill="#222">Salto del Agua</text>
+<circle cx="601.8" cy="2486.6" r="7" fill="#fff" stroke="#222" stroke-width="3"/>
+<text x="601.8" y="2512.6" font-size="15" text-anchor="start" transform="rotate(-35 601.8 2512.6)" fill="#222">Doctores</text>
+<circle cx="726.4" cy="2486.6" r="7" fill="#fff" stroke="#222" stroke-width="3"/>
+<text x="726.4" y="2512.6" font-size="15" text-anchor="start" transform="rotate(-35 726.4 2512.6)" fill="#222">Obrera</text>
+<circle cx="900.9" cy="2486.6" r="7" fill="#fff" stroke="#222" stroke-width="3"/>
+<text x="900.9" y="2512.6" font-size="15" text-anchor="start" transform="rotate(-35 900.9 2512.6)" fill="#222">Chabacano</text>
+<circle cx="1030.7" cy="2486.6" r="7" fill="#fff" stroke="#222" stroke-width="3"/>
+<text x="1030.7" y="2512.6" font-size="15" text-anchor="start" transform="rotate(-35 1030.7 2512.6)" fill="#222">La Viga</text>
+<circle cx="1135.7" cy="2486.6" r="7" fill="#fff" stroke="#222" stroke-width="3"/>
+<text x="1135.7" y="2512.6" font-size="15" text-anchor="start" transform="rotate(-35 1135.7 2512.6)" fill="#222">Santa Anita</text>
+<circle cx="1292.7" cy="2465.0" r="7" fill="#fff" stroke="#222" stroke-width="3"/>
+<text x="1292.7" y="2449.0" font-size="15" text-anchor="start" transform="rotate(-35 1292.7 2449.0)" fill="#222">Coyuya</text>
+<circle cx="1447.3" cy="2465.0" r="7" fill="#fff" stroke="#222" stroke-width="3"/>
+<text x="1447.3" y="2449.0" font-size="15" text-anchor="start" transform="rotate(-35 1447.3 2449.0)" fill="#222">Iztacalco</text>
+<circle cx="1589.8" cy="2465.0" r="7" fill="#fff" stroke="#222" stroke-width="3"/>
+<text x="1589.8" y="2449.0" font-size="15" text-anchor="start" transform="rotate(-35 1589.8 2449.0)" fill="#222">Apatlaco</text>
+<circle cx="1681.7" cy="2465.0" r="7" fill="#fff" stroke="#222" stroke-width="3"/>
+<text x="1681.7" y="2449.0" font-size="15" text-anchor="start" transform="rotate(-35 1681.7 2449.0)" fill="#222">Aculco</text>
+<circle cx="1809.8" cy="2486.6" r="7" fill="#fff" stroke="#222" stroke-width="3"/>
+<text x="1809.8" y="2512.6" font-size="15" text-anchor="start" transform="rotate(-35 1809.8 2512.6)" fill="#222">Escuadrón 201</text>
+<circle cx="2063.3" cy="2486.6" r="7" fill="#fff" stroke="#222" stroke-width="3"/>
+<text x="2063.3" y="2512.6" font-size="15" text-anchor="start" transform="rotate(-35 2063.3 2512.6)" fill="#222">Atlalilco</text>
+<circle cx="2177.3" cy="2486.6" r="7" fill="#fff" stroke="#222" stroke-width="3"/>
+<text x="2177.3" y="2512.6" font-size="15" text-anchor="start" transform="rotate(-35 2177.3 2512.6)" fill="#222">Iztapalapa</text>
+<circle cx="2301.1" cy="2486.6" r="7" fill="#fff" stroke="#222" stroke-width="3"/>
+<text x="2301.1" y="2512.6" font-size="15" text-anchor="start" transform="rotate(-35 2301.1 2512.6)" fill="#222">Cerro de la Estrella</text>
+<circle cx="2470.5" cy="2486.6" r="7" fill="#fff" stroke="#222" stroke-width="3"/>
+<text x="2470.5" y="2512.6" font-size="15" text-anchor="start" transform="rotate(-35 2470.5 2512.6)" fill="#222">UAM-I</text>
+<circle cx="2643.3" cy="2465.0" r="7" fill="#fff" stroke="#222" stroke-width="3"/>
+<text x="2643.3" y="2449.0" font-size="15" text-anchor="start" transform="rotate(-35 2643.3 2449.0)" fill="#222">Constitución de 1917</text>
+<rect x="260.0" y="2765.0" width="3280" height="108" fill="#f1ece4"/>
+<line x1="260.0" y1="2765.0" x2="3540" y2="2765.0" stroke="#8a7f70" stroke-width="2"/>
+<rect x="30" y="2705.0" width="70" height="44" rx="8" fill="#512F2E"/><text x="65" y="2737.0" font-size="30" font-weight="bold" fill="#fff" text-anchor="middle">9</text><text x="110" y="2737.0" font-size="20" fill="#333">neumática</text>
+<polyline points="249.9,2732.6 270.1,2732.6 456.8,2732.6 477.0,2732.6 583.0,2732.6 603.2,2732.6 752.2,2732.6 772.3,2732.6 817.0,2732.6 845.8,2786.6 890.5,2786.6 910.6,2786.6 1023.3,2786.6 1043.5,2786.6 1187.5,2786.6 1207.7,2786.6 1340.3,2786.6 1360.5,2786.6 1501.2,2786.6 1521.3,2786.6 1677.3,2786.6 1697.5,2786.6 1749.7,2786.6 1772.7,2829.8 1825.0,2829.8 1845.2,2829.8 1909.3,2829.8 1922.8,2855.0 1986.9,2855.0 2007.1,2855.0" fill="none" stroke="#512F2E" stroke-width="7" stroke-linejoin="round"/>
+<circle cx="260.0" cy="2732.6" r="7" fill="#fff" stroke="#222" stroke-width="3"/>
+<text x="260.0" y="2716.6" font-size="15" text-anchor="start" transform="rotate(-35 260.0 2716.6)" fill="#222">Pantitlán</text>
+<circle cx="466.9" cy="2732.6" r="7" fill="#fff" stroke="#222" stroke-width="3"/>
+<text x="466.9" y="2716.6" font-size="15" text-anchor="start" transform="rotate(-35 466.9 2716.6)" fill="#222">Puebla</text>
+<circle cx="593.1" cy="2732.6" r="7" fill="#fff" stroke="#222" stroke-width="3"/>
+<text x="593.1" y="2716.6" font-size="15" text-anchor="start" transform="rotate(-35 593.1 2716.6)" fill="#222">Ciudad Deportiva</text>
+<circle cx="762.2" cy="2732.6" r="7" fill="#fff" stroke="#222" stroke-width="3"/>
+<text x="762.2" y="2716.6" font-size="15" text-anchor="start" transform="rotate(-35 762.2 2716.6)" fill="#222">Velódromo</text>
+<circle cx="900.6" cy="2786.6" r="7" fill="#fff" stroke="#222" stroke-width="3"/>
+<text x="900.6" y="2812.6" font-size="15" text-anchor="start" transform="rotate(-35 900.6 2812.6)" fill="#222">Mixiuhca</text>
+<circle cx="1033.4" cy="2786.6" r="7" fill="#fff" stroke="#222" stroke-width="3"/>
+<text x="1033.4" y="2812.6" font-size="15" text-anchor="start" transform="rotate(-35 1033.4 2812.6)" fill="#222">Jamaica</text>
+<circle cx="1197.6" cy="2786.6" r="7" fill="#fff" stroke="#222" stroke-width="3"/>
+<text x="1197.6" y="2812.6" font-size="15" text-anchor="start" transform="rotate(-35 1197.6 2812.6)" fill="#222">Chabacano</text>
+<circle cx="1350.4" cy="2786.6" r="7" fill="#fff" stroke="#222" stroke-width="3"/>
+<text x="1350.4" y="2812.6" font-size="15" text-anchor="start" transform="rotate(-35 1350.4 2812.6)" fill="#222">Lázaro Cárdenas</text>
+<circle cx="1511.2" cy="2786.6" r="7" fill="#fff" stroke="#222" stroke-width="3"/>
+<text x="1511.2" y="2812.6" font-size="15" text-anchor="start" transform="rotate(-35 1511.2 2812.6)" fill="#222">Centro Médico</text>
+<circle cx="1687.4" cy="2786.6" r="7" fill="#fff" stroke="#222" stroke-width="3"/>
+<text x="1687.4" y="2812.6" font-size="15" text-anchor="start" transform="rotate(-35 1687.4 2812.6)" fill="#222">Chilpancingo</text>
+<circle cx="1835.1" cy="2829.8" r="7" fill="#fff" stroke="#222" stroke-width="3"/>
+<text x="1835.1" y="2855.8" font-size="15" text-anchor="start" transform="rotate(-35 1835.1 2855.8)" fill="#222">Patriotismo</text>
+<circle cx="1997.0" cy="2855.0" r="7" fill="#fff" stroke="#222" stroke-width="3"/>
+<text x="1997.0" y="2881.0" font-size="15" text-anchor="start" transform="rotate(-35 1997.0 2881.0)" fill="#222">Tacubaya</text>
+<rect x="260.0" y="3065.0" width="3280" height="108" fill="#f1ece4"/>
+<line x1="260.0" y1="3065.0" x2="3540" y2="3065.0" stroke="#8a7f70" stroke-width="2"/>
+<rect x="30" y="3005.0" width="70" height="44" rx="8" fill="#981D97"/><text x="65" y="3037.0" font-size="30" font-weight="bold" fill="#fff" text-anchor="middle">A</text><text x="110" y="3037.0" font-size="20" fill="#333">férrea</text>
+<polyline points="249.9,3086.6 270.1,3086.6 354.4,3086.6 374.6,3065.0 458.9,3065.0 479.1,3065.0 626.4,3065.0 646.6,3065.0 842.0,3065.0 862.2,3065.0 1017.9,3065.0 1038.1,3065.0 1334.5,3065.0 1354.7,3065.0 1539.8,3065.0 1560.0,3065.0 1707.0,3065.0 1727.1,3065.0 1966.4,3065.0 1986.5,3065.0 2248.8,3065.0 2269.0,3065.0" fill="none" stroke="#981D97" stroke-width="7" stroke-linejoin="round"/>
+<circle cx="260.0" cy="3086.6" r="7" fill="#fff" stroke="#222" stroke-width="3"/>
+<text x="260.0" y="3112.6" font-size="15" text-anchor="start" transform="rotate(-35 260.0 3112.6)" fill="#222">Pantitlán</text>
+<circle cx="469.0" cy="3065.0" r="7" fill="#fff" stroke="#222" stroke-width="3"/>
+<text x="469.0" y="3049.0" font-size="15" text-anchor="start" transform="rotate(-35 469.0 3049.0)" fill="#222">Agrícola Oriental</text>
+<circle cx="636.5" cy="3065.0" r="7" fill="#fff" stroke="#222" stroke-width="3"/>
+<text x="636.5" y="3049.0" font-size="15" text-anchor="start" transform="rotate(-35 636.5 3049.0)" fill="#222">Canal de San Juan</text>
+<circle cx="852.1" cy="3065.0" r="7" fill="#fff" stroke="#222" stroke-width="3"/>
+<text x="852.1" y="3049.0" font-size="15" text-anchor="start" transform="rotate(-35 852.1 3049.0)" fill="#222">Tepalcates</text>
+<circle cx="1028.0" cy="3065.0" r="7" fill="#fff" stroke="#222" stroke-width="3"/>
+<text x="1028.0" y="3049.0" font-size="15" text-anchor="start" transform="rotate(-35 1028.0 3049.0)" fill="#222">Guelatao</text>
+<circle cx="1344.6" cy="3065.0" r="7" fill="#fff" stroke="#222" stroke-width="3"/>
+<text x="1344.6" y="3049.0" font-size="15" text-anchor="start" transform="rotate(-35 1344.6 3049.0)" fill="#222">Peñón Viejo</text>
+<circle cx="1549.9" cy="3065.0" r="7" fill="#fff" stroke="#222" stroke-width="3"/>
+<text x="1549.9" y="3049.0" font-size="15" text-anchor="start" transform="rotate(-35 1549.9 3049.0)" fill="#222">Acatitla</text>
+<circle cx="1717.1" cy="3065.0" r="7" fill="#fff" stroke="#222" stroke-width="3"/>
+<text x="1717.1" y="3049.0" font-size="15" text-anchor="start" transform="rotate(-35 1717.1 3049.0)" fill="#222">Santa Marta</text>
+<circle cx="1976.5" cy="3065.0" r="7" fill="#fff" stroke="#222" stroke-width="3"/>
+<text x="1976.5" y="3049.0" font-size="15" text-anchor="start" transform="rotate(-35 1976.5 3049.0)" fill="#222">Los Reyes</text>
+<circle cx="2258.9" cy="3065.0" r="7" fill="#fff" stroke="#222" stroke-width="3"/>
+<text x="2258.9" y="3049.0" font-size="15" text-anchor="start" transform="rotate(-35 2258.9 3049.0)" fill="#222">La Paz</text>
+<rect x="260.0" y="3365.0" width="3280" height="108" fill="#f1ece4"/>
+<line x1="260.0" y1="3365.0" x2="3540" y2="3365.0" stroke="#8a7f70" stroke-width="2"/>
+<rect x="30" y="3305.0" width="70" height="44" rx="8" fill="#00843D"/><text x="65" y="3337.0" font-size="30" font-weight="bold" fill="#fff" text-anchor="middle">B</text><text x="110" y="3337.0" font-size="20" fill="#333">neumática</text>
+<polyline points="249.9,3386.6 270.1,3386.6 338.8,3386.6 358.9,3386.6 456.8,3386.6 477.0,3386.6 564.8,3386.6 585.0,3386.6 651.9,3386.6 672.0,3386.6 738.4,3386.6 758.5,3386.6 827.3,3386.6 856.1,3332.6 924.9,3332.6 945.0,3332.6 1069.5,3332.6 1089.7,3332.6 1217.8,3332.6 1237.9,3332.6 1340.1,3332.6 1360.3,3332.6 1409.9,3332.6 1427.2,3365.0 1476.8,3365.0 1496.9,3365.0 1653.5,3365.0 1673.7,3365.0 1778.9,3365.0 1799.0,3365.0 1979.6,3365.0 1999.7,3365.0 2187.6,3365.0 2207.7,3365.0 2267.4,3365.0 2287.5,3365.0 2441.8,3365.0 2462.0,3365.0 2662.2,3365.0 2682.4,3365.0 2762.8,3365.0 2782.9,3365.0 2878.2,3365.0 2898.4,3365.0 2975.9,3365.0 2996.1,3365.0" fill="none" stroke="#00843D" stroke-width="7" stroke-linejoin="round"/>
+<circle cx="260.0" cy="3386.6" r="7" fill="#fff" stroke="#222" stroke-width="3"/>
+<text x="260.0" y="3412.6" font-size="15" text-anchor="start" transform="rotate(-35 260.0 3412.6)" fill="#222">Buenavista</text>
+<circle cx="348.9" cy="3386.6" r="7" fill="#fff" stroke="#222" stroke-width="3"/>
+<text x="348.9" y="3412.6" font-size="15" text-anchor="start" transform="rotate(-35 348.9 3412.6)" fill="#222">Guerrero</text>
+<circle cx="466.9" cy="3386.6" r="7" fill="#fff" stroke="#222" stroke-width="3"/>
+<text x="466.9" y="3412.6" font-size="15" text-anchor="start" transform="rotate(-35 466.9 3412.6)" fill="#222">Garibaldi/Lagunilla</text>
+<circle cx="574.9" cy="3386.6" r="7" fill="#fff" stroke="#222" stroke-width="3"/>
+<text x="574.9" y="3412.6" font-size="15" text-anchor="start" transform="rotate(-35 574.9 3412.6)" fill="#222">Lagunilla</text>
+<circle cx="661.9" cy="3386.6" r="7" fill="#fff" stroke="#222" stroke-width="3"/>
+<text x="661.9" y="3412.6" font-size="15" text-anchor="start" transform="rotate(-35 661.9 3412.6)" fill="#222">Tepito</text>
+<circle cx="748.4" cy="3386.6" r="7" fill="#fff" stroke="#222" stroke-width="3"/>
+<text x="748.4" y="3412.6" font-size="15" text-anchor="start" transform="rotate(-35 748.4 3412.6)" fill="#222">Morelos</text>
+<circle cx="935.0" cy="3332.6" r="7" fill="#fff" stroke="#222" stroke-width="3"/>
+<text x="935.0" y="3316.6" font-size="15" text-anchor="start" transform="rotate(-35 935.0 3316.6)" fill="#222">San Lázaro</text>
+<circle cx="1079.6" cy="3332.6" r="7" fill="#fff" stroke="#222" stroke-width="3"/>
+<text x="1079.6" y="3316.6" font-size="15" text-anchor="start" transform="rotate(-35 1079.6 3316.6)" fill="#222">Ricardo Flores Magón</text>
+<circle cx="1227.9" cy="3332.6" r="7" fill="#fff" stroke="#222" stroke-width="3"/>
+<text x="1227.9" y="3316.6" font-size="15" text-anchor="start" transform="rotate(-35 1227.9 3316.6)" fill="#222">Romero Rubio</text>
+<circle cx="1350.2" cy="3332.6" r="7" fill="#fff" stroke="#222" stroke-width="3"/>
+<text x="1350.2" y="3316.6" font-size="15" text-anchor="start" transform="rotate(-35 1350.2 3316.6)" fill="#222">Oceanía</text>
+<circle cx="1486.8" cy="3365.0" r="7" fill="#fff" stroke="#222" stroke-width="3"/>
+<text x="1486.8" y="3349.0" font-size="15" text-anchor="start" transform="rotate(-35 1486.8 3349.0)" fill="#222">Deportivo Oceanía</text>
+<circle cx="1663.6" cy="3365.0" r="7" fill="#fff" stroke="#222" stroke-width="3"/>
+<text x="1663.6" y="3349.0" font-size="15" text-anchor="start" transform="rotate(-35 1663.6 3349.0)" fill="#222">Bosque de Aragón</text>
+<circle cx="1789.0" cy="3365.0" r="7" fill="#fff" stroke="#222" stroke-width="3"/>
+<text x="1789.0" y="3349.0" font-size="15" text-anchor="start" transform="rotate(-35 1789.0 3349.0)" fill="#222">Villa de Aragón</text>
+<circle cx="1989.7" cy="3365.0" r="7" fill="#fff" stroke="#222" stroke-width="3"/>
+<text x="1989.7" y="3349.0" font-size="15" text-anchor="start" transform="rotate(-35 1989.7 3349.0)" fill="#222">Nezahualcóyotl</text>
+<circle cx="2197.7" cy="3365.0" r="7" fill="#fff" stroke="#222" stroke-width="3"/>
+<text x="2197.7" y="3349.0" font-size="15" text-anchor="start" transform="rotate(-35 2197.7 3349.0)" fill="#222">Impulsora</text>
+<circle cx="2277.4" cy="3365.0" r="7" fill="#fff" stroke="#222" stroke-width="3"/>
+<text x="2277.4" y="3349.0" font-size="15" text-anchor="start" transform="rotate(-35 2277.4 3349.0)" fill="#222">Río de los Remedios</text>
+<circle cx="2451.9" cy="3365.0" r="7" fill="#fff" stroke="#222" stroke-width="3"/>
+<text x="2451.9" y="3349.0" font-size="15" text-anchor="start" transform="rotate(-35 2451.9 3349.0)" fill="#222">Múzquiz</text>
+<circle cx="2672.3" cy="3365.0" r="7" fill="#fff" stroke="#222" stroke-width="3"/>
+<text x="2672.3" y="3349.0" font-size="15" text-anchor="start" transform="rotate(-35 2672.3 3349.0)" fill="#222">Ecatepec</text>
+<circle cx="2772.9" cy="3365.0" r="7" fill="#fff" stroke="#222" stroke-width="3"/>
+<text x="2772.9" y="3349.0" font-size="15" text-anchor="start" transform="rotate(-35 2772.9 3349.0)" fill="#222">Olímpica</text>
+<circle cx="2888.3" cy="3365.0" r="7" fill="#fff" stroke="#222" stroke-width="3"/>
+<text x="2888.3" y="3349.0" font-size="15" text-anchor="start" transform="rotate(-35 2888.3 3349.0)" fill="#222">Plaza Aragón</text>
+<circle cx="2986.0" cy="3365.0" r="7" fill="#fff" stroke="#222" stroke-width="3"/>
+<text x="2986.0" y="3349.0" font-size="15" text-anchor="start" transform="rotate(-35 2986.0 3349.0)" fill="#222">Ciudad Azteca</text>
+<rect x="260.0" y="3665.0" width="3280" height="108" fill="#f1ece4"/>
+<line x1="260.0" y1="3665.0" x2="3540" y2="3665.0" stroke="#8a7f70" stroke-width="2"/>
+<rect x="30" y="3605.0" width="70" height="44" rx="8" fill="#B0A32A"/><text x="65" y="3637.0" font-size="30" font-weight="bold" fill="#fff" text-anchor="middle">12</text><text x="110" y="3637.0" font-size="20" fill="#333">férrea</text>
+<polyline points="249.9,3665.0 270.1,3665.0 444.5,3665.0 464.7,3665.0 524.7,3665.0 554.9,3632.6 614.9,3632.6 635.1,3632.6 805.4,3632.6 825.6,3632.6 1008.0,3632.6 1028.2,3632.6 1094.4,3632.6 1114.5,3632.6 1208.3,3632.6 1228.5,3611.0 1322.3,3611.0 1342.4,3611.0 1406.5,3611.0 1426.6,3632.6 1490.7,3632.6 1510.9,3632.6 1632.0,3632.6 1652.2,3632.6 1794.5,3632.6 1814.7,3632.6 1948.9,3632.6 1969.0,3632.6 2054.4,3632.6 2104.7,3686.6 2190.1,3686.6 2210.2,3686.6 2472.7,3686.6 2492.9,3686.6 2582.0,3686.6 2645.8,3755.0 2734.9,3755.0 2755.0,3755.0 2874.7,3755.0 2894.8,3755.0 3070.6,3755.0 3090.7,3755.0 3169.8,3755.0 3190.0,3755.0 3246.3,3755.0 3266.4,3755.0 3352.5,3755.0 3372.7,3755.0 3476.2,3755.0 3496.4,3755.0" fill="none" stroke="#B0A32A" stroke-width="7" stroke-linejoin="round"/>
+<circle cx="260.0" cy="3665.0" r="7" fill="#fff" stroke="#222" stroke-width="3"/>
+<text x="260.0" y="3649.0" font-size="15" text-anchor="start" transform="rotate(-35 260.0 3649.0)" fill="#222">Tláhuac</text>
+<circle cx="454.6" cy="3665.0" r="7" fill="#fff" stroke="#222" stroke-width="3"/>
+<text x="454.6" y="3649.0" font-size="15" text-anchor="start" transform="rotate(-35 454.6 3649.0)" fill="#222">Tlaltenco</text>
+<circle cx="625.0" cy="3632.6" r="7" fill="#fff" stroke="#222" stroke-width="3"/>
+<text x="625.0" y="3616.6" font-size="15" text-anchor="start" transform="rotate(-35 625.0 3616.6)" fill="#222">Zapotitlán</text>
+<circle cx="815.5" cy="3632.6" r="7" fill="#fff" stroke="#222" stroke-width="3"/>
+<text x="815.5" y="3616.6" font-size="15" text-anchor="start" transform="rotate(-35 815.5 3616.6)" fill="#222">Nopalera</text>
+<circle cx="1018.1" cy="3632.6" r="7" fill="#fff" stroke="#222" stroke-width="3"/>
+<text x="1018.1" y="3616.6" font-size="15" text-anchor="start" transform="rotate(-35 1018.1 3616.6)" fill="#222">Olivos</text>
+<circle cx="1104.5" cy="3632.6" r="7" fill="#fff" stroke="#222" stroke-width="3"/>
+<text x="1104.5" y="3616.6" font-size="15" text-anchor="start" transform="rotate(-35 1104.5 3616.6)" fill="#222">Tezonco</text>
+<circle cx="1332.3" cy="3611.0" r="7" fill="#fff" stroke="#222" stroke-width="3"/>
+<text x="1332.3" y="3595.0" font-size="15" text-anchor="start" transform="rotate(-35 1332.3 3595.0)" fill="#222">Periférico Oriente</text>
+<circle cx="1500.8" cy="3632.6" r="7" fill="#fff" stroke="#222" stroke-width="3"/>
+<text x="1500.8" y="3616.6" font-size="15" text-anchor="start" transform="rotate(-35 1500.8 3616.6)" fill="#222">Calle 11</text>
+<circle cx="1642.1" cy="3632.6" r="7" fill="#fff" stroke="#222" stroke-width="3"/>
+<text x="1642.1" y="3616.6" font-size="15" text-anchor="start" transform="rotate(-35 1642.1 3616.6)" fill="#222">Lomas Estrella</text>
+<circle cx="1804.6" cy="3632.6" r="7" fill="#fff" stroke="#222" stroke-width="3"/>
+<text x="1804.6" y="3616.6" font-size="15" text-anchor="start" transform="rotate(-35 1804.6 3616.6)" fill="#222">San Andrés Tomatlán</text>
+<circle cx="1959.0" cy="3632.6" r="7" fill="#fff" stroke="#222" stroke-width="3"/>
+<text x="1959.0" y="3616.6" font-size="15" text-anchor="start" transform="rotate(-35 1959.0 3616.6)" fill="#222">Culhuacán</text>
+<circle cx="2200.1" cy="3686.6" r="7" fill="#fff" stroke="#222" stroke-width="3"/>
+<text x="2200.1" y="3712.6" font-size="15" text-anchor="start" transform="rotate(-35 2200.1 3712.6)" fill="#222">Atlalilco</text>
+<circle cx="2482.8" cy="3686.6" r="7" fill="#fff" stroke="#222" stroke-width="3"/>
+<text x="2482.8" y="3712.6" font-size="15" text-anchor="start" transform="rotate(-35 2482.8 3712.6)" fill="#222">Mexicaltzingo</text>
+<circle cx="2745.0" cy="3755.0" r="7" fill="#fff" stroke="#222" stroke-width="3"/>
+<text x="2745.0" y="3781.0" font-size="15" text-anchor="start" transform="rotate(-35 2745.0 3781.0)" fill="#222">Ermita</text>
+<circle cx="2884.8" cy="3755.0" r="7" fill="#fff" stroke="#222" stroke-width="3"/>
+<text x="2884.8" y="3781.0" font-size="15" text-anchor="start" transform="rotate(-35 2884.8 3781.0)" fill="#222">Eje Central</text>
+<circle cx="3080.7" cy="3755.0" r="7" fill="#fff" stroke="#222" stroke-width="3"/>
+<text x="3080.7" y="3781.0" font-size="15" text-anchor="start" transform="rotate(-35 3080.7 3781.0)" fill="#222">Parque de los Venados</text>
+<circle cx="3179.9" cy="3755.0" r="7" fill="#fff" stroke="#222" stroke-width="3"/>
+<text x="3179.9" y="3781.0" font-size="15" text-anchor="start" transform="rotate(-35 3179.9 3781.0)" fill="#222">Zapata</text>
+<circle cx="3256.3" cy="3755.0" r="7" fill="#fff" stroke="#222" stroke-width="3"/>
+<text x="3256.3" y="3781.0" font-size="15" text-anchor="start" transform="rotate(-35 3256.3 3781.0)" fill="#222">Hospital 20 de Noviembre</text>
+<circle cx="3362.6" cy="3755.0" r="7" fill="#fff" stroke="#222" stroke-width="3"/>
+<text x="3362.6" y="3781.0" font-size="15" text-anchor="start" transform="rotate(-35 3362.6 3781.0)" fill="#222">Insurgentes Sur</text>
+<circle cx="3486.3" cy="3755.0" r="7" fill="#fff" stroke="#222" stroke-width="3"/>
+<text x="3486.3" y="3781.0" font-size="15" text-anchor="start" transform="rotate(-35 3486.3 3781.0)" fill="#222">Mixcoac</text>
+<line x1="260.0" y1="200.0" x2="260.0" y2="3810.0" stroke="#eee" stroke-width="1"/><text x="260.0" y="3830" font-size="20" text-anchor="middle" fill="#555">0 km</text>
+<line x1="528.6" y1="200.0" x2="528.6" y2="3810.0" stroke="#eee" stroke-width="1"/><text x="528.6" y="3830" font-size="20" text-anchor="middle" fill="#555">2 km</text>
+<line x1="797.1" y1="200.0" x2="797.1" y2="3810.0" stroke="#eee" stroke-width="1"/><text x="797.1" y="3830" font-size="20" text-anchor="middle" fill="#555">4 km</text>
+<line x1="1065.7" y1="200.0" x2="1065.7" y2="3810.0" stroke="#eee" stroke-width="1"/><text x="1065.7" y="3830" font-size="20" text-anchor="middle" fill="#555">6 km</text>
+<line x1="1334.3" y1="200.0" x2="1334.3" y2="3810.0" stroke="#eee" stroke-width="1"/><text x="1334.3" y="3830" font-size="20" text-anchor="middle" fill="#555">8 km</text>
+<line x1="1602.9" y1="200.0" x2="1602.9" y2="3810.0" stroke="#eee" stroke-width="1"/><text x="1602.9" y="3830" font-size="20" text-anchor="middle" fill="#555">10 km</text>
+<line x1="1871.4" y1="200.0" x2="1871.4" y2="3810.0" stroke="#eee" stroke-width="1"/><text x="1871.4" y="3830" font-size="20" text-anchor="middle" fill="#555">12 km</text>
+<line x1="2140.0" y1="200.0" x2="2140.0" y2="3810.0" stroke="#eee" stroke-width="1"/><text x="2140.0" y="3830" font-size="20" text-anchor="middle" fill="#555">14 km</text>
+<line x1="2408.6" y1="200.0" x2="2408.6" y2="3810.0" stroke="#eee" stroke-width="1"/><text x="2408.6" y="3830" font-size="20" text-anchor="middle" fill="#555">16 km</text>
+<line x1="2677.1" y1="200.0" x2="2677.1" y2="3810.0" stroke="#eee" stroke-width="1"/><text x="2677.1" y="3830" font-size="20" text-anchor="middle" fill="#555">18 km</text>
+<line x1="2945.7" y1="200.0" x2="2945.7" y2="3810.0" stroke="#eee" stroke-width="1"/><text x="2945.7" y="3830" font-size="20" text-anchor="middle" fill="#555">20 km</text>
+<line x1="3214.3" y1="200.0" x2="3214.3" y2="3810.0" stroke="#eee" stroke-width="1"/><text x="3214.3" y="3830" font-size="20" text-anchor="middle" fill="#555">22 km</text>
+<line x1="3482.8" y1="200.0" x2="3482.8" y2="3810.0" stroke="#eee" stroke-width="1"/><text x="3482.8" y="3830" font-size="20" text-anchor="middle" fill="#555">24 km</text>
+</svg>

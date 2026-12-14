@@ -286,6 +286,9 @@ keys: su proxy no transporta SSH (se probó el 2026-12-14).
    - `entrega-NN.bundle`: todas las ramas.
    - `ENTREGA-NN.md`: qué ramas trae, qué hacer con cada una, la verificación de Studio
      pendiente y **el mensaje exacto que debes pegar en tu sesión de Windows**.
+   - **Planos de avance de la red** (`evidencia/mapa/red.png`, `vista-ciudad.png` y
+     `perfiles.png`), regenerados desde los datos y el estado de construcción. Se envían también
+     en el chat.
 3. **Integración en Windows.** Tu sesión de Windows:
    - toma las ramas del paquete y las sube a GitHub;
    - abre el pull request de la fase con el informe de cierre que trae la entrega;

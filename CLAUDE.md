@@ -45,6 +45,11 @@ El flujo completo está en `docs/flujo-de-trabajo.md`.
 - Cada criterio de aceptación dice su nivel de prueba (N0–N7). Lo que no se pudo verificar en la
   nube se marca así en el informe de cierre y va a la cola de Studio.
 
+## Evidencia en cada entrega
+
+Regenera los planos de la red (`python3 tools/evidencia/mapa_red.py`, con `--capa vista` y con
+`--recorte rebanada`, y `perfiles.py`) y mándalos al dueño con cada entrega.
+
 ## Búsqueda web (obligatoria)
 
 Busca en la documentación oficial de Roblox, el DevForum, GitHub o la documentación de Blender:

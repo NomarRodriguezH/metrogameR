@@ -5,6 +5,9 @@
 ## 1. Objetivo
 Qué pregunta responde (P1–P7) o qué habilita.
 
+## 1.1 Experiencia de juego
+Qué ve, oye y hace el jugador al terminar la fase. Escrito desde el jugador, no desde el código.
+
 ## 2. Alcance
 Dentro y fuera de la fase.
 

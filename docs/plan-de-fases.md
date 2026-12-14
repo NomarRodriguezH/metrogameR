@@ -11,7 +11,10 @@ Hay 20 fases, de la 00 a la 19, en este orden de prioridad:
 4. Al cierre, rendimiento y reporte.
 
 Cada fase tiene especificación propia en `docs/fases/fase-NN-*.md`, escrita y aprobada antes de
-empezarla (ver `flujo-de-trabajo.md`).
+empezarla (ver `flujo-de-trabajo.md`). La investigación de vista de ciudad, alturas, tráfico,
+referencias reconocibles y horizonte lejano está en `vista-ciudad-por-linea.md`.
+
+**Plan aprobado por el dueño el 2026-12-14.**
 
 **Columnas de cada fase:**
 
