@@ -63,6 +63,14 @@ Cita la fuente en `docs/decisiones.md` cuando la búsqueda decide algo.
 - Una fase entra a `main` solo con aprobación del dueño.
 - Nunca subir claves, tokens ni configuración personal.
 
+## Entregas por paquetes (modo vigente)
+
+- La nube no ve GitHub. Si eres una sesión en la nube, empieza reconstruyendo el repositorio desde
+  el último `vuelta-NN.bundle` o `entrega-NN.bundle` que subió el dueño. Sin paquete, pídelo antes
+  de trabajar.
+- Cada entrega lleva `entrega-NN.bundle` con todas las ramas y `entregas/ENTREGA-NN.md` con las
+  instrucciones y el mensaje para la sesión de Windows. Ver `docs/flujo-de-trabajo.md` §10.
+
 ## Decisiones y estado
 
 - Toda decisión técnica no obvia va a `docs/decisiones.md`, con motivo y fuente.

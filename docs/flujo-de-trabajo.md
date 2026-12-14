@@ -75,7 +75,8 @@ Documentos relacionados:
 - Pide la verificación en Studio cuando la fase la necesita (§6.5).
 - Mantiene `docs/estado.md` y te da un resumen corto cada vez que algo cambia de estado.
 
-**Sesiones de fase (nube).**
+**Sesiones de fase (nube).** Solo con GitHub conectado; en el modo por paquetes vigente no se
+usan y el maestro trabaja las fases (ver §10).
 
 - Leen `CLAUDE.md`, `docs/estado.md` y su especificación.
 - Trabajan solo dentro de su fase.
@@ -196,7 +197,7 @@ metrogame/
 
 ```
 1. Especificación ─► 2. Aprobación ─► 3. Lanzamiento ─► 4. Construcción ─► 5. Verificación ─► 6. Comprobación ─► 7. Cierre
-   (maestro)          (tú)            (maestro)         (fase, nube)        (nube + Studio)     (maestro)          (tú)
+   (maestro)          (tú)            (maestro)         (maestro, nube)        (nube + Studio)     (maestro)          (tú)
 ```
 
 1. **Especificación.** El maestro escribe `docs/fases/fase-NN-*.md` con la plantilla:
@@ -207,8 +208,8 @@ metrogame/
    - sección «Verificación en Studio»;
    - guía de celular cuando aplica.
 2. **Aprobación.** Respondes sí o pides cambios. Si ya aprobaste un bloque, este paso se salta.
-3. **Lanzamiento.** El maestro abre la sesión de la fase en la nube y lo anota en
-   `docs/estado.md`.
+3. **Lanzamiento.** El maestro abre la rama de la fase y la anota en `docs/estado.md`. En el
+   modo por paquetes (§10) el propio maestro trabaja la fase; no hay sesiones de fase aparte.
 4. **Construcción.** La fase trabaja por tareas, con CI en cada pull request de tarea y revisión
    propia antes de fusionar a la rama de la fase.
 5. **Verificación.**
@@ -257,29 +258,66 @@ Cualquier sesión empieza leyendo, en este orden:
 
 Un maestro nuevo lee además el plan de fases, la resolución de huecos y los issues abiertos.
 
-## 10. Preparación necesaria (una sola vez)
+## 10. Entregas por paquetes (modo vigente)
+
+**Decisión del dueño (2026-12-14):** la nube no se conecta a GitHub. Toda entrada y salida de
+código pasa por paquetes de git que mueve la sesión de Windows. La nube no puede usar deploy
+keys: su proxy no transporta SSH (se probó el 2026-12-14).
+
+### 10.1 El ciclo de una entrega
+
+```
+ Nube                         Tú                       Sesión Windows (Studio)                GitHub
+ ────                         ──                       ───────────────────────                ──────
+ trabaja en su copia local
+ crea entrega-NN.bundle  ──►  descargas y se lo  ──►  integra y sube las ramas         ──►  CI, PR, issues
+ y ENTREGA-NN.md              pasas a Windows         hace la verificación en Studio
+                                                      sube la evidencia a la rama      ──►
+                                                      crea vuelta-NN.bundle
+ retoma desde vuelta-NN  ◄──  subes la vuelta    ◄──  (con la evidencia y tus merges)
+```
+
+1. **Inicio de cada sesión en la nube.** El contenedor de la nube es temporal y no ve GitHub.
+   Al abrir una sesión nueva, subes al chat el último `vuelta-NN.bundle`, o el último
+   `entrega-NN.bundle` si no hubo vuelta. Claude reconstruye el repositorio desde ahí. Sin
+   paquete, Claude no tiene el código.
+2. **Entrega.** Cuando una fase, o un bloque de tareas, está listo y verificado en la nube,
+   Claude crea:
+   - `entrega-NN.bundle`: todas las ramas.
+   - `ENTREGA-NN.md`: qué ramas trae, qué hacer con cada una, la verificación de Studio
+     pendiente y **el mensaje exacto que debes pegar en tu sesión de Windows**.
+3. **Integración en Windows.** Tu sesión de Windows:
+   - toma las ramas del paquete y las sube a GitHub;
+   - abre el pull request de la fase con el informe de cierre que trae la entrega;
+   - corre la verificación en Studio;
+   - sube la evidencia a `evidencia/fase-NN/` en la rama de la fase.
+4. **Vuelta.** La sesión de Windows crea `vuelta-NN.bundle` con todas las ramas, incluidas la
+   evidencia de Studio y los merges que hayas aprobado. Lo subes al chat de la nube.
+5. **Cierre.** Revisas el pull request en GitHub y lo fusionas, o se lo pides a tu sesión de
+   Windows. La siguiente vuelta ya trae `main` actualizado.
+
+### 10.2 Qué cambia respecto al flujo con GitHub conectado
+
+| Pieza | Cómo queda |
+|---|---|
+| Sesiones de fase en paralelo en la nube | **No se usan.** Una sesión en la nube no ve el disco de otra, así que no podrían compartir el repositorio. Una sola sesión de la nube (el maestro) trabaja las fases, en ramas y copias de trabajo locales, en el orden del plan y abriendo cada fase sin pedírtelo una vez aprobada su especificación. |
+| Pull requests, issues y etiquetas | Los crea la sesión de Windows al integrar, con el texto que trae `ENTREGA-NN.md`. |
+| CI de GitHub Actions | Corre cuando la sesión de Windows sube. Su resultado vuelve en la vuelta o lo copias. La nube corre las mismas pruebas antes de entregar, así que la CI es una segunda confirmación. |
+| `verificar-en-studio` | En vez de una etiqueta que la nube lee, va como lista de pasos en `ENTREGA-NN.md`. |
+| Autonomía | Dentro de una sesión, Claude encadena tareas y fases sin pedírtelo. Entre sesiones, avanza al ritmo de las entregas y vueltas que muevas. |
+| Retomar | Siempre desde el último paquete. Nunca se asume que el contenedor anterior sigue vivo. |
+
+Si algún día conectas la app de GitHub de Claude, solo en este repositorio, el flujo pasa al de
+las secciones 1 a 9 sin cambiar nada más.
+
+## 11. Preparación necesaria (una sola vez)
 
 | # | Quién | Qué |
 |---|---|---|
-| 1 | Tú | **Dar acceso de la nube al repositorio** (ver abajo) |
-| 2 | Tú | Aprobar este flujo, el plan de fases y la resolución de huecos |
-| 3 | Tú | Elegir el modo de permisos **Auto** al lanzar sesiones en la nube, para que no pidan confirmación en cada comando |
+| 1 | Tú | Aprobar este flujo, el plan de fases y la resolución de huecos |
+| 2 | Tu sesión de Windows | Integrar `entrega-01.bundle` según `ENTREGA-01.md` |
+| 3 | Tú | Modo de permisos **Auto** en la sesión de la nube, para que no pida confirmación en cada comando |
 | 4 | Claude | Guardar el script de configuración del entorno (Lune, Rojo, Python, Blender) al terminar la Fase 00, con tu aprobación en pantalla |
-| 5 | Tú, en tu PC | Instalar Git, Rokit y el plugin de Rojo en Studio; activar el MCP integrado de Studio (Assistant → menú de los tres puntos → Manage MCP Servers); clonar el repositorio |
-| 6 | Tú, Fase 03 o antes | Crear una experiencia privada de pruebas en Roblox y una clave de Open Cloud limitada a ella, guardada en el formulario seguro de secretos del entorno, y aprobar el host `apis.roblox.com` |
-| 7 | Tú | Autorización permanente del flujo: las sesiones crean ramas, hacen commits, suben y fusionan ramas de tarea a la rama de fase sin preguntar; el maestro lanza fases sin preguntar una vez aprobada su especificación; los pull requests de fase a `main` se fusionan solo con tu aprobación |
-
-**Sobre el acceso al repositorio.** Las sesiones de Claude en la nube llegan a GitHub solo por
-HTTPS a través del proxy de la sesión. El proxy deja pasar únicamente repositorios conectados con
-la app de GitHub de Claude. Una deploy key no funciona aquí: es SSH, y el proxy no transporta SSH
-(se probó el 2026-12-14: el puerto 22 está cerrado y `ssh.github.com:443` cierra la conexión).
-Hay dos opciones:
-
-- **A (recomendada):** instalar la app de GitHub de Claude **solo en el repositorio `metrogame`**
-  (en la instalación se elige «Only select repositories»). El alcance es el mismo que el de una
-  deploy key con escritura y se puede revocar en cualquier momento. Con esto el flujo funciona
-  completo y autónomo.
-- **B (sin conectar):** la nube no ve el repositorio. Cada entrega sale como un paquete
-  (`git bundle` más un zip) que tu sesión Studio integra y sube con tu deploy key. Funciona, pero
-  la nube no puede abrir fases sola, ni leer pull requests, ni ver la verificación de Studio:
-  cada vuelta pasa por ti.
+| 5 | Tú, en tu PC | Git, Rokit, el plugin de Rojo en Studio y el MCP integrado de Studio activado (Assistant → menú de los tres puntos → Manage MCP Servers) |
+| 6 | Tú, Fase 03 o antes | Experiencia privada de pruebas en Roblox y clave de Open Cloud limitada a ella, guardada en el formulario seguro de secretos del entorno de la nube; aprobar el host `apis.roblox.com` |
+| 7 | Tú | Autorización permanente: la nube crea ramas, commits y entregas sin preguntar y abre fases solo cuando su especificación ya está aprobada; los merges a `main` solo con tu aprobación |

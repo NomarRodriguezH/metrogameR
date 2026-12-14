@@ -132,8 +132,8 @@ en la nube):
 4. N3: generación de escena y presupuestos; `rojo build`.
 5. N5: solo en el pull request de cierre de fase, si existe la clave de Open Cloud.
 
-En la **sesión de la nube**, antes de abrir el pull request: N0 a N4 completos y N5 cuando
-aplique. Las capturas de N4 van en el pull request como evidencia.
+En la **sesión de la nube**, antes de cada entrega (ver `flujo-de-trabajo.md` §10): N0 a N4 completos y N5 cuando
+aplique. Las capturas de N4 van en la entrega y de ahí al pull request.
 
 ---
 

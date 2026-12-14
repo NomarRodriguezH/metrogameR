@@ -25,3 +25,5 @@ Formato: fecha · decisión · motivo · fuente.
   https://create.roblox.com/docs/cloud/reference/features/luau-execution
 - 2026-12-14 · Las deploy keys no sirven desde la nube · El proxy de la sesión no transporta SSH
   (puerto 22 cerrado; `ssh.github.com:443` cierra la conexión) · Prueba directa en la sesión.
+- 2026-12-14 · Modo de entregas por paquetes de git: la nube no se conecta a GitHub y la sesión de
+  Windows integra y sube · Decisión del dueño · `flujo-de-trabajo.md` §10.
