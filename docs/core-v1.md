@@ -30,10 +30,10 @@ La escala absoluta de la ciudad se comprime de forma uniforme para que el juego 
 | 6 | Roja | El Rosario – Martín Carrera | 11 | El norte, Lindavista y la Basílica |
 | 7 | Naranja | El Rosario – Barranca del Muerto | 14 | La profunda, Polanco y Auditorio |
 | 8 | Verde | Garibaldi/Lagunilla – Constitución de 1917 | 19 | Mariachis, centro e Iztapalapa |
-| 9 | Café | Tacubaya – Pantitlán | 12 | El eje oriente-poniente, Velódromo y Mixcoac |
+| 9 | Café | Tacubaya – Pantitlán | 12 | El eje oriente-poniente, Velódromo, Jamaica y Tacubaya |
 | A | Morada | Pantitlán – La Paz | 10 | Superficie, Zaragoza, lluvia e inundación |
 | B | Verde y gris | Ciudad Azteca – Buenavista | 21 | Ecatepec, Nezahualcóyotl y San Lázaro |
-| 12 | Dorada | Mixcoac – Tláhuac | 20 | Elevada, Periférico Oriente y Tláhuac |
+| 12 | Dorada | Mixcoac – Tláhuac | 20 | Mixta: subterránea al poniente y elevada al oriente, Periférico Oriente y Tláhuac |
 
 Pantitlán es el gran nodo de la red con cuatro líneas, como en la realidad. Los transbordos reales son parte del juego: bajar, caminar el pasillo de correspondencia y subir a la otra línea es una acción jugable, no un teletransporte.
 

@@ -1,5 +1,7 @@
 # Prompt inicial para la IA implementadora — Rebanada de prueba Metro CDMX: Hora Pico
 
+> **Nota de revisión (2026-12-14):** este prompt queda reemplazado por `CLAUDE.md`, `docs/flujo-de-trabajo.md` y `docs/plan-de-fases.md`. Sus fases 0 a 7 ya no rigen; se conserva como registro.
+
 Copia y pega el bloque siguiente como primer mensaje, adjuntando o dando acceso a los archivos listados en el propio bloque.
 
 ---

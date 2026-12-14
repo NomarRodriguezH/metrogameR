@@ -2,6 +2,8 @@
 
 Documento de implementación para la primera rebanada jugable. La rebanada prueba el sistema completo en pequeño: datos reales, traza fiel en proporción, estaciones por familia constructiva, ciudad exterior visible, tren automático y conducido, pasajero con misiones, conductor con turno, eventos, NPC y rendimiento en celular.
 
+> **Nota de revisión (2026-12-14):** `resolucion-huecos.md` corrige y completa este documento y manda sobre él. El orden de fases de la sección 14 lo reemplaza `plan-de-fases.md`.
+
 ## 1. Objetivo y preguntas que responde la rebanada
 
 La rebanada existe para responder, con evidencia jugable y medible, estas preguntas antes de generar la red completa:
@@ -14,7 +16,7 @@ La rebanada existe para responder, con evidencia jugable y medible, estas pregun
 6. **Red viva:** ¿el servicio automático mantiene el mundo funcionando con un solo jugador, y el relevo entre tren automático y conductor ocurre sin romper el servicio?
 7. **Rendimiento:** ¿la rebanada corre en celular de gama media y baja y en servidor con varios jugadores dentro de presupuestos medibles de instancias, triángulos, texturas y memoria?
 
-Cada fase de la sección 13 entrega evidencia para una o más de estas preguntas. La rebanada se considera exitosa cuando las siete tienen respuesta registrada con mediciones, capturas comparativas y una lista de decisiones devueltas según la sección 15.
+Cada fase de la sección 14 entrega evidencia para una o más de estas preguntas. La rebanada se considera exitosa cuando las siete tienen respuesta registrada con mediciones, capturas comparativas y una lista de decisiones devueltas según la sección 16.
 
 ## 2. Alcance exacto
 
