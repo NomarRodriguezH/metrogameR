@@ -1,0 +1,49 @@
+{
+  "id": "L9-01",
+  "fuente": "datos/adn/L9-01.json (hex y rasgos de la ficha; familia y forma de los módulos, Fase 06)",
+  "familia": "nueve_elevada_terminal",
+  "paleta": {
+    "muro": "#E8E8E6",
+    "muro_b": "#9AA0A3",
+    "piso_a": "#3A3A3C",
+    "piso_b": "#8B8B88",
+    "senal": "#512F2E",
+    "correspondencia": "#F2C500",
+    "tactil": "#E8C832",
+    "cubierta": "#2B2D30",
+    "columna": "#B8B8B4"
+  },
+  "materiales": {
+    "muro": "SmoothPlastic",
+    "piso": "Marble",
+    "cubierta": "DiamondPlate",
+    "columna": "Concrete"
+  },
+  "cubierta": "plafon_perforado",
+  "columnas": {
+    "tipo": "rectangular",
+    "separacion_m": 15,
+    "ancho_m": 0.7
+  },
+  "piso": "damero",
+  "icono": "banderas",
+  "arte": "placas_conmemorativas",
+  "rasgos": [
+    "franjas_correspondencia_A_5_1",
+    "costados_abiertos"
+  ],
+  "provisionales": [
+    {
+      "campo": "icono",
+      "valor": "banderas",
+      "foto": "dibujo definitivo y revisión de derechos (H-33): foto del ícono en la estela o letrero de la estación",
+      "tipo": "por_confirmar"
+    },
+    {
+      "campo": "arte",
+      "valor": "placas conmemorativas simplificadas",
+      "foto": "paneles simplificados (H-03): foto del arte o placas en la estación",
+      "tipo": "por_confirmar"
+    }
+  ]
+}

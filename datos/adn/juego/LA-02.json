@@ -1,0 +1,50 @@
+{
+  "id": "LA-02",
+  "fuente": "datos/adn/LA-02.json (hex y rasgos de la ficha; familia y forma de los módulos, Fase 06)",
+  "familia": "A_superficie",
+  "paleta": {
+    "muro": "#8A857C",
+    "ceramica": "#1F3A6E",
+    "columna": "#B3271E",
+    "cubierta": "#2E2A26",
+    "senal": "#981D97",
+    "puente": "#E3B505",
+    "piso_a": "#7A7A7A",
+    "piso_b": "#B5B5B0"
+  },
+  "materiales": {
+    "muro": "Concrete",
+    "ceramica": "Glass",
+    "columna": "Metal",
+    "cubierta": "Metal",
+    "piso": "Marble"
+  },
+  "cubierta": "boveda_canon",
+  "columnas": {
+    "tipo": "triada_tubos",
+    "separacion_m": 10,
+    "ancho_m": 0.3
+  },
+  "piso": "damero",
+  "icono": "espigas",
+  "arte": "ninguno",
+  "rasgos": [
+    "mezzanine_amarillo",
+    "muro_bajo_ceramica",
+    "costados_abiertos"
+  ],
+  "provisionales": [
+    {
+      "campo": "icono",
+      "valor": "espigas",
+      "foto": "dibujo definitivo y revisión de derechos (H-33): foto del ícono en la estela o letrero de la estación",
+      "tipo": "por_confirmar"
+    },
+    {
+      "campo": "arte",
+      "valor": "ninguno",
+      "foto": "paneles simplificados (H-03): foto del arte o placas en la estación",
+      "tipo": "por_confirmar"
+    }
+  ]
+}

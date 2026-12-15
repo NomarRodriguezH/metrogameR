@@ -173,6 +173,42 @@ def textos_esperados() -> dict:
     return salida
 
 
+FAMILIAS = {"A_superficie", "A_subterranea_terminal", "nueve_elevada_terminal"}
+MATERIALES = {"Concrete", "Marble", "Metal", "Glass", "SmoothPlastic", "DiamondPlate", "Granite", "Slate", "Plastic",
+              "Wood", "Brick", "CorrodedMetal", "Fabric", "Neon"}
+CUBIERTAS = {"boveda_canon", "lucernario", "plafon_perforado", "losa_plana"}
+COLUMNAS = {"triada_tubos", "porticada", "rectangular", "circular"}
+ICONOS = {"espigas", "canoa", "banderas", "generico"}
+HEX = re.compile(r"^#[0-9A-Fa-f]{6}$")
+
+
+def adn_juego() -> dict:
+    """Lee datos/adn/juego/*.json y valida sus campos (Fase 06 §3.2)."""
+    salida = {}
+    for p in sorted((DATOS / "adn" / "juego").glob("*.json")):
+        d = json.loads(p.read_text(encoding="utf-8"))
+        donde = f"adn/juego/{p.name}"
+        if d.get("familia") not in FAMILIAS:
+            raise ErrorValidacion(f"{donde}: familia: {d.get('familia')!r} no es una de {sorted(FAMILIAS)}")
+        for k, v in d.get("paleta", {}).items():
+            if not HEX.match(v):
+                raise ErrorValidacion(f"{donde}: paleta.{k}: {v!r} no es un hex #RRGGBB")
+        for k, v in d.get("materiales", {}).items():
+            if v not in MATERIALES:
+                raise ErrorValidacion(f"{donde}: materiales.{k}: {v!r} no es un Enum.Material conocido")
+        if d.get("cubierta") not in CUBIERTAS:
+            raise ErrorValidacion(f"{donde}: cubierta: {d.get('cubierta')!r}")
+        if d.get("columnas", {}).get("tipo") not in COLUMNAS:
+            raise ErrorValidacion(f"{donde}: columnas.tipo")
+        if d.get("icono") not in ICONOS:
+            raise ErrorValidacion(f"{donde}: icono: {d.get('icono')!r}")
+        for prov in d.get("provisionales", []):
+            if prov.get("tipo") not in ("familia", "por_confirmar") or not prov.get("foto"):
+                raise ErrorValidacion(f"{donde}: provisionales: tipo o foto inválidos en {prov.get('campo')!r}")
+        salida[d["id"]] = d
+    return salida
+
+
 def main() -> int:
     plano = Plano()
     trazas = trazas_sgirpc(plano)
@@ -188,6 +224,7 @@ def main() -> int:
         return 1
 
     entradas = sorted([p for p in DATOS.glob("*.csv")] + [p for p in DATOS.glob("*.json")] + list((DATOS / "adn").glob("*.json"))
+                      + list((DATOS / "adn" / "juego").glob("*.json"))
                       + list((DATOS / "trenes").glob("*.json")) + list((DATOS / "control").glob("*.json"))
                       + list((DATOS / "vialidades").glob("*.geojson")) + [DATOS / "crudos" / "sgirpc_metro_lineas.geojson"])
     h = hashlib.sha256()
@@ -201,6 +238,15 @@ def main() -> int:
     for e in est_raw:
         r = convertir(e)
         estaciones[e["id"]] = r
+    # ADN de juego (Fase 06): parámetros estructurados por estación para las familias.
+    try:
+        for id_, adn in adn_juego().items():
+            if id_ not in estaciones:
+                raise ErrorValidacion(f"adn/juego/{id_}.json: estación desconocida")
+            estaciones[id_]["adn"] = adn
+    except ErrorValidacion as e:
+        print(f"ERROR de validación: {e}", file=sys.stderr)
+        return 1
     lineas = {}
     for l in leer_csv("lineas.csv"):
         r = convertir(l)

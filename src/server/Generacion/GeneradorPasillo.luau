@@ -116,6 +116,50 @@ function GeneradorPasillo.generar(padre: Instance, opciones: Opciones): Model
             end
         end
     end
+    -- Fase 06: franja café de la Línea 9 en el piso y señalización intermedia en cada vuelta.
+    local colorNueve = Color3.fromHex(DatosRed.Lineas["9"].color_hex)
+    for i = 1, #p - 1 do
+        local a, b = p[i], p[i + 1]
+        if (b - a).Magnitude > 0.05 then
+            Cajas.barra(
+                modelo,
+                "FranjaLinea9",
+                a + Vector3.new(0, m(0.01), 0),
+                b + Vector3.new(0, m(0.01), 0),
+                m(0.4),
+                m(0.02),
+                {
+                    color = colorNueve,
+                    colision = false,
+                }
+            )
+            local u = (b - a).Unit
+            local base = a + u * m(3) + Vector3.new(0, m(2.4), 0)
+            local letrero = Cajas.caja(
+                modelo,
+                "SenalPasillo",
+                CFrame.lookAt(base, base - u),
+                Vector3.new(m(2.2), m(0.45), m(0.06)),
+                {
+                    color = colorNueve,
+                    colision = false,
+                }
+            )
+            local g = Instance.new("SurfaceGui")
+            g.Face = Enum.NormalId.Front
+            g.PixelsPerStud = 30
+            local etiqueta = Instance.new("TextLabel")
+            etiqueta.Size = UDim2.fromScale(1, 1)
+            etiqueta.BackgroundColor3 = colorNueve
+            etiqueta.TextColor3 = Color3.new(1, 1, 1)
+            etiqueta.TextScaled = true
+            etiqueta.FontFace = Font.fromEnum(Enum.Font.BuilderSansBold)
+            etiqueta.Text = "Línea 9 · Dirección Tacubaya →"
+            etiqueta.Parent = g
+            g.Parent = letrero
+        end
+    end
+
     modelo:SetAttribute("LargoRecorridoStuds", ruta.largo3D)
     modelo:SetAttribute("LargoObjetivoStuds", ruta.objetivo)
     modelo:SetAttribute("TiempoCaminataSegundos", ruta.tiempoSegundos)

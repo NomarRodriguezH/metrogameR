@@ -1,12 +1,12 @@
 --!strict
 -- GENERADO por tools/datos/importar.py el 2026-12-15: no editar a mano.
--- Hash de los datos de origen: 5c380476f5225c09 · versión de esquema 1.
+-- Hash de los datos de origen: 5a1ebe14d3d26dc6 · versión de esquema 1.
 -- Coordenadas en metros reales del plano local; la conversión a studs es de Escala.
 
 return {
     Meta = {
         generado = "2026-12-15",
-        hashDatos = "5c380476f5225c09",
+        hashDatos = "5a1ebe14d3d26dc6",
         versionEsquema = 1,
         origen = "Zócalo/Tenochtitlan (L2-13); x al oriente, y al norte; metros reales",
         fuentes = "SGIRPC CDMX, STC, Wikipedia (CC BY-SA), OpenStreetMap (ODbL); ver docs/atribuciones.md",
@@ -6229,6 +6229,55 @@ return {
                 "y_anden_m",
                 "fuente_anden",
             },
+            adn = {
+                id = "L9-01",
+                fuente = "datos/adn/L9-01.json (hex y rasgos de la ficha; familia y forma de los módulos, Fase 06)",
+                familia = "nueve_elevada_terminal",
+                paleta = {
+                    muro = "#E8E8E6",
+                    muro_b = "#9AA0A3",
+                    piso_a = "#3A3A3C",
+                    piso_b = "#8B8B88",
+                    senal = "#512F2E",
+                    correspondencia = "#F2C500",
+                    tactil = "#E8C832",
+                    cubierta = "#2B2D30",
+                    columna = "#B8B8B4",
+                },
+                materiales = {
+                    muro = "SmoothPlastic",
+                    piso = "Marble",
+                    cubierta = "DiamondPlate",
+                    columna = "Concrete",
+                },
+                cubierta = "plafon_perforado",
+                columnas = {
+                    tipo = "rectangular",
+                    separacion_m = 15,
+                    ancho_m = 0.7,
+                },
+                piso = "damero",
+                icono = "banderas",
+                arte = "placas_conmemorativas",
+                rasgos = {
+                    "franjas_correspondencia_A_5_1",
+                    "costados_abiertos",
+                },
+                provisionales = {
+                    {
+                        campo = "icono",
+                        valor = "banderas",
+                        foto = "dibujo definitivo y revisión de derechos (H-33): foto del ícono en la estela o letrero de la estación",
+                        tipo = "por_confirmar",
+                    },
+                    {
+                        campo = "arte",
+                        valor = "placas conmemorativas simplificadas",
+                        foto = "paneles simplificados (H-03): foto del arte o placas en la estación",
+                        tipo = "por_confirmar",
+                    },
+                },
+            },
         },
         ["L9-02"] = {
             id = "L9-02",
@@ -6747,6 +6796,72 @@ return {
             ausentes = {
                 "notas",
             },
+            adn = {
+                id = "LA-01",
+                fuente = "datos/adn/LA-01.json (hex y rasgos de la ficha; familia y forma de los módulos, Fase 06)",
+                familia = "A_subterranea_terminal",
+                paleta = {
+                    muro = "#D8D2C4",
+                    senal = "#981D97",
+                    piso_a = "#6E6A63",
+                    piso_b = "#9A968E",
+                    columna = "#C9C3B6",
+                    cubierta = "#E9E6DF",
+                },
+                materiales = {
+                    muro = "Concrete",
+                    piso = "Marble",
+                    columna = "Concrete",
+                    cubierta = "Concrete",
+                },
+                cubierta = "lucernario",
+                columnas = {
+                    tipo = "porticada",
+                    separacion_m = 8,
+                    ancho_m = 0.8,
+                },
+                piso = "liso",
+                icono = "banderas",
+                arte = "ninguno",
+                rasgos = {
+                    "puente_central",
+                    "escaleras_piramidales",
+                    "torniquetes",
+                    "accesos_lineas_1_5",
+                },
+                provisionales = {
+                    {
+                        campo = "paleta.muro",
+                        valor = "#D8D2C4",
+                        foto = "andén de Línea A en Pantitlán con los muros y trabes a la vista",
+                        tipo = "familia",
+                    },
+                    {
+                        campo = "columnas",
+                        valor = "porticada, cada 8 m, 0.8 m",
+                        foto = "intercolumnio del andén porticado de Pantitlán A",
+                        tipo = "familia",
+                    },
+                    {
+                        campo = "paleta.piso",
+                        valor = "#6E6A63/#9A968E",
+                        foto = "piso del andén de Pantitlán A",
+                        tipo = "familia",
+                    },
+                    {
+                        campo = "icono",
+                        valor = "banderas",
+                        foto = "dibujo definitivo y revisión de derechos (H-33): foto del ícono en la estela o letrero de la estación",
+                        tipo = "por_confirmar",
+                    },
+                    {
+                        campo = "arte",
+                        valor = "ninguno",
+                        foto = "paneles simplificados (H-03): foto del arte o placas en la estación",
+                        tipo = "por_confirmar",
+                    },
+                },
+            },
         },
         ["LA-02"] = {
             id = "LA-02",
@@ -6789,6 +6904,56 @@ return {
                 "y_anden_m",
                 "fuente_anden",
             },
+            adn = {
+                id = "LA-02",
+                fuente = "datos/adn/LA-02.json (hex y rasgos de la ficha; familia y forma de los módulos, Fase 06)",
+                familia = "A_superficie",
+                paleta = {
+                    muro = "#8A857C",
+                    ceramica = "#1F3A6E",
+                    columna = "#B3271E",
+                    cubierta = "#2E2A26",
+                    senal = "#981D97",
+                    puente = "#E3B505",
+                    piso_a = "#7A7A7A",
+                    piso_b = "#B5B5B0",
+                },
+                materiales = {
+                    muro = "Concrete",
+                    ceramica = "Glass",
+                    columna = "Metal",
+                    cubierta = "Metal",
+                    piso = "Marble",
+                },
+                cubierta = "boveda_canon",
+                columnas = {
+                    tipo = "triada_tubos",
+                    separacion_m = 10,
+                    ancho_m = 0.3,
+                },
+                piso = "damero",
+                icono = "espigas",
+                arte = "ninguno",
+                rasgos = {
+                    "mezzanine_amarillo",
+                    "muro_bajo_ceramica",
+                    "costados_abiertos",
+                },
+                provisionales = {
+                    {
+                        campo = "icono",
+                        valor = "espigas",
+                        foto = "dibujo definitivo y revisión de derechos (H-33): foto del ícono en la estela o letrero de la estación",
+                        tipo = "por_confirmar",
+                    },
+                    {
+                        campo = "arte",
+                        valor = "ninguno",
+                        foto = "paneles simplificados (H-03): foto del arte o placas en la estación",
+                        tipo = "por_confirmar",
+                    },
+                },
+            },
         },
         ["LA-03"] = {
             id = "LA-03",
@@ -6830,6 +6995,57 @@ return {
                 "x_anden_m",
                 "y_anden_m",
                 "fuente_anden",
+            },
+            adn = {
+                id = "LA-03",
+                fuente = "datos/adn/LA-03.json (hex y rasgos de la ficha; familia y forma de los módulos, Fase 06)",
+                familia = "A_superficie",
+                paleta = {
+                    muro = "#8A857C",
+                    ceramica = "#1F3A6E",
+                    columna = "#B3271E",
+                    cubierta = "#2E2A26",
+                    senal = "#981D97",
+                    puente = "#E3B505",
+                    piso_a = "#7A7A7A",
+                    piso_b = "#B5B5B0",
+                },
+                materiales = {
+                    muro = "Concrete",
+                    ceramica = "Glass",
+                    columna = "Metal",
+                    cubierta = "Metal",
+                    piso = "Marble",
+                },
+                cubierta = "boveda_canon",
+                columnas = {
+                    tipo = "triada_tubos",
+                    separacion_m = 10,
+                    ancho_m = 0.3,
+                },
+                piso = "damero",
+                icono = "canoa",
+                arte = "ninguno",
+                rasgos = {
+                    "mezzanine_amarillo",
+                    "muro_bajo_ceramica",
+                    "costados_abiertos",
+                    "puente_periferico",
+                },
+                provisionales = {
+                    {
+                        campo = "icono",
+                        valor = "canoa",
+                        foto = "dibujo definitivo y revisión de derechos (H-33): foto del ícono en la estela o letrero de la estación",
+                        tipo = "por_confirmar",
+                    },
+                    {
+                        campo = "arte",
+                        valor = "ninguno",
+                        foto = "paneles simplificados (H-03): foto del arte o placas en la estación",
+                        tipo = "por_confirmar",
+                    },
+                },
             },
         },
         ["LA-04"] = {

@@ -91,6 +91,7 @@ local Textos = {
         recorridoCompleto = "Recorrido medido completo con F = {factor}",
         acelerarReloj = "Acelerar reloj ×{factor}",
         relojActual = "Hora {hora} · {franja}",
+        capaDepuracion = "Capa de depuración (provisionales)",
     },
     -- H-38: textos que piden las resoluciones
     resoluciones = {

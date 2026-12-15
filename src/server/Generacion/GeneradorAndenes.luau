@@ -19,9 +19,17 @@ local Escala = require(Compartido.Escala)
 local GeometriaRebanada = require(Compartido.GeometriaRebanada)
 
 local Cajas = require(script.Parent.Cajas)
+local Familias = {
+    A_superficie = require(script.Parent.Familias.ASuperficie),
+    A_subterranea_terminal = require(script.Parent.Familias.ASubterraneaTerminal),
+    nueve_elevada_terminal = require(script.Parent.Familias.NueveElevadaTerminal),
+}
 local G = Cajas.GRIS
 
 local GeneradorAndenes = {}
+
+-- Resultado por estación de la última generación ({ modelo, conosVista, puntosInteres }).
+GeneradorAndenes.resultados = {} :: { [string]: any }
 
 export type Opciones = { escala: number?, geometria: any? }
 
@@ -160,27 +168,30 @@ function GeneradorAndenes.generar(padre: Instance, opciones: Opciones?): Model
             end
             bloque:SetAttribute("Vestibulo", vest + Vector3.new(0, m(0.1), 0))
         else
-            -- Cubierta (vista híbrida o abierta).
-            local cfTecho = CFrame.new(punto(0, 0, techoAnden + 0.2)) * orient
-            Cajas.caja(
-                bloque,
-                "Cubierta",
-                cfTecho,
-                Vector3.new(m(2 * anchoTotal), m(0.4), m(L + 6)),
-                estiloMuro
-            )
-            for _, lat in andenes do
-                local a = -L / 2 + 15
-                while a <= L / 2 - 15 do
-                    caja(
-                        "Columna",
-                        a,
-                        lat,
-                        piso + Config.v.AlturaCubiertaMetros / 2,
-                        Vector3.new(m(0.5), m(Config.v.AlturaCubiertaMetros), m(0.5)),
-                        estiloMuro
-                    )
-                    a += 30
+            -- Cubierta y columnas: las pone la familia según el ADN (Fase 06); sin ADN, caja simple.
+            local adnEst = DatosRed.Estaciones[id].adn
+            if not adnEst then
+                local cfTecho = CFrame.new(punto(0, 0, techoAnden + 0.2)) * orient
+                Cajas.caja(
+                    bloque,
+                    "Cubierta",
+                    cfTecho,
+                    Vector3.new(m(2 * anchoTotal), m(0.4), m(L + 6)),
+                    estiloMuro
+                )
+                for _, lat in andenes do
+                    local a = -L / 2 + 15
+                    while a <= L / 2 - 15 do
+                        caja(
+                            "Columna",
+                            a,
+                            lat,
+                            piso + Config.v.AlturaCubiertaMetros / 2,
+                            Vector3.new(m(0.5), m(Config.v.AlturaCubiertaMetros), m(0.5)),
+                            estiloMuro
+                        )
+                        a += 30
+                    end
                 end
             end
             if elevada then
@@ -314,6 +325,65 @@ function GeneradorAndenes.generar(padre: Instance, opciones: Opciones?): Model
                 foco.Parent = luz
                 a += 20
             end
+        end
+
+        -- Familia constructiva con el ADN (Fase 06): vestido, rasgos, conos de vista y puntos.
+        local adn = DatosRed.Estaciones[id].adn
+        local familia = adn and Familias[adn.familia]
+        if familia then
+            local provisionales = {}
+            for _, prov in adn.provisionales or {} do
+                if prov.tipo == "familia" then
+                    provisionales[prov.campo] = true
+                end
+            end
+            local ctx = {
+                id = id,
+                bloque = bloque,
+                adn = adn,
+                punto = punto,
+                caja = caja,
+                orient = orient,
+                t = t,
+                derecha = derecha,
+                andenes = andenes,
+                L = L,
+                Wa = Wa,
+                piso = piso,
+                anchoTotal = anchoTotal,
+                E = E,
+                libre = libre,
+                haciaLinea = haciaLinea,
+                subterranea = subterranea,
+                elevada = elevada,
+                m = m,
+                provisionales = provisionales,
+                conos = {},
+                puntos = {},
+            }
+            local r = familia.generar(ctx :: any)
+            bloque:SetAttribute("Familia", adn.familia)
+            local conos = {}
+            for _, c in r.conosVista do
+                table.insert(
+                    conos,
+                    string.format(
+                        "%.1f,%.1f,%.1f,%.3f,%.3f,%d,%d",
+                        c.origen[1],
+                        c.origen[2],
+                        c.origen[3],
+                        c.direccion[1],
+                        c.direccion[3],
+                        c.angulo,
+                        c.alcanceMetros
+                    )
+                )
+            end
+            bloque:SetAttribute("ConosVista", table.concat(conos, ";"))
+            if typeof(r.puntosInteres.entrega) == "Vector3" then
+                bloque:SetAttribute("PuntoEntrega", r.puntosInteres.entrega)
+            end
+            GeneradorAndenes.resultados[id] = r
         end
     end
 

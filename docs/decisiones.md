@@ -227,3 +227,28 @@ Formato: fecha · decisión · motivo · fuente.
   = 600) · El primer jugador ve trenes en marcha en ambos sentidos, no recién creados · `ServicioTrenes`.
 - 2026-12-15 · Reloj replicado a 1 Hz (minutos, ritmo y franja) e interpolado en el cliente ·
   Atributos baratos y sin tirones en `Lighting.ClockTime` · `Luz.client.luau`.
+- 2026-12-15 · ADN de juego estructurado en `datos/adn/juego/<id>.json` (familia, paleta en hex,
+  materiales como Enum.Material, cubierta, columnas, piso, ícono, rasgos y provisionales), con los
+  hex y rasgos de la ficha de texto · Las fichas de la Fase 01 son descriptivas; el importador
+  valida la capa nueva y la pone en `DatosRed.Estaciones[id].adn` · `tools/datos/importar.py`.
+- 2026-12-15 · Familias como módulos (`Generacion/Familias/`) sobre la base geométrica de
+  `GeneradorAndenes` (andenes, escaleras, vestíbulos, pantallas): la base sigue publicando los
+  puntos que usan el pasillo, las pantallas y el abordaje · Evita duplicar la geometría que ya
+  probaron las Fases 03 a 05.
+- 2026-12-15 · Tipografía de letreros: BuilderSans Bold de Roblox por `FontFace` · Legible y neutra,
+  no es la del STC (H-33); la propiedad `Font` está obsoleta y Lune no la serializa bien.
+- 2026-12-15 · Mapa de la rebanada con `Frame` en una `SurfaceGui`, no con `EditableImage` ·
+  EditableImage exige que el dueño esté verificado con identificación y no se replica del servidor ·
+  https://create.roblox.com/docs/reference/engine/classes/EditableImage ·
+  https://devforum.roblox.com/t/editableimages-do-not-support-server-to-client-replication/3473981
+- 2026-12-15 · Escaleras eléctricas movidas desde el cliente (delta en `PreSimulation`), no con
+  `AssemblyLinearVelocity` en una parte anclada · La banda no arrastra bien a un personaje que
+  camina ni en pendiente · https://devforum.roblox.com/t/conveyor-belt-issues/866581 ·
+  https://devforum.roblox.com/t/help-with-a-sloped-conveyor-belt/2799206
+- 2026-12-15 · Barreras: partes con atributo `Barrera` (aviso al tocar) más una zona permitida
+  (cajas de estaciones y pasillo) que devuelve a la última posición válida; caer a la vía en una
+  estación devuelve al andén · Cubre salidas, bordes del vestíbulo y la ciudad de cajas sin muros
+  a mano · `Barreras.luau`.
+- 2026-12-15 · Comparativas N4 con la foto de la ficha armadas por `comparar.py`; las fotos las baja
+  la sesión de Windows a `evidencia/fase-06/referencias/` · La red de la nube no permite
+  `upload.wikimedia.org`.

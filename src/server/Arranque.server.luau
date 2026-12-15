@@ -81,6 +81,8 @@ if Config.v.GenerarEscena03 then
     -- Fase 04: motor de trenes con autoridad del servidor y jugadores a bordo validados.
     ServicioTrenes.iniciar(red)
     ABordoServidor.iniciar(red, ServicioTrenes)
+    -- Fase 06: barreras de salidas y bordes, y regreso al andén tras caer a la vía.
+    require(script.Parent.Barreras).iniciar(red, require(Compartido.Textos))
     Pruebas.alAcelerarReloj(ServicioTrenes.acelerarReloj)
     Pruebas.alIniciarRecorrido(function()
         print(

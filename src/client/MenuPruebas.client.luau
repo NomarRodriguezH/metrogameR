@@ -22,8 +22,8 @@ local function construir()
     gui.Name = "MenuPruebas"
     gui.ResetOnSpawn = false
     local marco = Instance.new("Frame")
-    marco.Size = UDim2.fromOffset(280, 450)
-    marco.Position = UDim2.new(0, 12, 0.5, -225)
+    marco.Size = UDim2.fromOffset(280, 500)
+    marco.Position = UDim2.new(0, 12, 0.5, -250)
     marco.BackgroundColor3 = Color3.fromRGB(25, 25, 30)
     marco.BackgroundTransparency = 0.15
     marco.Parent = gui
@@ -90,6 +90,16 @@ local function construir()
         indice = (indice % #factores) + 1
         acelerar.Text =
             Textos.f(Textos.pruebas.acelerarReloj, { factor = factores[(indice % #factores) + 1] })
+    end)
+    -- Capa de depuración (Fase 06, H-03): muestra los rótulos «PROVISIONAL» de la escena.
+    local depuracion = false
+    boton(Textos.pruebas.capaDepuracion, function()
+        depuracion = not depuracion
+        for _, x in workspace:GetDescendants() do
+            if x.Name == "RotuloProvisional" and x:IsA("BillboardGui") then
+                x.Enabled = depuracion
+            end
+        end
     end)
     boton(Textos.pruebas.iniciarRecorrido, function()
         intencion:FireServer({ tipo = "pruebas", accion = "iniciarRecorrido" })

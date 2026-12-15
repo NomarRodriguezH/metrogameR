@@ -19,6 +19,7 @@ local GENERADORES = {
     ["03"] = "ServerScriptService.Servidor.Generacion.Escena03",
     ["04"] = "ServerScriptService.Servidor.Generacion.Escena03",
     ["05"] = "ServerScriptService.Servidor.Generacion.Escena03",
+    ["06"] = "ServerScriptService.Servidor.Generacion.Escena03",
 }
 local ruta = GENERADORES[nn]
 if not ruta then
@@ -37,6 +38,17 @@ elseif nn == "05" then
     -- Ciclo de luz: escena completa con una cámara por franja (criterio 5).
     local escena = mundo.modulo(ruta).generar(ws)
     camaras = require("./camaras05")(mundo, escena)
+elseif nn == "06" then
+    -- Estaciones con ADN (criterio 2) y conos de vista para la Fase 12.
+    local escena = mundo.modulo(ruta).generar(ws)
+    camaras = require("./camaras06")(mundo, escena)
+    local Andenes = mundo.modulo("ServerScriptService.Servidor.Generacion.GeneradorAndenes")
+    local conos = {}
+    for id, r in Andenes.resultados do
+        conos[id] = r.conosVista
+    end
+    fs.writeDir("evidencia/fase-06")
+    fs.writeFile("evidencia/fase-06/conos-vista.json", serde.encode("json", conos, true))
 elseif nn == "04" then
     -- Escena en gris con un tren en cada estación y las puertas abiertas (criterio 2).
     local escena = mundo.modulo(ruta).generar(ws, { ciudad = false })

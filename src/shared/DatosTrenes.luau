@@ -1,6 +1,6 @@
 --!strict
 -- GENERADO por tools/datos/importar.py el 2026-12-15: no editar a mano.
--- Hash de los datos de origen: 5c380476f5225c09 · versión de esquema 1.
+-- Hash de los datos de origen: 5a1ebe14d3d26dc6 · versión de esquema 1.
 -- Coordenadas en metros reales del plano local; la conversión a studs es de Escala.
 
 return {

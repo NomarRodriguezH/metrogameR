@@ -1,0 +1,66 @@
+{
+  "id": "LA-01",
+  "fuente": "datos/adn/LA-01.json (hex y rasgos de la ficha; familia y forma de los módulos, Fase 06)",
+  "familia": "A_subterranea_terminal",
+  "paleta": {
+    "muro": "#D8D2C4",
+    "senal": "#981D97",
+    "piso_a": "#6E6A63",
+    "piso_b": "#9A968E",
+    "columna": "#C9C3B6",
+    "cubierta": "#E9E6DF"
+  },
+  "materiales": {
+    "muro": "Concrete",
+    "piso": "Marble",
+    "columna": "Concrete",
+    "cubierta": "Concrete"
+  },
+  "cubierta": "lucernario",
+  "columnas": {
+    "tipo": "porticada",
+    "separacion_m": 8,
+    "ancho_m": 0.8
+  },
+  "piso": "liso",
+  "icono": "banderas",
+  "arte": "ninguno",
+  "rasgos": [
+    "puente_central",
+    "escaleras_piramidales",
+    "torniquetes",
+    "accesos_lineas_1_5"
+  ],
+  "provisionales": [
+    {
+      "campo": "paleta.muro",
+      "valor": "#D8D2C4",
+      "foto": "andén de Línea A en Pantitlán con los muros y trabes a la vista",
+      "tipo": "familia"
+    },
+    {
+      "campo": "columnas",
+      "valor": "porticada, cada 8 m, 0.8 m",
+      "foto": "intercolumnio del andén porticado de Pantitlán A",
+      "tipo": "familia"
+    },
+    {
+      "campo": "paleta.piso",
+      "valor": "#6E6A63/#9A968E",
+      "foto": "piso del andén de Pantitlán A",
+      "tipo": "familia"
+    },
+    {
+      "campo": "icono",
+      "valor": "banderas",
+      "foto": "dibujo definitivo y revisión de derechos (H-33): foto del ícono en la estela o letrero de la estación",
+      "tipo": "por_confirmar"
+    },
+    {
+      "campo": "arte",
+      "valor": "ninguno",
+      "foto": "paneles simplificados (H-03): foto del arte o placas en la estación",
+      "tipo": "por_confirmar"
+    }
+  ]
+}
