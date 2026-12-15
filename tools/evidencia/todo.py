@@ -41,6 +41,11 @@ def main():
         correr("lune", "run", "tools/escena/vt09")
         correr(sys.executable, "-I", EV / "vt09.py")
         correr("node", EV / "svg_a_png.js", RAIZ / "evidencia" / "fase-09" / "vt.svg", RAIZ / "evidencia" / "fase-09" / "vt.png")
+    if len(sys.argv) == 1 or nn == "09b":
+        # Fase 09B: informes de capacitación de ejemplo.
+        correr("lune", "run", "tools/escena/informe09b")
+        correr(sys.executable, "-I", EV / "informe09b.py")
+        correr("node", EV / "svg_a_png.js", RAIZ / "evidencia" / "fase-09b" / "informes.svg", RAIZ / "evidencia" / "fase-09b" / "informes.png")
     if len(sys.argv) == 1 or nn == "06":
         correr(sys.executable, "-I", RAIZ / "tools" / "datos" / "pendientes.py")
         correr(sys.executable, EV / "comparar.py")

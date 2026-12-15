@@ -8,6 +8,7 @@ local roblox = require("@lune/roblox")
 
 local Cargador = require("./arnes/Cargador")
 local Prueba = require("./arnes/Prueba")
+local BotCapacitacion = require("./arnes/BotCapacitacion")
 
 local archivos = {}
 local function buscar(dir)
@@ -37,6 +38,7 @@ local t = Prueba.nuevo()
 t.Cargador = Cargador
 t.roblox = roblox
 t.fs = fs
+t.BotCapacitacion = BotCapacitacion
 for _, ruta in archivos do
     t.archivo = ruta:gsub("^tests/", "")
     local ok, err = pcall(function()

@@ -386,7 +386,7 @@ function Escenario.paso(st: Estado, dt: number): string?
         table.insert(st.muestras, {
             math.floor(st.t * 10 + 0.5) / 10,
             math.floor(tr.est.v * mps * 36 + 0.5) / 10,
-            math.floor(tr.objetivo * mps * 36 + 0.5) / 10,
+            math.floor(st.cabina.conductor.sacem.objetivo * 10 + 0.5) / 10, -- el del VISUCAB
             math.floor(tr.limiteActual * mps * 36 + 0.5) / 10,
         })
     end

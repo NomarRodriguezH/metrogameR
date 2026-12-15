@@ -338,3 +338,40 @@ Formato: fecha · decisión · motivo · fuente.
 - 2026-12-15 · **Arillo de hombre muerto activo por defecto en el modo juego** · Es la mecánica
   central de la conducción; se puede desactivar en Asistencias con tope de calificación de 80
   (`TopeCalificacionSinArillo`) · `Config.AsistenciasPorDefecto`. **Decisión del dueño.**
+- 2026-12-15 · **Fase 09B antes que la 10:** la especificación de la 09B depende de la 10 (lluvia,
+  objeto, inundación). Por pedido del dueño se hizo primero, con versiones mínimas de esos sucesos
+  **acotadas al tren del aprendiz** (lluvia por tren, restricciones por tren, objeto que SACEM no
+  ve, tensión de catenaria por tren) · La Fase 10 hará los eventos globales y visibles; los
+  escenarios solo cambian la acción del guion.
+- 2026-12-15 · Escenarios como datos (`datos/escenarios/c01..c10.json`, generados a
+  `DatosEscenarios.luau`, con `--!nocheck` por ser datos heterogéneos) con guion declarativo
+  (cuando → acciones) y procedimiento esperado (evento, `tras`, `plazo`, peso, criterio) ·
+  Permite agregar escenarios sin código y un editor después de la rebanada.
+- 2026-12-15 · Evaluación: puntuación = 1 − Σ pesos de faltas − Σ pesos de pasos que faltan;
+  aprobado con ≥ `PuntuacionMinimaAprobado` (0.85), sin falta grave y con los pasos obligatorios.
+  Códigos de `datos/faltas.json`: los seis del registrador DAM de SACEM más los del juego · Pesos
+  del juego, a ajustar con alguien del STC.
+- 2026-12-15 · En PA, SACEM no sanciona sobrevelocidad (conduce el automático); sí el FU por hombre
+  muerto o por modo · El piloto rebasaba la supervisión por 2–3 km/h al bajar de límite y el
+  escenario C1 terminaba en falta grave sin culpa del aprendiz.
+- 2026-12-15 · Con conductor, toda llegada es suya (también en PA, donde el automático detiene el
+  tren) · Antes el turno en PA nunca terminaba.
+- 2026-12-15 · Pérdida de energía en rampa: sin simular el retroceso (el tren no se mueve hacia
+  atrás en la dinámica), detenerse sin freno en pendiente media > 0.2 % es la falta grave
+  «Retroceso en CMC». La pendiente se mide como media bajo el tren: en la escala del juego las
+  rampas son cortas (≈ 40 m al 8–10 %) y el tren de 148 m las cubre en parte.
+- 2026-12-15 · Freno de estacionamiento (`estacionamiento`, tecla N) en la cabina: solo con el tren
+  detenido; sostiene el tren y corta la tracción.
+- 2026-12-15 · Repetición: el servidor manda la pista del escenario (cuadros cada 0.2 s) y el
+  cliente la reproduce con un tren y una cabina locales. La garantía «bit a bit» se prueba
+  corriendo otra vez la simulación con las mismas intenciones en los mismos pasos (`Repeticion`).
+- 2026-12-15 · Privacidad: el registro de conducción vive en la sesión del servidor y se descarta
+  al cerrar el turno; al guardado (ProfileStore) solo van `capacitacion.completados` y
+  `capacitacion.mejor` por escenario. El informe vive en el cliente hasta cerrarlo; descargarlo
+  queda para cuando haya una forma permitida en Roblox.
+- 2026-12-15 · Panel de instructor: en Studio, cualquiera; fuera, solo en servidores privados
+  (`game.PrivateServerId`) y para los UserId de `InstructoresCapacitacion`. El mensaje libre se
+  filtra con `TextService:FilterStringAsync` y `GetNonChatStringForUserAsync` para el aprendiz,
+  que debe estar en el mismo servidor ·
+  https://create.roblox.com/docs/reference/engine/classes/TextFilterResult ·
+  https://create.roblox.com/docs/ui/text-filtering
