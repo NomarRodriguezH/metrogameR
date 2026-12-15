@@ -200,15 +200,53 @@ puente) y las calles que cruzan a la vista.
 **Lluvia.** Con lluvia el tráfico va más lento y los coches usan material mojado. Es barato y le
 da vida al evento.
 
-### 4.2 Otros detalles vivos (baratos)
+### 4.2 Personas en la calle
 
-- Peatones lejanos en banquetas y paraderos: siluetas simples animadas, solo en la capa cercana
-  y en cantidad baja, en el cliente.
+Igual que los coches, las personas del exterior son **decorado calculado solo por el cliente**:
+no pasan por el servidor ni por la red, y no interactúan con el juego.
+
+**No son los pasajeros NPC.** Los pasajeros NPC de andenes y trenes (Fase 08) los lleva el
+servidor, porque cuentan para la ocupación y el abordaje. Las personas de la calle nunca entran
+al sistema: las salidas están cerradas en la V1.
+
+**Dónde aparecen:** en la capa cercana, a la vista del tren o del andén.
+
+- Banquetas de las avenidas.
+- Cruces peatonales, que esperan el semáforo y cruzan con el mismo ciclo que los coches.
+- Paraderos y el CETRAM: filas esperando el microbús.
+- Afuera de las salidas cerradas de cada estación.
+- Puestos y mercados: Mercado de Jamaica, puestos de comida en Zaragoza.
+- Puentes peatonales: el puente amarillo de Agrícola Oriental.
+
+**Modelo:**
+
+- Personas *low poly* de 150 a 300 triángulos, sin Humanoid, con 6 a 10 variaciones de ropa por
+  color de material.
+- Animaciones compartidas: caminar, esperar, sentarse y cargar bolsa.
+- A más de `DistanciaImpostorPersonasStuds`, se dibujan como impostor plano o se omiten.
+
+**Movimiento:**
+
+- Rutas sobre la red peatonal de OSM (`footway`, `crossing`) o sobre la banqueta generada.
+- Velocidad variable y esperas en puntos de interés.
+- Densidad por franja horaria y por zona: mucha gente en Pantitlán y el mercado, poca de noche.
+- Con lluvia caminan más rápido y algunos llevan paraguas (variación de malla).
+
+**Rendimiento:**
+
+- Reserva fija por cliente (`CantidadPersonasVisibles`) que se recicla al salir del radio.
+- Actualización por lotes, a menor frecuencia cuando están lejos.
+- La Fase 18 mide su costo junto con el tráfico.
+
+### 4.2b Otros detalles vivos (baratos)
+
 - Ropa tendida y tinacos en azoteas; anuncios genéricos sin marcas; árboles del camellón que se
   mueven con el viento.
 - Luz del día por franja horaria y ventanas que se encienden de noche en la capa media
   (emisivos por bloque).
 - Cielo y lluvia del evento visibles en toda la vista exterior.
+- Cabinas del Cablebús en movimiento en Santa Marta; aviones en aproximación cerca de Oceanía
+  (§5).
 
 ### 4.3 Dónde entra en el plan
 
@@ -216,8 +254,8 @@ da vida al evento.
 |---|---|
 | 01 | Avenidas del corredor desde OSM (carriles, sentidos, cruces) |
 | 03 | Tráfico en gris (cajas en movimiento) para juzgar la escala con la ciudad en movimiento |
-| 11 | Mallas *low poly* de vehículos y peatones en Blender sin interfaz; splines de carril |
-| 12 | Tráfico completo en Línea A y Pantitlán L9, con densidad por franja |
+| 11 | Mallas *low poly* de vehículos y personas en Blender sin interfaz; splines de carril y rutas peatonales |
+| 12 | Tráfico y personas en Línea A y Pantitlán L9, con densidad por franja |
 | 13 y 15 | Tráfico en Congreso de la Unión (Jamaica) y en Av. Central (Ecatepec) |
 | 18 | Costo medido del tráfico en celular de gama baja; `CantidadTraficoVisible` ajustado |
 

@@ -62,6 +62,10 @@ Corre en celular.
    - ADN;
    - tramos con ciudad.
 6. **Propuesta de plan de fases para la red completa**, para aprobación.
+7. **Estado del modo capacitación:**
+   - qué tan cerca está de un uso real;
+   - qué datos oficiales faltan (cabinas del NM-22 y del FE-07, manual, fraseología);
+   - recomendación sobre la colaboración con el INCADE.
 
 ## 4. Contratos
 

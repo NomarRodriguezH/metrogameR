@@ -39,6 +39,11 @@ Interfaz final legible en celular y PC, con los textos exactos y los créditos.
 3. **«Cómo jugar»:** ayuda de pasajero y de conductor (sección 11.1), con los controles según el
    dispositivo detectado.
 4. **Menú de pruebas completo** (sección 11.5), solo para la lista de administradores en `Config`.
+4b. **Cabina por sistema de control** (Fases 09 y 09B):
+    - VISUCAB (SACEM), velocímetro con señales laterales (PA 135) o DMI genérica (CBTC);
+    - mensajes de radio del PCC;
+    - informe de capacitación;
+    - textos de radio y de faltas en `Textos`.
 5. **Créditos:**
    - atribuciones (H-34);
    - aviso de no afiliación (H-38);

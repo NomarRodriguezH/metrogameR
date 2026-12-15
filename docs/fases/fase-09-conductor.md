@@ -1,171 +1,245 @@
-# Fase 09 — Conductor (P5, P6)
+# Fase 09 — Conductor: cabina, SACEM y PCC (P5, P6)
 
 **Rama:** `fase/09-conductor` · **Depende de:** 04, 05 y 08 · **Bloque:** juego
 
+> Reescrita el 2026-12-15 tras la decisión del dueño: la conducción es pilar del juego con doble
+> propósito (`docs/conduccion-y-capacitacion.md`). Esta fase construye **la conducción real del
+> FM-86 en la Línea A con SACEM** en **modo juego**. El modo capacitación se construye en la
+> Fase 09B sobre este mismo motor.
+
 ## 1. Objetivo
 
-El segundo rol: conducir el tramo real con turno, calificación y relevo sin romper el servicio.
+Que conducir el Metro sea la experiencia central y se sienta como el tren real:
+
+- cabina del FM-86;
+- manipulador de 13 posiciones con arillo de hombre muerto;
+- SACEM con VISUCAB;
+- modos y regulador del PCC;
+- puertas con su secuencia real;
+- relevo sin romper el servicio.
+
 Cierra las preguntas P5 y P6.
 
 ## 1.1 Experiencia de juego
 
-1. El jugador elige «Soy conductor» y ve la lista de turnos. Toma el tren que sale de Pantitlán
-   hacia La Paz y aparece en la cabina, con uniforme provisional.
-2. El HUD muestra «Turno Línea A · Dirección La Paz», la siguiente estación, la velocidad en
-   km/h, las puertas, la señal y el horario.
-3. Acelera; el tren sale del túnel a la luz de Zaragoza.
-4. Al acercarse a Agrícola Oriental aparece la zona de parada. Frena suave y para alineado:
-   «Parada precisa».
-5. Abre las puertas del lado del andén (izquierda en estación isla). Si se equivoca, las puertas
-   de ese lado se cierran solas, ve «Puertas del lado contrario al andén» y pierde puntos.
-6. Ve el conteo de abordaje y «Andén despejado. Puedes cerrar puertas.». Cierra con el aviso
-   sonoro y sale.
-7. En Canal de San Juan repite la parada. Al cerrar, el turno termina: el tren sigue en
-   automático hacia el portal y el jugador queda en el andén con su resumen: «Turno completado.
-   Calificación {calificacion} · +{pesos} pesos».
-8. Si frena de golpe, los NPC de pie se caen y los jugadores tropiezan (H-31).
-9. Si se desconecta, el tren sigue solo sin salto visible.
+1. El jugador elige «Soy conductor» y toma el tren 09 en Pantitlán. Aparece en la cabina del
+   FM-86, con el pupitre analógico, el VISUCAB sobre el velocímetro y la catenaria al frente.
+2. **Radio con el PCC:** «Tren 09, autorizado en CMC hasta Canal de San Juan». En la llave C pone
+   CMC.
+3. Empuña la palanca: en celular la toca con el pulgar, que es el arillo de hombre muerto; en PC
+   mantiene Espacio.
+4. Sube a T1, T2 y T3; el chopper zumba al arrancar. El VISUCAB muestra la velocidad objetivo en
+   marco verde.
+5. Sale del túnel a la luz de Zaragoza.
+6. Si se pasa del objetivo, el marco se pone naranja con un pitido. Si sigue, FU, triángulo rojo
+   y sonido continuo.
+7. Si suelta la palanca más de 3 s, suena la alarma y el tren frena de urgencia.
+8. Al llegar a Agrícola Oriental baja a F3, F2 y F1 y para en el punto normal de paro:
+   - elige el lado del andén (izquierda en estación isla);
+   - prepara la apertura (solo por debajo de 24 km/h);
+   - las puertas abren a 6 km/h o menos.
+9. Espera el abordaje, da el anuncio de partida (V), cierra (FD) y sale.
+10. En Canal de San Juan termina el turno: el tren pasa al automático y el jugador recibe su
+    calificación.
+11. Si llueve, el PCC declara marcha de seguridad y el jugador debe pasar a MAV y no rebasar
+    35 km/h (15 km/h en curva). El tren patina si acelera de más.
 
 ## 2. Alcance
 
 **Dentro:**
 
-- Turnos (en terminal y por relevo).
-- Cabina.
-- Controles de PC y celular.
-- HUD de conductor.
-- Calificación.
-- Fin de turno.
-- Relevo.
-- Desconexión.
+- Fichas de tren FM-86 completa y FE-07 provisional, y ficha del sistema de control SACEM (las
+  tres en datos).
+- Dinámica por tren sobre el motor de la Fase 04.
+- Cabina del FM-86.
+- Mandos por dispositivo.
+- VISUCAB.
+- Modos PA, CMC y MAV con sus sanciones.
+- Regulador del PCC simulado: autorizaciones, DBO y marcha de seguridad.
+- Puertas reales.
+- Calificación del modo juego.
+- Turnos.
+- Relevo y desconexión.
+- Asistencias.
 
 **Fuera:**
 
-- Eventos (Fase 10). Esta fase deja listo el gancho `respuestaEvento`.
+- Evaluación por procedimiento, escenarios, instructor y repetición (Fase 09B).
+- Eventos de lluvia y objeto (Fase 10); esta fase deja sus ganchos.
+- Neumático clásico conducible: queda en datos, conducible después de la rebanada.
 
 ## 3. Requisitos
 
-**Turnos y cabina**
+**Datos de tren y de control**
 
-1. **Turnos.** El servidor ofrece:
-   - el tren listo en Pantitlán hacia Canal de San Juan;
-   - el relevo del siguiente tren automático al llegar a una estación;
-   - el turno de regreso desde Canal de San Juan (sección 10.4.9).
+1. **`datos/trenes/fm-86.json` y `datos/trenes/fe-07.json`**, con esquema
+   `datos/trenes/esquema.json`. Cada valor lleva `valor`, `unidad`, `fuente` y `confianza`. Las
+   fichas incluyen:
+   - formación y masas por carro;
+   - curva de esfuerzo de tracción por grado T1–T5;
+   - deceleración por grado F1–F6 y FU;
+   - umbrales de conjugación eléctrico/neumático;
+   - límite de jerk;
+   - adherencia seca y mojada;
+   - Vmáx;
+   - lógica de puertas (OA < 24 km/h, apertura ≤ 6 km/h);
+   - tipo de manipulador;
+   - instrumentos;
+   - sonidos.
 
-   Un turno ocupado se muestra ocupado. `ServicioAutomatico:tomarTren(id)` cede el mando.
-2. **Cabina.**
-   - Modelo de cabina en el coche 1 del sentido de marcha, con tablero (velocímetro, señal y
-     puertas) y ventana.
-   - Cámaras: cabina y exterior (tecla C).
-   - El conductor va anclado a la cabina; no camina por el tren durante el turno.
+   Los FE-07 con datos M o NC llevan la bandera `provisional`.
+2. **`datos/control/sacem.json`:**
+   - modos (PA, CMC, MAV), con límites y protecciones;
+   - indicaciones del VISUCAB (marcos verde, naranja y amarillo, «0», triángulo rojo, 6 alarmas);
+   - sanciones: FU irreversible por sobrevelocidad y pitido de 1 s;
+   - comportamiento del botón VG;
+   - balizas SILEC de 15/35 km/h.
 
-**Controles**
+   El tramo de la rebanada declara su sistema de control en `Segmentos` (Fase 01).
 
-3. **PC** (sección 10.7):
+**Dinámica**
 
-   | Tecla | Acción |
-   |---|---|
-   | W / ↑ | Acelerar |
-   | S / ↓ | Frenar |
-   | Espacio | Freno de emergencia |
-   | Q | Puertas izquierdas |
-   | E | Puertas derechas |
-   | H | Claxon |
-   | C | Cámara |
-   | M | Menú |
+3. **`DinamicaTren.luau`** (puro, determinista; amplía la cinemática de la Fase 04):
+   - posición del manipulador → señal P → esfuerzo por curva del tren;
+   - límite por adherencia, que baja con lluvia en tramos descubiertos, con patinaje y
+     deslizamiento;
+   - masa con carga (ocupación de la Fase 08);
+   - resistencia, pendiente y curva;
+   - jerk;
+   - conjugación de frenos.
+   - El piloto automático (PA) usa el mismo modelo.
 
-   El mando es una palanca en pasos: −4 a +4, con mantener para mover.
-4. **Celular.**
-   - Palanca vertical de tracción y freno en pantalla, de tamaño cómodo para el pulgar.
-   - Botones de emergencia, puertas izquierda y derecha, claxon, cámara y menú.
-   - Disposición probada en las resoluciones de la Fase 17.
-5. **Intenciones.** El cliente envía `Intencion{tipo="mando", valor}`,
-   `{tipo="puertas", lado, abrir}`, `{tipo="emergencia"}` y `{tipo="claxon"}`. El servidor
-   limita la frecuencia y valida que el jugador sea el conductor de ese tren.
+**Cabina y mandos**
 
-**Calificación y fin de turno**
+4. **Cabina del FM-86** (modelo *low poly* legible en celular):
+   - manipulador animado con 13 posiciones;
+   - velocímetro de aguja, manómetros MF/ME y voltímetro;
+   - VISUCAB como `SurfaceGui` con matriz LED;
+   - llave C;
+   - botones T1/T2, OA, V, FD y VG;
+   - lámparas LOP y cofre de fallas;
+   - conmutador de pantógrafo;
+   - bocina;
+   - radio.
 
-6. **`Calificacion.luau`** (puro), según la sección 6.4:
+   Vista desde el puesto del conductor con el parabrisas al frente.
+5. **Mandos por dispositivo**, según la tabla de `conduccion-y-capacitacion.md` §4.3:
+   - **PC:** pasos con W/S y topes; arillo manteniendo Espacio.
+   - **Celular:** palanca vertical con muescas y háptica; arillo = dedo sobre la palanca.
+   - **Gamepad:** gatillos o stick con pasos y botón de hombro como arillo.
+   - Se detecta el dispositivo, y la ayuda «Cómo jugar» lo refleja.
+6. **Arillo de hombre muerto.**
+   - Al soltar: alarma y, a los `TiempoHombreMuertoSegundos` (3, A), FU.
+   - En el modo juego se puede desactivar en Asistencias, con tope de calificación
+     `TopeCalificacionSinArillo`.
 
-   | Concepto | Cómo se cuenta |
-   |---|---|
-   | Parada precisa | `ToleranciaParadaStuds` |
-   | Puertas del lado correcto | Por estación |
-   | Puntualidad | `VentanaPuntualidadSegundos` contra el horario de la Fase 05 |
-   | Respuesta a evento | Gancho para la Fase 10 |
-   | Frenazo | Desaceleración > `UmbralFrenazo`, una penalización por frenazo con enfriamiento (H-31) |
-   | Puerta del lado incorrecto | Penalización y cierre inmediato |
-   | Salida con puertas abiertas | Penalización |
+**Modos, PCC y puertas**
 
-   Resumen con los textos de la sección 11.3.
-7. **Frenazo.**
-   - El servidor emite `EventoJuego{tipo="frenazo", tren}`.
-   - NPC: caer y levantarse (Fase 08).
-   - Jugadores de pie: animación de tropiezo de `DuracionTropiezoJugadorSegundos`, sin empuje y
-     con la entrada bloqueada solo ese tiempo, si `FrenazoAfectaJugadores`.
-8. **Fin de turno.**
-   - Al cerrar puertas en la estación final, el tren vuelve al automático.
-   - El jugador aparece en el andén, recibe la recompensa
-     (`RecompensaTurnoBasePesos + calificación · RecompensaPorPuntoCalificacionPesos`) y se
-     guarda su mejor calificación.
+7. **Modos y PCC simulado** (`ReguladorPCC.luau`, puro más servicio):
+   - el PCC asigna el turno y autoriza CMC al inicio del modo juego;
+   - cualquier cambio de la llave C sin autorización se registra como falta y, en SACEM, provoca
+     FU;
+   - DBO: «No salida» en el VISUCAB;
+   - declara marcha de seguridad (gancho para la Fase 10);
+   - mensajes de radio predefinidos con textos en `Textos`, rotulados como fraseología del
+     juego.
+8. **Puertas reales.**
+   - Secuencia: lado (T1/T2) → OA (solo por debajo de 24 km/h, lámpara LOP) → apertura
+     automática a 6 km/h o menos → abordaje → V (anuncio y aviso sonoro) → FD (cierre).
+   - Lado incorrecto: el servidor lo valida contra el lado del andén (H-18). Las puertas de ese
+     lado no abren, se registra la falta y el HUD avisa.
+   - No hay tracción con una puerta abierta.
+   - **Asistencia de puertas** (modo juego): una sola acción hace la secuencia correcta.
+9. **Pantógrafo.** Arriba al tomar el turno; sin pantógrafo no hay tracción. Bajarlo en marcha es
+   una falta.
 
-**Relevo y desconexión**
+**Calificación, turnos y relevo**
 
-9. **Relevo y desconexión** (sección 10.8):
-   - **Desconexión en movimiento:** el piloto automático toma el mando en el mismo paso de
-     simulación, con la misma velocidad y la siguiente parada.
-   - **Con puertas abiertas:** el automático completa el abordaje y sale según horario.
-   - **El turno queda incompleto**, sin recompensa.
-   - **Reaparecer siendo conductor** cierra el turno con relevo.
+10. **Calificación del modo juego.** Sección 6.4 de los requerimientos más:
+    - respeto a la velocidad objetivo del VISUCAB;
+    - uso correcto de modos;
+    - FU por causa del conductor;
+    - secuencia de puertas;
+    - jerk.
+
+    Resumen por componente con textos de `Textos`.
+11. **Turnos, relevo y desconexión.**
+    - Como la versión anterior (sección 10.8 de los requerimientos).
+    - El relevo a PA mantiene posición y velocidad en el mismo paso de simulación.
+    - El tren con conductor desconectado pasa a PA con autorización automática del PCC.
+12. **FE-07 conducible** como segunda flota, con manipulador del FM-86 rotulado PROVISIONAL
+    mientras no haya referencia de su cabina.
 
 **Pruebas**
 
-10. **Pruebas N1:**
-    - tabla de calificación;
-    - una sola penalización por frenazo;
-    - relevo sin discontinuidad: posición y velocidad continuas en el paso del cambio;
-    - intenciones de un jugador que no es el conductor rechazadas.
+13. **Pruebas N1:**
+    - señal P y esfuerzo por grado, contra la ficha;
+    - frenado F1–F6 y FU dentro de ±5 % de la ficha;
+    - el arillo produce FU a 3 s;
+    - sobrevelocidad en CMC produce pitido y luego FU irreversible;
+    - cambio de modo sin autorización;
+    - secuencia de puertas, incluidos OA por encima de 24 km/h y lado incorrecto;
+    - patinaje con lluvia al acelerar de más;
+    - el relevo no rompe la continuidad;
+    - intenciones de un no conductor rechazadas.
 
 ## 4. Contratos
 
-- `Intencion{tipo="tomarTurno", idTurno}`.
-- `EventoJuego{tipo="turno", estado, calificacion?}`.
-- `Calificacion.registrar(evento)` para que la Fase 10 sume la respuesta a eventos.
+- `Intencion{tipo = "manipulador", posicion}` (−7..+5: FU..T5),
+  `{tipo = "arillo", activo}`, `{tipo = "llaveC", modo}`, `{tipo = "puertas", accion, lado?}`,
+  `{tipo = "vg"}`, `{tipo = "pantografo", arriba}`, `{tipo = "radio", mensaje}`,
+  `{tipo = "bocina"}`.
+- `ReguladorPCC:autorizar(tren, modo, hasta)`, `:dbo(tren, activo)` y
+  `:marchaSeguridad(linea, tramo, activa)`.
+- `RegistroConduccion:evento(t, tipo, datos)`: el registro que usará la Fase 09B. Se graba
+  desde esta fase.
 
 ## 5. Datos y Config
 
-Ajusta las variables de la sección 6.4. Nueva: `PasosPalanca`, propuesto 4.
+| Variable | Propuesta |
+|---|---|
+| `TiempoHombreMuertoSegundos` | 3 (dato A) |
+| `TopeCalificacionSinArillo` | 0.8 |
+| `ToleranciaParadaJuegoM` | 2.0 |
+| `UmbralPatinajeFactor` | Tabla |
+| `AsistenciasPorDefecto` | Puertas asistidas: sí; arillo: sí; guía de parada: sí |
+
+Los valores físicos viven en las fichas de tren, no en `Config`.
 
 ## 6. Criterios de aceptación
 
 | # | Criterio | Nivel | Evidencia |
 |---|---|---|---|
-| 1 | Pruebas N1 del §3.10 | N1 | Salida |
-| 2 | Turno completo de ida y de regreso con resumen | N6 | Video |
-| 3 | Puerta del lado incorrecto: penalización, aviso y el turno continúa | N6 | Video |
-| 4 | Frenazo: NPC caen, el jugador tropieza, una sola penalización | N6 | Video |
-| 5 | Un pasajero jugador viaja en el tren del conductor jugador y completa su misión | N6 | Video de 2 clientes |
-| 6 | Desconexión en movimiento sin salto visible | N6 | Video desde el cliente pasajero |
-| 7 | Desconexión con puertas abiertas: completa, cierra y sale | N6 | Video |
-| 8 | Controles de celular usables en el emulador de teléfono | N6 | Captura |
+| 1 | Pruebas N1 del §3.13 | N1 | Salida |
+| 2 | Escena N3 de la cabina; captura N4 del pupitre y del VISUCAB en sus estados | N3, N4 | PNG |
+| 3 | Turno completo de ida y de regreso en CMC con el FM-86, de PC y celular (emulador) | N6 | Video |
+| 4 | Soltar el arillo produce FU a los 3 s con alarma | N6 | Video |
+| 5 | Sobrevelocidad: marco naranja, pitido y luego FU con triángulo rojo | N6 | Video |
+| 6 | Puertas con la secuencia real; lado incorrecto bloqueado y registrado | N6 | Video |
+| 7 | Un pasajero jugador viaja en el tren del conductor jugador; desconexión sin salto | N6 | Video de 2 clientes |
+| 8 | El FE-07 se conduce con su dinámica distinta, perceptible en arranque y frenado | N1, N6 | Gráfica velocidad–tiempo de ambos más video |
+| 9 | Mandos de gamepad funcionales | N6 | Captura o video |
 
 ## 7. Verificación en Studio
 
-1. Turno de ida y regreso en PC.
-2. Emulador de teléfono: turno de ida con la palanca en pantalla.
-3. Clients and Servers (2): el cliente 1 conduce y el cliente 2 es pasajero con misión. Cerrar el
-   cliente 1 en movimiento y luego con puertas abiertas.
+1. Turno de ida en PC (FM-86, CMC) y de regreso con el FE-07.
+2. Emulador de teléfono: turno completo con la palanca táctil; probar soltar el dedo (arillo).
+3. Si hay un control conectado al equipo de Windows, un turno con gamepad.
+4. Clients and Servers (2): conductor más pasajero; cerrar el cliente conductor en movimiento.
+5. Capturas de la cabina con luz de día, de noche y en el túnel.
 
 ## 8. Guía de celular
 
-Conduce un turno de ida. ¿La palanca se siente bien? ¿Lograste parar alineado? ¿Se siente como
-conducir el tramo real?
+Conduce un turno. ¿La palanca con muescas se siente bien? ¿Mantener el dedo como hombre muerto
+es cómodo o cansa? ¿Lograste parar en el punto? ¿Se siente como conducir un tren de verdad?
 
 ## 9. Decisiones del dueño
 
-Sensación de conducir. Las palancas son la aceleración, la curva de frenado y la tolerancia de
-parada.
+- Sensación de conducción con el FM-86: palancas de ajuste en la ficha (curva de tracción) y en
+  las asistencias.
+- ¿El arillo activo por defecto en el modo juego? Recomendación: sí, con asistencia para
+  desactivarlo.
 
 ## 10. Informe de cierre
 
-Calificaciones de prueba y ajustes de `Config`.
+Gráficas de velocidad–tiempo de FM-86 y FE-07 contra su ficha, y lista de datos provisionales.

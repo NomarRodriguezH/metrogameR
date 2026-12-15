@@ -34,6 +34,18 @@ requerimientos).
      calidad y costo.
    - Las frases con nombre de estación se generan por estación desde `DatosRed`, una frase por
      estación y tipo.
+1b. **Sonido de tracción por tren** (`conduccion-y-capacitacion.md` §9). Se sintetiza desde la
+    ficha:
+    - **FM-86:** chopper de tiristores de 438 Hz (2 × 219 Hz) modulado por la corriente.
+    - **FE-07:** VVVF IGBT con su secuencia de modulación.
+    - **Neumático clásico:** chopper de tono fijo.
+    - **MP-82:** progresiones audibles.
+    - **SACEM:** pitido de 1 s por sobrevelocidad y tono continuo en FU.
+    - Arillo: alarma de hombre muerto.
+    - Avisos de puertas por modelo.
+
+    Si el dueño puede aportar grabaciones de campo propias, se usan como referencia para ajustar
+    la síntesis.
 2. **Efectos:**
    - generados por síntesis (Python con numpy o scipy, o Blender) o tomados de bibliotecas con
      licencia CC0 o equivalente, registrada;

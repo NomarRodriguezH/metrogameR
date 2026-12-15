@@ -652,6 +652,98 @@ llegar a la Fase 16, se compara.
 
 ---
 
+## G. Conducción y capacitación (agregado el 2026-12-15)
+
+Por decisión del dueño, la conducción es pilar del juego con doble propósito. El detalle está en
+`conduccion-y-capacitacion.md`, con la evidencia de `investigacion/conduccion-y-material-rodante.md`.
+
+### H-39 · Muse trató la conducción como un simulador genérico
+
+**Resolución.** Arquitectura de tres capas (tren, sistema de control y línea) con dinámica propia
+por tren, y modo juego y modo capacitación sobre el mismo motor.
+
+**Estado:** resuelto.
+
+### H-40 · La Línea A no usa el pilotaje genérico
+
+**Problema.** Los requerimientos asumían una conducción genérica.
+
+**Resolución.** La Línea A usa **SACEM**: modos PA, CMC y MAV, con VISUCAB en cabina. El tren de
+la rebanada es el **FM-86**, el mejor documentado; el FE-07 es la segunda flota, con datos
+provisionales.
+
+**Estado:** resuelto.
+
+### H-41 · Los controles de la sección 10.7 eran genéricos
+
+**Problema.** W/S para acelerar y frenar, y Q/E para abrir puertas directamente.
+
+**Resolución.**
+
+- Manipulador real de 13 posiciones con **arillo de hombre muerto (FU a 3 s)**.
+- Secuencia real de puertas: lado → OA por debajo de 24 km/h → apertura a 6 km/h o menos → V →
+  FD.
+- Mapeo para PC, celular (el pulgar sobre la palanca es el arillo) y gamepad.
+
+**Estado:** resuelto.
+
+### H-42 · Faltaba el regulador del PCC
+
+**Resolución.**
+
+- Regulador simulado que autoriza modos, impone el Despacho Bajo Orden (DBO) y declara la
+  marcha de seguridad.
+- En capacitación, un instructor puede jugar el puesto del PCC.
+- Toda degradación de modo requiere autorización, como en el STC.
+
+**Estado:** resuelto.
+
+### H-43 · La calificación de la sección 6.4 solo servía al modo juego
+
+**Resolución.** Se agrega la evaluación por procedimiento, con la plantilla del registrador DAM
+de SACEM, un informe y una repetición determinista (Fase 09B).
+
+**Estado:** resuelto.
+
+### H-44 · La lluvia no conectaba con un procedimiento real
+
+**Resolución.** La lluvia lleva a la marcha de seguridad, declarada por el PCC: MAV o CMR, con
+35 km/h en recta y 15 km/h en curva, y adherencia mojada. En capacitación, no seguirla es falta
+grave.
+
+**Estado:** resuelto.
+
+### H-45 · Riesgos del doble propósito
+
+**Resolución.**
+
+- Aviso de que no sustituye la formación del INCADE.
+- Sin «certificaciones».
+- No publicar procedimientos sensibles.
+- Registro local a la sesión, sin datos nominales.
+- Accidentes reales solo como escenarios inspirados.
+
+**Estado:** resuelto.
+
+### H-46 · Faltan datos de los trenes nuevos
+
+**Problema.** La cabina y la dinámica del NM-22, el NM-16, el FE-07 y el FE-10 no son públicas.
+
+**Resolución.** Aproximación declarada y rotulada PROVISIONAL. El camino para conseguirlos es
+una colaboración con el INCADE.
+
+**Estado:** decide el dueño.
+
+**Decisiones del dueño que agrega este bloque:**
+
+| Decisión | Recomendación |
+|---|---|
+| Arillo activo por defecto en el modo juego | Sí, desactivable en Asistencias |
+| Colaboración con el INCADE | Buscarla después de la Fase 09B, con la rebanada como demostración |
+| Registros nominales en capacitación | No, hasta tener revisión legal |
+
+---
+
 ## Resumen de lo que decide el dueño
 
 | Decisión | Propuesta por defecto | Cuándo |
@@ -664,3 +756,6 @@ llegar a la Fase 16, se compara.
 | Subida de mallas y audio | Sesión Studio o clave Open Cloud | Fase 11 |
 | Voz de anuncios | Voz abierta generada | Fase 16 |
 | Nombre y pictogramas | Título de trabajo, pictogramas propios | Antes de publicar |
+| Arillo activo en el modo juego | Sí, desactivable | Fase 09 |
+| Colaboración con el INCADE | Después de la Fase 09B | Fase 19 |
+| Registros nominales en capacitación | No, sin revisión legal | Fase 09B |

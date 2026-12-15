@@ -15,7 +15,7 @@ issues abiertos.
 
 ## Qué manda
 
-1. `docs/resolucion-huecos.md`
+1. `docs/resolucion-huecos.md` (y, en conducción, `docs/conduccion-y-capacitacion.md`)
 2. La especificación de la fase
 3. `docs/requerimientos-rebanada-prueba.md`
 4. `docs/adn-rebanada.md`

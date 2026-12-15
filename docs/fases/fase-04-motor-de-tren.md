@@ -57,7 +57,8 @@ Fase 03.
 
 **Cinemática**
 
-2. **`Cinematica.luau`** (puro, determinista). Paso fijo `1/TasaSimulacionServidorHz`.
+2. **`Cinematica.luau`** (puro, determinista). Paso fijo `1/TasaSimulacionServidorHz`. Graba cada
+   paso en un registro reproducible: es la base de la repetición de la Fase 09B.
    - Estado: `{arista, s, v, a, mando, frenoEmergencia, objetivoParada}`.
    - Mando continuo en [−1, 1]: tracción positiva, freno negativo.
    - Límites: `AceleracionTren`, `FrenadoServicio`, `FrenadoEmergencia` y la velocidad máxima
@@ -67,6 +68,13 @@ Fase 03.
    - Curva de frenado a la parada objetivo con margen `ToleranciaParadaStuds`/2.
    - Arranque al recibir permiso.
    - Respeta la señal en rojo.
+
+2b. **Preparado para dinámica por tren** (`conduccion-y-capacitacion.md` §2).
+    - `Cinematica` recibe sus límites de una **ficha de tren**, no de constantes, y el mando es
+      la posición del manipulador (−7..+5) convertida a señal P.
+    - Incluye adherencia, jerk y conjugación de frenos.
+    - En esta fase basta el FM-86 con su ficha provisional de la Fase 01. La dinámica completa y
+      validada contra la ficha se cierra en la Fase 09.
 
 **Cantones y señales**
 

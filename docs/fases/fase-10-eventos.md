@@ -65,6 +65,10 @@ manual, y los anuncios en texto.
    - Personal NPC: modelo de trabajador que camina desde la estación más cercana por el andén y
      la vía, retira el objeto en `TiempoRetiroObjetoSegundos` y regresa.
    - Señal en verde al terminar.
+4b. **Lluvia y PCC.** Con lluvia en tramo descubierto, el `ReguladorPCC` (Fase 09) declara
+    **marcha de seguridad**: en SACEM, MAV o CMR con 35 km/h en recta y 15 km/h en curva. La
+    adherencia mojada de la ficha del tren entra en vigor. El evento se registra en el
+    `RegistroConduccion` para la Fase 09B.
 5. **Respuesta del conductor** (gancho de la Fase 09):
    - Para antes de la zona sin frenazo: `PuntosRespuestaEvento`.
    - Entra a la zona: emergencia automática y penalización.

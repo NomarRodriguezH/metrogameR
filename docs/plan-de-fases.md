@@ -3,7 +3,8 @@
 Reemplaza la sección 14 de `requerimientos-rebanada-prueba.md`. Las razones están en
 `resolucion-huecos.md` (H-01).
 
-Hay 20 fases, de la 00 a la 19, en este orden de prioridad:
+Hay 21 fases, de la 00 a la 19 más la 09B (modo capacitación, agregada el 2026-12-15), en este
+orden de prioridad:
 
 1. Primero lo que más riesgo tiene: datos, escala y tren.
 2. Después el juego: pasajero, NPC, conductor y eventos.
@@ -30,7 +31,7 @@ Las preguntas de la sección 1 de los requerimientos (P1 a P7) se marcan donde s
 
 ```
 00 Herramientas ─► 01 Datos v2 ─► 02 Núcleo compartido ─► 03 Escala en gris ──┬─► 04 Motor de tren ─► 05 Servicio automático ─┬─► 07 Pasajero ─► 08 NPC ─┐
-                                                                              │                                              │                          ├─► 09 Conductor ─► 10 Eventos ─┐
+                                                                              │                                              │                          ├─► 09 Conductor ─► 10 Eventos ─► 09B Capacitación ─┐
                                                                               │                                              └─► 06 Estaciones A y 9 ───┘                                 │
                                                                               ├─► 11 Pipeline de ciudad (Python + Blender) ─► 12 Ciudad integrada en Línea A ─────────────────────────────┤
                                                                               │                                                 ├─► 13 Arquetipo Jamaica L4                            │
@@ -42,8 +43,8 @@ Las preguntas de la sección 1 de los requerimientos (P1 a P7) se marcan donde s
 
 **Fases que pueden ir en paralelo**, sin tocar los mismos archivos:
 
-- **Bloque de juego:** 04 → 05 → 07 → 08 → 09 → 10 (`src/` de tren, servicio, pasajero, NPC,
-  conductor y eventos).
+- **Bloque de juego:** 04 → 05 → 07 → 08 → 09 → 10 → 09B (`src/` de tren, servicio, pasajero,
+  NPC, conductor, eventos y capacitación).
 - **Bloque de ciudad:** 11 → 12 → 15 (`tools/ciudad/`, `assets/ciudad/` y el generador de ciudad).
 - **Bloque de estaciones:** 06 → 13 → 14 (generador de estaciones y familias).
 - **Audio:** 16, desde que exista 05.
@@ -302,33 +303,44 @@ estación.
 
 ---
 
-## Fase 09 — Conductor (P5, P6)
+## Fase 09 — Conductor: cabina, SACEM y PCC (P5, P6)
+
+> Reescrita el 2026-12-15: la conducción es pilar del juego con doble propósito. Ver
+> `conduccion-y-capacitacion.md` y `fases/fase-09-conductor.md`.
 
 **Nube:**
 
-1. Turnos (en terminal o por relevo) y cabina.
-2. Controles de PC y celular (sección 10.7).
-3. HUD de conductor.
-4. Calificación completa:
-   - parada precisa;
-   - lado de puertas, con cierre inmediato del lado incorrecto;
-   - puntualidad contra el horario;
-   - salida con puertas abiertas;
-   - frenazo con tropiezo (H-31).
-5. Fin de turno y recompensa.
-6. Relevo a automático, desconexión en movimiento y con puertas abiertas (sección 10.8).
-7. Pruebas:
-   - tabla de calificación;
-   - una sola penalización por frenazo;
-   - el relevo no produce salto en la simulación 1D.
+1. Fichas FM-86 y FE-07 y sistema SACEM como datos.
+2. Dinámica por tren: señal P, curvas, adherencia, jerk y conjugación.
+3. Cabina del FM-86 con VISUCAB.
+4. Manipulador de 13 posiciones con arillo de hombre muerto (PC, celular y gamepad).
+5. Modos PA, CMC y MAV.
+6. Regulador del PCC simulado.
+7. Puertas con la secuencia real.
+8. Calificación del modo juego, turnos y relevo.
 
-**Studio:**
+**Studio:** turnos con el FM-86 y el FE-07, el arillo, la sobrevelocidad, las puertas y la
+desconexión.
 
-- turno completo en ambos sentidos;
-- un pasajero en el tren de un conductor jugador;
-- desconexiones forzadas.
+**Dueño:** ¿se siente como conducir un tren de verdad?
 
-**Dueño:** ¿se siente como conducir el tramo real?
+---
+
+## Fase 09B — Modo capacitación
+
+**Nube:**
+
+1. Escenarios C1–C10 de la Línea A como datos.
+2. Evaluación por procedimiento con la plantilla del registrador DAM.
+3. Informe y repetición deterministas.
+4. Regulador IA con errores a propósito.
+5. Panel de instructor en servidores privados.
+6. Privacidad del registro.
+7. Aviso de que no sustituye la formación oficial.
+
+**Studio:** escenarios, e instructor y aprendiz en 2 clientes.
+
+**Dueño:** ¿enseña? Y la decisión sobre una colaboración con el INCADE.
 
 ---
 

@@ -153,6 +153,16 @@ Evidencia visible al cerrar:
       etiquetadas o estimadas, a la altura de ojos del jugador en el andén y en el tren.
     - Las P se confirman o se descartan con su motivo.
     - El plano de vista dibuja las confirmadas.
+24. **Conducción (`conduccion-y-capacitacion.md` §2–§3).**
+    - Esquemas `datos/trenes/esquema.json` y `datos/control/esquema.json`.
+    - Primeras fichas desde `docs/investigacion/`: `fm-86.json`, `fe-07.json` y
+      `neumatico-clasico.json` (con NM-79 como base y sus variantes), más `sacem.json` y
+      `pa135.json`. Cada valor con fuente y confianza.
+    - **Sistema de control por tramo** en `segmentos.csv`: columna `sistema_control`.
+    - Verificación web de lo «no confirmado» del reporte que sea barato de cerrar:
+      - si SACEM sigue en las Líneas B y 8;
+      - velocidad operativa de la Línea A;
+      - fotos con licencia de la cabina del FE-07.
 
 ## 4. Contratos
 
@@ -181,6 +191,7 @@ Evidencia visible al cerrar:
 | 8 | Plano de vista y perfiles regenerados con datos reales | N4 | `vista-ciudad.png`, `perfiles.png` |
 | 9 | Atribuciones de OSM registradas | — | `atribuciones.md` |
 | 10 | Referencias visuales con línea de visión calculada; plano con íconos | N2, N4 | CSV más `vista-ciudad.png` |
+| 11 | Fichas de tren y de control válidas contra su esquema; sistema de control por tramo | N2 | Prueba |
 
 ## 7. Verificación en Studio
 

@@ -82,8 +82,9 @@ No se juega todavía. Al cerrar:
    - Mercado de Jamaica.
 
    Se busca en Blender el equilibrio silueta/triángulos y se documenta.
-5. **Vehículos y peatones** (vista-ciudad §4.1 y §4.2): juego de mallas *low poly*, sin
-   logotipos, con materiales por color. Los vehículos llevan pivote al centro del eje trasero
+5. **Vehículos y personas** (vista-ciudad §4.1 y §4.2): juego de mallas *low poly*, sin
+   logotipos, con materiales por color. Rutas peatonales de OSM (`footway` y `crossing`) en el
+   mismo formato que los carriles. Los vehículos llevan pivote al centro del eje trasero
    para seguir splines.
 6. **Splines de carril** desde `Vialidades`: una por carril y sentido, con velocidades y cruces
    con ciclo de semáforo. Formato: `assets/ciudad/<corredor>/carriles.json` (studs, ya

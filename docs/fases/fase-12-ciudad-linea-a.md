@@ -58,8 +58,13 @@ lejos, el domo de cobre del Palacio de los Deportes y el horizonte de la ciudad 
 
    Actualización en lote de CFrame (`BulkMoveTo`) a la frecuencia de cuadro para los cercanos y
    menor para los lejanos.
-4. **Peatones lejanos.** Siluetas animadas en banquetas y paraderos cercanos, en cantidad baja
-   por bloque.
+4. **Personas en la calle** (`Cliente/Personas.luau`, vista-ciudad §4.2):
+   - solo en el cliente, en una reserva de `CantidadPersonasVisibles`;
+   - rutas peatonales y cruces sincronizados con el ciclo de semáforo del tráfico;
+   - filas en paraderos y el CETRAM;
+   - densidad por franja;
+   - más rápido y con paraguas en la lluvia;
+   - impostores a distancia.
 5. **Referencias de la sección 9.3** con la lista de verificación confirmada en datos (Fase 01)
    y estado C o no confirmada en el informe:
    - puente del Periférico con tráfico arriba;
@@ -85,7 +90,8 @@ Ajusta `CantidadTraficoVisible`, `RadioTraficoStuds`, `CantidadArbolesPorBloque`
 |---|---|
 | `VelocidadesPorTipoVia` | tabla |
 | `CicloSemaforoSegundos` | 30 |
-| `PeatonesPorBloque` | 15 |
+| `CantidadPersonasVisibles` | 120 |
+| `DistanciaImpostorPersonasStuds` | 150 |
 
 ## 6. Criterios de aceptación
 
@@ -93,6 +99,7 @@ Ajusta `CantidadTraficoVisible`, `RadioTraficoStuds`, `CantidadArbolesPorBloque`
 |---|---|---|---|
 | 1 | Capturas desde el tren en Agrícola Oriental y Canal de San Juan, y desde el andén de L9, comparadas con foto de referencia | N4, N6 | PNG lado a lado |
 | 2 | Tráfico en ambos sentidos sin cruces imposibles; hora pico más densa que valle | N6 | Video |
+| 2b | Personas en banquetas, cruces y paraderos, sincronizadas con los semáforos; cero tráfico de red por ellas | N1, N6 | Prueba más video |
 | 3 | Horizonte visible desde L9 en calidad gráfica baja (al menos el cielo de respaldo) | N6 | Captura con calidad 1 |
 | 4 | Referencias de la sección 9.3 con su estado y fuente | — | Informe |
 | 5 | Cuadros por segundo en el emulador de gama baja recorriendo el tramo, con tráfico | N6 | Tabla |

@@ -79,6 +79,11 @@ La misión central es llegar: el juego da un origen, un destino y una hora lími
 
 ## 7. Rol Conductor
 
+> **Actualización 2026-12-15 (decisión del dueño):** la conducción es un **pilar del juego con
+> doble propósito**, videojuego y simulador de capacitación. Cada modelo de tren y cada sistema de
+> señalización se conducen distinto, con modo juego y modo capacitación. Lo que sigue se
+> conserva como visión general; manda `conduccion-y-capacitacion.md`.
+
 El conductor toma turnos por línea. Empieza en líneas cortas y desbloquea líneas más largas y complejas conforme sube de nivel, hasta conducir cualquier línea de la red.
 
 ### El turno, paso a paso

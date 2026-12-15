@@ -2,7 +2,7 @@
 
 Documento de implementación para la primera rebanada jugable. La rebanada prueba el sistema completo en pequeño: datos reales, traza fiel en proporción, estaciones por familia constructiva, ciudad exterior visible, tren automático y conducido, pasajero con misiones, conductor con turno, eventos, NPC y rendimiento en celular.
 
-> **Nota de revisión (2026-12-14):** `resolucion-huecos.md` corrige y completa este documento y manda sobre él. El orden de fases de la sección 14 lo reemplaza `plan-de-fases.md`.
+> **Nota de revisión (2026-12-14):** `resolucion-huecos.md` corrige y completa este documento y manda sobre él. El orden de fases de la sección 14 lo reemplaza `plan-de-fases.md`. Todo lo relativo a conducción (secciones 6.4, 10.4, 10.7 y 11.3) lo amplía y reemplaza `conduccion-y-capacitacion.md` (2026-12-15).
 
 ## 1. Objetivo y preguntas que responde la rebanada
 

@@ -39,3 +39,21 @@ Formato: fecha · decisión · motivo · fuente.
   como las de la Línea 5; alturas como en la Línea 9) · `vista-ciudad-por-linea.md` §2–§3.
 - 2026-12-14 · Tráfico *low poly* en el cliente, sin servidor ni física · Pedido del dueño
   (exterior vivo) · `vista-ciudad-por-linea.md` §4.
+- 2026-12-15 · La conducción es pilar del juego con doble propósito (videojuego y capacitación);
+  conducción distinta por modelo de tren y por sistema de señalización · Decisión del dueño ·
+  `conduccion-y-capacitacion.md`.
+- 2026-12-15 · Arquitectura de tres capas (tren, control, línea); dinámica por ficha con señal P
+  de 0–100 mA · El NM-79 y el MP-68 corren bajo dos sistemas distintos; la señal P es común al
+  parque clásico y al FM-86 · Tesis UNAM 0344816 y TES01000781499.
+- 2026-12-15 · FM-86 como tren principal de la rebanada; FE-07 como segunda flota provisional ·
+  El FM-86 es el mejor documentado (aceleración 1.0, servicio 1.0, FU 1.27 m/s²; chopper de
+  438 Hz) · Tesis UNAM TES01000192567.
+- 2026-12-15 · Línea A con SACEM (PA, CMC y MAV) y VISUCAB · Tesis UNAM TES01000300564 (c. 2002);
+  vigencia en 2026 por confirmar.
+- 2026-12-15 · Modo capacitación con evaluación por procedimiento (plantilla del registrador
+  DAM), regulador del PCC (IA o instructor) y registro local sin datos nominales · Reporte de
+  investigación, Olsson et al. 2023, ISO 23019:2022.
+- 2026-12-15 · Hosts permitidos en el entorno para investigación: es.wikipedia.org,
+  en.wikipedia.org, metro.cdmx.gob.mx, www.metro.cdmx.gob.mx, ru.dgb.unam.mx y
+  tesiunamdocumentos.dgb.unam.mx. El sitio del STC no responde desde la nube (bloqueo
+  geográfico) · Aprobado por el dueño en pantalla.
