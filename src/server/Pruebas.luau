@@ -46,6 +46,14 @@ function Pruebas.alIniciarRecorrido(fn: (jugador: Player) -> ())
     recorridoMedido = fn
 end
 
+local acelerar: ((factor: number) -> ())? = nil
+local indiceAceleracion = 1
+
+-- El arranque conecta aquí el reloj del servicio (Fase 05).
+function Pruebas.alAcelerarReloj(fn: (factor: number) -> ())
+    acelerar = fn
+end
+
 function Pruebas.iniciar(red: Instance, eventoJuego: RemoteEvent)
     local intencion = red:WaitForChild("Intencion") :: RemoteEvent
     local estado = red:WaitForChild("EstadoServicio")
@@ -78,6 +86,17 @@ function Pruebas.iniciar(red: Instance, eventoJuego: RemoteEvent)
             eventoJuego:FireAllClients({
                 tipo = "aviso",
                 texto = Textos.f(Textos.pruebas.hipotesisActiva, { hipotesis = h }),
+            })
+        elseif datos.accion == "acelerarReloj" then
+            local factores = Config.v.AceleracionesReloj
+            indiceAceleracion = (indiceAceleracion % #factores) + 1
+            local factor = factores[indiceAceleracion]
+            if acelerar then
+                acelerar(factor)
+            end
+            eventoJuego:FireAllClients({
+                tipo = "aviso",
+                texto = Textos.f(Textos.pruebas.acelerarReloj, { factor = factor }),
             })
         elseif datos.accion == "iniciarRecorrido" then
             if recorridoMedido then

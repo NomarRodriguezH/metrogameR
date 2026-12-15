@@ -6,6 +6,7 @@ local Players = game:GetService("Players")
 local ReplicatedStorage = game:GetService("ReplicatedStorage")
 
 local Compartido = ReplicatedStorage:WaitForChild("Compartido")
+local Config = require(Compartido:WaitForChild("Config"))
 local DatosRed = require(Compartido:WaitForChild("DatosRed"))
 local Red = require(Compartido:WaitForChild("Red"))
 local Textos = require(Compartido:WaitForChild("Textos"))
@@ -21,8 +22,8 @@ local function construir()
     gui.Name = "MenuPruebas"
     gui.ResetOnSpawn = false
     local marco = Instance.new("Frame")
-    marco.Size = UDim2.fromOffset(280, 360)
-    marco.Position = UDim2.new(0, 12, 0.5, -180)
+    marco.Size = UDim2.fromOffset(280, 450)
+    marco.Position = UDim2.new(0, 12, 0.5, -225)
     marco.BackgroundColor3 = Color3.fromRGB(25, 25, 30)
     marco.BackgroundTransparency = 0.15
     marco.Parent = gui
@@ -68,6 +69,27 @@ local function construir()
     end)
     boton(Textos.pruebas.cambiarHipotesis, function()
         intencion:FireServer({ tipo = "pruebas", accion = "cambiarHipotesis" })
+    end)
+    local reloj = etiqueta("")
+    local function actualizarReloj()
+        local m = estado:GetAttribute("Reloj")
+        if type(m) == "number" then
+            reloj.Text = Textos.f(Textos.pruebas.relojActual, {
+                hora = string.format("%02d:%02d", (m // 60) % 24, math.floor(m) % 60),
+                franja = tostring(estado:GetAttribute("Franja") or ""),
+            })
+        end
+    end
+    estado:GetAttributeChangedSignal("Reloj"):Connect(actualizarReloj)
+    actualizarReloj()
+    local factores = Config.v.AceleracionesReloj
+    local indice = 1
+    local acelerar: TextButton
+    acelerar = boton(Textos.f(Textos.pruebas.acelerarReloj, { factor = factores[2] }), function()
+        intencion:FireServer({ tipo = "pruebas", accion = "acelerarReloj" })
+        indice = (indice % #factores) + 1
+        acelerar.Text =
+            Textos.f(Textos.pruebas.acelerarReloj, { factor = factores[(indice % #factores) + 1] })
     end)
     boton(Textos.pruebas.iniciarRecorrido, function()
         intencion:FireServer({ tipo = "pruebas", accion = "iniciarRecorrido" })

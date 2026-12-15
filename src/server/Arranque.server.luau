@@ -81,6 +81,7 @@ if Config.v.GenerarEscena03 then
     -- Fase 04: motor de trenes con autoridad del servidor y jugadores a bordo validados.
     ServicioTrenes.iniciar(red)
     ABordoServidor.iniciar(red, ServicioTrenes)
+    Pruebas.alAcelerarReloj(ServicioTrenes.acelerarReloj)
     Pruebas.alIniciarRecorrido(function()
         print(
             string.format("[TRENES] recorrido medido: %.0f B/s por jugador", ServicioTrenes.bytesPorSegundo())

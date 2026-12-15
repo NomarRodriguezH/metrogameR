@@ -12,18 +12,20 @@ Lo mantiene el chat maestro. Última actualización: 2026-12-15.
   hipótesis A, 9 carros. Espera la verificación en Studio.
 - **Fase 04 — Motor de tren:** entregada (entrega 08). Espera la verificación en Studio (dos
   clientes con 150 ms) y la decisión del dueño sobre la sensación a bordo.
+- **Fase 05 — Servicio automático:** entregada (entrega 09). Espera la verificación en Studio y
+  la decisión del dueño sobre la duración del día (recomendado: 40 minutos).
 
 ## Siguiente
 
-**Fase 05 — Servicio automático.** Necesita la aprobación del dueño.
+**Fase 06 — Estaciones A y 9.** Necesita la aprobación del dueño.
 
 ## Esperando al dueño
 
 | # | Qué | Desde |
 |---|---|---|
-| 1 | Integrar `entrega-08.bundle` (trae 04 a 07) y hacer las verificaciones en Studio de las Fases 00, 02, 03 y 04 | 2026-12-15 |
+| 1 | Integrar `entrega-09.bundle` (trae 04 a 08) y hacer las verificaciones en Studio de las Fases 00, 02, 03, 04 y 05 | 2026-12-15 |
 | 2 | Elegir dónde guardar el repositorio sin GitHub desde la nube (GitLab con espejo o artifact privado) | 2026-12-15 |
-| 3 | Aprobar la Fase 05 | 2026-12-15 |
+| 3 | Aprobar la Fase 06 | 2026-12-15 |
 
 ## Cola de verificación en Studio
 
@@ -41,6 +43,7 @@ Vacía.
 | 06 | 2026-12-15 | más `fase/02-nucleo` | Enviada: Fase 02 |
 | 07 | 2026-12-15 | más `fase/03-escala-gris` | Enviada: Fase 03 |
 | 08 | 2026-12-15 | más `fase/04-motor-tren` | Enviada: Fase 04 |
+| 09 | 2026-12-15 | más `fase/05-servicio-automatico` | Enviada: Fase 05 |
 
 Última vuelta recibida: ninguna.
 

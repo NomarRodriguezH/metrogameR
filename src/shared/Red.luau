@@ -80,6 +80,7 @@ local ACCIONES_PRUEBAS = {
     registrarMedicion = true,
     cambiarHipotesis = true, -- Fase 03
     iniciarRecorrido = true, -- Fase 03
+    acelerarReloj = true, -- Fase 05
 }
 Red.registrar("pruebas", function(d)
     if not ACCIONES_PRUEBAS[d.accion] then

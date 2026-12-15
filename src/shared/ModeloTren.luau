@@ -146,6 +146,15 @@ function ModeloTren.nuevo(nombre: string, carros: number?): Tren
                 end
             end
         end
+        -- Letrero interior para los anuncios (Fase 05 §3.6), bajo el techo en medio del carro.
+        local letrero = parte(
+            "Letrero",
+            Vector3.new(m(1.6), m(0.25), m(0.05)),
+            CFrame.new(0, alto - m(0.45), 0),
+            Color3.fromRGB(15, 15, 18),
+            false
+        )
+        letrero:SetAttribute("Carro", k)
         -- Tubos verticales en el pasillo central, frente a cada puerta.
         for _, z in puertasZ do
             parte(

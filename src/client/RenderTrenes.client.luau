@@ -22,6 +22,8 @@ local Reconstruccion = require(Compartido:WaitForChild("Reconstruccion"))
 local Red = require(Compartido:WaitForChild("Red"))
 local Textos = require(Compartido:WaitForChild("Textos"))
 
+local EstadoCliente = require(script.Parent:WaitForChild("EstadoCliente"))
+
 local jugador = Players.LocalPlayer
 local red = Red.obtener(ReplicatedStorage)
 local canalEstado = red:WaitForChild("EstadoTrenes") :: UnreliableRemoteEvent
@@ -81,7 +83,7 @@ local function limpiar()
     aBordo = nil
 end
 
-canalEstado.OnClientEvent:Connect(function(factor: any, paquete: any)
+local function recibir(factor: any, paquete: any)
     if type(factor) ~= "number" or typeof(paquete) ~= "buffer" then
         return
     end
@@ -89,6 +91,7 @@ canalEstado.OnClientEvent:Connect(function(factor: any, paquete: any)
         limpiar()
         F = factor
         grafo = GrafoVia.nuevo(factor)
+        EstadoCliente.grafo, EstadoCliente.F, EstadoCliente.trenes = grafo, factor, {}
     end
     local tServidor, lista = PaqueteTrenes.decodificar(paquete)
     for _, e in lista do
@@ -114,11 +117,57 @@ canalEstado.OnClientEvent:Connect(function(factor: any, paquete: any)
         end
         loc.arista, loc.puertas, loc.estado = e.arista, e.puertas, e.estado
         Reconstruccion.recibir(loc.rec, a.d0 + a.sentido * e.s, e.v * a.sentido, e.a * a.sentido, tServidor)
+        EstadoCliente.trenes[e.id] =
+            { arista = e.arista, s = e.s, v = e.v, puertas = e.puertas, estado = e.estado }
     end
-end)
+end
+canalEstado.OnClientEvent:Connect(recibir)
+
+-- Letrero interior: anuncio en texto en todos los carros del tren (Fase 05 §3.6).
+local function letrero(idTren: number, anuncioTexto: string)
+    local t = trenes[idTren]
+    if not t then
+        return
+    end
+    for _, p in t.tren.modelo:GetDescendants() do
+        if p.Name == "Letrero" and p:IsA("BasePart") then
+            local guiLetrero = p:FindFirstChild("Anuncio") :: SurfaceGui?
+            if not guiLetrero then
+                local g = Instance.new("SurfaceGui")
+                g.Name = "Anuncio"
+                g.Face = Enum.NormalId.Front
+                g.PixelsPerStud = 40
+                g.LightInfluence = 0
+                local etiqueta = Instance.new("TextLabel")
+                etiqueta.Name = "Texto"
+                etiqueta.Size = UDim2.fromScale(1, 1)
+                etiqueta.BackgroundTransparency = 1
+                etiqueta.TextColor3 = Color3.fromRGB(255, 170, 40)
+                etiqueta.TextScaled = true
+                etiqueta.Font = Enum.Font.Code
+                etiqueta.Parent = g
+                g.Parent = p
+                guiLetrero = g
+            end
+            ((guiLetrero :: SurfaceGui):FindFirstChild("Texto") :: TextLabel).Text = anuncioTexto
+        end
+    end
+end
 
 eventoJuego.OnClientEvent:Connect(function(datos: any)
-    if type(datos) ~= "table" or datos.tipo ~= "portal" then
+    if type(datos) ~= "table" then
+        return
+    end
+    if datos.tipo == "estadoInicial" then
+        -- Jugador que entra a mitad de servicio: trenes donde están (Fase 05 §3.7).
+        recibir(datos.F, datos.paquete)
+        return
+    end
+    if datos.tipo == "anuncio" and type(datos.tren) == "number" and type(datos.texto) == "string" then
+        letrero(datos.tren, datos.texto)
+        return
+    end
+    if datos.tipo ~= "portal" then
         return
     end
     if aBordo and datos.tren == aBordo.tren and datos.fase == "entra" then

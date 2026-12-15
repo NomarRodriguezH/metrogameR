@@ -208,3 +208,22 @@ Formato: fecha · decisión · motivo · fuente.
 - 2026-12-15 · Otros pasajeros se dibujan con el offset replicado como atributo CFrame del
   personaje (`ABordoTren`, `ABordoCoche`, `ABordoOffset`) en `PreRender` · H-14 punto 4 ·
   `RenderTrenes.client.luau`.
+- 2026-12-15 · El portal es la cochera del servicio automático: al entrar, el tren recibe la
+  siguiente salida libre de la terminal y se queda fuera hasta la hora en que debe reaparecer
+  (salida − vuelta − maniobra), nunca menos que TiempoRecorridoFueraRebanadaSegundos · Así la
+  terminal no se satura y los trenes de más en valle esperan fuera de escena · `ServicioAutomatico`.
+- 2026-12-15 · Las salidas se generan en tiempo real (del motor) con el intervalo de la franja en
+  que cae cada salida según el reloj · Si el menú acelera el reloj, cambian las franjas pero los
+  trenes siguen a velocidad real · `Horario.siguiente`.
+- 2026-12-15 · Perfil ideal (H-20) simulando un tren solo durante tres ciclos (para pasar por las
+  dos llegadas alternadas y la salida del andén 2) · Con un ciclo faltaban tablas de marcha de
+  `A-llega2` y `A-sale2` · `Horario.perfil`.
+- 2026-12-15 · Llegadas de las pantallas con el perfil ideal (tabla de marcha por arista más
+  paradas), calibrado dentro del mismo perfil (`ajusteTramo`, `parada`), y la salida replicada de
+  los trenes detenidos (`EstadoServicio.Salidas`) · Un motor por tren en el cliente costaba
+  demasiado para celular; sin calibrar había un sesgo de 0.6 s por tramo y 2 s por parada ·
+  `Llegadas.luau`.
+- 2026-12-15 · Calentamiento del servicio al arrancar el servidor (TiempoCalentamientoServicioSegundos
+  = 600) · El primer jugador ve trenes en marcha en ambos sentidos, no recién creados · `ServicioTrenes`.
+- 2026-12-15 · Reloj replicado a 1 Hz (minutos, ritmo y franja) e interpolado en el cliente ·
+  Atributos baratos y sin tirones en `Lighting.ClockTime` · `Luz.client.luau`.

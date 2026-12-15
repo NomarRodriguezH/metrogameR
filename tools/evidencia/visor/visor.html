@@ -21,11 +21,14 @@ renderer.setPixelRatio(1);
 document.body.appendChild(renderer.domElement);
 
 const scene = new THREE.Scene();
-scene.background = new THREE.Color(0xcfd8e3);
-scene.fog = new THREE.Fog(0xcfd8e3, 2000, 12000);
-scene.add(new THREE.HemisphereLight(0xffffff, 0x8a8478, 1.6));
-const sol = new THREE.DirectionalLight(0xffffff, 1.4);
-sol.position.set(300, 800, 200);
+// Fase 05: cielo, ambiente, brillo y posición del sol opcionales por cámara (ciclo de luz).
+const cielo = new THREE.Color(cam.cielo ?? "#cfd8e3");
+scene.background = cielo;
+scene.fog = new THREE.Fog(cielo, cam.niebla ?? 2000, 12000);
+const brillo = cam.brillo ?? 1;
+scene.add(new THREE.HemisphereLight(0xffffff, new THREE.Color(cam.ambiente ?? "#8a8478"), 1.6 * Math.min(brillo, 1.5)));
+const sol = new THREE.DirectionalLight(new THREE.Color(cam.colorSol ?? "#ffffff"), 1.4 * brillo);
+sol.position.set(...(cam.sol ?? [300, 800, 200]));
 scene.add(sol);
 
 // cam.suelo: opacidad del suelo (1 por defecto; menor para ver lo subterráneo; 0 lo quita).
@@ -50,7 +53,7 @@ for (const p of escena.piezas) {
   } else {
     geo = new THREE.BoxGeometry(p.tamano[0], p.tamano[1], p.tamano[2]);
   }
-  const mat = new THREE.MeshLambertMaterial({
+  const mat = p.material === "Neon" ? new THREE.MeshBasicMaterial({ color: new THREE.Color(p.color[0], p.color[1], p.color[2]) }) : new THREE.MeshLambertMaterial({
     color: new THREE.Color(p.color[0], p.color[1], p.color[2]),
     transparent: p.transparencia > 0,
     opacity: 1 - p.transparencia,

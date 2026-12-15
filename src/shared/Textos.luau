@@ -62,6 +62,7 @@ local Textos = {
         proximoTren = "Próximo tren dirección {terminal}: {tiempo}",
         trenLlegando = "Tren llegando. Detrás de la línea amarilla.",
         correspondencia = "Correspondencia con Línea {linea}",
+        sinServicio = "Servicio concluido. Reanuda a las 5:00",
         accesoCerrado = "Acceso fuera de la rebanada de prueba",
         salidaCerrada = "Salida a la calle cerrada en esta prueba",
         lluvia = "Servicio lento por lluvia en Línea A",
@@ -88,6 +89,8 @@ local Textos = {
         iniciarRecorrido = "Iniciar recorrido medido",
         recorridoIniciado = "Recorrido medido: sube al tren en Pantitlán",
         recorridoCompleto = "Recorrido medido completo con F = {factor}",
+        acelerarReloj = "Acelerar reloj ×{factor}",
+        relojActual = "Hora {hora} · {franja}",
     },
     -- H-38: textos que piden las resoluciones
     resoluciones = {
@@ -97,6 +100,10 @@ local Textos = {
         transbordoParcial = "Transbordo completo: aborda el tren de Línea 9 para ganar el bono",
         creditosNoAfiliado = "Proyecto de fans no afiliado al Sistema de Transporte Colectivo",
         tropiezo = "¡Frenazo! Sujétate.",
+        -- Fase 05 §3.6: anuncios en el letrero interior del tren
+        anuncioSiguiente = "Siguiente estación: {estacion}",
+        anuncioEstacion = "Estación {estacion}",
+        anuncioCorrespondencia = "Estación {estacion}. Correspondencia con Línea {linea}",
     },
     -- Señalización de andén (H-17)
     senalizacion = {

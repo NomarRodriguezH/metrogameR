@@ -18,6 +18,7 @@ local GENERADORES = {
     ["02"] = "ServerScriptService.Servidor.Generacion.Marcadores",
     ["03"] = "ServerScriptService.Servidor.Generacion.Escena03",
     ["04"] = "ServerScriptService.Servidor.Generacion.Escena03",
+    ["05"] = "ServerScriptService.Servidor.Generacion.Escena03",
 }
 local ruta = GENERADORES[nn]
 if not ruta then
@@ -32,6 +33,10 @@ if nn == "03" then
     sufijo = string.format("03-F%s-%s", tostring(F), hip)
     local escena = mundo.modulo(ruta).generar(ws, { escala = F, hipotesis = hip })
     camaras = require("./camaras03")(mundo, escena, F, hip)
+elseif nn == "05" then
+    -- Ciclo de luz: escena completa con una cámara por franja (criterio 5).
+    local escena = mundo.modulo(ruta).generar(ws)
+    camaras = require("./camaras05")(mundo, escena)
 elseif nn == "04" then
     -- Escena en gris con un tren en cada estación y las puertas abiertas (criterio 2).
     local escena = mundo.modulo(ruta).generar(ws, { ciudad = false })

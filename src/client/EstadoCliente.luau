@@ -1,0 +1,13 @@
+--!strict
+-- Estado de los trenes que el cliente comparte entre sus scripts (Fase 05): RenderTrenes lo llena
+-- y Pantallas lo lee para estimar llegadas sin pedir nada más al servidor.
+
+export type Tren = { arista: number, s: number, v: number, puertas: number, estado: number }
+
+local EstadoCliente = {
+    grafo = nil :: any,
+    F = nil :: number?,
+    trenes = {} :: { [number]: Tren },
+}
+
+return EstadoCliente

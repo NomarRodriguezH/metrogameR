@@ -247,6 +247,74 @@ function GeneradorAndenes.generar(padre: Instance, opciones: Opciones?): Model
         end
         bloque:SetAttribute("AlturaAnden", riel + m(piso))
         bloque:SetAttribute("Centro", punto(0, andenes[1], piso + 0.05))
+
+        -- Pantallas de andén (Fase 05 §3.5): una por andén y dirección, más la del vestíbulo.
+        -- Modo «salida» en las terminales (próxima salida); «llegada» en las intermedias.
+        local lineaDatos = DatosRed.Lineas[linea]
+        local destinoIda = lineaDatos.terminal_b
+        local esTerminal = id == rango.terminal
+        local direcciones = {}
+        if esTerminal then
+            table.insert(direcciones, { direccion = destinoIda, ruta = "ida", modo = "salida" })
+        else
+            table.insert(direcciones, { direccion = destinoIda, ruta = "ida", modo = "llegada" })
+            table.insert(
+                direcciones,
+                { direccion = lineaDatos.terminal_a, ruta = "vuelta", modo = "llegada" }
+            )
+        end
+        local function pantalla(nombre: string, cf: CFrame, d: any)
+            local pa = Cajas.caja(bloque, nombre, cf, Vector3.new(m(2.2), m(0.6), m(0.12)), {
+                color = Color3.fromRGB(20, 20, 24),
+                colision = false,
+            })
+            pa:SetAttribute("Estacion", id)
+            pa:SetAttribute("Direccion", d.direccion)
+            pa:SetAttribute("Ruta", d.ruta)
+            pa:SetAttribute("Modo", d.modo)
+        end
+        for k, lat in andenes do
+            -- En andenes isla con dos direcciones, una pantalla mirando a cada extremo.
+            for j, d in direcciones do
+                if #andenes == 1 or j == ((k - 1) % #direcciones) + 1 then
+                    local a0 = (j - 1.5) * 20
+                    local mira = if j == 1 then -1 else 1
+                    local cf =
+                        CFrame.lookAt(punto(a0, lat, piso + 3.1), punto(a0 + mira * 10, lat, piso + 3.1))
+                    pantalla("Pantalla", cf, d)
+                end
+            end
+        end
+        local vest = bloque:GetAttribute("Vestibulo")
+        if typeof(vest) == "Vector3" then
+            local base = vest + Vector3.new(0, m(2.6), 0) + derecha * m(2)
+            local cf = CFrame.lookAt(base, base - t * 10)
+            for j, d in direcciones do
+                pantalla("PantallaVestibulo", cf + Vector3.new(0, m(0.7) * (j - 1), 0), d)
+            end
+        end
+
+        -- Luminarias (Fase 05 §3.4): bajo la cubierta o el lucernario; el cliente las enciende
+        -- de noche.
+        local alturaLuz = if subterranea
+            then -(riel * mps) - 0.6
+            else Config.v.AlturaCubiertaMetros + piso - 0.3
+        for _, lat in andenes do
+            local a = -L / 2 + 10
+            while a <= L / 2 - 10 do
+                local luz = caja("Luminaria", a, lat, alturaLuz, Vector3.new(m(0.3), m(0.1), m(1.2)), {
+                    color = Color3.fromRGB(120, 120, 118),
+                    colision = false,
+                })
+                local foco = Instance.new("PointLight")
+                foco.Range = 16
+                foco.Brightness = 1.2
+                foco.Color = Color3.fromRGB(255, 236, 205)
+                foco.Enabled = false
+                foco.Parent = luz
+                a += 20
+            end
+        end
     end
 
     local plano = {}

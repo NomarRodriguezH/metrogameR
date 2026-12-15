@@ -51,6 +51,7 @@ function MotorTrenes.nuevo(grafo: any, ficha: string?)
         t = 0,
         ultimaLlegada = {} :: { [string]: string },
         reservas = {} :: { [string]: number }, -- andén de terminal (arista de llegada) → tren
+        controlador = nil :: any, -- Fase 05: ServicioAutomatico (esperaParada, esperaPortal)
         ocupacion = {} :: { [number]: number },
         lluvia = false,
     }, MotorTrenes)
@@ -106,13 +107,34 @@ function MotorTrenes.mandar(self: any, id: number, mando: number?, emergencia: b
     end
 end
 
-function MotorTrenes._abrir(_self: any, tren: Tren, p: any)
+function MotorTrenes._abrir(self: any, tren: Tren, p: any)
     tren.puertas.izquierda, tren.puertas.derecha = p.izquierda, p.derecha
     tren.puertas.fase = "abriendo"
     tren.puertas.espera = Config.v.TiempoAperturaPuertasSegundos
-    tren.espera = if p.terminal
-        then Config.v.TiempoManiobraTerminalSegundos
-        else Config.v.TiempoPuertasAbiertasSegundos
+    local control = self.controlador
+    if control and not tren.mandoExterno then
+        -- Fase 05: el servicio automático decide la parada (horario y regularidad).
+        tren.espera = control:esperaParada(tren, p, self.t)
+    else
+        tren.espera = if p.terminal
+            then Config.v.TiempoManiobraTerminalSegundos
+            else Config.v.TiempoPuertasAbiertasSegundos
+    end
+end
+
+-- Crea un tren fuera de escena, en el portal de la arista (cochera del servicio, Fase 05).
+function MotorTrenes.crearOculto(self: any, linea: string, aristaPortal: string): number
+    local a = self.grafo:arista(aristaPortal)
+    assert(a.fin == "portal", "MotorTrenes: " .. aristaPortal .. " no termina en portal")
+    local id = self:crear(linea, aristaPortal, a.largo)
+    local tren = self.trenes[id]
+    tren.fase = "fuera"
+    tren.oculto = true
+    tren.parada = #a.paradas + 1
+    tren.espera = if self.controlador
+        then self.controlador:esperaPortal(tren, self.t)
+        else Config.v.TiempoRecorridoFueraRebanadaSegundos
+    return id
 end
 
 -- Siguiente arista al terminar la actual (o nil si es portal o terminal).
@@ -317,6 +339,9 @@ function MotorTrenes._pasoTren(self: any, tren: Tren, dt: number, eventos: { Eve
             else
                 tren.parada += 1
             end
+            if p then
+                table.insert(eventos, { tipo = "salida", tren = tren.id, estacion = p.estacion })
+            end
             tren.paradaActual = nil
             tren.fase = "marcha"
         end
@@ -387,8 +412,11 @@ function MotorTrenes._pasoTren(self: any, tren: Tren, dt: number, eventos: { Eve
         if a.fin == "portal" then
             tren.fase = "fuera"
             tren.oculto = true
-            tren.espera = Config.v.TiempoRecorridoFueraRebanadaSegundos
             tren.est.s = a.largo
+            tren.est.v = 0
+            tren.espera = if self.controlador and not tren.mandoExterno
+                then self.controlador:esperaPortal(tren, self.t)
+                else Config.v.TiempoRecorridoFueraRebanadaSegundos
             table.insert(eventos, { tipo = "portal", tren = tren.id, fase = "entra" })
         elseif a.fin ~= "terminal" then
             local sig = self:_siguiente(tren, a)
@@ -415,6 +443,55 @@ function MotorTrenes.paso(self: any, dt: number): { Evento }
         self:_pasoTren(tren, dt, eventos)
     end
     return eventos
+end
+
+-- Segundos hasta que el tren sale de su parada (puertas incluidas) o reaparece del portal.
+-- nil si va en marcha.
+function MotorTrenes.restante(_self: any, id: number): number?
+    local tren = _self.trenes[id]
+    if tren.fase == "fuera" then
+        return math.max(tren.espera, 0)
+    end
+    if tren.fase ~= "parada" then
+        return nil
+    end
+    local pu = tren.puertas
+    local cierre = Config.v.TiempoCierrePuertasSegundos
+    if pu.fase == "abriendo" then
+        return (1 - pu.apertura) * Config.v.TiempoAperturaPuertasSegundos
+            + math.max(tren.espera, 0)
+            + Config.v.TiempoAvisoCierreSegundos
+            + cierre
+    elseif pu.fase == "abiertas" then
+        return math.max(tren.espera, 0) + Config.v.TiempoAvisoCierreSegundos + cierre
+    elseif pu.fase == "aviso" then
+        return math.max(pu.espera, 0) + cierre
+    elseif pu.fase == "cerrando" then
+        return pu.apertura * cierre
+    end
+    return 0
+end
+
+-- Siguiente estación del tren en su ruta (nil si lo siguiente es el portal).
+function MotorTrenes.siguienteParada(self: any, id: number): string?
+    local tren = self.trenes[id]
+    local g = self.grafo
+    local a = g.aristas[tren.est.arista]
+    local p = a.paradas[tren.parada]
+    if p then
+        return p.estacion
+    end
+    for _ = 1, 3 do
+        if a.fin == "portal" or a.fin == "terminal" then
+            return nil
+        end
+        local nombre = if a.fin == "rama" then (tren.rama or g.rama[a.nombre][1]) else a.fin
+        a = g:arista(nombre)
+        if a.paradas[1] then
+            return a.paradas[1].estacion
+        end
+    end
+    return nil
 end
 
 -- d (studs sobre la Traza) del centro de un tren.
