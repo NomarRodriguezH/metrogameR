@@ -112,6 +112,7 @@ local Textos = {
         acelerarReloj = "Acelerar reloj ×{factor}",
         relojActual = "Hora {hora} · {franja}",
         capaDepuracion = "Capa de depuración (provisionales)",
+        forzarPico = "Forzar hora pico",
     },
     -- H-38: textos que piden las resoluciones
     resoluciones = {

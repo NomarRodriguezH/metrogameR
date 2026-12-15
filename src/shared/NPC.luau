@@ -62,6 +62,7 @@ function NPC.nuevo(motor: any, semilla: number?)
         bloqueoMax = 0,
         trenLleno = {} :: { [number]: boolean },
         abordajesDetenidos = 0,
+        subieron = 0,
         creados = 0,
         salieron = 0,
     }, NPC)
@@ -101,7 +102,14 @@ function NPC._cambiar(self: any, n: Npc, estado: string, t: number)
     self.cambios[n.id] = true
 end
 
-function NPC._crear(self: any, estacion: string, destino: string, sentido: string, linea: string, t: number): Npc
+function NPC._crear(
+    self: any,
+    estacion: string,
+    destino: string,
+    sentido: string,
+    linea: string,
+    t: number
+): Npc
     local n: Npc = {
         id = self.siguienteId,
         estacion = estacion,
@@ -137,7 +145,9 @@ function NPC._destino(self: any, estacion: string, sentido: string): string
     end
     local opciones = {}
     for id, o in ORDEN_A do
-        if (sentido == "ida" and o > ORDEN_A[estacion]) or (sentido == "vuelta" and o < ORDEN_A[estacion]) then
+        if
+            (sentido == "ida" and o > ORDEN_A[estacion]) or (sentido == "vuelta" and o < ORDEN_A[estacion])
+        then
             table.insert(opciones, id)
         end
     end
@@ -207,7 +217,10 @@ function NPC.paso(self: any, dt: number, t: number, franja: string, jugadores: {
             local pasillo = n.destino == "pasillo"
             self:_cambiar(n, "saliendo", t)
             n.lugar = if pasillo then 1 else 0
-        elseif n.estado == "saliendo" and t - n.t >= (if n.lugar == 1 then DURACION.pasillo else DURACION.saliendo) then
+        elseif
+            n.estado == "saliendo"
+            and t - n.t >= (if n.lugar == 1 then DURACION.pasillo else DURACION.saliendo)
+        then
             self:_retirar(n)
         end
     end
@@ -228,7 +241,9 @@ function NPC.paso(self: any, dt: number, t: number, franja: string, jugadores: {
         end
         local p = tren.paradaActual
         local pu = tren.puertas
-        local abiertas = tren.fase == "parada" and p ~= nil and (pu.fase == "abiertas" or (pu.fase == "abriendo" and pu.apertura > 0.5))
+        local abiertas = tren.fase == "parada"
+            and p ~= nil
+            and (pu.fase == "abiertas" or (pu.fase == "abriendo" and pu.apertura > 0.5))
         if not abiertas then
             self.puertas[id] = nil
             self.trenLleno[id] = nil
@@ -260,7 +275,11 @@ function NPC.paso(self: any, dt: number, t: number, franja: string, jugadores: {
         -- 1. Bajan los que llegan (en terminales, todos).
         local bajan = false
         for _, n in self.npc do
-            if n.tren == id and n.estado == "aBordo" and (n.destino == est or p.terminal or n.destino == "pasillo" and est == "LA-01") then
+            if
+                n.tren == id
+                and n.estado == "aBordo"
+                and (n.destino == est or p.terminal or n.destino == "pasillo" and est == "LA-01")
+            then
                 bajan = true
                 local d = puertaLibre(((n.coche - 1) * 4 + (n.lugar % 4)) + 1)
                 if d then
@@ -298,6 +317,7 @@ function NPC.paso(self: any, dt: number, t: number, franja: string, jugadores: {
                             if t - n.t >= por then
                                 n.puertaDesde = nil
                                 self:_cambiar(n, "aBordo", t)
+                                self.subieron += 1
                             end
                         else
                             -- Tren lleno: espera en la puerta hasta el máximo y vuelve al andén.
@@ -315,6 +335,10 @@ function NPC.paso(self: any, dt: number, t: number, franja: string, jugadores: {
             end
         end
     end
+    -- Ocupación al cierre del paso (la lee la Fase 07 y el aviso de tren lleno).
+    for _, tren in self.motor.trenes do
+        tren.ocupacion = self:ocupacion(tren.id, jugadores and jugadores[tren.id])
+    end
     local _ = dt
 end
 
@@ -330,6 +354,15 @@ function NPC.alSalirDelPortal(self: any, idTren: number, franja: string, t: numb
         n.estado = "aBordo"
         n.tren = idTren
         n.coche = (i % Config.v.CantidadCochesTren) + 1
+    end
+end
+
+-- Eventos del motor que afectan a los NPC (trenes que salen del portal con gente).
+function NPC.eventos(self: any, eventos: { any }, franja: string, t: number)
+    for _, e in eventos do
+        if e.tipo == "portal" and e.fase == "sale" then
+            self:alSalirDelPortal(e.tren, franja, t)
+        end
     end
 end
 
@@ -366,8 +399,16 @@ function NPC.codificar(t: number, lista: { Npc }, retirados: { number }?): buffe
         buffer.writeu8(b, o + 3, INDICE_ESTACION[n.estacion] or 0)
         buffer.writeu8(b, o + 4, n.tren)
         buffer.writeu8(b, o + 5, n.coche)
-        buffer.writeu8(b, o + 6, if n.estado == "abordando" or n.estado == "bajando" then n.puerta else n.lugar % 256)
-        buffer.writeu8(b, o + 7, (if n.sentido == "vuelta" then 1 else 0) + (if n.destino == "pasillo" then 2 else 0))
+        buffer.writeu8(
+            b,
+            o + 6,
+            if n.estado == "abordando" or n.estado == "bajando" then n.puerta else n.lugar % 256
+        )
+        buffer.writeu8(
+            b,
+            o + 7,
+            (if n.sentido == "vuelta" then 1 else 0) + (if n.destino == "pasillo" then 2 else 0)
+        )
         o += NPC.BYTES_NPC
     end
     for _, id in r do

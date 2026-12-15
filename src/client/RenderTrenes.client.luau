@@ -263,6 +263,8 @@ RunService.PreSimulation:Connect(function(dt: number)
         if not oculto then
             t.marcos = marcos
         end
+        EstadoCliente.marcos[id] = marcos
+        EstadoCliente.ocultos[id] = oculto
     end
     workspace:BulkMoveTo(partesTodas, cframesTodas, Enum.BulkMoveMode.FireCFrameChanged)
 

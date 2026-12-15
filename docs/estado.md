@@ -18,20 +18,22 @@ Lo mantiene el chat maestro. Última actualización: 2026-12-15.
 - **Fase 06 — Estaciones A y 9:** entregada (entrega 10). Espera la verificación en Studio, las
   fotos de referencia y la opinión del dueño sobre el reconocimiento visual.
   Decisión del dueño: vía de servicio central en Pantitlán 9.
-- **Fase 07 — Pasajero:** entregada (entrega 11). Espera la verificación en Studio y la decisión
-  del dueño sobre la hora límite con la espera del tren.
+- **Fase 07 — Pasajero:** entregada (entrega 11). Espera la verificación en Studio. Decisión del
+  dueño: hora límite con la espera del tren incluida.
+- **Fase 08 — NPC:** entregada (entrega 12). Espera la verificación en Studio y la opinión del
+  dueño sobre el estilo de los NPC. El relieve (H-47) quedó agregado al plan.
 
 ## Siguiente
 
-**Fase 08 — NPC.** Necesita la aprobación del dueño.
+**Fase 09 — Conductor.** Necesita la aprobación del dueño.
 
 ## Esperando al dueño
 
 | # | Qué | Desde |
 |---|---|---|
-| 1 | Integrar `entrega-11.bundle` (trae 04 a 10) y hacer las verificaciones en Studio de las Fases 00 y 02 a 07 | 2026-12-15 |
+| 1 | Integrar `entrega-12.bundle` (trae 04 a 11) y hacer las verificaciones en Studio de las Fases 00 y 02 a 08 | 2026-12-15 |
 | 2 | Elegir dónde guardar el repositorio sin GitHub desde la nube (GitLab con espejo o artifact privado) | 2026-12-15 |
-| 3 | Aprobar la Fase 08 | 2026-12-15 |
+| 3 | Aprobar la Fase 09 | 2026-12-15 |
 
 ## Cola de verificación en Studio
 
@@ -52,6 +54,7 @@ Vacía.
 | 09 | 2026-12-15 | más `fase/05-servicio-automatico` | Enviada: Fase 05 |
 | 10 | 2026-12-15 | más `fase/06-estaciones-a-y-9` | Enviada: Fase 06 |
 | 11 | 2026-12-15 | más `fase/07-pasajero` | Enviada: Fase 07 |
+| 12 | 2026-12-15 | más `fase/08-npc` | Enviada: Fase 08 |
 
 Última vuelta recibida: ninguna.
 

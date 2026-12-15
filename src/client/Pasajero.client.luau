@@ -325,9 +325,13 @@ local corriendo = false
 local function aplicarCarrera()
     local h = jugador.Character and jugador.Character:FindFirstChildOfClass("Humanoid")
     if h then
-        h.WalkSpeed = if corriendo then Config.v.VelocidadCorrerAvatar else Config.v.VelocidadCaminataAvatar
+        -- Fase 08: en el pasillo saturado, el factor de NPCCliente reduce la velocidad.
+        local factor = jugador:GetAttribute("FactorVelocidad") or 1
+        h.WalkSpeed = (if corriendo then Config.v.VelocidadCorrerAvatar else Config.v.VelocidadCaminataAvatar)
+            * factor
     end
 end
+jugador:GetAttributeChangedSignal("FactorVelocidad"):Connect(aplicarCarrera)
 ContextActionService:BindAction("Correr", function(_, estado, entrada)
     if entrada.UserInputType == Enum.UserInputType.Touch then
         if estado == Enum.UserInputState.Begin then

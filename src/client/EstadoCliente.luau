@@ -8,6 +8,8 @@ local EstadoCliente = {
     grafo = nil :: any,
     F = nil :: number?,
     trenes = {} :: { [number]: Tren },
+    marcos = {} :: { [number]: { CFrame } }, -- marcos dibujados de cada tren (Fase 08)
+    ocultos = {} :: { [number]: boolean },
 }
 
 return EstadoCliente

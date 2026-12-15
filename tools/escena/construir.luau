@@ -20,6 +20,7 @@ local GENERADORES = {
     ["04"] = "ServerScriptService.Servidor.Generacion.Escena03",
     ["05"] = "ServerScriptService.Servidor.Generacion.Escena03",
     ["06"] = "ServerScriptService.Servidor.Generacion.Escena03",
+    ["08"] = "ServerScriptService.Servidor.Generacion.Escena03",
 }
 local ruta = GENERADORES[nn]
 if not ruta then
@@ -49,6 +50,10 @@ elseif nn == "06" then
     end
     fs.writeDir("evidencia/fase-06")
     fs.writeFile("evidencia/fase-06/conos-vista.json", serde.encode("json", conos, true))
+elseif nn == "08" then
+    -- Andenes en hora pico con NPC (sin ciudad).
+    local escena = mundo.modulo(ruta).generar(ws, { ciudad = false })
+    camaras = require("./camaras08")(mundo, escena)
 elseif nn == "04" then
     -- Escena en gris con un tren en cada estación y las puertas abiertas (criterio 2).
     local escena = mundo.modulo(ruta).generar(ws, { ciudad = false })

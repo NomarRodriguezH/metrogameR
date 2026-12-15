@@ -12,6 +12,7 @@ Red.CANALES = {
     EventoJuego = "RemoteEvent", -- servidor → cliente
     EstadoTrenes = "UnreliableRemoteEvent", -- servidor → cliente (Fase 04)
     ABordo = "UnreliableRemoteEvent", -- cliente → servidor (Fase 04)
+    EstadoNPC = "UnreliableRemoteEvent", -- servidor → cliente (Fase 08)
 }
 
 type Validador = (datos: { [string]: any }) -> (boolean, string?)
@@ -81,6 +82,7 @@ local ACCIONES_PRUEBAS = {
     cambiarHipotesis = true, -- Fase 03
     iniciarRecorrido = true, -- Fase 03
     acelerarReloj = true, -- Fase 05
+    forzarPico = true, -- Fase 08
 }
 Red.registrar("pruebas", function(d)
     if not ACCIONES_PRUEBAS[d.accion] then

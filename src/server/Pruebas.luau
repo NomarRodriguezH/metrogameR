@@ -49,6 +49,13 @@ end
 local acelerar: ((factor: number) -> ())? = nil
 local indiceAceleracion = 1
 
+local forzarPico: (() -> ())? = nil
+
+-- El arranque conecta aquí la hora pico forzada (Fase 08).
+function Pruebas.alForzarPico(fn: () -> ())
+    forzarPico = fn
+end
+
 -- El arranque conecta aquí el reloj del servicio (Fase 05).
 function Pruebas.alAcelerarReloj(fn: (factor: number) -> ())
     acelerar = fn
@@ -87,6 +94,11 @@ function Pruebas.iniciar(red: Instance, eventoJuego: RemoteEvent)
                 tipo = "aviso",
                 texto = Textos.f(Textos.pruebas.hipotesisActiva, { hipotesis = h }),
             })
+        elseif datos.accion == "forzarPico" then
+            if forzarPico then
+                forzarPico()
+            end
+            eventoJuego:FireAllClients({ tipo = "aviso", texto = Textos.pruebas.forzarPico })
         elseif datos.accion == "acelerarReloj" then
             local factores = Config.v.AceleracionesReloj
             indiceAceleracion = (indiceAceleracion % #factores) + 1

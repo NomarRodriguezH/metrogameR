@@ -270,3 +270,18 @@ Formato: fecha · decisión · motivo · fuente.
   resúmenes por EventoJuego · Sin canales nuevos; el cliente nunca decide la misión.
 - 2026-12-15 · Asientos: dos `Seat` por banca en el tren local, desactivados hasta «Sentarse»
   (ProximityPrompt con E) · Un Seat activo sienta al jugador al rozarlo al caminar.
+- 2026-12-15 · NPC: simulación lógica en el servidor (datos, sin modelo) y dibujo en el cliente con
+  muñecos de 6 piezas sin Humanoid, en reserva, movidos con `BulkMoveTo` (FireCFrameChanged), con
+  LOD por distancia · Es la forma barata que recomienda la comunidad; sin recursos de animación
+  todavía, la animación es por código (AnimationController + Animator cuando haya arte) ·
+  https://devforum.roblox.com/t/performance-tips-network-bandwidth-client-framerate-etc-for-custom-npc-replication/4202236 ·
+  https://devforum.roblox.com/t/optimizing-hundreds-of-moving-npcs-rendering/3074292
+- 2026-12-15 · Réplica de NPC: solo cambios de estado (8 bytes por NPC) a 4 Hz más 1/20 del estado
+  completo en cada paso para corregir pérdidas del canal no confiable; las posiciones finas se
+  calculan en cada cliente con semilla por id (`PoseNPC`) · 331 B/s por jugador con 300 NPC.
+- 2026-12-15 · Densidad de pico 70 por estación (antes 30), tope global 300 (antes 120) y por
+  estación 90 (antes 40) · Con los valores de §6.5 el andén de 150 m no se veía lleno en hora pico;
+  el costo real en celular se mide en la Fase 18 · `Config`.
+- 2026-12-15 · El portal es también la fuente y el destino de los NPC de paso: los trenes que
+  salen del portal traen gente que baja en la rebanada y quien va «fuera» sale por el portal; en
+  Pantitlán una parte transborda por el pasillo, lo que da la densidad del pasillo saturado.
