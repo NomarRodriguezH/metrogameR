@@ -62,6 +62,10 @@ def tipo_de(t: dict) -> str:
     return "superficie"
 
 
+# Sistema de control por línea (conduccion-y-capacitacion.md §1; reporte de investigación).
+SISTEMA_CONTROL = {"1": ("CBTC_SIEMENS", "A"), "12": ("CBTC_ALSTOM", "A"), "A": ("SACEM", "A"),
+                   "B": ("SACEM", "M"), "8": ("SACEM", "M"),
+                   **{ln: ("PA135", "A") for ln in ("2", "3", "4", "5", "6", "7", "9")}}
 CATEGORIA = {"tunel": "subterraneo", "superficie": "superficial", "trinchera": "superficial", "cubierta": "superficial", "elevado": "elevado"}
 TIPO_BASE = {"subterránea": "tunel", "superficie": "superficie", "elevada": "elevado"}
 FUENTES = {
@@ -240,7 +244,8 @@ def main() -> None:
                 capa_moda.update(capas[ln].get(k, {}))
             filas.append({"linea": ln, "desde_m": f"{a:.0f}", "hasta_m": f"{b:.0f}", "tipo": t,
                           "layer_osm": capa_moda.most_common(1)[0][0] if capa_moda else "",
-                          "fuente": FUENTES[fu][0], "confianza": FUENTES[fu][1], "notas": FUENTES[fu][2]})
+                          "fuente": FUENTES[fu][0], "confianza": FUENTES[fu][1], "notas": FUENTES[fu][2],
+                          "sistema_control": SISTEMA_CONTROL[ln][0], "confianza_sistema": SISTEMA_CONTROL[ln][1]})
             km[t] += (b - a) / 1000
             if fu != "osm":
                 km_base += (b - a) / 1000
@@ -250,7 +255,8 @@ def main() -> None:
         validacion[ln] = {"osm_km": {k: round(v, 3) for k, v in km.items()}, "oficial_km": oficial,
                           "traza_km": round(pl.longitud / 1000, 3), "km_base": round(km_base, 3)}
 
-    escribir_csv("segmentos.csv", filas, ["linea", "desde_m", "hasta_m", "tipo", "layer_osm", "fuente", "confianza", "notas"])
+    escribir_csv("segmentos.csv", filas, ["linea", "desde_m", "hasta_m", "tipo", "layer_osm", "fuente", "confianza", "notas",
+                                          "sistema_control", "confianza_sistema"])
     out = DATOS / "crudos" / "osm"
     out.mkdir(parents=True, exist_ok=True)
     (out / "vias_metro.geojson").write_text(json.dumps({"type": "FeatureCollection", "features": usadas}, ensure_ascii=False), encoding="utf-8")

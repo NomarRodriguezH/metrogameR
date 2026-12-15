@@ -29,6 +29,12 @@ PARES = [
     ("Jamaica", "L4-02", "L9-06", 211.3, "separación máxima entre puntos de Jamaica en correspondencias.csv"),
 ]
 DESNIVEL_POR_ESCALON_M = 0.17
+# Datos aportados por el dueño (testimonio), que mandan sobre OSM y el provisional.
+VELOCIDAD_CAMINATA_MS = 1.25  # paso normal con escaleras y escaleras eléctricas
+DATOS_DUENO = {
+    ("LA-01", "L9-01"): (5 * 60 * VELOCIDAD_CAMINATA_MS,
+                         "dueño (testimonio, 2026-12-15): unos 5 minutos caminando; convertido a 1.25 m/s"),
+}
 
 
 class Grafo(osmium.SimpleHandler):
@@ -110,7 +116,12 @@ def main() -> None:
                     resultado = (largo, r[1], da, db)
                 else:
                     nota = nota + f"; OSM dio {largo:.0f} m con {r[1]:.0f} m de escaleras entre niveles distintos (red de calle, no el pasillo interior)"
-        if resultado:
+        if (o, d) in DATOS_DUENO:
+            largo, fuente = DATOS_DUENO[(o, d)]
+            fila.update({"longitud_recorrido_m": f"{largo:.0f}", "tramo_escaleras_m": "",
+                         "fuente": fuente, "confianza": "media",
+                         "notas": "OSM no modela el pasillo interior; los andenes están a 30–40 m en planta, así que el recorrido incluye el desnivel subterráneo → elevado"})
+        elif resultado:
             largo, en_escalera, da, db = resultado
             fila.update({"longitud_recorrido_m": f"{largo:.0f}", "tramo_escaleras_m": f"{en_escalera:.0f}",
                          "fuente": "OSM: camino más corto en la red peatonal (BBBike MexicoCity, ODbL)",

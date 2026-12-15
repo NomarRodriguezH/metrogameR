@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """Regenera toda la evidencia de una entrega: planos de la red y capturas de escena.
 
-Uso: python3 tools/evidencia/todo.py [NN]
+Uso: python3 tools/evidencia/todo.py [NN]   (sin NN: todas las escenas con cámaras)
 - Planos: red completa, recorte de la rebanada, vista de ciudad y perfiles verticales.
 - Escena: lune run tools/escena/construir NN y capturas con las cámaras camaras-NN.json.
 """
@@ -28,11 +28,14 @@ def main():
     correr(sys.executable, "-I", EV / "perfiles.py", "--salida", MAPA / "perfiles.svg")
     for nombre in ("red", "rebanada", "vista-ciudad", "perfiles"):
         correr("node", EV / "svg_a_png.js", MAPA / f"{nombre}.svg", MAPA / f"{nombre}.png")
-    camaras = EV / f"camaras-{nn}.json"
-    if camaras.exists():
-        correr("lune", "run", "tools/escena/construir", nn)
-        correr("node", EV / "capturar.js", RAIZ / "evidencia" / "escena" / f"escena-{nn}.json", camaras,
-               RAIZ / "evidencia" / f"fase-{nn}")
+    # Todas las escenas que tienen cámaras definidas (camaras-NN.json), o solo la pedida.
+    fases = [nn] if len(sys.argv) > 1 else sorted(p.stem.split("-")[1] for p in EV.glob("camaras-*.json"))
+    for fase in fases:
+        camaras = EV / f"camaras-{fase}.json"
+        if camaras.exists():
+            correr("lune", "run", "tools/escena/construir", fase)
+            correr("node", EV / "capturar.js", RAIZ / "evidencia" / "escena" / f"escena-{fase}.json", camaras,
+                   RAIZ / "evidencia" / f"fase-{fase}")
 
 
 if __name__ == "__main__":

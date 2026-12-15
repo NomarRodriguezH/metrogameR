@@ -20,7 +20,18 @@ for herramienta in "${!VERSIONES[@]}"; do
 done
 if [ ${#faltan[@]} -gt 0 ]; then
   echo "compilando: ${faltan[*]} (puede tardar varios minutos)"
-  cargo install "${faltan[@]}" --locked --root "$DESTINO"
+  for h in "${faltan[@]}"; do
+    if [[ "$h" == stylua@* ]]; then
+      # StyLua de crates.io solo trae Lua 5.1 por defecto: hace falta la sintaxis de Luau.
+      cargo install "$h" --locked --root "$DESTINO" --features luau
+    else
+      cargo install "$h" --locked --root "$DESTINO"
+    fi
+  done
+fi
+# StyLua debe aceptar Luau; si no, recompilar con la característica luau.
+if ! stylua --help 2>/dev/null | grep -q -i luau; then
+  cargo install stylua@${VERSIONES[stylua]} --locked --root "$DESTINO" --features luau --force
 fi
 
 # Python

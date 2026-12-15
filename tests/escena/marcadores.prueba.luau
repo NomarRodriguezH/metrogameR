@@ -1,0 +1,30 @@
+-- N3: escena de marcadores de la Fase 02 fuera del motor.
+return function(t)
+    local mundo = t.Cargador.nuevo(".")
+    local ws = mundo.juego:GetService("Workspace")
+    local m = mundo.modulo("ServerScriptService.Servidor.Generacion.Marcadores").generar(ws)
+    local Config = mundo.modulo("ReplicatedStorage.Compartido.Config")
+
+    t.probar("cinco líneas y dos portales", function()
+        for _, ln in { "A", "9", "4", "7", "B" } do
+            t.esperar(m:FindFirstChild("Linea_" .. ln) ~= nil).verdadero()
+        end
+        t.esperar(m:FindFirstChild("Portal_A") ~= nil).verdadero()
+        t.esperar(m:FindFirstChild("Portal_9") ~= nil).verdadero()
+    end)
+    t.probar("andenes de 150 m a escala de avatar en su estación", function()
+        local caja = m.Linea_A:FindFirstChild("Estacion_LA-02")
+        t.esperar(caja.Size.Z).cerca(150 / Config.v.MetrosPorStud, 0.01)
+        t.esperar(caja:GetAttribute("Estacion")).igual("LA-02")
+    end)
+    t.probar("Pantitlán A bajo tierra y Pantitlán 9 elevado", function()
+        local pa = m.Linea_A:FindFirstChild("Estacion_LA-01")
+        local p9 = m.Linea_9:FindFirstChild("Estacion_L9-01")
+        t.esperar(pa.CFrame.Position.Y < 0).verdadero()
+        t.esperar(p9.CFrame.Position.Y > 25).verdadero()
+    end)
+    t.probar("instancias de la escena dentro de lo razonable", function()
+        local n = #m:GetDescendants()
+        t.esperar(n > 500 and n < 20000).verdadero()
+    end)
+end

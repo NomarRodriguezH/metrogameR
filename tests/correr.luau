@@ -10,14 +10,14 @@ local Prueba = require("./arnes/Prueba")
 
 local archivos = {}
 local function buscar(dir)
-	for _, n in fs.readDir(dir) do
-		local ruta = dir .. "/" .. n
-		if fs.isDir(ruta) then
-			buscar(ruta)
-		elseif n:sub(-#".prueba.luau") == ".prueba.luau" then
-			table.insert(archivos, ruta)
-		end
-	end
+    for _, n in fs.readDir(dir) do
+        local ruta = dir .. "/" .. n
+        if fs.isDir(ruta) then
+            buscar(ruta)
+        elseif n:sub(-#".prueba.luau") == ".prueba.luau" then
+            table.insert(archivos, ruta)
+        end
+    end
 end
 buscar("tests")
 table.sort(archivos)
@@ -27,14 +27,14 @@ t.Cargador = Cargador
 t.roblox = roblox
 t.fs = fs
 for _, ruta in archivos do
-	t.archivo = ruta:gsub("^tests/", "")
-	local ok, err = pcall(function()
-		local f = luau.load(fs.readFile(ruta), { debugName = ruta })
-		f()(t)
-	end)
-	if not ok then
-		table.insert(t.resultados, { nombre = t.archivo .. " · carga", ok = false, error = err })
-	end
+    t.archivo = ruta:gsub("^tests/", "")
+    local ok, err = pcall(function()
+        local f = luau.load(fs.readFile(ruta), { debugName = ruta })
+        f()(t)
+    end)
+    if not ok then
+        table.insert(t.resultados, { nombre = t.archivo .. " · carga", ok = false, error = err })
+    end
 end
 
 local fallas = Prueba.reportar(t.resultados)

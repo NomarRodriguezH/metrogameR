@@ -1,112 +1,112 @@
-linea,desde_m,hasta_m,tipo,layer_osm,fuente,confianza,notas
-1,0,7670,tunel,-1,"OSM (BBBike MexicoCity, ODbL)",media,
-1,7670,15390,tunel,,base: tipo de las estaciones del tramo,baja,OSM sin datos en el tramo
-1,15390,15460,tunel,-1,"OSM (BBBike MexicoCity, ODbL)",media,
-1,15460,16669,tunel,,base: tipo de las estaciones del tramo,baja,OSM sin datos en el tramo
-2,0,11840,tunel,0,"OSM (BBBike MexicoCity, ODbL)",media,
-2,11840,13610,superficie,0,"OSM (BBBike MexicoCity, ODbL)",media,
-2,13610,18850,superficie,1,base: tipo de las estaciones del tramo,baja,OSM contradice la cifra oficial y el tipo de las estaciones; se usa la base
-2,18850,19190,superficie,0,"OSM (BBBike MexicoCity, ODbL)",media,
-2,19190,19370,cubierta,0,"OSM (BBBike MexicoCity, ODbL)",media,
-2,19370,20340,superficie,0,"OSM (BBBike MexicoCity, ODbL)",media,
-2,20340,20660,cubierta,0,"OSM (BBBike MexicoCity, ODbL)",media,
-2,20660,20789,superficie,0,"OSM (BBBike MexicoCity, ODbL)",media,
-3,0,2440,superficie,-1,base: tipo de las estaciones del tramo,baja,OSM contradice la cifra oficial y el tipo de las estaciones; se usa la base
-3,2440,20040,tunel,-4,"OSM (BBBike MexicoCity, ODbL)",media,
-3,20040,20350,tunel,,base: tipo de las estaciones del tramo,baja,OSM sin datos en el tramo
-3,20350,21000,tunel,-4,"OSM (BBBike MexicoCity, ODbL)",media,
-3,21000,21240,trinchera,0,"OSM (BBBike MexicoCity, ODbL)",media,
-3,21240,21341,superficie,1,base: tipo de las estaciones del tramo,baja,OSM contradice la cifra oficial y el tipo de las estaciones; se usa la base
-4,0,9402,elevado,1,"OSM (BBBike MexicoCity, ODbL)",media,
-5,0,80,cubierta,0,"OSM (BBBike MexicoCity, ODbL)",media,
-5,80,640,superficie,0,"OSM (BBBike MexicoCity, ODbL)",media,
-5,640,810,trinchera,0,"OSM (BBBike MexicoCity, ODbL)",media,
-5,810,1060,superficie,-1,base: tipo de las estaciones del tramo,baja,OSM contradice la cifra oficial y el tipo de las estaciones; se usa la base
-5,1060,1270,superficie,0,"OSM (BBBike MexicoCity, ODbL)",media,
-5,1270,1430,cubierta,0,"OSM (BBBike MexicoCity, ODbL)",media,
-5,1430,2480,superficie,0,"OSM (BBBike MexicoCity, ODbL)",media,
-5,2480,2680,cubierta,0,"OSM (BBBike MexicoCity, ODbL)",media,
-5,2680,2810,trinchera,0,"OSM (BBBike MexicoCity, ODbL)",media,
-5,2810,2880,superficie,-1,base: tipo de las estaciones del tramo,baja,OSM contradice la cifra oficial y el tipo de las estaciones; se usa la base
-5,2880,2990,trinchera,0,"OSM (BBBike MexicoCity, ODbL)",media,
-5,2990,3440,superficie,0,"OSM (BBBike MexicoCity, ODbL)",media,
-5,3440,3610,superficie,0,base: tipo de las estaciones del tramo,baja,OSM contradice la cifra oficial y el tipo de las estaciones; se usa la base
-5,3610,3790,cubierta,0,"OSM (BBBike MexicoCity, ODbL)",media,
-5,3790,4030,superficie,0,"OSM (BBBike MexicoCity, ODbL)",media,
-5,4030,4140,trinchera,0,"OSM (BBBike MexicoCity, ODbL)",media,
-5,4140,6000,tunel,-1,"OSM (BBBike MexicoCity, ODbL)",media,
-5,6000,6140,trinchera,0,"OSM (BBBike MexicoCity, ODbL)",media,
-5,6140,6610,superficie,0,"OSM (BBBike MexicoCity, ODbL)",media,
-5,6610,6770,cubierta,0,"OSM (BBBike MexicoCity, ODbL)",media,
-5,6770,7180,superficie,0,"OSM (BBBike MexicoCity, ODbL)",media,
-5,7180,7300,superficie,-1,base: tipo de las estaciones del tramo,baja,OSM contradice la cifra oficial y el tipo de las estaciones; se usa la base
-5,7300,7560,superficie,0,"OSM (BBBike MexicoCity, ODbL)",media,
-5,7560,7750,cubierta,0,"OSM (BBBike MexicoCity, ODbL)",media,
-5,7750,8570,superficie,0,"OSM (BBBike MexicoCity, ODbL)",media,
-5,8570,8750,cubierta,0,"OSM (BBBike MexicoCity, ODbL)",media,
-5,8750,9890,superficie,0,"OSM (BBBike MexicoCity, ODbL)",media,
-5,9890,10850,cubierta,0,"OSM (BBBike MexicoCity, ODbL)",media,
-5,10850,10940,trinchera,0,"OSM (BBBike MexicoCity, ODbL)",media,
-5,10940,14010,tunel,-2,"OSM (BBBike MexicoCity, ODbL)",media,
-5,14010,14190,trinchera,0,"OSM (BBBike MexicoCity, ODbL)",media,
-5,14190,14400,superficie,0,"OSM (BBBike MexicoCity, ODbL)",media,
-5,14400,14477,cubierta,0,"OSM (BBBike MexicoCity, ODbL)",media,
-6,0,4120,tunel,-2,"OSM (BBBike MexicoCity, ODbL)",media,
-6,4120,4470,tunel,,base: tipo de las estaciones del tramo,baja,OSM sin datos en el tramo
-6,4470,11310,tunel,-2,"OSM (BBBike MexicoCity, ODbL)",media,
-6,11310,11398,tunel,,base: tipo de las estaciones del tramo,baja,OSM sin datos en el tramo
-7,0,6050,tunel,-4,"OSM (BBBike MexicoCity, ODbL)",media,
-7,6050,6520,tunel,,base: tipo de las estaciones del tramo,baja,OSM sin datos en el tramo
-7,6520,10390,tunel,-4,"OSM (BBBike MexicoCity, ODbL)",media,
-7,10390,11100,tunel,,base: tipo de las estaciones del tramo,baja,OSM sin datos en el tramo
-7,11100,17082,tunel,-4,"OSM (BBBike MexicoCity, ODbL)",media,
-8,0,7450,tunel,-3,"OSM (BBBike MexicoCity, ODbL)",media,
-8,7450,11070,superficie,1,base: tipo de las estaciones del tramo,baja,OSM contradice la cifra oficial y el tipo de las estaciones; se usa la base
-8,11070,17210,tunel,-1,"OSM (BBBike MexicoCity, ODbL)",media,
-8,17210,17748,superficie,1,base: tipo de las estaciones del tramo,baja,OSM contradice la cifra oficial y el tipo de las estaciones; se usa la base
-9,0,4090,elevado,1,"OSM (BBBike MexicoCity, ODbL)",media,
-9,4090,4260,elevado,0,base: tipo de las estaciones del tramo,baja,OSM contradice la cifra oficial y el tipo de las estaciones; se usa la base
-9,4260,10680,tunel,-2,"OSM (BBBike MexicoCity, ODbL)",media,
-9,10680,12935,tunel,,base: tipo de las estaciones del tramo,baja,OSM sin datos en el tramo
-A,0,60,tunel,,base: tipo de las estaciones del tramo,baja,OSM sin datos en el tramo
-A,60,1120,tunel,-1,"OSM (BBBike MexicoCity, ODbL)",media,
-A,1120,1260,trinchera,0,"OSM (BBBike MexicoCity, ODbL)",media,
-A,1260,9920,superficie,0,"OSM (BBBike MexicoCity, ODbL)",media,
-A,9920,10010,trinchera,0,"OSM (BBBike MexicoCity, ODbL)",media,
-A,10010,10520,superficie,-1,base: tipo de las estaciones del tramo,baja,OSM contradice la cifra oficial y el tipo de las estaciones; se usa la base
-A,10520,10670,trinchera,0,"OSM (BBBike MexicoCity, ODbL)",media,
-A,10670,14000,superficie,0,"OSM (BBBike MexicoCity, ODbL)",media,
-A,14000,14886,superficie,,base: tipo de las estaciones del tramo,baja,OSM sin datos en el tramo
-B,0,60,tunel,,base: tipo de las estaciones del tramo,baja,OSM sin datos en el tramo
-B,60,4440,tunel,-4,"OSM (BBBike MexicoCity, ODbL)",media,
-B,4440,4510,trinchera,0,"OSM (BBBike MexicoCity, ODbL)",media,
-B,4510,4570,cubierta,0,"OSM (BBBike MexicoCity, ODbL)",media,
-B,4570,8600,elevado,2,"OSM (BBBike MexicoCity, ODbL)",media,
-B,8600,9050,superficie,0,"OSM (BBBike MexicoCity, ODbL)",media,
-B,9050,9220,cubierta,0,"OSM (BBBike MexicoCity, ODbL)",media,
-B,9220,10370,superficie,0,"OSM (BBBike MexicoCity, ODbL)",media,
-B,10370,10540,cubierta,0,"OSM (BBBike MexicoCity, ODbL)",media,
-B,10540,11320,superficie,0,"OSM (BBBike MexicoCity, ODbL)",media,
-B,11320,11460,cubierta,0,"OSM (BBBike MexicoCity, ODbL)",media,
-B,11460,12080,superficie,0,"OSM (BBBike MexicoCity, ODbL)",media,
-B,12080,12390,elevado,1,"OSM (BBBike MexicoCity, ODbL)",media,
-B,12390,12790,superficie,0,"OSM (BBBike MexicoCity, ODbL)",media,
-B,12790,12960,cubierta,0,"OSM (BBBike MexicoCity, ODbL)",media,
-B,12960,14340,superficie,0,"OSM (BBBike MexicoCity, ODbL)",media,
-B,14340,14510,cubierta,0,"OSM (BBBike MexicoCity, ODbL)",media,
-B,14510,14930,superficie,0,"OSM (BBBike MexicoCity, ODbL)",media,
-B,14930,15120,cubierta,0,"OSM (BBBike MexicoCity, ODbL)",media,
-B,15120,16240,superficie,0,"OSM (BBBike MexicoCity, ODbL)",media,
-B,16240,16410,cubierta,0,"OSM (BBBike MexicoCity, ODbL)",media,
-B,16410,17880,superficie,0,"OSM (BBBike MexicoCity, ODbL)",media,
-B,17880,18050,cubierta,0,"OSM (BBBike MexicoCity, ODbL)",media,
-B,18050,18630,superficie,0,"OSM (BBBike MexicoCity, ODbL)",media,
-B,18630,18800,cubierta,0,"OSM (BBBike MexicoCity, ODbL)",media,
-B,18800,19490,superficie,0,"OSM (BBBike MexicoCity, ODbL)",media,
-B,19490,19660,cubierta,0,"OSM (BBBike MexicoCity, ODbL)",media,
-B,19660,20220,superficie,0,"OSM (BBBike MexicoCity, ODbL)",media,
-B,20220,20300,superficie,,base: tipo de las estaciones del tramo,baja,OSM sin datos en el tramo
-12,0,10020,tunel,-1,"OSM (BBBike MexicoCity, ODbL)",media,
-12,10020,17530,elevado,2,"OSM (BBBike MexicoCity, ODbL)",media,
-12,17530,21940,elevado,,base: tipo de las estaciones del tramo,baja,OSM sin datos en el tramo
-12,21940,24026,superficie,,base: tipo de las estaciones del tramo,baja,OSM sin datos en el tramo
+linea,desde_m,hasta_m,tipo,layer_osm,fuente,confianza,notas,sistema_control,confianza_sistema
+1,0,7670,tunel,-1,"OSM (BBBike MexicoCity, ODbL)",media,,CBTC_SIEMENS,A
+1,7670,15390,tunel,,base: tipo de las estaciones del tramo,baja,OSM sin datos en el tramo,CBTC_SIEMENS,A
+1,15390,15460,tunel,-1,"OSM (BBBike MexicoCity, ODbL)",media,,CBTC_SIEMENS,A
+1,15460,16669,tunel,,base: tipo de las estaciones del tramo,baja,OSM sin datos en el tramo,CBTC_SIEMENS,A
+2,0,11840,tunel,0,"OSM (BBBike MexicoCity, ODbL)",media,,PA135,A
+2,11840,13610,superficie,0,"OSM (BBBike MexicoCity, ODbL)",media,,PA135,A
+2,13610,18850,superficie,1,base: tipo de las estaciones del tramo,baja,OSM contradice la cifra oficial y el tipo de las estaciones; se usa la base,PA135,A
+2,18850,19190,superficie,0,"OSM (BBBike MexicoCity, ODbL)",media,,PA135,A
+2,19190,19370,cubierta,0,"OSM (BBBike MexicoCity, ODbL)",media,,PA135,A
+2,19370,20340,superficie,0,"OSM (BBBike MexicoCity, ODbL)",media,,PA135,A
+2,20340,20660,cubierta,0,"OSM (BBBike MexicoCity, ODbL)",media,,PA135,A
+2,20660,20789,superficie,0,"OSM (BBBike MexicoCity, ODbL)",media,,PA135,A
+3,0,2440,superficie,-1,base: tipo de las estaciones del tramo,baja,OSM contradice la cifra oficial y el tipo de las estaciones; se usa la base,PA135,A
+3,2440,20040,tunel,-4,"OSM (BBBike MexicoCity, ODbL)",media,,PA135,A
+3,20040,20350,tunel,,base: tipo de las estaciones del tramo,baja,OSM sin datos en el tramo,PA135,A
+3,20350,21000,tunel,-4,"OSM (BBBike MexicoCity, ODbL)",media,,PA135,A
+3,21000,21240,trinchera,0,"OSM (BBBike MexicoCity, ODbL)",media,,PA135,A
+3,21240,21341,superficie,1,base: tipo de las estaciones del tramo,baja,OSM contradice la cifra oficial y el tipo de las estaciones; se usa la base,PA135,A
+4,0,9402,elevado,1,"OSM (BBBike MexicoCity, ODbL)",media,,PA135,A
+5,0,80,cubierta,0,"OSM (BBBike MexicoCity, ODbL)",media,,PA135,A
+5,80,640,superficie,0,"OSM (BBBike MexicoCity, ODbL)",media,,PA135,A
+5,640,810,trinchera,0,"OSM (BBBike MexicoCity, ODbL)",media,,PA135,A
+5,810,1060,superficie,-1,base: tipo de las estaciones del tramo,baja,OSM contradice la cifra oficial y el tipo de las estaciones; se usa la base,PA135,A
+5,1060,1270,superficie,0,"OSM (BBBike MexicoCity, ODbL)",media,,PA135,A
+5,1270,1430,cubierta,0,"OSM (BBBike MexicoCity, ODbL)",media,,PA135,A
+5,1430,2480,superficie,0,"OSM (BBBike MexicoCity, ODbL)",media,,PA135,A
+5,2480,2680,cubierta,0,"OSM (BBBike MexicoCity, ODbL)",media,,PA135,A
+5,2680,2810,trinchera,0,"OSM (BBBike MexicoCity, ODbL)",media,,PA135,A
+5,2810,2880,superficie,-1,base: tipo de las estaciones del tramo,baja,OSM contradice la cifra oficial y el tipo de las estaciones; se usa la base,PA135,A
+5,2880,2990,trinchera,0,"OSM (BBBike MexicoCity, ODbL)",media,,PA135,A
+5,2990,3440,superficie,0,"OSM (BBBike MexicoCity, ODbL)",media,,PA135,A
+5,3440,3610,superficie,0,base: tipo de las estaciones del tramo,baja,OSM contradice la cifra oficial y el tipo de las estaciones; se usa la base,PA135,A
+5,3610,3790,cubierta,0,"OSM (BBBike MexicoCity, ODbL)",media,,PA135,A
+5,3790,4030,superficie,0,"OSM (BBBike MexicoCity, ODbL)",media,,PA135,A
+5,4030,4140,trinchera,0,"OSM (BBBike MexicoCity, ODbL)",media,,PA135,A
+5,4140,6000,tunel,-1,"OSM (BBBike MexicoCity, ODbL)",media,,PA135,A
+5,6000,6140,trinchera,0,"OSM (BBBike MexicoCity, ODbL)",media,,PA135,A
+5,6140,6610,superficie,0,"OSM (BBBike MexicoCity, ODbL)",media,,PA135,A
+5,6610,6770,cubierta,0,"OSM (BBBike MexicoCity, ODbL)",media,,PA135,A
+5,6770,7180,superficie,0,"OSM (BBBike MexicoCity, ODbL)",media,,PA135,A
+5,7180,7300,superficie,-1,base: tipo de las estaciones del tramo,baja,OSM contradice la cifra oficial y el tipo de las estaciones; se usa la base,PA135,A
+5,7300,7560,superficie,0,"OSM (BBBike MexicoCity, ODbL)",media,,PA135,A
+5,7560,7750,cubierta,0,"OSM (BBBike MexicoCity, ODbL)",media,,PA135,A
+5,7750,8570,superficie,0,"OSM (BBBike MexicoCity, ODbL)",media,,PA135,A
+5,8570,8750,cubierta,0,"OSM (BBBike MexicoCity, ODbL)",media,,PA135,A
+5,8750,9890,superficie,0,"OSM (BBBike MexicoCity, ODbL)",media,,PA135,A
+5,9890,10850,cubierta,0,"OSM (BBBike MexicoCity, ODbL)",media,,PA135,A
+5,10850,10940,trinchera,0,"OSM (BBBike MexicoCity, ODbL)",media,,PA135,A
+5,10940,14010,tunel,-2,"OSM (BBBike MexicoCity, ODbL)",media,,PA135,A
+5,14010,14190,trinchera,0,"OSM (BBBike MexicoCity, ODbL)",media,,PA135,A
+5,14190,14400,superficie,0,"OSM (BBBike MexicoCity, ODbL)",media,,PA135,A
+5,14400,14477,cubierta,0,"OSM (BBBike MexicoCity, ODbL)",media,,PA135,A
+6,0,4120,tunel,-2,"OSM (BBBike MexicoCity, ODbL)",media,,PA135,A
+6,4120,4470,tunel,,base: tipo de las estaciones del tramo,baja,OSM sin datos en el tramo,PA135,A
+6,4470,11310,tunel,-2,"OSM (BBBike MexicoCity, ODbL)",media,,PA135,A
+6,11310,11398,tunel,,base: tipo de las estaciones del tramo,baja,OSM sin datos en el tramo,PA135,A
+7,0,6050,tunel,-4,"OSM (BBBike MexicoCity, ODbL)",media,,PA135,A
+7,6050,6520,tunel,,base: tipo de las estaciones del tramo,baja,OSM sin datos en el tramo,PA135,A
+7,6520,10390,tunel,-4,"OSM (BBBike MexicoCity, ODbL)",media,,PA135,A
+7,10390,11100,tunel,,base: tipo de las estaciones del tramo,baja,OSM sin datos en el tramo,PA135,A
+7,11100,17082,tunel,-4,"OSM (BBBike MexicoCity, ODbL)",media,,PA135,A
+8,0,7450,tunel,-3,"OSM (BBBike MexicoCity, ODbL)",media,,SACEM,M
+8,7450,11070,superficie,1,base: tipo de las estaciones del tramo,baja,OSM contradice la cifra oficial y el tipo de las estaciones; se usa la base,SACEM,M
+8,11070,17210,tunel,-1,"OSM (BBBike MexicoCity, ODbL)",media,,SACEM,M
+8,17210,17748,superficie,1,base: tipo de las estaciones del tramo,baja,OSM contradice la cifra oficial y el tipo de las estaciones; se usa la base,SACEM,M
+9,0,4090,elevado,1,"OSM (BBBike MexicoCity, ODbL)",media,,PA135,A
+9,4090,4260,elevado,0,base: tipo de las estaciones del tramo,baja,OSM contradice la cifra oficial y el tipo de las estaciones; se usa la base,PA135,A
+9,4260,10680,tunel,-2,"OSM (BBBike MexicoCity, ODbL)",media,,PA135,A
+9,10680,12935,tunel,,base: tipo de las estaciones del tramo,baja,OSM sin datos en el tramo,PA135,A
+A,0,60,tunel,,base: tipo de las estaciones del tramo,baja,OSM sin datos en el tramo,SACEM,A
+A,60,1120,tunel,-1,"OSM (BBBike MexicoCity, ODbL)",media,,SACEM,A
+A,1120,1260,trinchera,0,"OSM (BBBike MexicoCity, ODbL)",media,,SACEM,A
+A,1260,9920,superficie,0,"OSM (BBBike MexicoCity, ODbL)",media,,SACEM,A
+A,9920,10010,trinchera,0,"OSM (BBBike MexicoCity, ODbL)",media,,SACEM,A
+A,10010,10520,superficie,-1,base: tipo de las estaciones del tramo,baja,OSM contradice la cifra oficial y el tipo de las estaciones; se usa la base,SACEM,A
+A,10520,10670,trinchera,0,"OSM (BBBike MexicoCity, ODbL)",media,,SACEM,A
+A,10670,14000,superficie,0,"OSM (BBBike MexicoCity, ODbL)",media,,SACEM,A
+A,14000,14886,superficie,,base: tipo de las estaciones del tramo,baja,OSM sin datos en el tramo,SACEM,A
+B,0,60,tunel,,base: tipo de las estaciones del tramo,baja,OSM sin datos en el tramo,SACEM,M
+B,60,4440,tunel,-4,"OSM (BBBike MexicoCity, ODbL)",media,,SACEM,M
+B,4440,4510,trinchera,0,"OSM (BBBike MexicoCity, ODbL)",media,,SACEM,M
+B,4510,4570,cubierta,0,"OSM (BBBike MexicoCity, ODbL)",media,,SACEM,M
+B,4570,8600,elevado,2,"OSM (BBBike MexicoCity, ODbL)",media,,SACEM,M
+B,8600,9050,superficie,0,"OSM (BBBike MexicoCity, ODbL)",media,,SACEM,M
+B,9050,9220,cubierta,0,"OSM (BBBike MexicoCity, ODbL)",media,,SACEM,M
+B,9220,10370,superficie,0,"OSM (BBBike MexicoCity, ODbL)",media,,SACEM,M
+B,10370,10540,cubierta,0,"OSM (BBBike MexicoCity, ODbL)",media,,SACEM,M
+B,10540,11320,superficie,0,"OSM (BBBike MexicoCity, ODbL)",media,,SACEM,M
+B,11320,11460,cubierta,0,"OSM (BBBike MexicoCity, ODbL)",media,,SACEM,M
+B,11460,12080,superficie,0,"OSM (BBBike MexicoCity, ODbL)",media,,SACEM,M
+B,12080,12390,elevado,1,"OSM (BBBike MexicoCity, ODbL)",media,,SACEM,M
+B,12390,12790,superficie,0,"OSM (BBBike MexicoCity, ODbL)",media,,SACEM,M
+B,12790,12960,cubierta,0,"OSM (BBBike MexicoCity, ODbL)",media,,SACEM,M
+B,12960,14340,superficie,0,"OSM (BBBike MexicoCity, ODbL)",media,,SACEM,M
+B,14340,14510,cubierta,0,"OSM (BBBike MexicoCity, ODbL)",media,,SACEM,M
+B,14510,14930,superficie,0,"OSM (BBBike MexicoCity, ODbL)",media,,SACEM,M
+B,14930,15120,cubierta,0,"OSM (BBBike MexicoCity, ODbL)",media,,SACEM,M
+B,15120,16240,superficie,0,"OSM (BBBike MexicoCity, ODbL)",media,,SACEM,M
+B,16240,16410,cubierta,0,"OSM (BBBike MexicoCity, ODbL)",media,,SACEM,M
+B,16410,17880,superficie,0,"OSM (BBBike MexicoCity, ODbL)",media,,SACEM,M
+B,17880,18050,cubierta,0,"OSM (BBBike MexicoCity, ODbL)",media,,SACEM,M
+B,18050,18630,superficie,0,"OSM (BBBike MexicoCity, ODbL)",media,,SACEM,M
+B,18630,18800,cubierta,0,"OSM (BBBike MexicoCity, ODbL)",media,,SACEM,M
+B,18800,19490,superficie,0,"OSM (BBBike MexicoCity, ODbL)",media,,SACEM,M
+B,19490,19660,cubierta,0,"OSM (BBBike MexicoCity, ODbL)",media,,SACEM,M
+B,19660,20220,superficie,0,"OSM (BBBike MexicoCity, ODbL)",media,,SACEM,M
+B,20220,20300,superficie,,base: tipo de las estaciones del tramo,baja,OSM sin datos en el tramo,SACEM,M
+12,0,10020,tunel,-1,"OSM (BBBike MexicoCity, ODbL)",media,,CBTC_ALSTOM,A
+12,10020,17530,elevado,2,"OSM (BBBike MexicoCity, ODbL)",media,,CBTC_ALSTOM,A
+12,17530,21940,elevado,,base: tipo de las estaciones del tramo,baja,OSM sin datos en el tramo,CBTC_ALSTOM,A
+12,21940,24026,superficie,,base: tipo de las estaciones del tramo,baja,OSM sin datos en el tramo,CBTC_ALSTOM,A

@@ -1,0 +1,5 @@
+[
+  { "nombre": "fase02-cenital-linea-a", "posicion": [11700, 4200, 5400], "mira": [11700, 0, 4500], "fov": 60, "suelo": 0.45 },
+  { "nombre": "fase02-nodo-pantitlan", "posicion": [11560, 140, 3780], "mira": [11290, -5, 3410], "fov": 65, "suelo": 0.4 },
+  { "nombre": "fase02-rampa-linea-9", "posicion": [4550, 25, 5150], "mira": [4550, 0, 4775], "fov": 75, "suelo": 0.4 }
+]

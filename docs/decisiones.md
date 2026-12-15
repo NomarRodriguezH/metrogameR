@@ -98,3 +98,24 @@ Formato: fecha · decisión · motivo · fuente.
   implausible · `datos/pasillos.csv`.
 - 2026-12-15 · `covered=yes` sobre la vía se interpreta como techo de estación (vista híbrida),
   no como cubierta que tapa el cielo · Uso de la etiqueta en el extracto · `tools/datos/enriquecer.py`.
+- 2026-12-15 · Pasillo Pantitlán A–9 de 375 m · Dato del dueño: unos 5 minutos caminando,
+  convertido a 1.25 m/s; sustituye al provisional de 317 m · `datos/pasillos.csv`.
+- 2026-12-15 · StyLua compilado con la característica `luau` · El StyLua de crates.io sin esa
+  característica solo entiende Lua 5.1 y daba un falso «sin avisos» en las Fases 00 y 01; con la
+  característica, ese código necesitó reformatearse (corregido en la rama de la Fase 02) ·
+  `tools/nube/instalar.sh`.
+- 2026-12-15 · Traza: planta con la geografía comprimida y cadenamiento d reajustado por nudos
+  en las estaciones (cada tramo mide exactamente distancia_traza_m / F) · Así la proporción es
+  exacta por construcción sin deformar la planta · `src/shared/Traza.luau`.
+- 2026-12-15 · Criterio de rumbo continuo: el giro cada 5 m de juego no supera el del radio
+  mínimo configurado, en lugar de «2°» fijos · La curva real de salida de Pantitlán gira 2.2° cada
+  5 m (radio de unos 130 m de juego): es curva, no salto · Prueba N1.
+- 2026-12-15 · Perfil: andenes planos de 150 m de juego (±75·F m reales en la traza), nivel por
+  tipo de segmento, túneles interpolados entre estaciones subterráneas y rampas suaves de largo
+  1.5·Δh/pendiente · Con perfil suave la pendiente máxima es 1.5 veces la media ·
+  `src/shared/Perfil.luau`.
+- 2026-12-15 · El tipo de andén se lee del ADN buscando «lateral» antes que «isla» o «central» ·
+  «dos andenes laterales y dos vías centrales» (Pantitlán A) caía como isla · Prueba N1.
+- 2026-12-15 · Los generadores de escena no tocan servicios; el constructor N3 los llama
+  directamente y el Arranque los usa en Roblox · Lune no implementa eventos ni RunService ·
+  `tools/escena/construir.luau`.

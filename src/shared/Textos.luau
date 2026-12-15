@@ -1,0 +1,147 @@
+--!strict
+-- Todos los textos visibles del juego (requerimientos §11, resolucion-huecos H-38,
+-- conduccion-y-capacitacion.md). Ningún otro módulo escribe cadenas visibles.
+-- Formato: Textos.f(plantilla, { clave = valor }) o, si se repite la misma clave
+-- (por ejemplo «{puntos}»), Textos.f(plantilla, { v1, v2, ... }) en orden de aparición.
+
+local Textos = {
+    -- §11.1 Pantalla inicial y menú de rol
+    inicio = {
+        titulo = "Metro CDMX: Hora Pico",
+        subtitulo = "Rebanada de prueba · Línea A",
+        servicioOperacion = "Servicio en operación",
+        servicioLluvia = "Servicio lento por lluvia",
+        servicioEvento = "Evento en la vía",
+        botonPasajero = "Soy pasajero",
+        botonConductor = "Soy conductor",
+        botonComoJugar = "Cómo jugar",
+        ayudaPasajero = "Acepta una misión, toma el tren correcto y llega antes de la hora límite. Transborda en Pantitlán si tu destino lo pide.",
+        ayudaConductor = "Toma un turno, para alineado en cada estación, abre las puertas del lado del andén y cuida tu calificación.",
+    },
+    -- §11.2 HUD de pasajero
+    pasajero = {
+        mision = "Misión: llega a {destino}",
+        ruta = "{origen} → {destino}",
+        horaLimite = "Hora límite {hora} · quedan {tiempo}",
+        recompensa = "Recompensa {pesos} pesos",
+        siguienteEstacion = "Siguiente estación: {estacion}",
+        direccionIncorrecta = "Vas en dirección contraria. Baja en la siguiente estación y toma el tren hacia {terminal}.",
+        transbordo = "Transborda en Pantitlán hacia Línea {linea}",
+        trenLleno = "Tren lleno. Espera el siguiente o aborda si encuentras espacio.",
+        misionCompletada = "Llegaste a {destino}. +{pesos} pesos",
+        bono = "Bono por llegar temprano: +{pesos} pesos",
+        misionNoCompletada = "Se acabó el tiempo de la misión. Acepta otra desde esta estación.",
+        misionSecundaria = "Objeto perdido: recógelo en {estacion}",
+        entrega = "Entrega el objeto en {estacion}",
+        recogerObjeto = "Recoger objeto",
+        entregarObjeto = "Entregar objeto",
+        sentarse = "Sentarse",
+    },
+    -- §11.3 HUD de conductor
+    conductor = {
+        turno = "Turno Línea A · Dirección {terminal}",
+        siguienteEstacion = "Siguiente estación: {estacion}",
+        velocidad = "{velocidad} km/h",
+        puertasCerradas = "Puertas cerradas",
+        puertasAbiertas = "Puertas abiertas",
+        cerrandoPuertas = "Cerrando puertas",
+        parada = "Para alineado con el andén",
+        paradaCorrecta = "Parada precisa",
+        ladoIncorrecto = "Puertas del lado contrario al andén",
+        abordaje = "Abordando… {cantidad} pasajeros",
+        andenDespejado = "Andén despejado. Puedes cerrar puertas.",
+        senalVerde = "Señal en verde",
+        senalRojo = "Señal en rojo. Espera.",
+        restriccionInundacion = "Velocidad reducida por agua en la vía",
+        objetoEnVias = "Objeto en la vía adelante. Frena antes de la zona marcada.",
+        finTurno = "Turno completado. Calificación {calificacion} · +{pesos} pesos",
+        componentes = "Paradas {puntos} · Puertas {puntos} · Puntualidad {puntos} · Eventos {puntos}",
+    },
+    -- §11.4 Pantallas de andén y anuncios visuales
+    anden = {
+        proximoTren = "Próximo tren dirección {terminal}: {tiempo}",
+        trenLlegando = "Tren llegando. Detrás de la línea amarilla.",
+        correspondencia = "Correspondencia con Línea {linea}",
+        accesoCerrado = "Acceso fuera de la rebanada de prueba",
+        salidaCerrada = "Salida a la calle cerrada en esta prueba",
+        lluvia = "Servicio lento por lluvia en Línea A",
+        restablecimiento = "Servicio restablecido en Línea A",
+        objetoEnVias = "Retraso por objeto en la vía",
+        avisoBarrera = "Permanece dentro de la estación",
+    },
+    -- §11.5 Menú de pruebas (más los de la Fase 02)
+    pruebas = {
+        titulo = "Pruebas de desarrollo",
+        irAuditorio = "Ir a Auditorio · Línea 7",
+        irJamaica = "Ir a Jamaica · Línea 4",
+        irCorredorB = "Ir a corredor Línea B · Ecatepec",
+        volverPantitlan = "Volver a Pantitlán",
+        activarLluvia = "Activar lluvia",
+        activarObjeto = "Activar objeto en vías",
+        cambiarEscala = "Cambiar escala candidata",
+        registrarMedicion = "Registrar medición",
+        irEstacion = "Ir a la estación…",
+        escalaActiva = "Escala candidata activa: F = {factor}",
+        medicionRegistrada = "Medición registrada: {descripcion}",
+    },
+    -- H-38: textos que piden las resoluciones
+    resoluciones = {
+        portalPasajero = "El tren continúa fuera de la rebanada de prueba",
+        llegadaTerminal = "Fin de recorrido. Favor de desabordar.",
+        destinoPantitlan = "Pantitlán",
+        transbordoParcial = "Transbordo completo: aborda el tren de Línea 9 para ganar el bono",
+        creditosNoAfiliado = "Proyecto de fans no afiliado al Sistema de Transporte Colectivo",
+        tropiezo = "¡Frenazo! Sujétate.",
+    },
+    -- Señalización de andén (H-17)
+    senalizacion = {
+        direccion = "Dirección {terminal}",
+    },
+    -- Conducción y capacitación (conduccion-y-capacitacion.md)
+    capacitacion = {
+        aviso = "Este simulador no sustituye la formación del INCADE ni autoriza a operar trenes del STC",
+        autorizacionCMC = "Tren {tren}, autorizado en CMC hasta {estacion}",
+        marchaSeguridad = "Marcha de seguridad: no rebases 35 km/h en recta ni 15 km/h en curva",
+        noSalida = "No salida",
+        hombreMuerto = "Sujeta el manipulador",
+    },
+}
+
+-- Sustituye {clave} por valores con nombre o, si `valores` es una lista, en orden.
+function Textos.f(plantilla: string, valores: { [any]: any }?): string
+    if not valores then
+        return plantilla
+    end
+    local v = valores :: { [any]: any }
+    if #v > 0 then
+        local i = 0
+        return (
+            string.gsub(plantilla, "{(%w+)}", function()
+                i += 1
+                local x = v[i]
+                return if x ~= nil then tostring(x) else nil
+            end)
+        )
+    end
+    return (
+        string.gsub(plantilla, "{(%w+)}", function(clave)
+            local x = v[clave]
+            return if x ~= nil then tostring(x) else nil
+        end)
+    )
+end
+
+-- Lista plana de todos los textos (para pruebas).
+function Textos.todos(): { string }
+    local lista = {}
+    for _, grupo in Textos :: any do
+        if type(grupo) == "table" then
+            for _, texto in grupo do
+                table.insert(lista, texto)
+            end
+        end
+    end
+    return lista
+end
+
+return Textos

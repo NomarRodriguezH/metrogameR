@@ -28,10 +28,16 @@ const sol = new THREE.DirectionalLight(0xffffff, 1.4);
 sol.position.set(300, 800, 200);
 scene.add(sol);
 
-const suelo = new THREE.Mesh(new THREE.PlaneGeometry(40000, 40000), new THREE.MeshLambertMaterial({ color: 0xb9b3a7 }));
-suelo.rotation.x = -Math.PI / 2;
-suelo.position.y = -0.05;
-scene.add(suelo);
+// cam.suelo: opacidad del suelo (1 por defecto; menor para ver lo subterráneo; 0 lo quita).
+const opacidadSuelo = cam.suelo ?? 1;
+if (opacidadSuelo > 0) {
+  const suelo = new THREE.Mesh(new THREE.PlaneGeometry(80000, 80000),
+    new THREE.MeshLambertMaterial({ color: 0xb9b3a7, transparent: opacidadSuelo < 1, opacity: opacidadSuelo, depthWrite: opacidadSuelo >= 1 }));
+  suelo.rotation.x = -Math.PI / 2;
+  suelo.position.y = -0.05;
+  suelo.renderOrder = 1;
+  scene.add(suelo);
+}
 
 for (const p of escena.piezas) {
   let geo;

@@ -1,3 +1,3 @@
 estacion,desde_id,hasta_id,distancia_directa_m,longitud_recorrido_m,tramo_escaleras_m,fuente,confianza,notas
-Pantitlán,LA-01,L9-01,30.3,317,,provisional,baja,"PROVISIONAL: separación máxima entre puntos de Pantitlán en correspondencias.csv (H-24); OSM dio 61 m con 0 m de escaleras entre niveles distintos (red de calle, no el pasillo interior); la red peatonal de OSM no conecta los andenes"
+Pantitlán,LA-01,L9-01,30.3,375,,"dueño (testimonio, 2026-12-15): unos 5 minutos caminando; convertido a 1.25 m/s",media,"OSM no modela el pasillo interior; los andenes están a 30–40 m en planta, así que el recorrido incluye el desnivel subterráneo → elevado"
 Jamaica,L4-02,L9-06,211.2,211,,provisional,baja,PROVISIONAL: separación máxima entre puntos de Jamaica en correspondencias.csv; la red peatonal de OSM no conecta los andenes

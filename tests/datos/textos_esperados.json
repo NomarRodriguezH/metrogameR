@@ -1,0 +1,73 @@
+{
+ "11.1": [
+  "Metro CDMX: Hora Pico",
+  "Rebanada de prueba · Línea A",
+  "Servicio en operación",
+  "Servicio lento por lluvia",
+  "Evento en la vía",
+  "Soy pasajero",
+  "Soy conductor",
+  "Cómo jugar",
+  "Acepta una misión, toma el tren correcto y llega antes de la hora límite. Transborda en Pantitlán si tu destino lo pide.",
+  "Toma un turno, para alineado en cada estación, abre las puertas del lado del andén y cuida tu calificación."
+ ],
+ "11.2": [
+  "Misión: llega a {destino}",
+  "{origen} → {destino}",
+  "Hora límite {hora} · quedan {tiempo}",
+  "Recompensa {pesos} pesos",
+  "Siguiente estación: {estacion}",
+  "Vas en dirección contraria. Baja en la siguiente estación y toma el tren hacia {terminal}.",
+  "Transborda en Pantitlán hacia Línea {linea}",
+  "Tren lleno. Espera el siguiente o aborda si encuentras espacio.",
+  "Llegaste a {destino}. +{pesos} pesos",
+  "Bono por llegar temprano: +{pesos} pesos",
+  "Se acabó el tiempo de la misión. Acepta otra desde esta estación.",
+  "Objeto perdido: recógelo en {estacion}",
+  "Entrega el objeto en {estacion}",
+  "Recoger objeto",
+  "Entregar objeto",
+  "Sentarse"
+ ],
+ "11.3": [
+  "Turno Línea A · Dirección {terminal}",
+  "Siguiente estación: {estacion}",
+  "{velocidad} km/h",
+  "Puertas cerradas",
+  "Puertas abiertas",
+  "Cerrando puertas",
+  "Para alineado con el andén",
+  "Parada precisa",
+  "Puertas del lado contrario al andén",
+  "Abordando… {cantidad} pasajeros",
+  "Andén despejado. Puedes cerrar puertas.",
+  "Señal en verde",
+  "Señal en rojo. Espera.",
+  "Velocidad reducida por agua en la vía",
+  "Objeto en la vía adelante. Frena antes de la zona marcada.",
+  "Turno completado. Calificación {calificacion} · +{pesos} pesos",
+  "Paradas {puntos} · Puertas {puntos} · Puntualidad {puntos} · Eventos {puntos}"
+ ],
+ "11.4": [
+  "Próximo tren dirección {terminal}: {tiempo}",
+  "Tren llegando. Detrás de la línea amarilla.",
+  "Correspondencia con Línea {linea}",
+  "Acceso fuera de la rebanada de prueba",
+  "Salida a la calle cerrada en esta prueba",
+  "Servicio lento por lluvia en Línea A",
+  "Servicio restablecido en Línea A",
+  "Retraso por objeto en la vía",
+  "Permanece dentro de la estación"
+ ],
+ "11.5": [
+  "Pruebas de desarrollo",
+  "Ir a Auditorio · Línea 7",
+  "Ir a Jamaica · Línea 4",
+  "Ir a corredor Línea B · Ecatepec",
+  "Volver a Pantitlán",
+  "Activar lluvia",
+  "Activar objeto en vías",
+  "Cambiar escala candidata",
+  "Registrar medición"
+ ]
+}
