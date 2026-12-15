@@ -335,3 +335,6 @@ Formato: fecha · decisión · motivo · fuente.
   también en la nube. Los archivos de la Fase 09 quedan sin errores; quedan errores previos en
   `DatosRed`, `DatosVialidades`, `Textos`, `Red`, `Horario`, `NPC`, `PoseNPC`, `Modulos`,
   `GeometriaRebanada` y clientes de fases anteriores, que la CI de Windows también verá.
+- 2026-12-15 · **Arillo de hombre muerto activo por defecto en el modo juego** · Es la mecánica
+  central de la conducción; se puede desactivar en Asistencias con tope de calificación de 80
+  (`TopeCalificacionSinArillo`) · `Config.AsistenciasPorDefecto`. **Decisión del dueño.**

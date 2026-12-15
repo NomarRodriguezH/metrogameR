@@ -141,8 +141,8 @@ háptica en celular y el tráfico real de `EstadoConductor`.
 
 - Sensación de conducción del FM-86: palancas en la ficha (curva de tracción) y en las
   asistencias.
-- ¿Arillo activo por defecto en el modo juego? **Recomendación: sí**, con asistencia para
-  desactivarlo (tope de calificación 80). Así quedó.
+- Arillo activo por defecto en el modo juego: **decidido por el dueño (sí)**, con asistencia para
+  desactivarlo (tope de calificación 80).
 
 **Deuda conocida:**
 

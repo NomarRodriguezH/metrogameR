@@ -23,8 +23,8 @@ Lo mantiene el chat maestro. Última actualización: 2026-12-15.
 - **Fase 08 — NPC:** entregada (entrega 12). Espera la verificación en Studio y la opinión del
   dueño sobre el estilo de los NPC. El relieve (H-47) quedó agregado al plan.
 - **Fase 09 — Conductor:** entregada (entrega 13). Espera la verificación en Studio (turnos en PC,
-  celular y control; dos clientes) y las decisiones del dueño sobre la sensación de conducción y
-  el arillo por defecto.
+  celular y control; dos clientes) y la opinión del dueño sobre la sensación de conducción.
+  Decisión del dueño: arillo de hombre muerto activo por defecto en el modo juego.
 
 ## Siguiente
 
@@ -36,7 +36,7 @@ Lo mantiene el chat maestro. Última actualización: 2026-12-15.
 |---|---|---|
 | 1 | Integrar `entrega-13.bundle` (trae 04 a 12) y hacer las verificaciones en Studio de las Fases 00 y 02 a 09 | 2026-12-15 |
 | 2 | Elegir dónde guardar el repositorio sin GitHub desde la nube (GitLab con espejo o artifact privado) | 2026-12-15 |
-| 3 | Sensación de conducción del FM-86 y arillo activo por defecto (recomendado: sí) | 2026-12-15 |
+| 3 | Sensación de conducción del FM-86 (tras probar un turno) | 2026-12-15 |
 | 4 | Aprobar la Fase 09B o la 10 | 2026-12-15 |
 
 ## Cola de verificación en Studio

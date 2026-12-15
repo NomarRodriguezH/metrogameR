@@ -1624,7 +1624,7 @@ local definiciones: { Definicion } = {
         unidad = "",
         rango = nil,
         proposito = "Asistencias del modo juego al empezar: puertas asistidas, arillo activo y guía de parada",
-        nota = "Fase 09 §5; arillo activo por defecto (recomendación al dueño)",
+        nota = "Fase 09 §5; arillo activo por defecto (decisión del dueño, 2026-12-15)",
         estado = "propuesto",
     },
     {
