@@ -253,7 +253,11 @@ RunService.PreSimulation:Connect(function(dt: number)
                 offsetPortal = nil
                 enPortal = false
             elseif anteriores then
-                raiz.CFrame = marcos[k] * anteriores[k]:Inverse() * raiz.CFrame
+                -- Sentado, el Seat ya lo lleva con su soldadura (Fase 07).
+                local humanoide = personaje and personaje:FindFirstChildOfClass("Humanoid")
+                if not (humanoide and humanoide.SeatPart) then
+                    raiz.CFrame = marcos[k] * anteriores[k]:Inverse() * raiz.CFrame
+                end
             end
         end
         if not oculto then

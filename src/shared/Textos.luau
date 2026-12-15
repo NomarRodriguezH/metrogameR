@@ -37,6 +37,26 @@ local Textos = {
         entregarObjeto = "Entregar objeto",
         sentarse = "Sentarse",
     },
+    -- Fase 07: interfaz provisional del pasajero (diseño final en la Fase 17)
+    pasajeroUI = {
+        menuMisiones = "Misiones",
+        aceptar = "Aceptar",
+        abandonar = "Abandonar misión",
+        restantes = "Estaciones restantes: {n}",
+        estacionesSelladas = "Estaciones selladas: {estaciones}",
+        reaparecer = "Reaparecer",
+        cambiarRol = "Cambiar de rol",
+        confirmarCambio = "¿Cerrar la actividad actual y cambiar de rol?",
+        si = "Sí",
+        no = "No",
+        cerrar = "Cerrar",
+        mapa = "Mapa",
+        correr = "Correr",
+        conductorPendiente = "El rol de conductor llega en una fase siguiente de la prueba",
+        sesionDuplicada = "Tu partida se abrió en otro servidor. Vuelve a entrar.",
+        pesos = "{pesos} pesos",
+        objetoRecogido = "Objeto recogido",
+    },
     -- §11.3 HUD de conductor
     conductor = {
         turno = "Turno Línea A · Dirección {terminal}",

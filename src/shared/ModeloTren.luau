@@ -105,12 +105,38 @@ function ModeloTren.nuevo(nombre: string, carros: number?): Tren
                 )
                 -- Asiento longitudinal (caja) contra la pared, dejando libres las puertas.
                 if z1 - z0 > m(1.5) then
-                    parte(
+                    local banca = parte(
                         "Asiento",
                         Vector3.new(m(0.5), m(0.45), z1 - z0 - m(0.3)),
                         CFrame.new(lado * (W / 2 - m(0.37)), piso + m(0.225), (z0 + z1) / 2),
                         COLOR_ASIENTO
                     )
+                    banca:SetAttribute("Lado", lado)
+                    -- Dos lugares por banca (Fase 07 §3.6): Seat desactivado hasta «Sentarse».
+                    for _, s in { -0.25, 0.25 } do
+                        local seat = Instance.new("Seat")
+                        seat.Name = "Lugar"
+                        seat.Anchored = true
+                        seat.CanCollide = false
+                        seat.CanTouch = false
+                        seat.Disabled = true
+                        seat.Transparency = 1
+                        seat.Size = Vector3.new(m(0.5), m(0.1), m(0.6))
+                        local off = CFrame.new(
+                            lado * (W / 2 - m(0.37)),
+                            piso + m(0.5),
+                            (z0 + z1) / 2 + s * (z1 - z0)
+                        ) * CFrame.Angles(
+                            0,
+                            if lado < 0 then -math.pi / 2 else math.pi / 2,
+                            0
+                        )
+                        seat.CFrame = off
+                        seat.Parent = carpeta
+                        table.insert(carro.partes, seat)
+                        table.insert(carro.offsets, off)
+                        table.insert(tren.partes, seat)
+                    end
                 end
             end
             -- Pasamanos a lo largo, sobre los asientos.

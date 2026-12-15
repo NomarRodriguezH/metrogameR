@@ -1,0 +1,51 @@
+{
+  "F": 2,
+  "fecha": "2026-12-15",
+  "misiones": [
+    {
+      "dentro": 1,
+      "destino": "LA-03",
+      "limitePico": 482.99999999999994,
+      "limiteValle": 540,
+      "maximo": 396.59999999962747,
+      "medio": 267.92947368433283,
+      "muestras": 285,
+      "origen": "LA-01",
+      "p95": 396.5000000005002
+    },
+    {
+      "dentro": 1,
+      "destino": "LA-01",
+      "limitePico": 482.99999999999994,
+      "limiteValle": 540,
+      "maximo": 401.0999999997166,
+      "medio": 272.27368421065256,
+      "muestras": 285,
+      "origen": "LA-03",
+      "p95": 401.00000000277214
+    },
+    {
+      "dentro": 1,
+      "destino": "L9-01",
+      "limitePico": 482.99999999999994,
+      "limiteValle": 540,
+      "maximo": 361.6117220875767,
+      "medio": 232.78540629842922,
+      "muestras": 285,
+      "origen": "LA-02",
+      "p95": 361.51172208975913
+    },
+    {
+      "dentro": 1,
+      "destino": "L9-01",
+      "limitePico": 586.5,
+      "limiteValle": 630,
+      "maximo": 441.6117220875767,
+      "medio": 312.7854062985127,
+      "muestras": 285,
+      "origen": "LA-03",
+      "p95": 441.51172209063225
+    }
+  ],
+  "pasilloSegundos": 40.51172208786011
+}

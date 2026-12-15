@@ -252,3 +252,21 @@ Formato: fecha · decisión · motivo · fuente.
 - 2026-12-15 · Comparativas N4 con la foto de la ficha armadas por `comparar.py`; las fotos las baja
   la sesión de Windows a `evidencia/fase-06/referencias/` · La red de la nube no permite
   `upload.wikimedia.org`.
+- 2026-12-15 · Guardado con ProfileStore 1.0.3 (loleris), copiado en `Paquetes/` con su licencia
+  Apache 2.0 · Es el estándar vigente, sucesor de ProfileService, con candado de sesión; el
+  registro de Wally no responde desde la nube, el código sí está en GitHub ·
+  https://devforum.roblox.com/t/profilestore/3190543 · https://github.com/MadStudioRoblox/ProfileStore
+- 2026-12-15 · La lógica de sesión (migración y expulsión por sesión duplicada) vive en
+  `SesionGuardado`, con el almacén inyectado · Se prueba en Lune con un almacén falso que imita a
+  ProfileStore; en el juego se le pasa ProfileStore · `SesionGuardado.luau`.
+- 2026-12-15 · **Hora límite = base + n · por estación + intervalo de la franja** (la espera máxima
+  del tren), por el multiplicador de franja · Con la fórmula de §6.3 sola solo cabían 71–88 % de
+  los viajes en valle; con la espera, el 100 % y el medio usa cerca de la mitad del tiempo (bono
+  posible) · `evidencia/fase-07/tiempos-misiones.md`. **Decisión del dueño** (duración de misión).
+- 2026-12-15 · Transbordo a Línea 9 (H-30): al llegar al andén de la 9 la misión se completa con
+  la mitad del bono y el aviso de H-38; si aborda un tren de la 9 antes de la hora límite recibe la
+  otra mitad · Así el pasillo se premia aunque no haya viaje en la 9 dentro de la rebanada.
+- 2026-12-15 · Estado de la misión en atributos del jugador (el HUD solo los lee) y avisos y
+  resúmenes por EventoJuego · Sin canales nuevos; el cliente nunca decide la misión.
+- 2026-12-15 · Asientos: dos `Seat` por banca en el tren local, desactivados hasta «Sentarse»
+  (ProximityPrompt con E) · Un Seat activo sienta al jugador al rozarlo al caminar.

@@ -12,3 +12,4 @@ Registro por fuente de lo que entra al juego o a la base de datos.
 | Microsoft Global ML Building Footprints | ODbL | Fase 11, si se usa | Sí |
 | INEGI | Términos de libre uso de INEGI | Fase 11, si se usa | Sí, según sus términos |
 | Copernicus DEM | Licencia Copernicus | Fase 11, si se usa | Sí, según su licencia |
+| ProfileStore (loleris, MAD STUDIO) 1.0.3 | Apache 2.0 | Guardado del jugador (Fase 07), `Paquetes/ProfileStore.luau` | No en el juego; se conserva la licencia en `licencias/ProfileStore-LICENSE` |

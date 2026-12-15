@@ -17,18 +17,21 @@ Lo mantiene el chat maestro. Última actualización: 2026-12-15.
   Decisión del dueño: día de 40 minutos.
 - **Fase 06 — Estaciones A y 9:** entregada (entrega 10). Espera la verificación en Studio, las
   fotos de referencia y la opinión del dueño sobre el reconocimiento visual.
+  Decisión del dueño: vía de servicio central en Pantitlán 9.
+- **Fase 07 — Pasajero:** entregada (entrega 11). Espera la verificación en Studio y la decisión
+  del dueño sobre la hora límite con la espera del tren.
 
 ## Siguiente
 
-**Fase 07 — Pasajero.** Necesita la aprobación del dueño.
+**Fase 08 — NPC.** Necesita la aprobación del dueño.
 
 ## Esperando al dueño
 
 | # | Qué | Desde |
 |---|---|---|
-| 1 | Integrar `entrega-10.bundle` (trae 04 a 09) y hacer las verificaciones en Studio de las Fases 00 y 02 a 06 | 2026-12-15 |
+| 1 | Integrar `entrega-11.bundle` (trae 04 a 10) y hacer las verificaciones en Studio de las Fases 00 y 02 a 07 | 2026-12-15 |
 | 2 | Elegir dónde guardar el repositorio sin GitHub desde la nube (GitLab con espejo o artifact privado) | 2026-12-15 |
-| 3 | Aprobar la Fase 07 | 2026-12-15 |
+| 3 | Aprobar la Fase 08 | 2026-12-15 |
 
 ## Cola de verificación en Studio
 
@@ -48,6 +51,7 @@ Vacía.
 | 08 | 2026-12-15 | más `fase/04-motor-tren` | Enviada: Fase 04 |
 | 09 | 2026-12-15 | más `fase/05-servicio-automatico` | Enviada: Fase 05 |
 | 10 | 2026-12-15 | más `fase/06-estaciones-a-y-9` | Enviada: Fase 06 |
+| 11 | 2026-12-15 | más `fase/07-pasajero` | Enviada: Fase 07 |
 
 Última vuelta recibida: ninguna.
 
