@@ -48,4 +48,41 @@ if Config.v.GenerarMarcadores then
     end)
 end
 
-require(script.Parent.Pruebas).iniciar(red, eventoJuego)
+local Pruebas = require(script.Parent.Pruebas)
+
+if Config.v.GenerarEscena03 then
+    -- Fase 03: escena en gris, tren simple y regeneración al cambiar escala o hipótesis.
+    local Escena03 = require(script.Parent.Generacion.Escena03)
+    local TrenSimple = require(script.Parent.TrenSimple)
+    local inicio = os.clock()
+    local actual = Escena03.generar(workspace)
+    print(
+        string.format(
+            "[metrogame] Escena 03 con F = %s, hipótesis %s (%.1f s)",
+            tostring(Escala.factor()),
+            Escala.hipotesis(),
+            os.clock() - inicio
+        )
+    )
+    Escala.cambio(function()
+        actual:Destroy()
+        local t0 = os.clock()
+        actual = Escena03.generar(workspace)
+        print(
+            string.format(
+                "[metrogame] Escena 03 regenerada con F = %s, hipótesis %s (%.1f s)",
+                tostring(Escala.factor()),
+                Escala.hipotesis(),
+                os.clock() - t0
+            )
+        )
+    end)
+    TrenSimple.iniciar(red)
+    Pruebas.alIniciarRecorrido(function()
+        TrenSimple.iniciarRecorridoMedido(function(texto)
+            eventoJuego:FireAllClients({ tipo = "aviso", texto = texto })
+        end)
+    end)
+end
+
+Pruebas.iniciar(red, eventoJuego)

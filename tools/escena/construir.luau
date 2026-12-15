@@ -16,12 +16,25 @@ local ws = mundo.juego:GetService("Workspace")
 local GENERADORES = {
     ["00"] = "ServerScriptService.Servidor.Generacion.GeneradorPrueba",
     ["02"] = "ServerScriptService.Servidor.Generacion.Marcadores",
+    ["03"] = "ServerScriptService.Servidor.Generacion.Escena03",
 }
 local ruta = GENERADORES[nn]
 if not ruta then
     error("construir: no hay generador para la fase " .. nn)
 end
-mundo.modulo(ruta).generar(ws)
+local sufijo = nn
+local camaras = nil
+if nn == "03" then
+    -- Variante: escala F e hipótesis de ciudad. Uso: lune run tools/escena/construir 03 2 A
+    local F = tonumber(process.args[2] or "2")
+    local hip = process.args[3] or "A"
+    sufijo = string.format("03-F%s-%s", tostring(F), hip)
+    local escena = mundo.modulo(ruta).generar(ws, { escala = F, hipotesis = hip })
+    camaras = require("./camaras03")(mundo, escena, F, hip)
+else
+    mundo.modulo(ruta).generar(ws)
+end
+nn = sufijo
 
 fs.writeDir("build")
 fs.writeFile("build/escena-" .. nn .. ".rbxl", roblox.serializePlace(mundo.juego))
@@ -50,6 +63,9 @@ for _, inst in mundo.juego:GetService("Workspace"):GetDescendants() do
     end
 end
 fs.writeDir("evidencia/escena")
+if camaras then
+    fs.writeFile("evidencia/escena/camaras-" .. nn .. ".json", serde.encode("json", camaras, true))
+end
 fs.writeFile(
     "evidencia/escena/escena-" .. nn .. ".json",
     serde.encode("json", { piezas = piezas, conteo = conteo })

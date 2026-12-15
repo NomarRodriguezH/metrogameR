@@ -41,6 +41,9 @@ local function tipoAnden(e: any): (string, boolean)
     if string.find(l, "lateral") then
         return "laterales", false
     end
+    if string.find(l, "tres v") then
+        return "tres_vias", false -- dos andenes isla y tres vías (H-17)
+    end
     if string.find(l, "isla") or string.find(l, "central") then
         return "isla", false
     end
@@ -101,7 +104,30 @@ function Traza.nuevo(linea: string, F: number?)
     end)
     local perfil = Perfil.nuevo(linea, perfilEst, f)
 
+    -- Entreeje por estación (Fase 03): las vías se abren para un andén isla o una terminal de
+    -- tres vías con dos islas; los andenes laterales quedan por fuera del entreeje normal.
+    local libre = Config.v.AnchoAndenMetros + Config.v.AnchoCarroMetros + 2 * Config.v.HolguraAndenMetros
+    local aperturas = {}
+    for i, est in estaciones do
+        local tipo = tipoAnden(est.e)
+        local e = nil
+        if tipo == "isla" then
+            e = libre
+        elseif tipo == "tres_vias" then
+            e = 2 * libre
+        end
+        if e and e > Config.v.EntreejeViasMetros then
+            -- En una terminal, del lado de la cola las vías siguen abiertas hasta su fin.
+            local cola = 0
+            if est.e.es_terminal then
+                cola = if i == 1 then -1 elseif i == #estaciones then 1 else 0
+            end
+            table.insert(aperturas, { d = nudosD[i], entreeje = e, cola = cola })
+        end
+    end
+
     local self = setmetatable({
+        aperturas = aperturas,
         linea = linea,
         F = f,
         base = base,
@@ -114,6 +140,19 @@ function Traza.nuevo(linea: string, F: number?)
         _largoD = nudosD[#nudosD] + aStuds(suave.longitud - nudosS[#nudosS]),
     }, Traza)
     return self
+end
+
+-- Punto de la polilínea con extrapolación recta más allá de sus extremos (colas de terminal y
+-- portales que salen de la traza).
+local function puntoExtendido(p: any, s: number): (number, number, number, number)
+    local x, y, dx, dy = Polilinea.punto(p, s)
+    if s < 0 then
+        return x + dx * s, y + dy * s, dx, dy
+    elseif s > p.longitud then
+        local e = s - p.longitud
+        return x + dx * e, y + dy * e, dx, dy
+    end
+    return x, y, dx, dy
 end
 
 -- Interpolación lineal por nudos (xs crecientes).
@@ -147,6 +186,11 @@ function Traza.dDesdeSReal(self: any, s: number): number
     return interp(self.nudosS, self.nudosD, s, 1 / (self.F * Config.v.MetrosPorStud))
 end
 
+-- s en la traza base (SGIRPC, la de los datos) → d (studs).
+function Traza.dDesdeSBase(self: any, sBase: number): number
+    return interp(self.nudosB, self.nudosD, sBase, 1 / (self.F * Config.v.MetrosPorStud))
+end
+
 -- s suavizada → s en la traza base (para el Perfil y los segmentos).
 function Traza.sBase(self: any, s: number): number
     return interp(self.nudosS, self.nudosB, s, 1)
@@ -155,17 +199,67 @@ end
 -- Posición en el mundo. via: 0 = eje, 1 = sentido creciente (derecha), 2 = decreciente.
 function Traza.posicion(self: any, d: number, via: number?): Vector3
     local s = self:sReal(d)
-    local x, y, dx, dy = Polilinea.punto(self.suave, s)
+    local x, y, dx, dy = puntoExtendido(self.suave, s)
     local h = self.perfil:altura(self:sBase(s))
     local mps = Config.v.MetrosPorStud
     local p = Vector3.new(x / self.F / mps, h / mps, -y / self.F / mps)
-    local v = via or 0
-    if v ~= 0 then
-        local medio = Config.v.EntreejeViasMetros / 2 / mps
+    local lateral = self:lateralVia(d, via or 0)
+    if lateral ~= 0 then
         local derecha = Vector3.new(dy, 0, dx) -- a la derecha del sentido creciente
-        p += derecha * (if v == 1 then medio else -medio)
+        p += derecha * (lateral / mps)
     end
     return p
+end
+
+-- Entreeje (m, escala de avatar) en d: normal, o abierto en andenes isla y terminales de tres
+-- vías, con transición suave de LongitudTransicionEntreejeMetros (en studs de juego).
+function Traza.entreeje(self: any, d: number): number
+    local base = Config.v.EntreejeViasMetros
+    local mps = Config.v.MetrosPorStud
+    local medio = Config.v.LongitudAndenMetros / 2 / mps
+    local transicion = Config.v.LongitudTransicionEntreejeMetros / mps
+    local e = base
+    for _, a in self.aperturas do
+        local x = math.abs(d - a.d)
+        local k = 0
+        if x <= medio or (a.cola ~= 0 and (d - a.d) * a.cola > 0) then
+            k = 1
+        elseif x < medio + transicion then
+            local u = 1 - (x - medio) / transicion
+            k = u * u * (3 - 2 * u)
+        end
+        e = math.max(e, base + (a.entreeje - base) * k)
+    end
+    return e
+end
+
+-- Desplazamiento lateral (m, + a la derecha del sentido creciente) de una vía en d.
+-- via: 0 = eje (y vía central de una terminal de tres vías), 1 = derecha, 2 = izquierda.
+function Traza.lateralVia(self: any, d: number, via: number): number
+    if via == 1 then
+        return self:entreeje(d) / 2
+    elseif via == 2 then
+        return -self:entreeje(d) / 2
+    end
+    return 0
+end
+
+-- Posición en el mundo con un desplazamiento lateral arbitrario (m) respecto al eje.
+function Traza.posicionLateral(self: any, d: number, lateral: number): Vector3
+    local p = self:posicion(d, 0)
+    if lateral == 0 then
+        return p
+    end
+    local s = self:sReal(d)
+    local _, _, dx, dy = puntoExtendido(self.suave, s)
+    return p + Vector3.new(dy, 0, dx) * (lateral / Config.v.MetrosPorStud)
+end
+
+-- Rumbo horizontal (vector unitario en el mundo) del sentido creciente en d.
+function Traza.tangente(self: any, d: number): Vector3
+    local s = self:sReal(d)
+    local _, _, dx, dy = puntoExtendido(self.suave, s)
+    return Vector3.new(dx, 0, -dy)
 end
 
 -- Marco (posición y orientación con rumbo y cabeceo) mirando en el sentido de marcha de la vía.
@@ -191,7 +285,7 @@ function Traza.estacion(self: any, id: string): InfoEstacion
                 id = id,
                 d = self.nudosD[i],
                 sBase = est.sBase,
-                ladoAnden = if tipo == "isla" then "izquierda" else "derecha",
+                ladoAnden = if tipo == "laterales" then "derecha" else "izquierda",
                 tipoAnden = tipo,
                 provisional = provisional,
             }

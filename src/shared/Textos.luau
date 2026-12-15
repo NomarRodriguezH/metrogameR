@@ -83,6 +83,11 @@ local Textos = {
         irEstacion = "Ir a la estación…",
         escalaActiva = "Escala candidata activa: F = {factor}",
         medicionRegistrada = "Medición registrada: {descripcion}",
+        cambiarHipotesis = "Cambiar hipótesis de ciudad",
+        hipotesisActiva = "Hipótesis de ciudad: {hipotesis}",
+        iniciarRecorrido = "Iniciar recorrido medido",
+        recorridoIniciado = "Recorrido medido: sube al tren en Pantitlán",
+        recorridoCompleto = "Recorrido medido completo con F = {factor}",
     },
     -- H-38: textos que piden las resoluciones
     resoluciones = {

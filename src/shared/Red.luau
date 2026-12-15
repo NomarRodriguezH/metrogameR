@@ -62,6 +62,7 @@ function Red.crear(raiz: Instance): Instance
     estado:SetAttribute("Reloj", 0)
     estado:SetAttribute("EventoActivo", "")
     estado:SetAttribute("EscalaActiva", Config.v.EscalaCandidataActiva)
+    estado:SetAttribute("HipotesisActiva", Config.v.HipotesisCiudad)
     estado.Parent = carpeta
     carpeta.Parent = raiz
     return carpeta
@@ -73,7 +74,13 @@ function Red.obtener(raiz: Instance): Instance
 end
 
 -- Esquema de las intenciones del menú de pruebas (Fase 02 §3.13).
-local ACCIONES_PRUEBAS = { cambiarEscala = true, irEstacion = true, registrarMedicion = true }
+local ACCIONES_PRUEBAS = {
+    cambiarEscala = true,
+    irEstacion = true,
+    registrarMedicion = true,
+    cambiarHipotesis = true, -- Fase 03
+    iniciarRecorrido = true, -- Fase 03
+}
 Red.registrar("pruebas", function(d)
     if not ACCIONES_PRUEBAS[d.accion] then
         return false, "acción de pruebas desconocida"

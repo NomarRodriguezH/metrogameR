@@ -119,3 +119,52 @@ Formato: fecha · decisión · motivo · fuente.
 - 2026-12-15 · Los generadores de escena no tocan servicios; el constructor N3 los llama
   directamente y el Arranque los usa en Roblox · Lune no implementa eventos ni RunService ·
   `tools/escena/construir.luau`.
+- 2026-12-15 · Ciudad de cajas mixta: huellas de OSM donde existen y manzanas sintéticas
+  deterministas en el resto · OSM tiene unos 2 800 edificios en los 17 km² del corredor (la
+  realidad son decenas de miles); la especificación de la Fase 03 permite manzanas sintéticas ·
+  `tools/datos/ciudad.py`, `datos/ciudad/rebanada.json`.
+- 2026-12-15 · Cada edificio y vialidad se guarda relativo a su vía de referencia (A o 9): s, l y
+  ángulo respecto a la tangente · Así las hipótesis A y B se aplican sin proyectar nada en el
+  juego · `src/shared/MapeoCiudad.luau`.
+- 2026-12-15 · Hipótesis A: la capa media se comprime desde el borde de la capa cercana
+  (l' = R + (|l| − R)/F) para que no haya salto ni traslape entre capas · H-13 no fijaba la
+  unión · `MapeoCiudad.lateralJuego`.
+- 2026-12-15 · Las vialidades conservan su sección real en ambas hipótesis (son objetos a escala
+  de avatar, como los coches); en la B eso las hace pisar edificios comprimidos · Coches de 4.5 m
+  no caben en carriles comprimidos · Capturas de la Fase 03.
+- 2026-12-15 · En la capa media, las casas sueltas de OSM (< 600 m² y < 12 m) se sustituyen por
+  medias manzanas sintéticas · Bajan de 15 781 a unas 9 500 cajas sin cambiar la silueta lejana ·
+  `tools/datos/ciudad.py`.
+- 2026-12-15 · Entreeje variable en la Traza: las vías se abren a 7.06 m en andenes isla y a
+  14.1 m en la terminal de tres vías de Pantitlán 9 (del lado de la cola siguen abiertas) · Con
+  3.6 m fijos no cabe un andén isla de 4 m entre carros de 2.9 m · `Traza.entreeje`.
+- 2026-12-15 · La Traza se extiende en recta más allá de sus extremos · La cola detrás de la
+  terminal de Pantitlán y los carros detenidos ahí colapsaban en un punto (lo encontró la prueba
+  de separación de carros) · `Traza.posicion`.
+- 2026-12-15 · Fuera de la traza el tipo de segmento es el del extremo más cercano, no
+  «superficie» · La cola de Pantitlán A salía como trinchera, con portal de túnel dentro de la
+  estación · `GeneradorVia`.
+- 2026-12-15 · Túnel cubierto si el techo (riel + 5.5 m + 0.5 m de losa) no sale del suelo; si no,
+  trinchera abierta con piso, muros y hueco en el suelo · Con −6 m de riel el túnel de Pantitlán
+  queda a ras · `GeneradorVia`.
+- 2026-12-15 · El transbordo Pantitlán A → 9 se mide de pie de escalera a pie de escalera · Solo
+  caminar del centro del andén a las escaleras ya pasaba de 375 m / F · `GeneradorPasillo`.
+- 2026-12-15 · Tren simple: d es el centro del tren y el carro 1 queda siempre del lado de d
+  menor; al regresar a Pantitlán por la vía 2 entra por el cruce delantero a la vía 1 (datos de
+  `Terminales`) · Al invertir el sentido el tren no cambia de forma y el jugador sigue en su carro
+  · `CinematicaSimple`.
+- 2026-12-15 · Réplica del tren por UnreliableRemoteEvent solo a la tasa de simulación (10 Hz),
+  con menos de 900 bytes · Límite documentado del canal ·
+  https://create.roblox.com/docs/reference/engine/classes/UnreliableRemoteEvent
+- 2026-12-15 · Plataforma móvil del cliente: en `RunService.PreSimulation` se mueven los carros
+  con `BulkMoveTo` y se aplica al personaje el delta del carro (nuevo · anterior⁻¹) · Patrón de la
+  comunidad para trenes movidos por CFrame (sin documentación oficial; se valida en Studio) ·
+  https://devforum.roblox.com/t/jailbreak-train-platform-system/236339 ·
+  https://create.roblox.com/docs/reference/engine/classes/WorldRoot
+- 2026-12-15 · Tráfico sin estado: la posición de cada vehículo es función del tiempo del
+  servidor, con separación largo/cantidad por carril · Todos los clientes ven lo mismo sin red y
+  los vehículos no se alcanzan ni al dar la vuelta del carril · `Trafico.luau`.
+- 2026-12-15 · Despeje de vías en el mapeo de ciudad: se descarta toda caja a menos de 12 m (más
+  su medio tamaño) del eje de A o de 9, y las huellas de OSM del complejo de Pantitlán (140 m) ·
+  En el nodo las dos referencias se mapean distinto y un edificio ubicado respecto a la A caía
+  sobre el andén de la 9 · `MapeoCiudad.despejar`, `tools/datos/ciudad.py`.

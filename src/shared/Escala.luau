@@ -23,7 +23,23 @@ function Escala.fijarCandidata(f: number)
     end
 end
 
--- Señal de cambio: Escala.cambio(fn) devuelve una función para desconectar.
+-- Hipótesis de ciudad activa (H-13): "A" (lateral real en la capa cercana) o "B" (uniforme).
+local hipotesis: string = Config.v.HipotesisCiudad
+
+function Escala.hipotesis(): string
+    return hipotesis
+end
+
+-- Cambia la hipótesis de ciudad (menú de pruebas) y avisa a los oyentes como un cambio de escala.
+function Escala.fijarHipotesis(h: string)
+    assert(h == "A" or h == "B", "Escala: hipótesis desconocida " .. tostring(h))
+    hipotesis = h
+    for _, fn in oyentes do
+        fn(F)
+    end
+end
+
+-- Señal de cambio (escala o hipótesis): Escala.cambio(fn) devuelve una función para desconectar.
 function Escala.cambio(fn: (number) -> ()): () -> ()
     table.insert(oyentes, fn)
     return function()

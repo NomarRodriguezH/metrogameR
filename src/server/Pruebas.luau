@@ -27,9 +27,23 @@ local function irEstacion(jugador: Player, id: string)
     if not e or not jugador.Character then
         return
     end
+    -- Con la escena en gris (Fase 03), al centro del andén; si no, sobre la traza.
+    for _, bloque in workspace:GetDescendants() do
+        if bloque.Name == "Estacion_" .. id and typeof(bloque:GetAttribute("Centro")) == "Vector3" then
+            jugador.Character:PivotTo(CFrame.new(bloque:GetAttribute("Centro") + Vector3.new(0, 4, 0)))
+            return
+        end
+    end
     local tr = Traza.nuevo(e.linea)
     local pos = tr:posicion(tr:estacion(id).d) + Vector3.new(0, 12, 0)
     jugador.Character:PivotTo(CFrame.new(pos))
+end
+
+local recorridoMedido: ((jugador: Player) -> ())? = nil
+
+-- El arranque conecta aquí el tren simple (Fase 03).
+function Pruebas.alIniciarRecorrido(fn: (jugador: Player) -> ())
+    recorridoMedido = fn
 end
 
 function Pruebas.iniciar(red: Instance, eventoJuego: RemoteEvent)
@@ -57,6 +71,20 @@ function Pruebas.iniciar(red: Instance, eventoJuego: RemoteEvent)
                 tipo = "aviso",
                 texto = Textos.f(Textos.pruebas.escalaActiva, { factor = f }),
             })
+        elseif datos.accion == "cambiarHipotesis" then
+            local h = if Escala.hipotesis() == "A" then "B" else "A"
+            Escala.fijarHipotesis(h)
+            estado:SetAttribute("HipotesisActiva", h)
+            eventoJuego:FireAllClients({
+                tipo = "aviso",
+                texto = Textos.f(Textos.pruebas.hipotesisActiva, { hipotesis = h }),
+            })
+        elseif datos.accion == "iniciarRecorrido" then
+            if recorridoMedido then
+                recorridoMedido(jugador)
+            end
+            irEstacion(jugador, "LA-01")
+            eventoJuego:FireClient(jugador, { tipo = "aviso", texto = Textos.pruebas.recorridoIniciado })
         elseif datos.accion == "irEstacion" then
             irEstacion(jugador, datos.estacion)
         elseif datos.accion == "registrarMedicion" then

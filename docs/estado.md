@@ -1,6 +1,6 @@
 # Estado del proyecto
 
-Lo mantiene el chat maestro. Última actualización: 2026-12-14.
+Lo mantiene el chat maestro. Última actualización: 2026-12-15.
 
 ## Fase en curso
 
@@ -8,18 +8,22 @@ Lo mantiene el chat maestro. Última actualización: 2026-12-14.
 - **Fase 01 — Datos v2:** entregada (entrega 05). Espera aprobación.
 - **Fase 02 — Núcleo compartido:** entregada (entrega 06). Espera la verificación en Studio
   (`entregas/ENTREGA-06.md`).
+- **Fase 03 — Escala en gris:** entregada (entrega 07). Espera la verificación en Studio y la
+  decisión del dueño (F, hipótesis de ciudad, largo de tren).
 
 ## Siguiente
 
-**Fase 03 — Escala en gris.** Su especificación está escrita y **necesita la aprobación del
-dueño** (solo 00 a 02 están aprobadas).
+**Fase 04 — Motor de tren.** Necesita la aprobación del dueño y conviene esperar su decisión de
+la Fase 03 (la escala fija las distancias que usa el motor).
 
 ## Esperando al dueño
 
 | # | Qué | Desde |
 |---|---|---|
-| 1 | Aprobar la especificación de la Fase 03 (o el bloque 03–05) para seguir | 2026-12-15 |
-| 2 | Integrar `entrega-06.bundle` (trae la 04 y la 05) y hacer las verificaciones en Studio de las Fases 00 y 02 | 2026-12-15 |
+| 1 | Decidir la escala de la Fase 03 (recomendado: F = 2, hipótesis A, 9 carros) | 2026-12-15 |
+| 2 | Integrar `entrega-07.bundle` (trae 04 a 06) y hacer las verificaciones en Studio de las Fases 00, 02 y 03 | 2026-12-15 |
+| 3 | Elegir dónde guardar el repositorio sin GitHub desde la nube (GitLab con espejo o artifact privado) | 2026-12-15 |
+| 4 | Aprobar la Fase 04 | 2026-12-15 |
 
 ## Cola de verificación en Studio
 
@@ -35,6 +39,7 @@ Vacía.
 | 04 | 2026-12-15 | más `fase/00-herramientas` | Enviada: Fase 00 |
 | 05 | 2026-12-15 | más `fase/01-datos-v2` | Enviada: Fase 01 |
 | 06 | 2026-12-15 | más `fase/02-nucleo` | Enviada: Fase 02 |
+| 07 | 2026-12-15 | más `fase/03-escala-gris` | Enviada: Fase 03 |
 
 Última vuelta recibida: ninguna.
 

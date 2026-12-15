@@ -8,7 +8,7 @@ Registro por fuente de lo que entra al juego o a la base de datos.
 | STC Metro, longitudes publicadas | Sitio oficial | Comparación de distancias | No (dato de referencia) |
 | Wikipedia en español | CC BY-SA 4.0 | Tipo de construcción, colores, flota (datos de referencia) | No mientras no se reproduzca texto |
 | Fotos de Wikimedia Commons (ficha ADN) | Dominio público, CC BY-SA 3.0 o 4.0 | Solo referencia para modelar; no entran como textura | No mientras no entren al juego |
-| OpenStreetMap (extracto BBBike MexicoCity, 2026-12-15) | ODbL 1.0 | **En uso desde la Fase 01:** segmentos, pasillos, vialidades, referencias y terminales (`datos/crudos/osm/FUENTE.md`) | **Sí:** «© Colaboradores de OpenStreetMap», en la pantalla de créditos (Fase 17). Los derivados de `datos/` son ODbL |
+| OpenStreetMap (extracto BBBike MexicoCity, 2026-12-15) | ODbL 1.0 | **En uso desde la Fase 01:** segmentos, pasillos, vialidades, referencias, terminales y, desde la Fase 03, huellas de edificios de la ciudad de cajas (`datos/ciudad/`) (`datos/crudos/osm/FUENTE.md`) | **Sí:** «© Colaboradores de OpenStreetMap», en la pantalla de créditos (Fase 17). Los derivados de `datos/` son ODbL |
 | Microsoft Global ML Building Footprints | ODbL | Fase 11, si se usa | Sí |
 | INEGI | Términos de libre uso de INEGI | Fase 11, si se usa | Sí, según sus términos |
 | Copernicus DEM | Licencia Copernicus | Fase 11, si se usa | Sí, según su licencia |
