@@ -1,6 +1,6 @@
 --!strict
 -- GENERADO por tools/datos/importar.py el 2026-12-15: no editar a mano.
--- Hash de los datos de origen: 5a1ebe14d3d26dc6 · versión de esquema 1.
+-- Hash de los datos de origen: 3858488c990f1105 · versión de esquema 1.
 -- Coordenadas en metros reales del plano local; la conversión a studs es de Escala.
 
 return {
@@ -35,6 +35,28 @@ return {
                     unidad = "pasajeros",
                     fuente = "es.wiki FE-07 (https://es.wikipedia.org/wiki/FE-07)",
                     confianza = "M",
+                },
+                composicion = {
+                    valor = {
+                        M = 2,
+                        N = 4,
+                        R = 3,
+                    },
+                    unidad = "carros",
+                    fuente = "inferencia del juego: 6 motrices (M, N) y 3 remolques (R) en 9 carros",
+                    confianza = "NC",
+                    nota = "orden no confirmado; solo se usa para la masa",
+                },
+                masas_por_carro = {
+                    valor = {
+                        M = { 30, 30 },
+                        N = { 30, 30 },
+                        R = { 22, 22 },
+                    },
+                    unidad = "t",
+                    fuente = "inferencia del juego (sin fuente)",
+                    confianza = "NC",
+                    nota = "PROVISIONAL: se aproxima con el FM-86 más equipo VVVF",
                 },
             },
             dinamica = {
@@ -93,6 +115,61 @@ return {
                     unidad = "",
                     fuente = "T-FM86-2018 (https://ru.dgb.unam.mx/bitstream/20.500.14330/TES01000781499/3/0781499.pdf)",
                     confianza = "M",
+                },
+                curva_traccion = {
+                    valor = {
+                        velocidad_base_kmh = 40,
+                        aceleracion_limitador = 1.5,
+                        carga_referencia = 0.75,
+                    },
+                    unidad = "km/h · m/s² · fracción de la capacidad",
+                    fuente = "inferencia del juego",
+                    confianza = "NC",
+                    nota = "PROVISIONAL: VVVF con esfuerzo constante hasta unos 40 km/h (inferencia sin fuente)",
+                },
+                traccion_por_grado = {
+                    valor = {
+                        T1 = 0.2,
+                        T2 = 0.4,
+                        T3 = 0.6,
+                        T4 = 0.8,
+                        T5 = 1,
+                    },
+                    unidad = "fracción del esfuerzo máximo",
+                    fuente = "T-STC-2004 (https://tesiunamdocumentos.dgb.unam.mx/ptb2005/11126/0344816/0344816.pdf)",
+                    confianza = "B",
+                    nota = "señal P lineal: (P − N) / (T5 − N)",
+                },
+                frenado_por_grado = {
+                    valor = {
+                        F1 = 0.183,
+                        F2 = 0.367,
+                        F3 = 0.55,
+                        F4 = 0.733,
+                        F5 = 0.917,
+                        F6 = 1.1,
+                    },
+                    unidad = "m/s²",
+                    fuente = "derivado de la señal P (T-STC-2004 (https://tesiunamdocumentos.dgb.unam.mx/ptb2005/11126/0344816/0344816.pdf)) y del frenado de servicio de la ficha",
+                    confianza = "B",
+                    nota = "(N − P) / (N − F6) × frenado de servicio; el freno se compensa con la carga (válvula de carga)",
+                },
+                conjugacion_kmh = {
+                    valor = 6,
+                    unidad = "km/h",
+                    fuente = "conduccion-y-capacitacion.md §2.4",
+                    confianza = "M",
+                    nota = "por debajo, el freno eléctrico se desvanece y lo sustituye el neumático",
+                },
+                adherencia = {
+                    valor = {
+                        seca = 0.2,
+                        mojada = 0.12,
+                    },
+                    unidad = "μ",
+                    fuente = "valor típico rueda de acero contra riel (literatura general de tracción)",
+                    confianza = "B",
+                    nota = "mojada: tramo descubierto con lluvia; por encima del límite la rueda patina (tracción) o desliza (freno)",
                 },
             },
             manipulador = {
@@ -223,6 +300,17 @@ return {
                     fuente = "T-STC-2004 (https://tesiunamdocumentos.dgb.unam.mx/ptb2005/11126/0344816/0344816.pdf)",
                     confianza = "M",
                 },
+                composicion = {
+                    valor = {
+                        M = 2,
+                        N = 4,
+                        R = 3,
+                    },
+                    unidad = "carros",
+                    fuente = "inferencia del juego: 6 motrices (M, N) y 3 remolques (R) en 9 carros",
+                    confianza = "B",
+                    nota = "orden no confirmado; solo se usa para la masa",
+                },
             },
             dinamica = {
                 vmax_diseno = {
@@ -283,6 +371,61 @@ return {
                     unidad = "",
                     fuente = "T-FM86-1993 (https://ru.dgb.unam.mx/bitstream/20.500.14330/TES01000192567/3/0192567.pdf)",
                     confianza = "A",
+                },
+                curva_traccion = {
+                    valor = {
+                        velocidad_base_kmh = 30,
+                        aceleracion_limitador = 1.4,
+                        carga_referencia = 0.75,
+                    },
+                    unidad = "km/h · m/s² · fracción de la capacidad",
+                    fuente = "T-FM86-1993 (https://ru.dgb.unam.mx/bitstream/20.500.14330/TES01000192567/3/0192567.pdf)",
+                    confianza = "B",
+                    nota = "esfuerzo constante hasta 30 km/h (A) y potencia constante después (inferencia); la aceleración nominal se toma a 3/4 de carga y el limitador de corriente la topa en 1.4 m/s² (A)",
+                },
+                traccion_por_grado = {
+                    valor = {
+                        T1 = 0.2,
+                        T2 = 0.4,
+                        T3 = 0.6,
+                        T4 = 0.8,
+                        T5 = 1,
+                    },
+                    unidad = "fracción del esfuerzo máximo",
+                    fuente = "T-STC-2004 (https://tesiunamdocumentos.dgb.unam.mx/ptb2005/11126/0344816/0344816.pdf)",
+                    confianza = "B",
+                    nota = "señal P lineal: (P − N) / (T5 − N)",
+                },
+                frenado_por_grado = {
+                    valor = {
+                        F1 = 0.167,
+                        F2 = 0.333,
+                        F3 = 0.5,
+                        F4 = 0.667,
+                        F5 = 0.833,
+                        F6 = 1,
+                    },
+                    unidad = "m/s²",
+                    fuente = "derivado de la señal P (T-STC-2004 (https://tesiunamdocumentos.dgb.unam.mx/ptb2005/11126/0344816/0344816.pdf)) y del frenado de servicio de la ficha",
+                    confianza = "B",
+                    nota = "(N − P) / (N − F6) × frenado de servicio; el freno se compensa con la carga (válvula de carga)",
+                },
+                conjugacion_kmh = {
+                    valor = 6,
+                    unidad = "km/h",
+                    fuente = "conduccion-y-capacitacion.md §2.4",
+                    confianza = "M",
+                    nota = "por debajo, el freno eléctrico se desvanece y lo sustituye el neumático",
+                },
+                adherencia = {
+                    valor = {
+                        seca = 0.2,
+                        mojada = 0.12,
+                    },
+                    unidad = "μ",
+                    fuente = "valor típico rueda de acero contra riel (literatura general de tracción)",
+                    confianza = "B",
+                    nota = "mojada: tramo descubierto con lluvia; por encima del límite la rueda patina (tracción) o desliza (freno)",
                 },
             },
             manipulador = {
@@ -731,6 +874,39 @@ return {
             },
             fuente = "T-SACEM c.2002 (https://tesiunamdocumentos.dgb.unam.mx/ppt2002/0300564/0300564.pdf)",
             confianza = "A (c. 2002)",
+            sobrevelocidad = {
+                valor = {
+                    pitido_s = 1,
+                    margen_pitido_kmh = 2,
+                    margen_fu_kmh = 6,
+                    rearme = "tren detenido y manipulador en FU",
+                    liberacion_kmh = 8,
+                },
+                unidad = "s · km/h",
+                fuente = "T-SACEM c.2002 (https://tesiunamdocumentos.dgb.unam.mx/ppt2002/0300564/0300564.pdf)",
+                confianza = "B",
+                nota = "interpretación del juego: marco naranja y pitido de 1 s al rebasar el objetivo por más de 2 km/h; si al terminar el pitido sigue por encima, o si lo rebasa por más de 6 km/h, FU irreversible hasta detenerse; cerca del punto de paro la supervisión no baja de la velocidad de liberación (8 km/h, del juego) para permitir la aproximación final",
+            },
+            mav = {
+                valor = {
+                    recta_kmh = 35,
+                    curva_kmh = 15,
+                    radio_curva_m = 300,
+                },
+                unidad = "km/h · m",
+                fuente = "T-SACEM c.2002 (https://tesiunamdocumentos.dgb.unam.mx/ppt2002/0300564/0300564.pdf)",
+                confianza = "B",
+                nota = "límites de la marcha de seguridad (balizas SILEC 35/15); el radio que separa curva de recta es del juego",
+            },
+            amarillo = {
+                valor = {
+                    anticipacion_s = 8,
+                },
+                unidad = "s",
+                fuente = "inferencia del juego",
+                confianza = "NC",
+                nota = "marco amarillo cuando el objetivo bajará en menos de este tiempo a la velocidad actual",
+            },
         },
     },
 } :: any

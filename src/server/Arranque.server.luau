@@ -86,6 +86,11 @@ if Config.v.GenerarEscena03 then
     -- Fase 07: rol de pasajero con misiones y guardado (ProfileStore).
     local sesion = require(script.Parent.ServicioGuardado).nuevo()
     require(script.Parent.ServicioPasajero).iniciar(red, sesion, ServicioTrenes)
+    -- Fase 09: conductor (cabina, SACEM, PCC simulado, puertas, turnos y relevo).
+    local ServicioConductor = require(script.Parent.ServicioConductor)
+    ServicioConductor.iniciar(red, ServicioTrenes, sesion)
+    Pruebas.alAlternarDBO(ServicioConductor.alternarDBO)
+    Pruebas.alAlternarMarchaSeguridad(ServicioConductor.alternarMarchaSeguridad)
     -- Fase 06: barreras de salidas y bordes, y regreso al andén tras caer a la vía.
     require(script.Parent.Barreras).iniciar(red, require(Compartido.Textos))
     Pruebas.alAcelerarReloj(ServicioTrenes.acelerarReloj)

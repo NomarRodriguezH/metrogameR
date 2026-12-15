@@ -21,6 +21,7 @@ local GENERADORES = {
     ["05"] = "ServerScriptService.Servidor.Generacion.Escena03",
     ["06"] = "ServerScriptService.Servidor.Generacion.Escena03",
     ["08"] = "ServerScriptService.Servidor.Generacion.Escena03",
+    ["09"] = "ServerScriptService.Servidor.Generacion.Escena03",
 }
 local ruta = GENERADORES[nn]
 if not ruta then
@@ -54,6 +55,10 @@ elseif nn == "08" then
     -- Andenes en hora pico con NPC (sin ciudad).
     local escena = mundo.modulo(ruta).generar(ws, { ciudad = false })
     camaras = require("./camaras08")(mundo, escena)
+elseif nn == "09" then
+    -- Cabina del FM-86 y VISUCAB en sus estados (sin ciudad).
+    local escena = mundo.modulo(ruta).generar(ws, { ciudad = false })
+    camaras = require("./camaras09")(mundo, escena)
 elseif nn == "04" then
     -- Escena en gris con un tren en cada estación y las puertas abiertas (criterio 2).
     local escena = mundo.modulo(ruta).generar(ws, { ciudad = false })

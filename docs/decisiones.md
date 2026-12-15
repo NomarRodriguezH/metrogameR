@@ -285,3 +285,53 @@ Formato: fecha · decisión · motivo · fuente.
 - 2026-12-15 · El portal es también la fuente y el destino de los NPC de paso: los trenes que
   salen del portal traen gente que baja en la rebanada y quien va «fuera» sale por el portal; en
   Pantitlán una parte transborda por el pasillo, lo que da la densidad del pasillo saturado.
+- 2026-12-15 · **Dinámica por tren (Fase 09):** `DinamicaTren` reemplaza la física de
+  `Cinematica.paso` (que ahora delega) con los datos de la ficha: esfuerzo constante hasta 30 km/h
+  (FM-86, dato A) y potencia constante después; aceleración nominal a 3/4 de carga, con tope del
+  limitador de corriente (1.4 m/s², A); frenado por grado F1–F6 de la señal P; conjugación a
+  6 km/h; resistencia de curva de Röckl con el radio de la traza (`GrafoVia:radio`) · El piloto
+  automático usa el mismo modelo.
+- 2026-12-15 · Con la nueva curva de tracción las pantallas acertaban solo el 91 % (criterio de la
+  Fase 05: 95 %). `Horario.perfil` guarda ahora el ajuste de calibración por «arista:estación» y
+  `Llegadas` lo usa en lugar del promedio · 96.8 % en la prueba de 2 horas.
+- 2026-12-15 · La carga (ocupación de la Fase 08) solo cambia la masa del tren **con conductor**;
+  los trenes del servicio automático siguen a la carga de referencia · Así el horario y las
+  pantallas (calculados a esa carga) no se desajustan con la gente; el tren del jugador sí siente
+  la carga.
+- 2026-12-15 · **SACEM del juego** (interpretación de T-SACEM c.2002, confianza B): el VISUCAB
+  muestra la curva del piloto (0.8 × frenado de servicio) y SACEM supervisa la de frenado de
+  servicio completo; pitido de 1 s al rebasar por más de 2 km/h, FU si al terminar el pitido sigue
+  por encima o si rebasa por más de 6 km/h; velocidad de liberación de 8 km/h cerca del punto de
+  paro; FU irreversible hasta detenerse con el manipulador en FU · Con margen 0 y sin histéresis el
+  propio piloto disparaba pitidos al bajar de límite. Los números viven en `datos/control/sacem.json`.
+- 2026-12-15 · Apertura de puertas: con OA dada, se habilita a 6 km/h o menos y abre al detenerse
+  alineado (a `ToleranciaAperturaPuertasM` = 6 m del punto de paro); el lado contrario al andén no
+  abre y se registra · Abrir en movimiento a 6 km/h no tiene sentido en el juego; la ficha dice
+  «apertura ≤ 6 km/h» (modo SMS).
+- 2026-12-15 · Frenazo = desaceleración que sienten los pasajeros a lo largo del piso (aceleración
+  del tren más la componente de la gravedad en la pendiente) por encima de `UmbralFrenazo`, que
+  baja de 1.6 a 1.2 m/s² · Con 1.6 ningún tren de la ficha llegaba (FU del FM-86: 1.27); 1.2 queda
+  entre F6 (1.0) y el FU. El frenazo del conductor dispara `EventoJuego{tipo="frenazo"}` (H-31).
+- 2026-12-15 · Adherencia de la ficha: seca 0.2, mojada 0.12 (B); la rueda patina o desliza al
+  pasar del umbral (`UmbralPatinajeFactor` seco 1.0, mojado 0.8) y el esfuerzo útil cae a 0.8 del
+  umbral hasta que se afloja · Con lluvia en tramo descubierto el FM-86 patina en T5 a 3/4 de carga
+  y no en T4; frena en F6 desliza, en F3 no.
+- 2026-12-15 · FE-07 conducible: al tomar el turno con el FE-07 el tren tomado cambia de ficha
+  (dinámica, puertas) y vuelve a la suya al terminar; el modelo 3D y la cabina son los del FM-86,
+  rotulados PROVISIONAL · No hay referencia de la cabina del FE-07 (ficha NC).
+- 2026-12-15 · Háptica de las muescas: `HapticService:SetMotor` en `Touch` si
+  `IsVibrationSupported` lo admite y, si no, en `Gamepad1`, siempre en `pcall` · La documentación
+  la admite en móviles, pero el DevForum reporta resultados mixtos; se mide en la Fase 18 ·
+  https://create.roblox.com/docs/reference/engine/classes/HapticService ·
+  https://devforum.roblox.com/t/2405328
+- 2026-12-15 · El turno se toma con un tren detenido con las puertas abiertas en la estación de
+  origen (Pantitlán para la ida, Canal de San Juan para el regreso); si no hay, el pedido espera al
+  siguiente. La llave C está en PA y el PCC autoriza CMC al tomarlo: girarla es el primer paso del
+  conductor · Así el relevo y la toma ocurren siempre en un andén, sin saltos.
+- 2026-12-15 · El registro de conducción (`RegistroConduccion`) vive solo en la sesión del servidor
+  y no se guarda con el nombre del jugador; al terminar el turno sale únicamente el resumen
+  agregado · conduccion-y-capacitacion.md §10.4.
+- 2026-12-15 · Análisis de tipos: `luau-lsp analyze` 1.70.0 (la versión de la CI) corre ahora
+  también en la nube. Los archivos de la Fase 09 quedan sin errores; quedan errores previos en
+  `DatosRed`, `DatosVialidades`, `Textos`, `Red`, `Horario`, `NPC`, `PoseNPC`, `Modulos`,
+  `GeometriaRebanada` y clientes de fases anteriores, que la CI de Windows también verá.

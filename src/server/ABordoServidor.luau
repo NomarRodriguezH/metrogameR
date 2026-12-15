@@ -7,6 +7,8 @@
 --   en el registro. Cruzar una puerta cerrada no cuenta como abordaje.
 -- - Bajada: sin carro durante TiempoValidacionBajadaSegundos.
 -- - Réplica a los demás clientes: atributos ABordoTren, ABordoCoche y ABordoOffset del personaje.
+-- - Fase 09: el conductor (atributo ConductorTren del jugador, lo pone ServicioConductor) entra a
+--   la cabina de su tren sin validación de puerta.
 
 local Players = game:GetService("Players")
 local ReplicatedStorage = game:GetService("ReplicatedStorage")
@@ -109,7 +111,12 @@ function ABordoServidor.iniciar(red: Instance, servicio: any)
             return
         end
         r.sinCoche = 0
-        if r.tren ~= tren then
+        if r.tren ~= tren and jugador:GetAttribute("ConductorTren") == tren then
+            -- Fase 09: el conductor entra a la cabina de su tren al tomar el turno (el servidor
+            -- le asignó el tren; no cruza una puerta).
+            ABordoServidor.abordajes += 1
+            print(string.format("[ABORDO] %s entra a la cabina del tren %d", jugador.Name, tren))
+        elseif r.tren ~= tren then
             -- Abordaje nuevo: se valida.
             local pu = t.puertas
             local abiertas = pu.apertura > 0.5

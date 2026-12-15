@@ -50,6 +50,17 @@ local acelerar: ((factor: number) -> ())? = nil
 local indiceAceleracion = 1
 
 local forzarPico: (() -> ())? = nil
+local alternarDBO: (() -> ())? = nil
+local alternarMarcha: (() -> ())? = nil
+
+-- El arranque conecta aquí el DBO y la marcha de seguridad del PCC (Fase 09).
+function Pruebas.alAlternarDBO(fn: () -> ())
+    alternarDBO = fn
+end
+
+function Pruebas.alAlternarMarchaSeguridad(fn: () -> ())
+    alternarMarcha = fn
+end
 
 -- El arranque conecta aquí la hora pico forzada (Fase 08).
 function Pruebas.alForzarPico(fn: () -> ())
@@ -94,6 +105,16 @@ function Pruebas.iniciar(red: Instance, eventoJuego: RemoteEvent)
                 tipo = "aviso",
                 texto = Textos.f(Textos.pruebas.hipotesisActiva, { hipotesis = h }),
             })
+        elseif datos.accion == "alternarDBO" then
+            if alternarDBO then
+                alternarDBO()
+            end
+            eventoJuego:FireAllClients({ tipo = "aviso", texto = Textos.pruebas.alternarDBO })
+        elseif datos.accion == "alternarMarchaSeguridad" then
+            if alternarMarcha then
+                alternarMarcha()
+            end
+            eventoJuego:FireAllClients({ tipo = "aviso", texto = Textos.pruebas.alternarMarchaSeguridad })
         elseif datos.accion == "forzarPico" then
             if forzarPico then
                 forzarPico()

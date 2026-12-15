@@ -25,8 +25,9 @@ export type Perfil = {
     desfaseVuelta: { [string]: number }, -- llegada desde la salida del portal
     marcha: { [number]: { s: { number }, t: { number } } }, -- tiempo de marcha acumulado
     ajusteTramo: number, -- s: tramo medido menos diferencia de la tabla de marcha (calibración)
+    ajustes: { [string]: number }, -- Fase 09: el mismo ajuste por «arista:estación de llegada»
     parada: number, -- s: de la llegada a la salida en una parada intermedia nominal
-    tramosArista: { { arista: number, s0: number, s1: number, marcha: number } },
+    tramosArista: { { arista: number, s0: number, s1: number, marcha: number, estacion: string? } },
 }
 
 local Horario = {}
@@ -107,6 +108,7 @@ function Horario.perfil(grafo: any, linea: string): Perfil
                         s0 = ini.s,
                         s1 = tren.est.s,
                         marcha = motor.t - tSalidaParada,
+                        estacion = e.estacion,
                     })
                 end
                 if ciclos == 0 then
@@ -148,16 +150,21 @@ function Horario.perfil(grafo: any, linea: string): Perfil
     local maniobra = Config.v.TiempoManiobraTerminalSegundos
     local perfil: any = { marcha = marcha }
     local suma, n = 0, 0
+    local ajustes = {}
     for _, tr in tramosArista do
         local m0 = Horario.marchaEn(perfil, tr.arista, tr.s0)
         local m1 = Horario.marchaEn(perfil, tr.arista, tr.s1)
         if m0 and m1 then
             suma += tr.marcha - (m1 - m0)
             n += 1
+            if tr.estacion then
+                ajustes[tr.arista .. ":" .. tr.estacion] = tr.marcha - (m1 - m0)
+            end
         end
     end
     return {
         ajusteTramo = if n > 0 then suma / n else 0,
+        ajustes = ajustes,
         parada = parada
             or (
                 Config.v.TiempoPuertasAbiertasSegundos

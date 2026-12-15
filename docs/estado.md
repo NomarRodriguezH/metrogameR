@@ -22,18 +22,22 @@ Lo mantiene el chat maestro. Última actualización: 2026-12-15.
   dueño: hora límite con la espera del tren incluida.
 - **Fase 08 — NPC:** entregada (entrega 12). Espera la verificación en Studio y la opinión del
   dueño sobre el estilo de los NPC. El relieve (H-47) quedó agregado al plan.
+- **Fase 09 — Conductor:** entregada (entrega 13). Espera la verificación en Studio (turnos en PC,
+  celular y control; dos clientes) y las decisiones del dueño sobre la sensación de conducción y
+  el arillo por defecto.
 
 ## Siguiente
 
-**Fase 09 — Conductor.** Necesita la aprobación del dueño.
+**Fase 09B — Modo capacitación** (o Fase 10). Necesita la aprobación del dueño.
 
 ## Esperando al dueño
 
 | # | Qué | Desde |
 |---|---|---|
-| 1 | Integrar `entrega-12.bundle` (trae 04 a 11) y hacer las verificaciones en Studio de las Fases 00 y 02 a 08 | 2026-12-15 |
+| 1 | Integrar `entrega-13.bundle` (trae 04 a 12) y hacer las verificaciones en Studio de las Fases 00 y 02 a 09 | 2026-12-15 |
 | 2 | Elegir dónde guardar el repositorio sin GitHub desde la nube (GitLab con espejo o artifact privado) | 2026-12-15 |
-| 3 | Aprobar la Fase 09 | 2026-12-15 |
+| 3 | Sensación de conducción del FM-86 y arillo activo por defecto (recomendado: sí) | 2026-12-15 |
+| 4 | Aprobar la Fase 09B o la 10 | 2026-12-15 |
 
 ## Cola de verificación en Studio
 
@@ -55,6 +59,7 @@ Vacía.
 | 10 | 2026-12-15 | más `fase/06-estaciones-a-y-9` | Enviada: Fase 06 |
 | 11 | 2026-12-15 | más `fase/07-pasajero` | Enviada: Fase 07 |
 | 12 | 2026-12-15 | más `fase/08-npc` | Enviada: Fase 08 |
+| 13 | 2026-12-15 | más `fase/09-conductor` | Enviada: Fase 09 |
 
 Última vuelta recibida: ninguna.
 

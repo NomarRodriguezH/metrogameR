@@ -10,6 +10,7 @@ local EstadoCliente = {
     trenes = {} :: { [number]: Tren },
     marcos = {} :: { [number]: { CFrame } }, -- marcos dibujados de cada tren (Fase 08)
     ocultos = {} :: { [number]: boolean },
+    posDibujo = {} :: { (dt: number) -> () }, -- tras mover los trenes en el cuadro (Fase 09: cabina)
 }
 
 return EstadoCliente

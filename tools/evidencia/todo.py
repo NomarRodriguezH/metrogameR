@@ -31,11 +31,16 @@ def main():
     # Todas las escenas que tienen cámaras definidas (camaras-NN.json), o solo la pedida.
     fases = [nn] if len(sys.argv) > 1 else sorted(p.stem.split("-")[1] for p in EV.glob("camaras-*.json"))
     # Fases 04 y 05: escenas con cámaras calculadas por construir (camaras04/05.luau).
-    for calculada in ("04", "05", "06", "08"):
+    for calculada in ("04", "05", "06", "08", "09"):
         if len(sys.argv) == 1 or nn == calculada:
             correr("lune", "run", "tools/escena/construir", calculada)
             correr("node", EV / "capturar.js", RAIZ / "evidencia" / "escena" / f"escena-{calculada}.json",
                    RAIZ / "evidencia" / "escena" / f"camaras-{calculada}.json", RAIZ / "evidencia" / f"fase-{calculada}")
+    if len(sys.argv) == 1 or nn == "09":
+        # Fase 09: gráfica velocidad–tiempo del FM-86 y del FE-07.
+        correr("lune", "run", "tools/escena/vt09")
+        correr(sys.executable, "-I", EV / "vt09.py")
+        correr("node", EV / "svg_a_png.js", RAIZ / "evidencia" / "fase-09" / "vt.svg", RAIZ / "evidencia" / "fase-09" / "vt.png")
     if len(sys.argv) == 1 or nn == "06":
         correr(sys.executable, "-I", RAIZ / "tools" / "datos" / "pendientes.py")
         correr(sys.executable, EV / "comparar.py")

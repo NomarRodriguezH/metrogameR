@@ -29,11 +29,12 @@ local function curva(dist: number, vFinal: number, b: number, jerk: number, v: n
     return math.sqrt(vf * vf + 2 * b * efectiva) / mps
 end
 
--- Devuelve (mando en [−1, 1], velocidad objetivo).
-function Piloto.mando(e: Entrada): (number, number)
+-- Velocidad objetivo (studs/s) frenando con b (m/s²): límites por delante, punto de parada y fin
+-- de la autoridad. Con b = 0.8 × servicio es la curva que sigue el piloto (y muestra el VISUCAB);
+-- con b = servicio, la de supervisión de SACEM (Fase 09).
+function Piloto.objetivo(e: Entrada, b: number): number
     local mps = Config.v.MetrosPorStud
     local f = e.ficha
-    local b = f.frenoServicio * 0.8 -- margen de servicio
     local tol = Config.v.ToleranciaParadaJuegoM / mps / 2
     local objetivo = e.limiteActual
     for _, l in e.limitesAdelante do
@@ -47,6 +48,17 @@ function Piloto.mando(e: Entrada): (number, number)
     if libre then
         objetivo = math.min(objetivo, curva(math.max(libre, 0), 0, b, f.jerk, e.v))
     end
+    return objetivo
+end
+
+-- Devuelve (mando en [−1, 1], velocidad objetivo).
+function Piloto.mando(e: Entrada): (number, number)
+    local mps = Config.v.MetrosPorStud
+    local f = e.ficha
+    local tol = Config.v.ToleranciaParadaJuegoM / mps / 2
+    local objetivo = Piloto.objetivo(e, f.frenoServicio * 0.8) -- margen de servicio
+    local parada = e.distanciaParada
+    local libre = e.distanciaLibre
 
     -- Llegada: dentro de tolerancia, freno sostenido.
     if parada and parada <= tol * 0.6 and e.v < 1 then

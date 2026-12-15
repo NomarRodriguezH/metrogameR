@@ -1,5 +1,6 @@
 --!nocheck
--- Ejecuta todas las pruebas N1 y N3: tests/**/*.prueba.luau. Uso: lune run tests/correr
+-- Ejecuta todas las pruebas N1 y N3: tests/**/*.prueba.luau. Uso: lune run tests/correr [filtro]
+-- (con filtro, solo los archivos cuya ruta lo contiene).
 local fs = require("@lune/fs")
 local luau = require("@lune/luau")
 local process = require("@lune/process")
@@ -21,6 +22,16 @@ local function buscar(dir)
 end
 buscar("tests")
 table.sort(archivos)
+local filtro = process.args[1]
+if filtro then
+    local elegidos = {}
+    for _, ruta in archivos do
+        if ruta:find(filtro, 1, true) then
+            table.insert(elegidos, ruta)
+        end
+    end
+    archivos = elegidos
+end
 
 local t = Prueba.nuevo()
 t.Cargador = Cargador

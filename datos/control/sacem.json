@@ -64,5 +64,38 @@
     "FU debido a los conductores"
   ],
   "fuente": "T-SACEM c.2002 (https://tesiunamdocumentos.dgb.unam.mx/ppt2002/0300564/0300564.pdf)",
-  "confianza": "A (c. 2002)"
+  "confianza": "A (c. 2002)",
+  "sobrevelocidad": {
+    "valor": {
+      "pitido_s": 1,
+      "margen_pitido_kmh": 2,
+      "margen_fu_kmh": 6,
+      "rearme": "tren detenido y manipulador en FU",
+      "liberacion_kmh": 8
+    },
+    "unidad": "s · km/h",
+    "fuente": "T-SACEM c.2002 (https://tesiunamdocumentos.dgb.unam.mx/ppt2002/0300564/0300564.pdf)",
+    "confianza": "B",
+    "nota": "interpretación del juego: marco naranja y pitido de 1 s al rebasar el objetivo por más de 2 km/h; si al terminar el pitido sigue por encima, o si lo rebasa por más de 6 km/h, FU irreversible hasta detenerse; cerca del punto de paro la supervisión no baja de la velocidad de liberación (8 km/h, del juego) para permitir la aproximación final"
+  },
+  "mav": {
+    "valor": {
+      "recta_kmh": 35,
+      "curva_kmh": 15,
+      "radio_curva_m": 300
+    },
+    "unidad": "km/h · m",
+    "fuente": "T-SACEM c.2002 (https://tesiunamdocumentos.dgb.unam.mx/ppt2002/0300564/0300564.pdf)",
+    "confianza": "B",
+    "nota": "límites de la marcha de seguridad (balizas SILEC 35/15); el radio que separa curva de recta es del juego"
+  },
+  "amarillo": {
+    "valor": {
+      "anticipacion_s": 8
+    },
+    "unidad": "s",
+    "fuente": "inferencia del juego",
+    "confianza": "NC",
+    "nota": "marco amarillo cuando el objetivo bajará en menos de este tiempo a la velocidad actual"
+  }
 }

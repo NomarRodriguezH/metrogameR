@@ -31,6 +31,7 @@ ServicioTrenes.servicio = nil :: any
 ServicioTrenes.perfiles = nil :: any
 ServicioTrenes.reloj = Reloj.nuevo()
 local oyentes: { (eventos: { any }) -> () } = {}
+local previos: { (dt: number) -> () } = {}
 local bytesEnviados = 0
 local inicioMedicion = os.clock()
 
@@ -47,6 +48,11 @@ end
 -- Suscripción a los eventos de cada paso (llegada, salida, puertas, portal).
 function ServicioTrenes.alEvento(fn: (eventos: { any }) -> ())
     table.insert(oyentes, fn)
+end
+
+-- Suscripción antes de cada paso del motor (Fase 09: el mando de los conductores).
+function ServicioTrenes.antesDelPaso(fn: (dt: number) -> ())
+    table.insert(previos, fn)
 end
 
 -- Bytes por segundo por jugador desde el último reinicio de la medición.
@@ -185,6 +191,9 @@ function ServicioTrenes.iniciar(red: Instance)
         while acumulado >= dt do
             acumulado -= dt
             avanzo = true
+            for _, fn in previos do
+                fn(dt)
+            end
             local eventos = ServicioTrenes.motor:paso(dt)
             Reloj.avanzar(ServicioTrenes.reloj, dt)
             local cambiaronSalidas = false

@@ -34,6 +34,15 @@ export type Tren = {
     mandoExterno: { mando: number, emergencia: boolean }?,
     registro: Cinematica.Registro,
     distanciaLibre: number?,
+    -- Fase 09: conductor jugador.
+    conducido: boolean, -- las puertas y la partida las decide el conductor
+    objetivo: number, -- studs/s: curva de velocidad de la vía (la del VISUCAB)
+    mandoPiloto: number, -- lo que haría el piloto (guía de conducción)
+    supervision: number, -- studs/s: curva de supervisión de SACEM (frenado de servicio completo)
+    limiteActual: number, -- studs/s
+    reduccion: boolean, -- el objetivo está por debajo del límite actual (baja adelante)
+    radio: number?, -- m reales de la curva en la cabeza
+    ocupacion: number?, -- NPC y jugadores a bordo (Fase 08)
 }
 
 export type Evento = { tipo: string, tren: number, [string]: any }
@@ -79,6 +88,14 @@ function MotorTrenes.crear(self: any, linea: string, aristaNombre: string, s: nu
         mandoExterno = nil,
         registro = { pasos = {} },
         distanciaLibre = nil,
+        conducido = false,
+        objetivo = 0,
+        mandoPiloto = 0,
+        supervision = 0,
+        limiteActual = 0,
+        reduccion = false,
+        radio = nil,
+        ocupacion = nil,
     }
     -- Siguiente parada: la primera por delante del centro.
     tren.parada = self.grafo:paradaDesde(a, s)
@@ -105,6 +122,97 @@ function MotorTrenes.mandar(self: any, id: number, mando: number?, emergencia: b
     else
         tren.mandoExterno = { mando = mando, emergencia = emergencia == true }
     end
+end
+
+-- Fase 09: el tren pasa a manos de un conductor (puertas y partida) o vuelve al servicio. El
+-- estado cinemático no se toca: el relevo conserva posición y velocidad en el mismo paso.
+function MotorTrenes.conducir(self: any, id: number, activo: boolean)
+    local tren = self.trenes[id]
+    tren.conducido = activo
+    if not activo then
+        tren.mandoExterno = nil
+        if tren.fase == "parada" and tren.puertas.fase == "abiertas" and tren.espera <= 0 then
+            tren.espera = Config.v.TiempoPuertasAbiertasMinSegundos
+        end
+    end
+end
+
+-- Parada de la arista a la que apunta el tren y distancia con signo (studs, + pasada) del centro
+-- al punto normal de paro. nil si no hay parada en la arista actual.
+function MotorTrenes.paradaCercana(self: any, id: number): (any?, number?)
+    local tren = self.trenes[id]
+    if tren.fase == "parada" then
+        local p = tren.paradaActual
+        return p, p and (tren.est.s - p.s)
+    end
+    local a = self.grafo.aristas[tren.est.arista]
+    local p = a.paradas[tren.parada]
+    if not p then
+        return nil, nil
+    end
+    return p, tren.est.s - p.s
+end
+
+-- El conductor abre las puertas del lado dado. Exige el tren detenido y alineado con la parada
+-- dentro de ToleranciaAperturaPuertasM. Devuelve (abrió, parada, error en studs).
+function MotorTrenes.abrirConductor(
+    self: any,
+    id: number,
+    izquierda: boolean,
+    derecha: boolean
+): (boolean, any?, number?)
+    local tren = self.trenes[id]
+    if tren.fase ~= "marcha" or tren.est.v > 0.05 then
+        return false, nil, nil
+    end
+    local p, err = self:paradaCercana(id)
+    local tol = Config.v.ToleranciaAperturaPuertasM / Config.v.MetrosPorStud
+    if not p or math.abs(err :: number) > tol then
+        return false, p, err
+    end
+    if (izquierda and not p.izquierda) or (derecha and not p.derecha) then
+        return false, p, err -- lado contrario al andén: no abre (H-18)
+    end
+    tren.est.v = 0
+    tren.fase = "parada"
+    tren.paradaActual = p
+    tren.puertas.izquierda, tren.puertas.derecha = izquierda, derecha
+    tren.puertas.fase = "abriendo"
+    tren.puertas.espera = Config.v.TiempoAperturaPuertasSegundos
+    tren.espera = if p.terminal
+        then Config.v.TiempoManiobraTerminalSegundos
+        else Config.v.TiempoPuertasAbiertasSegundos
+    self.eventosPendientes = self.eventosPendientes or {}
+    table.insert(
+        self.eventosPendientes,
+        { tipo = "llegada", tren = tren.id, estacion = p.estacion, error = err, conductor = true }
+    )
+    return true, p, err
+end
+
+-- V: anuncio de partida (aviso sonoro). Solo con las puertas abiertas.
+function MotorTrenes.avisoConductor(self: any, id: number): boolean
+    local tren = self.trenes[id]
+    local pu = tren.puertas
+    if tren.fase ~= "parada" or pu.fase ~= "abiertas" then
+        return false
+    end
+    pu.fase = "aviso"
+    pu.espera = Config.v.TiempoAvisoCierreSegundos
+    self.eventosPendientes = self.eventosPendientes or {}
+    table.insert(self.eventosPendientes, { tipo = "puertas", tren = tren.id, estado = "aviso" })
+    return true
+end
+
+-- FD: cierre de puertas.
+function MotorTrenes.cerrarConductor(self: any, id: number): boolean
+    local tren = self.trenes[id]
+    local pu = tren.puertas
+    if tren.fase ~= "parada" or (pu.fase ~= "abiertas" and pu.fase ~= "aviso") then
+        return false
+    end
+    pu.fase = "cerrando"
+    return true
 end
 
 function MotorTrenes._abrir(self: any, tren: Tren, p: any)
@@ -269,6 +377,8 @@ end
 
 -- Puertas: abriendo → abiertas → aviso → cerrando → cerradas. Devuelve true al cerrar.
 function MotorTrenes._puertas(_self: any, tren: Tren, dt: number, eventos: { Evento }): boolean
+    -- Con conductor, las puertas abiertas esperan su V y el aviso espera su FD.
+    local espera = tren.conducido
     local pu = tren.puertas
     if pu.fase == "abriendo" then
         pu.apertura = math.min(1, pu.apertura + dt / Config.v.TiempoAperturaPuertasSegundos)
@@ -278,14 +388,14 @@ function MotorTrenes._puertas(_self: any, tren: Tren, dt: number, eventos: { Eve
         end
     elseif pu.fase == "abiertas" then
         tren.espera -= dt
-        if tren.espera <= 0 then
+        if tren.espera <= 0 and not espera then
             pu.fase = "aviso"
             pu.espera = Config.v.TiempoAvisoCierreSegundos
             table.insert(eventos, { tipo = "puertas", tren = tren.id, estado = "aviso" })
         end
     elseif pu.fase == "aviso" then
         pu.espera -= dt
-        if pu.espera <= 0 then
+        if pu.espera <= 0 and not espera then
             pu.fase = "cerrando"
         end
     elseif pu.fase == "cerrando" then
@@ -346,6 +456,9 @@ function MotorTrenes._pasoTren(self: any, tren: Tren, dt: number, eventos: { Eve
             tren.fase = "marcha"
         end
         if tren.fase == "parada" then
+            tren.objetivo = 0
+            tren.supervision = 0
+            tren.reduccion = false
             -- Detenido: el estado cinemático se mantiene (frenos aplicados).
             tren.est = Cinematica.paso(tren.est, -1, dt, {
                 ficha = tren.ficha,
@@ -364,36 +477,52 @@ function MotorTrenes._pasoTren(self: any, tren: Tren, dt: number, eventos: { Eve
     ) + Config.v.LongitudCantonMetros / g.F / mps
     local libre, limites, paradaObj, paradaDist = self:_adelante(tren, alcance)
     tren.distanciaLibre = libre
-    local mando, emergencia
+    local limiteActual = g:limite(tren.est.arista, tren.est.s)
+    local entrada = {
+        v = tren.est.v,
+        aMando = tren.est.aMando,
+        ficha = tren.ficha,
+        limiteActual = limiteActual,
+        limitesAdelante = limites,
+        distanciaParada = paradaDist,
+        distanciaLibre = libre,
+    }
+    local mando, objetivo = Piloto.mando(entrada)
+    tren.objetivo = objetivo
+    tren.supervision = if tren.conducido then Piloto.objetivo(entrada, tren.ficha.frenoServicio) else objetivo
+    tren.mandoPiloto = mando
+    tren.limiteActual = limiteActual
+    tren.reduccion = objetivo < limiteActual - 0.5
+    local emergencia = false
     if tren.mandoExterno then
         mando, emergencia = tren.mandoExterno.mando, tren.mandoExterno.emergencia
-    else
-        mando = Piloto.mando({
-            v = tren.est.v,
-            aMando = tren.est.aMando,
-            ficha = tren.ficha,
-            limiteActual = g:limite(tren.est.arista, tren.est.s),
-            limitesAdelante = limites,
-            distanciaParada = paradaDist,
-            distanciaLibre = libre,
-        })
-        emergencia = false
+        -- Respaldo del motor: sin autoridad por delante (otro tren), frenado de urgencia.
+        if libre and libre < 1 and tren.est.v > 0 then
+            emergencia = true
+        end
     end
     tren.detenidoEnSenal = libre ~= nil and libre < 1 and tren.est.v < 0.05
     local arista = tren.est.arista
+    tren.radio = g:radio(arista, tren.est.s + g.largoTren / 2)
     tren.est = Cinematica.paso(tren.est, mando, dt, {
         ficha = tren.ficha,
-        vmaxArista = g:limite(arista, tren.est.s),
+        vmaxArista = limiteActual,
         pendiente = g:pendiente(arista, tren.est.s),
         lluvia = self.lluvia,
         descubierto = self.lluvia and g:descubierto(arista, tren.est.s),
+        -- La carga solo cambia la masa del tren con conductor: el servicio automático sigue el
+        -- perfil de Horario calculado a la carga de referencia (pantallas de la Fase 05).
+        pasajeros = if tren.conducido and tren.ocupacion
+            then tren.ocupacion / Config.v.CapacidadTrenNPC * tren.ficha.capacidad
+            else nil,
+        radio = tren.radio,
     }, emergencia)
     Cinematica.grabar(tren.registro, mando, emergencia)
 
     -- Llegada a la parada.
     local a = g.aristas[tren.est.arista]
     local tol = Config.v.ToleranciaParadaJuegoM / mps / 2
-    if paradaObj and paradaDist and tren.est.v < 0.05 then
+    if paradaObj and paradaDist and tren.est.v < 0.05 and not (tren.conducido and tren.mandoExterno) then
         local p = a.paradas[tren.parada]
         if p and math.abs(p.s - tren.est.s) <= tol then
             tren.est.v = 0
@@ -405,6 +534,14 @@ function MotorTrenes._pasoTren(self: any, tren: Tren, dt: number, eventos: { Eve
                 { tipo = "llegada", tren = tren.id, estacion = p.estacion, error = tren.est.s - p.s }
             )
             return
+        end
+    end
+    -- Con conductor: una parada rebasada más allá de la tolerancia de apertura queda atrás.
+    if tren.conducido then
+        local p = a.paradas[tren.parada]
+        if p and not p.terminal and tren.est.s - p.s > Config.v.ToleranciaAperturaPuertasM / mps then
+            tren.parada += 1
+            table.insert(eventos, { tipo = "rebasada", tren = tren.id, estacion = p.estacion })
         end
     end
     -- Fin de arista.
@@ -430,6 +567,10 @@ function MotorTrenes._pasoTren(self: any, tren: Tren, dt: number, eventos: { Eve
             end
         else
             tren.est.s = a.largo
+            if tren.est.v > 0 then
+                tren.est.v = 0 -- topera
+                table.insert(eventos, { tipo = "topera", tren = tren.id })
+            end
         end
     end
 end
@@ -438,7 +579,8 @@ end
 function MotorTrenes.paso(self: any, dt: number): { Evento }
     self.t += dt
     self:_ocupar()
-    local eventos: { Evento } = {}
+    local eventos: { Evento } = self.eventosPendientes or {}
+    self.eventosPendientes = nil
     for _, tren in self.trenes do
         self:_pasoTren(tren, dt, eventos)
     end

@@ -130,6 +130,7 @@ boton(inicio, Textos.inicio.botonPasajero, function()
 end)
 boton(inicio, Textos.inicio.botonConductor, function()
     intento({ tipo = "cambiarRol", rol = "conductor" })
+    inicio.Visible = false -- Fase 09: Conductor.client muestra el menú de turno
 end)
 boton(inicio, Textos.inicio.botonComoJugar, function()
     ayuda.Text = Textos.inicio.ayudaPasajero .. "\n" .. Textos.inicio.ayudaConductor

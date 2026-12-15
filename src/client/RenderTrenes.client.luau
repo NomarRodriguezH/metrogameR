@@ -240,7 +240,8 @@ RunService.PreSimulation:Connect(function(dt: number)
 
         -- Plataforma móvil del personaje propio.
         local anteriores = t.marcos
-        if raiz and aBordo and aBordo.tren == id then
+        -- El conductor (Fase 09) va en la cabina: la coloca Conductor.client tras el dibujo.
+        if raiz and aBordo and aBordo.tren == id and jugador:GetAttribute("ConductorTren") == nil then
             local k = aBordo.coche
             if oculto then
                 if not offsetPortal and anteriores then
@@ -267,6 +268,9 @@ RunService.PreSimulation:Connect(function(dt: number)
         EstadoCliente.ocultos[id] = oculto
     end
     workspace:BulkMoveTo(partesTodas, cframesTodas, Enum.BulkMoveMode.FireCFrameChanged)
+    for _, fn in EstadoCliente.posDibujo do
+        fn(dt)
+    end
 
     -- ¿En qué carro está parado? (no durante el portal)
     if raiz and not offsetPortal then

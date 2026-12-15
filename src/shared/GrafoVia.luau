@@ -387,11 +387,12 @@ function GrafoVia.nuevo(F: number, geo: any?)
         c.id = i
     end
 
-    -- Tablas por arista cada PASO_TABLA studs: cantones, pendiente y tramo descubierto.
+    -- Tablas por arista cada PASO_TABLA studs: cantones, pendiente, tramo descubierto y radio de
+    -- curva en planta (m reales; Fase 09: resistencia de curva y límite de MAV).
     for _, a in self.aristas do
         local an = a :: any
         local tr = g.trazas[a.linea]
-        an.tablaCantones, an.tablaPendiente, an.tablaDescubierto = {}, {}, {}
+        an.tablaCantones, an.tablaPendiente, an.tablaDescubierto, an.tablaRadio = {}, {}, {}, {}
         local k = 0
         local s = -self.largoTren
         while s <= a.largo + self.largoTren do
@@ -411,6 +412,15 @@ function GrafoVia.nuevo(F: number, geo: any?)
             local horizontal = Vector3.new(p1.X - p0.X, 0, p1.Z - p0.Z).Magnitude
             an.tablaPendiente[k] = if horizontal > 1e-6 then (p1.Y - p0.Y) / horizontal * a.sentido else 0
             an.tablaDescubierto[k] = tipoSegmento(a.linea, tr:sBase(tr:sReal(d))) ~= "tunel"
+            local q0, q1, q2 = tr:posicion(d - 20, 0), tr:posicion(d, 0), tr:posicion(d + 20, 0)
+            local u, w = Vector3.new(q1.X - q0.X, 0, q1.Z - q0.Z), Vector3.new(q2.X - q0.X, 0, q2.Z - q0.Z)
+            local area2 = u:Cross(w).Magnitude
+            local radio = math.huge
+            if area2 > 1e-6 then
+                local lados = u.Magnitude * w.Magnitude * Vector3.new(q2.X - q1.X, 0, q2.Z - q1.Z).Magnitude
+                radio = lados / (2 * area2) * mps * F
+            end
+            an.tablaRadio[k] = radio
             s += PASO_TABLA
         end
     end
@@ -465,6 +475,12 @@ end
 -- Pendiente (fracción, + cuesta arriba en el sentido de la arista) en s.
 function GrafoVia.pendiente(self: any, arista: number, s: number): number
     local t = (self.aristas[arista] :: any).tablaPendiente
+    return t[indiceTabla(self, s, #t)]
+end
+
+-- Radio de curva en planta (m reales; math.huge en recta) en s.
+function GrafoVia.radio(self: any, arista: number, s: number): number
+    local t = (self.aristas[arista] :: any).tablaRadio
     return t[indiceTabla(self, s, #t)]
 end
 

@@ -63,7 +63,7 @@ function Llegadas.estimar(
         for _, p in a.paradas do
             if p.s >= s - 0.5 then
                 local tramo = math.max(0, marcha(perfil, a.id, p.s) - marcha(perfil, a.id, s))
-                    + perfil.ajusteTramo
+                    + (perfil.ajustes[a.id .. ":" .. p.estacion] or perfil.ajusteTramo)
                 if a.id == destino and p.estacion == estacion then
                     return t + tramo
                 end

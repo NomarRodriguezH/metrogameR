@@ -29,6 +29,37 @@
       "unidad": "pasajeros",
       "fuente": "es.wiki FE-07 (https://es.wikipedia.org/wiki/FE-07)",
       "confianza": "M"
+    },
+    "composicion": {
+      "valor": {
+        "M": 2,
+        "N": 4,
+        "R": 3
+      },
+      "unidad": "carros",
+      "fuente": "inferencia del juego: 6 motrices (M, N) y 3 remolques (R) en 9 carros",
+      "confianza": "NC",
+      "nota": "orden no confirmado; solo se usa para la masa"
+    },
+    "masas_por_carro": {
+      "valor": {
+        "M": [
+          30.0,
+          30.0
+        ],
+        "N": [
+          30.0,
+          30.0
+        ],
+        "R": [
+          22.0,
+          22.0
+        ]
+      },
+      "unidad": "t",
+      "fuente": "inferencia del juego (sin fuente)",
+      "confianza": "NC",
+      "nota": "PROVISIONAL: se aproxima con el FM-86 más equipo VVVF"
     }
   },
   "dinamica": {
@@ -87,6 +118,61 @@
       "unidad": "",
       "fuente": "T-FM86-2018 (https://ru.dgb.unam.mx/bitstream/20.500.14330/TES01000781499/3/0781499.pdf)",
       "confianza": "M"
+    },
+    "curva_traccion": {
+      "valor": {
+        "velocidad_base_kmh": 40,
+        "aceleracion_limitador": 1.5,
+        "carga_referencia": 0.75
+      },
+      "unidad": "km/h · m/s² · fracción de la capacidad",
+      "fuente": "inferencia del juego",
+      "confianza": "NC",
+      "nota": "PROVISIONAL: VVVF con esfuerzo constante hasta unos 40 km/h (inferencia sin fuente)"
+    },
+    "traccion_por_grado": {
+      "valor": {
+        "T1": 0.2,
+        "T2": 0.4,
+        "T3": 0.6,
+        "T4": 0.8,
+        "T5": 1.0
+      },
+      "unidad": "fracción del esfuerzo máximo",
+      "fuente": "T-STC-2004 (https://tesiunamdocumentos.dgb.unam.mx/ptb2005/11126/0344816/0344816.pdf)",
+      "confianza": "B",
+      "nota": "señal P lineal: (P − N) / (T5 − N)"
+    },
+    "frenado_por_grado": {
+      "valor": {
+        "F1": 0.183,
+        "F2": 0.367,
+        "F3": 0.55,
+        "F4": 0.733,
+        "F5": 0.917,
+        "F6": 1.1
+      },
+      "unidad": "m/s²",
+      "fuente": "derivado de la señal P (T-STC-2004 (https://tesiunamdocumentos.dgb.unam.mx/ptb2005/11126/0344816/0344816.pdf)) y del frenado de servicio de la ficha",
+      "confianza": "B",
+      "nota": "(N − P) / (N − F6) × frenado de servicio; el freno se compensa con la carga (válvula de carga)"
+    },
+    "conjugacion_kmh": {
+      "valor": 6,
+      "unidad": "km/h",
+      "fuente": "conduccion-y-capacitacion.md §2.4",
+      "confianza": "M",
+      "nota": "por debajo, el freno eléctrico se desvanece y lo sustituye el neumático"
+    },
+    "adherencia": {
+      "valor": {
+        "seca": 0.2,
+        "mojada": 0.12
+      },
+      "unidad": "μ",
+      "fuente": "valor típico rueda de acero contra riel (literatura general de tracción)",
+      "confianza": "B",
+      "nota": "mojada: tramo descubierto con lluvia; por encima del límite la rueda patina (tracción) o desliza (freno)"
     }
   },
   "manipulador": {

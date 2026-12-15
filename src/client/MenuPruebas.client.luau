@@ -94,6 +94,12 @@ local function construir()
     boton(Textos.pruebas.forzarPico, function()
         intencion:FireServer({ tipo = "pruebas", accion = "forzarPico" })
     end)
+    boton(Textos.pruebas.alternarDBO, function()
+        intencion:FireServer({ tipo = "pruebas", accion = "alternarDBO" })
+    end)
+    boton(Textos.pruebas.alternarMarchaSeguridad, function()
+        intencion:FireServer({ tipo = "pruebas", accion = "alternarMarchaSeguridad" })
+    end)
     -- Capa de depuración (Fase 06, H-03): muestra los rótulos «PROVISIONAL» de la escena.
     local depuracion = false
     boton(Textos.pruebas.capaDepuracion, function()

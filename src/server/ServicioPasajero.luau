@@ -299,8 +299,7 @@ function ServicioPasajero.iniciar(red: Instance, sesion: any, servicioTrenes: an
             end
             cerrarObjeto(e)
             if d.rol == "conductor" then
-                aviso(jugador, Textos.pasajeroUI.conductorPendiente)
-                e.rol = ""
+                e.rol = "conductor" -- Fase 09: el turno lo pide el cliente a ServicioConductor
             else
                 e.rol = "pasajero"
                 ofrecer(jugador, e)
