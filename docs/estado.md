@@ -10,18 +10,20 @@ Lo mantiene el chat maestro. Última actualización: 2026-12-15.
   (`entregas/ENTREGA-06.md`).
 - **Fase 03 — Escala en gris:** entregada (entrega 07). Decisión del dueño registrada: F = 2,
   hipótesis A, 9 carros. Espera la verificación en Studio.
+- **Fase 04 — Motor de tren:** entregada (entrega 08). Espera la verificación en Studio (dos
+  clientes con 150 ms) y la decisión del dueño sobre la sensación a bordo.
 
 ## Siguiente
 
-**Fase 04 — Motor de tren.** Necesita la aprobación del dueño.
+**Fase 05 — Servicio automático.** Necesita la aprobación del dueño.
 
 ## Esperando al dueño
 
 | # | Qué | Desde |
 |---|---|---|
-| 1 | Integrar `entrega-07.bundle` (trae 04 a 06) y hacer las verificaciones en Studio de las Fases 00, 02 y 03 | 2026-12-15 |
+| 1 | Integrar `entrega-08.bundle` (trae 04 a 07) y hacer las verificaciones en Studio de las Fases 00, 02, 03 y 04 | 2026-12-15 |
 | 2 | Elegir dónde guardar el repositorio sin GitHub desde la nube (GitLab con espejo o artifact privado) | 2026-12-15 |
-| 3 | Aprobar la Fase 04 | 2026-12-15 |
+| 3 | Aprobar la Fase 05 | 2026-12-15 |
 
 ## Cola de verificación en Studio
 
@@ -38,6 +40,7 @@ Vacía.
 | 05 | 2026-12-15 | más `fase/01-datos-v2` | Enviada: Fase 01 |
 | 06 | 2026-12-15 | más `fase/02-nucleo` | Enviada: Fase 02 |
 | 07 | 2026-12-15 | más `fase/03-escala-gris` | Enviada: Fase 03 |
+| 08 | 2026-12-15 | más `fase/04-motor-tren` | Enviada: Fase 04 |
 
 Última vuelta recibida: ninguna.
 

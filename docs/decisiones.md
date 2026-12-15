@@ -173,3 +173,38 @@ Formato: fecha · decisión · motivo · fuente.
   hipótesis B sigue en el menú de pruebas solo para comparar · Con F = 2 los tramos de la rebanada
   duran 71 y 51 s (objetivo 45–75 s) y no hay tramos inviables en la red; la B amontona cajas
   junto al andén y sobre Zaragoza · `evidencia/fase-03/mediciones.md` y capturas.
+- 2026-12-15 · Carro de 16.4 m y 0.1 m entre carros (tren de 148.4 m) · La ficha del FM-86 da
+  147.62 m por formación; con 16.6 m el tren no cabía en el andén de 150 m y su cola invadía el
+  cruce de Pantitlán · `Config.LongitudCarroMetros`.
+- 2026-12-15 · Grafo de vías como aristas con sentido sobre la Traza (d = d0 + sentido · s); la
+  continuidad entre aristas se calcula en d (`GrafoVia.entrada`) · `A-sale2` se une a `A-ida`
+  pasado el cruce, no en su inicio: el error metía al tren encima del que esperaba en el andén 1 ·
+  `GrafoVia.luau`.
+- 2026-12-15 · Terminal de Pantitlán A con dos cruces (llegada de vía 2 a vía 1 y salida de vía 2
+  a vía 1), como sugieren los dos cruces de OSM en `Terminales` · Con uno solo no hay salida desde
+  el andén 2 · `GrafoVia`.
+- 2026-12-15 · Reserva de andén en la terminal: el tren elige andén (alternando) al ver el final de
+  su arista y lo reserva hasta salir; sin andén libre, su autoridad termina antes del cruce · Sin
+  reserva, dos trenes elegían el mismo andén y se bloqueaban en el cruce · `MotorTrenes`.
+- 2026-12-15 · Cantones de 400 m reales / F por vía, más un cantón compartido para la zona del
+  cruce y uno por andén de terminal; autoridad hasta el primer cantón ocupado menos
+  DistanciaSeguridadTrenesMetros / F · H-15 · `GrafoVia`, `MotorTrenes`.
+- 2026-12-15 · Cinemática con jerk, regulador con banda de anticipación a²/(2·jerk), conjugación de
+  frenos (eléctrico que se neutraliza bajo 6 km/h y neumático con retardo de primer orden),
+  adherencia μ·g y resistencia al avance · conduccion-y-capacitacion §2; sin la banda, el jerk
+  hacía pasar 2 km/h del límite · `Cinematica.luau`.
+- 2026-12-15 · Tablas precalculadas por arista (cantones, pendiente, tramo descubierto cada 4
+  studs) · Dos horas simuladas con 6 trenes bajan de minutos a ~20 s · `GrafoVia`.
+- 2026-12-15 · Reconstrucción en el cliente sobre d (continuo entre aristas), con predicción que
+  no pasa de la detención, corrección en SuavizadoCorreccionSegundos con tope por cuadro y salto
+  si el error pasa de DistanciaSaltoDibujoStuds · 8 clientes virtuales con 150 ms y 5 % de
+  pérdida: error < 1 stud el 99 % del tiempo · `Reconstruccion.luau`.
+- 2026-12-15 · Paquete binario de 9 + 17 bytes por tren a 10 Hz (≈ 1.1 KB/s con 6 trenes) ·
+  Formato de la especificación; el factor de escala va como primer argumento del evento ·
+  `PaqueteTrenes.luau`.
+- 2026-12-15 · Validación de abordaje en el marco local del carro (posición previa en la franja de
+  la puerta, puerta abierta de ese lado, posición actual dentro del carro y sin salto imposible) ·
+  Independiente del movimiento del tren · `ValidacionAbordo.luau`.
+- 2026-12-15 · Otros pasajeros se dibujan con el offset replicado como atributo CFrame del
+  personaje (`ABordoTren`, `ABordoCoche`, `ABordoOffset`) en `PreRender` · H-14 punto 4 ·
+  `RenderTrenes.client.luau`.

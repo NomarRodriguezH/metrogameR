@@ -51,9 +51,10 @@ end
 local Pruebas = require(script.Parent.Pruebas)
 
 if Config.v.GenerarEscena03 then
-    -- Fase 03: escena en gris, tren simple y regeneración al cambiar escala o hipótesis.
+    -- Fase 03: escena en gris y regeneración al cambiar escala o hipótesis.
     local Escena03 = require(script.Parent.Generacion.Escena03)
-    local TrenSimple = require(script.Parent.TrenSimple)
+    local ServicioTrenes = require(script.Parent.ServicioTrenes)
+    local ABordoServidor = require(script.Parent.ABordoServidor)
     local inicio = os.clock()
     local actual = Escena03.generar(workspace)
     print(
@@ -77,11 +78,13 @@ if Config.v.GenerarEscena03 then
             )
         )
     end)
-    TrenSimple.iniciar(red)
+    -- Fase 04: motor de trenes con autoridad del servidor y jugadores a bordo validados.
+    ServicioTrenes.iniciar(red)
+    ABordoServidor.iniciar(red, ServicioTrenes)
     Pruebas.alIniciarRecorrido(function()
-        TrenSimple.iniciarRecorridoMedido(function(texto)
-            eventoJuego:FireAllClients({ tipo = "aviso", texto = texto })
-        end)
+        print(
+            string.format("[TRENES] recorrido medido: %.0f B/s por jugador", ServicioTrenes.bytesPorSegundo())
+        )
     end)
 end
 
