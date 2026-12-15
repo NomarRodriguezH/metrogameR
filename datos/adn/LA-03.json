@@ -1,0 +1,12 @@
+{
+  "id": "LA-03",
+  "nombre": "Canal de San Juan",
+  "linea": "A",
+  "tipo_anden": "central (isla), un andén y dos vías",
+  "paleta_muros": "concreto visto #8A857C; cerámica esmaltada azul oscuro #1F3A6E en muros bajos; columnas tubo rojo vivo #B3271E; cubierta oscura #2E2A26; señalización morada #981D97; puente vehicular amarillo del Periférico visible al fondo #E3B505; piso damero gris #7A7A7A/#B5B5B0 (hex estimados desde foto)",
+  "materiales": "muros de concreto con cerámica azul, columnata de tubos metálicos rojos, mezzanine sobre trabeación metálica, piso de mármol pulido en damero gris",
+  "cubierta": "bóveda de cañón corrido metálica autosoportante, abierta por los costados; luminarias cilíndricas colgantes en pares",
+  "arte_rasgos": "icono: proa de canoa azteca sobre corriente de agua; rasgo exterior distintivo: puente elevado del Anillo Periférico (Av. Canal de San Juan) cruzando sobre la Calz. Ignacio Zaragoza junto a la estación; sin mural verificado",
+  "referencias_foto": "https://commons.wikimedia.org/wiki/File:MetroCanalSanJuanPlatform.JPG (dominio público, 2008; andén central y familia Línea A); https://commons.wikimedia.org/wiki/File:Metro_Canal_de_San_Juan_(2026)_2.jpg (CC BY-SA 4.0, 2026; andén, bóveda y entorno con árboles y vialidad); https://es.wikipedia.org/wiki/Canal_de_San_Juan_(estaci%C3%B3n) (CC BY-SA; 1 andén, 2 vías, icono canoa); https://mexicocity.cdmx.gob.mx/venues/metro-canal-de-san-juan/ (Gobierno CDMX; puente del Periférico visible desde la estación)",
+  "estado_adn": "completo_rebanada"
+}

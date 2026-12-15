@@ -1,0 +1,35 @@
+{
+  "_descripcion": "Plantillas de vías de terminal de la rebanada (H-17, H-19). Distancias en metros reales sobre la traza SGIRPC desde el punto de la estación (s = 0).",
+  "_fuente": "OSM (BBBike MexicoCity, ODbL, 2026-12-15): vías railway=subway, cruces service=crossover y nodos railway=switch cerca de cada terminal; tools/datos, análisis del 2026-12-15",
+  "LA-01": {
+    "estacion": "Pantitlán",
+    "linea": "A",
+    "plantilla": "cruce_delantero",
+    "nivel": "subterraneo",
+    "andenes": "dos laterales, dos vías centrales (ADN y OSM: dos andenes layer=-1)",
+    "cruces": [
+      {"desde_m": 76, "hasta_m": 101, "osm": "w1105005087", "nivel": "subterraneo", "tipo": "crossover"},
+      {"desde_m": 114, "hasta_m": 128, "osm": "w1423852037", "nivel": "superficie", "tipo": "crossover", "nota": "probablemente parte del enlace con vías de servicio; por confirmar"}
+    ],
+    "cambios_de_via_m": [102, 103, 114, 128, 177, 186],
+    "vias_de_servicio": "spur y yard junto a la terminal (w1423852031, w1423852038, w26808300, w1423852058)",
+    "operacion": "llegada alternada por cualquiera de las dos vías tras el cruce; salida desde la misma vía",
+    "confianza": "media",
+    "notas": "La geometría del cruce sale de OSM; la operación real (alternancia) es la práctica de la plantilla y queda por confirmar."
+  },
+  "L9-01": {
+    "estacion": "Pantitlán",
+    "linea": "9",
+    "plantilla": "terminal_tres_vias_dos_islas",
+    "nivel": "elevado",
+    "andenes": "dos andenes isla y tres vías (ADN)",
+    "cruces": [
+      {"desde_m": 93, "hasta_m": 172, "osm": "w1423897277, w1423897278, w1423897280, w1423897281", "nivel": "elevado", "tipo": "haz de vías con cambios"}
+    ],
+    "cambios_de_via_m": [93, 104, 117, 164, 172],
+    "via_de_servicio_rebanada": "central",
+    "operacion": "PROVISIONAL (H-17): la rebanada opera solo la vía central",
+    "confianza": "baja",
+    "notas": "OSM muestra varias vías elevadas paralelas con cambios al salir de la terminal; no confirma cuál vía da servicio."
+  }
+}

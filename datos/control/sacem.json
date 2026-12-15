@@ -1,0 +1,68 @@
+{
+  "sistema": "SACEM",
+  "lineas": [
+    "A"
+  ],
+  "lineas_documentadas_c2002": [
+    "A",
+    "B",
+    "8"
+  ],
+  "vigencia_2026": {
+    "valor": "confirmada para A por la caja LS del FE-07 (2018); B y 8 por confirmar",
+    "unidad": "",
+    "fuente": "T-FM86-2018 (https://ru.dgb.unam.mx/bitstream/20.500.14330/TES01000781499/3/0781499.pdf)",
+    "confianza": "M"
+  },
+  "modos": {
+    "PA": {
+      "limite": "velocidad objetivo",
+      "protecciones": "completas",
+      "conductor": "cierra puertas y da la partida; DBO puede bloquear"
+    },
+    "CMC": {
+      "limite": "velocidad objetivo",
+      "protecciones": "completas; VG autorizado para franquear"
+    },
+    "MAV": {
+      "limite_kmh": [
+        15,
+        35
+      ],
+      "protecciones": "solo sobrevelocidad; equivale a CMR",
+      "balizas": "SILEC"
+    }
+  },
+  "visucab": {
+    "matriz_led": 512,
+    "marcos": {
+      "verde": "bajo la velocidad objetivo",
+      "naranja": "excedida; pitido de 1 s",
+      "amarillo": "objetivo con velocidad (CMC)",
+      "cero_sin_marco": "detenerse",
+      "triangulo_rojo": "sobrevelocidad con FU; sonido continuo"
+    },
+    "alarmas": 6,
+    "ejemplo_alarma": "No salida (DBO)"
+  },
+  "recalculo_ms": 312,
+  "frecuencias_khz": {
+    "via_1": 35,
+    "via_2": 40
+  },
+  "sanciones": {
+    "sobrevelocidad": "FU irreversible tras el pitido",
+    "cambio_de_modo_sin_autorizacion": "falta; FU en el juego"
+  },
+  "boton_vg": "solo en CMC; franquear señal al alto, DBO o límites con autorización; NO es hombre muerto",
+  "registrador_dam": [
+    "Ausencia de H.M. en PA",
+    "Retroceso en CMC",
+    "Sobrepaso y no reducción del punto meta",
+    "Tren se para 2 m después de la señal",
+    "Conmutación PA-CMC",
+    "FU debido a los conductores"
+  ],
+  "fuente": "T-SACEM c.2002 (https://tesiunamdocumentos.dgb.unam.mx/ppt2002/0300564/0300564.pdf)",
+  "confianza": "A (c. 2002)"
+}

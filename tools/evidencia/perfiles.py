@@ -40,8 +40,19 @@ def leer(nombre: str) -> list[dict]:
         return list(csv.DictReader(f))
 
 
-def perfil(estaciones: list[dict], pendiente: float) -> list[tuple[float, float]]:
-    """Puntos (distancia, altura): andenes planos y rampa centrada entre estaciones de distinto nivel."""
+def cambios_de_nivel(linea: str) -> list[float]:
+    """Distancias (sobre la traza) donde la segmentación de la Fase 01 cambia de nivel."""
+    ruta = RAIZ / "datos" / "segmentos.csv"
+    if not ruta.exists():
+        return []
+    nivel = {"tunel": -1, "superficie": 0, "cubierta": 0, "trinchera": 0, "elevado": 1}
+    seg = [g for g in leer("segmentos.csv") if g["linea"] == linea]
+    return [float(b["desde_m"]) for a, b in zip(seg, seg[1:]) if nivel[a["tipo"]] != nivel[b["tipo"]]]
+
+
+def perfil(estaciones: list[dict], pendiente: float, cambios: list[float] | None = None) -> list[tuple[float, float]]:
+    """Puntos (distancia, altura): andenes planos y rampas en el cambio de nivel de la segmentación
+    (o centradas entre estaciones si no hay segmentación)."""
     pts: list[tuple[float, float]] = []
     for i, e in enumerate(estaciones):
         s, h = float(e["distancia_acumulada_m"]), NIVEL_POR_CONSTRUCCION[e["construccion_fuente"]]
@@ -53,6 +64,9 @@ def perfil(estaciones: list[dict], pendiente: float) -> list[tuple[float, float]
                 libre = (s - MEDIA_ANDEN_M) - (s0 + MEDIA_ANDEN_M)
                 largo = min(largo, max(libre, 1.0))
                 medio = (s0 + s) / 2
+                dentro = [c for c in (cambios or []) if s0 + MEDIA_ANDEN_M < c < s - MEDIA_ANDEN_M]
+                if dentro:
+                    medio = dentro[0]
                 pts += [(medio - largo / 2, h0), (medio + largo / 2, h)]
         pts += [(s - MEDIA_ANDEN_M, h), (s + MEDIA_ANDEN_M, h)]
     return pts
@@ -72,7 +86,7 @@ def generar(salida: Path) -> None:
          f'<rect width="{ancho:.0f}" height="{H:.0f}" fill="#fff"/>',
          '<text x="40" y="80" font-size="52" font-weight="bold">Perfil vertical de las 12 líneas</text>',
          '<text x="42" y="130" font-size="26" fill="#444">Altura del riel respecto a la calle por tipo de construcción '
-         '(provisional) · rampas con pendiente máxima 7 % neumática / 4 % férrea · altura exagerada ×'
+         '(provisional) · rampas en los cambios de nivel de OSM (Fase 01), pendiente máx. 7 % neumática / 4 % férrea · altura ×'
          f'{esc_y / esc_x:.0f} respecto a la distancia</text>',
          '<text x="42" y="170" font-size="22" fill="#666">Arriba de la línea de calle se ve la ciudad; '
          'abajo es túnel. Fuente: datos/estaciones.csv (tipo de construcción y distancias reales).</text>']
@@ -81,7 +95,7 @@ def generar(salida: Path) -> None:
         color = "#00843D" if ln == "B" else lineas[ln]["color_hex"]
         es = sorted((e for e in E if e["linea"] == ln), key=lambda e: int(e["orden"]))
         pend = PENDIENTE_MAX[lineas[ln]["rodadura"]] if "rodadura" in lineas[ln] else 0.07
-        pts = perfil(es, pend)
+        pts = perfil(es, pend, cambios_de_nivel(ln))
         # suelo
         o.append(f'<rect x="{izq}" y="{y0:.1f}" width="{ancho-izq-der:.0f}" height="{30*esc_y:.0f}" fill="#f1ece4"/>')
         o.append(f'<line x1="{izq}" y1="{y0:.1f}" x2="{ancho-der:.0f}" y2="{y0:.1f}" stroke="#8a7f70" stroke-width="2"/>')

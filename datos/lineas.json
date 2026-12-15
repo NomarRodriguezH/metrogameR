@@ -19,7 +19,8 @@
     "rodadura": "neumática",
     "tren_referencia": "NM-16 / NM-22",
     "fuente_longitudes": "STC Metro, longitud-lineas (acceso 2026-12-14)",
-    "fuente_tren_color": "Wikipedia ES ficha de línea, CC BY-SA (acceso 2026-12-14)"
+    "fuente_tren_color": "Wikipedia ES ficha de línea, CC BY-SA (acceso 2026-12-14)",
+    "color_hex_secundario": null
   },
   {
     "linea": "2",
@@ -41,7 +42,8 @@
     "rodadura": "neumática",
     "tren_referencia": "NM-02",
     "fuente_longitudes": "STC Metro, longitud-lineas (acceso 2026-12-14)",
-    "fuente_tren_color": "Wikipedia ES ficha de línea, CC BY-SA (acceso 2026-12-14)"
+    "fuente_tren_color": "Wikipedia ES ficha de línea, CC BY-SA (acceso 2026-12-14)",
+    "color_hex_secundario": null
   },
   {
     "linea": "3",
@@ -63,7 +65,8 @@
     "rodadura": "neumática",
     "tren_referencia": "NM-79 / NM-83A / NE-92",
     "fuente_longitudes": "STC Metro, longitud-lineas (acceso 2026-12-14)",
-    "fuente_tren_color": "Wikipedia ES ficha de línea, CC BY-SA (acceso 2026-12-14)"
+    "fuente_tren_color": "Wikipedia ES ficha de línea, CC BY-SA (acceso 2026-12-14)",
+    "color_hex_secundario": null
   },
   {
     "linea": "4",
@@ -85,7 +88,8 @@
     "rodadura": "neumática",
     "tren_referencia": "NM-73AR / NM-73BR",
     "fuente_longitudes": "STC Metro, longitud-lineas (acceso 2026-12-14)",
-    "fuente_tren_color": "Wikipedia ES ficha de línea, CC BY-SA (acceso 2026-12-14)"
+    "fuente_tren_color": "Wikipedia ES ficha de línea, CC BY-SA (acceso 2026-12-14)",
+    "color_hex_secundario": null
   },
   {
     "linea": "5",
@@ -107,7 +111,8 @@
     "rodadura": "neumática",
     "tren_referencia": "MP-68R93 / NM-73AR",
     "fuente_longitudes": "STC Metro, longitud-lineas (acceso 2026-12-14)",
-    "fuente_tren_color": "Wikipedia ES ficha de línea, CC BY-SA (acceso 2026-12-14)"
+    "fuente_tren_color": "Wikipedia ES ficha de línea, CC BY-SA (acceso 2026-12-14)",
+    "color_hex_secundario": null
   },
   {
     "linea": "6",
@@ -129,7 +134,8 @@
     "rodadura": "neumática",
     "tren_referencia": "NM-73 / NC-82 / NM-83A",
     "fuente_longitudes": "STC Metro, longitud-lineas (acceso 2026-12-14)",
-    "fuente_tren_color": "Wikipedia ES ficha de línea, CC BY-SA (acceso 2026-12-14)"
+    "fuente_tren_color": "Wikipedia ES ficha de línea, CC BY-SA (acceso 2026-12-14)",
+    "color_hex_secundario": null
   },
   {
     "linea": "7",
@@ -151,7 +157,8 @@
     "rodadura": "neumática",
     "tren_referencia": "NM-73BR / NM-79 / NM-83 / NM-02",
     "fuente_longitudes": "STC Metro, longitud-lineas (acceso 2026-12-14)",
-    "fuente_tren_color": "Wikipedia ES ficha de línea, CC BY-SA (acceso 2026-12-14)"
+    "fuente_tren_color": "Wikipedia ES ficha de línea, CC BY-SA (acceso 2026-12-14)",
+    "color_hex_secundario": null
   },
   {
     "linea": "8",
@@ -173,7 +180,8 @@
     "rodadura": "neumática",
     "tren_referencia": "NM-79 / MP-82",
     "fuente_longitudes": "STC Metro, longitud-lineas (acceso 2026-12-14)",
-    "fuente_tren_color": "Wikipedia ES ficha de línea, CC BY-SA (acceso 2026-12-14)"
+    "fuente_tren_color": "Wikipedia ES ficha de línea, CC BY-SA (acceso 2026-12-14)",
+    "color_hex_secundario": null
   },
   {
     "linea": "9",
@@ -195,7 +203,8 @@
     "rodadura": "neumática",
     "tren_referencia": "NM-79 / NC-82 / NM-83",
     "fuente_longitudes": "STC Metro, longitud-lineas (acceso 2026-12-14)",
-    "fuente_tren_color": "Wikipedia ES ficha de línea, CC BY-SA (acceso 2026-12-14)"
+    "fuente_tren_color": "Wikipedia ES ficha de línea, CC BY-SA (acceso 2026-12-14)",
+    "color_hex_secundario": null
   },
   {
     "linea": "A",
@@ -217,7 +226,8 @@
     "rodadura": "férrea",
     "tren_referencia": "FM-86 / FE-07",
     "fuente_longitudes": "STC Metro, longitud-lineas (acceso 2026-12-14)",
-    "fuente_tren_color": "Wikipedia ES ficha de línea, CC BY-SA (acceso 2026-12-14)"
+    "fuente_tren_color": "Wikipedia ES ficha de línea, CC BY-SA (acceso 2026-12-14)",
+    "color_hex_secundario": null
   },
   {
     "linea": "B",
@@ -239,7 +249,8 @@
     "rodadura": "neumática",
     "tren_referencia": "MP-68R93 / MP-68R96B",
     "fuente_longitudes": "STC Metro, longitud-lineas (acceso 2026-12-14)",
-    "fuente_tren_color": "Wikipedia ES ficha de línea, CC BY-SA (acceso 2026-12-14)"
+    "fuente_tren_color": "Wikipedia ES ficha de línea, CC BY-SA (acceso 2026-12-14)",
+    "color_hex_secundario": "#00843D"
   },
   {
     "linea": "12",
@@ -261,6 +272,7 @@
     "rodadura": "férrea",
     "tren_referencia": "FE-10",
     "fuente_longitudes": "STC Metro, longitud-lineas (acceso 2026-12-14)",
-    "fuente_tren_color": "Wikipedia ES ficha de línea, CC BY-SA (acceso 2026-12-14)"
+    "fuente_tren_color": "Wikipedia ES ficha de línea, CC BY-SA (acceso 2026-12-14)",
+    "color_hex_secundario": null
   }
 ]

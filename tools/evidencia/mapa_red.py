@@ -115,6 +115,22 @@ def tramo(puntos, acum, s0: float, s1: float) -> list[tuple[float, float]]:
 
 
 def tramos_por_tipo(ln: str, estaciones: list[dict], traza) -> list[tuple[str, list]]:
+    """Usa datos/segmentos.csv (Fase 01) si existe; si no, la aproximación por tipo de estación."""
+    ruta = DATOS / "segmentos.csv"
+    if ruta.exists():
+        acum = cadenas(traza)
+        clase = {"tunel": "subterraneo", "superficie": "superficie", "cubierta": "superficie",
+                 "trinchera": "transicion", "elevado": "elevado"}
+        res = []
+        for g in leer_csv("segmentos.csv"):
+            if g["linea"] == ln:
+                res.append((clase[g["tipo"]], tramo(traza, acum, float(g["desde_m"]), float(g["hasta_m"]))))
+        if res:
+            return res
+    return tramos_por_tipo_aprox(ln, estaciones, traza)
+
+
+def tramos_por_tipo_aprox(ln: str, estaciones: list[dict], traza) -> list[tuple[str, list]]:
     """Clasifica cada tramo entre estaciones por la vista de ciudad que permite.
 
     Aproximación desde el tipo de estación de la base (la segmentación fina por OSM llega en la
@@ -190,8 +206,8 @@ def generar(salida: Path, recorte: str | None, capa: str = "red") -> None:
            f"escala de juego candidata F = {F_ACTIVA:g} (1 stud = {METROS_POR_STUD} m)")
     if capa == "vista":
         titulo = "Dónde se ve la ciudad — tramos elevados y de superficie"
-        sub = ("Aproximación desde el tipo de estación de la base; la segmentación fina por OSM "
-               "llega en la Fase 01 · F = " f"{F_ACTIVA:g}")
+        sub = ("Segmentación de OSM conciliada con la base (datos/segmentos.csv) · ★ referencias visibles · "
+               f"F = {F_ACTIVA:g}")
     if recorte == "rebanada":
         titulo = "Rebanada de prueba — Pantitlán, Línea A y Línea 9"
         sub = "Tramo jugable Pantitlán – Agrícola Oriental – Canal de San Juan y andén de Línea 9"
@@ -316,6 +332,16 @@ def generar(salida: Path, recorte: str | None, capa: str = "red") -> None:
             o.append(f'<circle cx="{px:.1f}" cy="{py - rr*2.1:.1f}" r="{rr:.1f}" fill="{color}" stroke="#fff" stroke-width="3"/>')
             o.append(f'<text x="{px:.1f}" y="{py - rr*2.1 + rr*0.42:.1f}" font-size="{rr*1.15:.1f}" font-weight="bold" '
                      f'text-anchor="middle" fill="#fff">{escape(ln)}</text>')
+    if capa == "vista" and (DATOS / "referencias_visuales.csv").exists():
+        for r in leer_csv("referencias_visuales.csv"):
+            if r["visible"] == "sí" and r["x_m"]:
+                px, py = L.p(float(r["x_m"]), float(r["y_m"]))
+                tam = tam_est * 2.2
+                pts = " ".join(f"{px + tam * math.cos(math.pi / 2 + k * math.pi / 5) * (1 if k % 2 == 0 else 0.45):.1f},"
+                               f"{py - tam * math.sin(math.pi / 2 + k * math.pi / 5) * (1 if k % 2 == 0 else 0.45):.1f}" for k in range(10))
+                o.append(f'<polygon points="{pts}" fill="#E87722" stroke="#222" stroke-width="2"/>')
+                o.append(f'<text x="{px + tam * 1.1:.1f}" y="{py + tam * 0.35:.1f}" font-size="{tam_est * 1.3:.1f}" font-weight="bold" '
+                         f'fill="#7a3d00" stroke="#fff" stroke-width="{tam_est * 0.35:.1f}" paint-order="stroke">{escape(r["nombre"])}</text>')
     o.append("</g>")
 
     # Norte y escala
@@ -366,7 +392,7 @@ def generar(salida: Path, recorte: str | None, capa: str = "red") -> None:
             o.append(f'<text x="{lx+440+120*j}" y="{y}" font-size="22" font-weight="bold" text-anchor="middle">{v:.1f}</text>')
         o.append(f'<text x="{lx+800}" y="{y}" font-size="22" text-anchor="middle" font-weight="bold">{pct:.0f}%</text>')
         muestras = [("Superficie: se ve la ciudad", "sup"), ("Elevado: se ve la ciudad desde arriba", "ele"),
-                    ("Transición: sale o entra a túnel", "tra"), ("Subterráneo: sin ciudad", "sub")]
+                    ("Trinchera: vista limitada por muros", "tra"), ("Subterráneo: sin ciudad", "sub")]
         for k, (txt, cl) in enumerate(muestras):
             y2 = y + 50 + 42 * k
             x_a, x_b = lx, lx + 90

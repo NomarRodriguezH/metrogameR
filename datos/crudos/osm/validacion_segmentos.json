@@ -1,0 +1,163 @@
+{
+ "1": {
+  "osm_km": {
+   "tunel": 16.669
+  },
+  "oficial_km": {
+   "subterraneo": 16.786,
+   "superficial": 0.916,
+   "elevado": 0.0
+  },
+  "traza_km": 16.669,
+  "km_base": 8.929
+ },
+ "2": {
+  "osm_km": {
+   "tunel": 11.84,
+   "superficie": 8.449,
+   "cubierta": 0.5
+  },
+  "oficial_km": {
+   "subterraneo": 12.55,
+   "superficial": 9.456,
+   "elevado": 0.0
+  },
+  "traza_km": 20.789,
+  "km_base": 5.24
+ },
+ "3": {
+  "osm_km": {
+   "superficie": 2.541,
+   "tunel": 18.56,
+   "trinchera": 0.24
+  },
+  "oficial_km": {
+   "subterraneo": 18.145,
+   "superficial": 4.449,
+   "elevado": 0.0
+  },
+  "traza_km": 21.341,
+  "km_base": 2.851
+ },
+ "4": {
+  "osm_km": {
+   "elevado": 9.402
+  },
+  "oficial_km": {
+   "subterraneo": 0.0,
+   "superficial": 1.312,
+   "elevado": 9.435
+  },
+  "traza_km": 9.402,
+  "km_base": 0.0
+ },
+ "5": {
+  "osm_km": {
+   "cubierta": 2.187,
+   "superficie": 6.43,
+   "trinchera": 0.93,
+   "tunel": 4.93
+  },
+  "oficial_km": {
+   "subterraneo": 4.951,
+   "superficial": 10.724,
+   "elevado": 0.0
+  },
+  "traza_km": 14.477,
+  "km_base": 0.61
+ },
+ "6": {
+  "osm_km": {
+   "tunel": 11.398
+  },
+  "oficial_km": {
+   "subterraneo": 11.858,
+   "superficial": 1.146,
+   "elevado": 0.0
+  },
+  "traza_km": 11.398,
+  "km_base": 0.438
+ },
+ "7": {
+  "osm_km": {
+   "tunel": 17.082
+  },
+  "oficial_km": {
+   "subterraneo": 17.754,
+   "superficial": 0.646,
+   "elevado": 0.0
+  },
+  "traza_km": 17.082,
+  "km_base": 1.18
+ },
+ "8": {
+  "osm_km": {
+   "tunel": 13.59,
+   "superficie": 4.158
+  },
+  "oficial_km": {
+   "subterraneo": 14.301,
+   "superficial": 5.073,
+   "elevado": 0.0
+  },
+  "traza_km": 17.748,
+  "km_base": 4.158
+ },
+ "9": {
+  "osm_km": {
+   "elevado": 4.26,
+   "tunel": 8.675
+  },
+  "oficial_km": {
+   "subterraneo": 9.531,
+   "superficial": 0.0,
+   "elevado": 4.913
+  },
+  "traza_km": 12.935,
+  "km_base": 2.425
+ },
+ "A": {
+  "osm_km": {
+   "tunel": 1.12,
+   "trinchera": 0.38,
+   "superficie": 13.386
+  },
+  "oficial_km": {
+   "subterraneo": 2.041,
+   "superficial": 15.151,
+   "elevado": 0.0
+  },
+  "traza_km": 14.886,
+  "km_base": 1.456
+ },
+ "B": {
+  "osm_km": {
+   "tunel": 4.44,
+   "trinchera": 0.07,
+   "cubierta": 1.75,
+   "elevado": 4.34,
+   "superficie": 9.7
+  },
+  "oficial_km": {
+   "subterraneo": 5.38,
+   "superficial": 12.68,
+   "elevado": 4.185
+  },
+  "traza_km": 20.3,
+  "km_base": 0.14
+ },
+ "12": {
+  "osm_km": {
+   "tunel": 10.02,
+   "elevado": 11.92,
+   "superficie": 2.086
+  },
+  "oficial_km": {
+   "subterraneo": 11.4,
+   "superficial": 1.7,
+   "elevado": 11.533
+  },
+  "traza_km": 24.026,
+  "km_base": 6.496
+ }
+}

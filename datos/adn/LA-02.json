@@ -1,0 +1,12 @@
+{
+  "id": "LA-02",
+  "nombre": "Agrícola Oriental",
+  "linea": "A",
+  "tipo_anden": "central (isla), un andén y dos vías",
+  "paleta_muros": "concreto visto #8A857C; cerámica esmaltada azul oscuro #1F3A6E en muros bajos; columnas tubo rojo vivo #B3271E; cubierta oscura #2E2A26; señalización morada #981D97; puentes de acceso amarillos #E3B505; piso damero gris #7A7A7A/#B5B5B0 (hex estimados desde foto)",
+  "materiales": "muros de concreto con cerámica azul, columnata de tubos metálicos rojos, mezzanine sobre trabeación metálica y losacero vistas, piso de mármol pulido en damero gris, bancas de concreto",
+  "cubierta": "bóveda de cañón corrido metálica autosoportante sobre el andén, abierta por los costados; luminarias cilíndricas colgantes en pares",
+  "arte_rasgos": "icono: dos espigas de trigo; estela y letreros morados con nombre; sin mural verificado",
+  "referencias_foto": "https://commons.wikimedia.org/wiki/File:MetroAgricolaOrientalPlatform.JPG (dominio público, 2008; andén central, columnas rojas, cerámica azul, bóveda); https://commons.wikimedia.org/wiki/File:Metro_Agricola_Oriental_04.JPG (CC BY-SA 3.0, 2013; acceso amarillo, estela con icono de espigas); https://inperfecto.com.mx/2019/10/20/ciudad-en-movimiento-la-linea-a/ (estaciones intermedias prototipo: cerámica azul, tubos rojos, bóveda de cañón, puentes amarillos); https://es.wikipedia.org/wiki/Agr%C3%ADcola_Oriental_(estaci%C3%B3n) (CC BY-SA; 1 andén, 2 vías, icono)",
+  "estado_adn": "completo_rebanada"
+}

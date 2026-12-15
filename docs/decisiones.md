@@ -81,3 +81,20 @@ Formato: fecha · decisión · motivo · fuente.
   y en CI con el estándar completo de Roblox · En la nube `selene generate-roblox-std` falla
   porque su cliente HTTP (ureq con certificados fijos) no confía en el certificado del proxy; no
   se desactiva TLS · Prueba directa en la sesión.
+- 2026-12-15 · Fuente OSM: extracto BBBike «MexicoCity» (descarga verificada con MD5) en lugar
+  de Overpass · Overpass no responde desde la red de la nube (el túnel se cierra a mitad del
+  intercambio); BBBike sí · https://download.bbbike.org/osm/bbbike/MexicoCity/
+- 2026-12-15 · Segmentación por línea: vías OSM asignadas por cercanía y paralelismo a la traza
+  SGIRPC, voto por tramos de 10 m y conciliación con la base tramo por tramo; donde OSM contradice
+  la cifra oficial y el tipo de las estaciones, manda la base y se anota · OSM tiene errores de
+  etiquetado (L2, L3, L8) y huecos (L1) · `tools/datos/segmentar.py`, `datos/reporte-validacion.md`.
+- 2026-12-15 · Validación por proporción por tipo (±10 puntos), no por km · El STC suma la
+  longitud de operación (con vías de maniobra) y la traza mide la de servicio · `lineas.csv`.
+- 2026-12-15 · Portal del túnel de la Línea A a 1 120 m de Pantitlán (72 % del tramo), en lugar
+  del 0.5 provisional · OSM `layer=-1` hasta 1 120 m y trinchera hasta 1 260 m ·
+  `datos/segmentos.csv`.
+- 2026-12-15 · Pasillos A–9 y 4–9 siguen provisionales · La red peatonal de OSM no modela los
+  pasillos interiores; el resultado de 61 m sin escaleras en Pantitlán se descartó por
+  implausible · `datos/pasillos.csv`.
+- 2026-12-15 · `covered=yes` sobre la vía se interpreta como techo de estación (vista híbrida),
+  no como cubierta que tapa el cielo · Uso de la etiqueta en el extracto · `tools/datos/enriquecer.py`.

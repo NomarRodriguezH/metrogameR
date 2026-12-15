@@ -1,0 +1,230 @@
+{
+  "modelo": "FM-86",
+  "fabricante": "Concarril/CNCF",
+  "lineas": [
+    "A"
+  ],
+  "rodadura": "ferrea",
+  "captacion": {
+    "valor": "pantografo 750 V CC (400–900 V)",
+    "unidad": "",
+    "fuente": "T-FM86-2018 (https://ru.dgb.unam.mx/bitstream/20.500.14330/TES01000781499/3/0781499.pdf)",
+    "confianza": "A"
+  },
+  "formacion": {
+    "carros": {
+      "valor": 9,
+      "unidad": "carros",
+      "fuente": "T-FM86-2018 (https://ru.dgb.unam.mx/bitstream/20.500.14330/TES01000781499/3/0781499.pdf)",
+      "confianza": "A",
+      "nota": "también hay formaciones de 6 carros (99.08 m)"
+    },
+    "longitud": {
+      "valor": 147.62,
+      "unidad": "m",
+      "fuente": "T-FM86-2018 (https://ru.dgb.unam.mx/bitstream/20.500.14330/TES01000781499/3/0781499.pdf)",
+      "confianza": "A"
+    },
+    "masas_por_carro": {
+      "valor": {
+        "M": [
+          28.2,
+          29.5
+        ],
+        "N": [
+          28.4,
+          28.7
+        ],
+        "R": [
+          20.8,
+          21.5
+        ]
+      },
+      "unidad": "t",
+      "fuente": "T-FM86-1993 (https://ru.dgb.unam.mx/bitstream/20.500.14330/TES01000192567/3/0192567.pdf)",
+      "confianza": "A"
+    },
+    "capacidad_por_carro": {
+      "valor": 170,
+      "unidad": "pasajeros",
+      "fuente": "T-STC-2004 (https://tesiunamdocumentos.dgb.unam.mx/ptb2005/11126/0344816/0344816.pdf)",
+      "confianza": "M"
+    }
+  },
+  "dinamica": {
+    "vmax_diseno": {
+      "valor": 95,
+      "unidad": "km/h",
+      "fuente": "T-FM86-1993 (https://ru.dgb.unam.mx/bitstream/20.500.14330/TES01000192567/3/0192567.pdf)",
+      "confianza": "A",
+      "nota": "95–100 según tesis; 93 en es.wiki"
+    },
+    "vmax_operativa": {
+      "valor": null,
+      "unidad": "km/h",
+      "fuente": "",
+      "confianza": "NC",
+      "nota": "por confirmar en SACEM; usar Config hasta tener dato"
+    },
+    "aceleracion": {
+      "valor": 1.0,
+      "unidad": "m/s²",
+      "fuente": "T-FM86-1993 (https://ru.dgb.unam.mx/bitstream/20.500.14330/TES01000192567/3/0192567.pdf)",
+      "confianza": "A",
+      "nota": "hasta 30 km/h; limitador de corriente a 1.4 m/s²"
+    },
+    "frenado_servicio": {
+      "valor": 1.0,
+      "unidad": "m/s²",
+      "fuente": "T-FM86-1993 (https://ru.dgb.unam.mx/bitstream/20.500.14330/TES01000192567/3/0192567.pdf)",
+      "confianza": "A",
+      "nota": "a 3/4 de carga"
+    },
+    "frenado_emergencia": {
+      "valor": 1.27,
+      "unidad": "m/s²",
+      "fuente": "T-FM86-1993 (https://ru.dgb.unam.mx/bitstream/20.500.14330/TES01000192567/3/0192567.pdf)",
+      "confianza": "A",
+      "nota": "a 4/4 de carga"
+    },
+    "freno_electrico": {
+      "valor": "regenerativo con reóstato de respaldo",
+      "unidad": "",
+      "fuente": "T-FM86-2018 (https://ru.dgb.unam.mx/bitstream/20.500.14330/TES01000781499/3/0781499.pdf)",
+      "confianza": "A"
+    },
+    "freno_neumatico": {
+      "valor": "disco",
+      "unidad": "",
+      "fuente": "T-FM86-2018 (https://ru.dgb.unam.mx/bitstream/20.500.14330/TES01000781499/3/0781499.pdf)",
+      "confianza": "A"
+    },
+    "jerk_max": {
+      "valor": 1.0,
+      "unidad": "m/s³",
+      "fuente": "T-MP82-2010 (https://ru.dgb.unam.mx/bitstream/20.500.14330/TES01000661855/3/0661855_A1.pdf)",
+      "confianza": "B",
+      "nota": "se toma del MP-82 como plantilla"
+    },
+    "traccion": {
+      "valor": "chopper de tiristores 438 Hz (2 fases de 219 Hz); motores CC serie 128 kW continuos / 138 kW 1 h",
+      "unidad": "",
+      "fuente": "T-FM86-1993 (https://ru.dgb.unam.mx/bitstream/20.500.14330/TES01000192567/3/0192567.pdf)",
+      "confianza": "A"
+    }
+  },
+  "manipulador": {
+    "tipo": {
+      "valor": "rotativo de 13 posiciones con arillo de hombre muerto",
+      "unidad": "",
+      "fuente": "T-FM86-2018 (https://ru.dgb.unam.mx/bitstream/20.500.14330/TES01000781499/3/0781499.pdf)",
+      "confianza": "A"
+    },
+    "senal_p_mA": {
+      "valor": {
+        "T5": 100,
+        "T4": 94,
+        "T3": 88,
+        "T2": 82,
+        "T1": 76,
+        "N": 70,
+        "F1": 62.5,
+        "F2": 55,
+        "F3": 47.5,
+        "F4": 40,
+        "F5": 32.5,
+        "F6": 25,
+        "FU": 0
+      },
+      "unidad": "mA",
+      "fuente": "T-STC-2004 (https://tesiunamdocumentos.dgb.unam.mx/ptb2005/11126/0344816/0344816.pdf)",
+      "confianza": "A"
+    },
+    "hombre_muerto_s": {
+      "valor": 3,
+      "unidad": "s",
+      "fuente": "T-SIM-2019 (https://tesiunamdocumentos.dgb.unam.mx/ptd2019/marzo/0786339/0786339.pdf)",
+      "confianza": "A",
+      "nota": "FU 3 s después de soltar el arillo"
+    },
+    "retorno_al_soltar": {
+      "valor": "de tracción al frenado equivalente (T4→F4)",
+      "unidad": "",
+      "fuente": "T-FM86-2018 (https://ru.dgb.unam.mx/bitstream/20.500.14330/TES01000781499/3/0781499.pdf)",
+      "confianza": "A"
+    }
+  },
+  "puertas": {
+    "preparacion_max_kmh": {
+      "valor": 24,
+      "unidad": "km/h",
+      "fuente": "T-FM86-2018 (https://ru.dgb.unam.mx/bitstream/20.500.14330/TES01000781499/3/0781499.pdf)",
+      "confianza": "A",
+      "nota": "OA solo por debajo de 24 km/h; lámpara LOP"
+    },
+    "apertura_auto_kmh": {
+      "valor": 6,
+      "unidad": "km/h",
+      "fuente": "T-FM86-2018 (https://ru.dgb.unam.mx/bitstream/20.500.14330/TES01000781499/3/0781499.pdf)",
+      "confianza": "A",
+      "nota": "modo SMS"
+    },
+    "secuencia": {
+      "valor": [
+        "T1/T2 lado",
+        "OA preparación",
+        "apertura ≤ 6 km/h",
+        "V anuncio de partida",
+        "FD cierre"
+      ],
+      "unidad": "",
+      "fuente": "T-FM86-2018 (https://ru.dgb.unam.mx/bitstream/20.500.14330/TES01000781499/3/0781499.pdf)",
+      "confianza": "A"
+    }
+  },
+  "cabina": {
+    "instrumentos": {
+      "valor": [
+        "velocímetro de aguja",
+        "manómetros MF y ME",
+        "voltímetro",
+        "VISUCAB (SACEM)"
+      ],
+      "unidad": "",
+      "fuente": "T-FM86-2018 (https://ru.dgb.unam.mx/bitstream/20.500.14330/TES01000781499/3/0781499.pdf)",
+      "confianza": "A"
+    },
+    "llave_c": {
+      "valor": [
+        "PA",
+        "CMC",
+        "MAV"
+      ],
+      "unidad": "",
+      "fuente": "T-FM86-2018 (https://ru.dgb.unam.mx/bitstream/20.500.14330/TES01000781499/3/0781499.pdf)",
+      "confianza": "A"
+    },
+    "pantografo": {
+      "valor": "conmutador",
+      "unidad": "",
+      "fuente": "T-FM86-2018 (https://ru.dgb.unam.mx/bitstream/20.500.14330/TES01000781499/3/0781499.pdf)",
+      "confianza": "A"
+    }
+  },
+  "sonidos": {
+    "traccion": {
+      "valor": "chopper 438 Hz modulado por la corriente",
+      "unidad": "",
+      "fuente": "T-FM86-1993 (https://ru.dgb.unam.mx/bitstream/20.500.14330/TES01000192567/3/0192567.pdf)",
+      "confianza": "B",
+      "nota": "inferencia física desde la frecuencia de recorte"
+    },
+    "aviso_puertas": {
+      "valor": "tono monofónico parecido al de los neumáticos",
+      "unidad": "",
+      "fuente": "reporte de investigación",
+      "confianza": "M"
+    }
+  },
+  "provisional": false
+}

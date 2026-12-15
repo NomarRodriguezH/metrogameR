@@ -7,8 +7,8 @@ entre estaciones sobre la traza real y campos ADN de la fase visual
 
 Generada el 2026-12-14. Regenerar: `python3 scripts/construir_base.py`
 (agregar `--descargar` para volver a bajar SGIRPC y Wikipedia) y después
-`python3 scripts/llenar_adn_rebanada.py` para reaplicar el ADN de la
-rebanada, que el constructor regenera en `null`.
+`python3 -I tools/datos/enriquecer.py` para reaplicar el ADN (desde `adn/`) y los
+campos de la Fase 01; el constructor regenera el ADN en `null`.
 Verificar: `python3 scripts/verificar_base.py`.
 
 ## Archivos
@@ -49,6 +49,33 @@ Verificar: `python3 scripts/verificar_base.py`.
 | `fuente_coordenadas`, `confianza`, `notas` | Procedencia y advertencias por registro. |
 | `paleta_muros`, `materiales`, `cubierta`, `arte_rasgos`, `referencias_foto` | Campos ADN de la fase visual, llenos en las seis estaciones de la rebanada. Los hex de paleta son estimaciones visuales desde fotografía, no mediciones oficiales; `referencias_foto` cita URL, qué muestra cada fuente y licencia si es foto. `null` en el resto = pendiente, sin inventar. Ficha completa en `../adn-rebanada.md`. |
 | `estado_adn` | `completo_rebanada` en LA-02, LA-03, L9-01 y L7-08; `parcial_rebanada` en LA-01 (paleta sin foto directa del andén) y L4-02 (andén/paleta de familia Línea 4, sin foto directa); `pendiente` en los otros 189 registros. |
+
+## Archivos agregados en la Fase 01 (2026-12-15)
+
+| Archivo | Contenido |
+|---|---|
+| `segmentos.csv` | Segmentos homogéneos por línea sobre el cadenamiento de la traza SGIRPC: `linea`, `desde_m`, `hasta_m`, `tipo` (tunel, superficie, trinchera, cubierta o elevado), `layer_osm`, `fuente`, `confianza` y `notas`. Generado por `tools/datos/segmentar.py`. |
+| `pasillos.csv` | Pasillos de correspondencia de la rebanada: longitud de recorrido, tramo en escaleras, fuente y confianza. `tools/datos/pasillos.py`. |
+| `vialidades/<corredor>.geojson` | Vías de los corredores visibles con `lanes`, `oneway`, `maxspeed` (con bandera si son inferidos), más los semáforos. `tools/datos/corredores.py`. |
+| `referencias_visuales.csv` | Referencias reconocibles con posición, altura, punto de vista, distancia y línea de visión. `tools/datos/corredores.py`. |
+| `terminales.json` | Plantillas de vías de las terminales de la rebanada. |
+| `adn/<id>.json` y `adn/esquema.json` | Fichas ADN por estación; las aplica `tools/datos/enriquecer.py`. |
+| `trenes/*.json` y `trenes/esquema.json` | Fichas de tren: dinámica, manipulador, puertas y sonidos, con fuente y confianza por dato. |
+| `control/*.json` y `control/esquema.json` | Sistemas de control (SACEM y PA 135): modos, indicaciones y sanciones. |
+| `crudos/osm/` | Procedencia del extracto OSM (`FUENTE.md`), vías asignadas y validación. El `.pbf` no se versiona: se baja con `tools/datos/descargar_osm.sh`. |
+
+Columnas nuevas en `estaciones.*`: `nivel_riel_m`, `fuente_nivel`, `vista_desde_anden`,
+`fuente_vista`, `segmento_osm`, `x_anden_m`, `y_anden_m` y `fuente_anden`. En `lineas.*`:
+`color_hex_secundario`.
+
+**Orden de regeneración:**
+
+1. `scripts/construir_base.py`
+2. `tools/datos/descargar_osm.sh`
+3. `tools/datos/segmentar.py <pbf>`
+4. `tools/datos/pasillos.py <pbf>`
+5. `tools/datos/corredores.py <pbf>`
+6. `tools/datos/enriquecer.py`, que aplica el ADN y los campos nuevos
 
 ## Diccionario — tramos
 

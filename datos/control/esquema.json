@@ -1,0 +1,6 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Ficha de sistema de control (datos/control/<sistema>.json) — conduccion-y-capacitacion.md §2",
+  "type": "object",
+  "required": ["sistema", "lineas", "modos", "fuente", "confianza"]
+}

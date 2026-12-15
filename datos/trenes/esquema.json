@@ -1,0 +1,19 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Ficha de tren (datos/trenes/<modelo>.json) — conduccion-y-capacitacion.md §2–§3",
+  "type": "object",
+  "required": ["modelo", "lineas", "rodadura", "captacion", "formacion", "dinamica", "manipulador", "puertas", "sonidos", "provisional"],
+  "$defs": {
+    "dato": {
+      "type": "object",
+      "required": ["valor", "fuente", "confianza"],
+      "properties": {
+        "valor": {},
+        "unidad": { "type": "string" },
+        "fuente": { "type": "string" },
+        "confianza": { "enum": ["A", "M", "B", "NC"] },
+        "nota": { "type": "string" }
+      }
+    }
+  }
+}

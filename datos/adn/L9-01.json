@@ -1,0 +1,12 @@
+{
+  "id": "L9-01",
+  "nombre": "Pantitlán",
+  "linea": "9",
+  "tipo_anden": "terminal elevada, dos andenes isla y tres vías",
+  "paleta_muros": "paneles blancos/gris claro #E8E8E6/#9AA0A3; piso de mármol en damero gris oscuro #3A3A3C/#8B8B88; señalización café de línea #512F2E y amarilla de correspondencia #F2C500; guía podotáctil amarilla #E8C832 (hex estimados desde foto)",
+  "materiales": "estructura de viaducto elevado de concreto, plafón metálico perforado, paneles claros en muros y muretes, piso de mármol restituido en rehabilitación 2023-2024, malla ciclónica en accesos",
+  "cubierta": "cubierta plana de estación elevada con plafón metálico perforado y luminarias fluorescentes lineales; andenes abiertos a la vista de la ciudad por los costados",
+  "arte_rasgos": "icono: dos banderas; placas/mosaicos conmemorativos de Isabel Tecuichpo y Cuauhtémoc en instalaciones de Línea 9; señalización grande de correspondencia a líneas A, 5 y 1; vista exterior a CETRAM y colonias bajas del oriente",
+  "referencias_foto": "https://commons.wikimedia.org/wiki/File:Estaci%C3%B3n_Pantitl%C3%A1n_del_Metro_de_la_Ciudad_de_M%C3%A9xico_21.jpg (CC BY-SA 4.0, 2025; andenes Línea 9 y letrero de correspondencia); https://commons.wikimedia.org/wiki/File:Estaci%C3%B3n_Pantitl%C3%A1n_del_Metro_de_la_Ciudad_de_M%C3%A9xico_17.jpg (CC BY-SA 4.0, 2025; señalización y piso de mármol); https://commons.wikimedia.org/wiki/File:Mosaico_de_Isabel_Tecuichpo_en_la_estaci%C3%B3n_Pantitl%C3%A1n_del_Metro_de_la_Ciudad_de_M%C3%A9xico_03.jpg (CC BY-SA 4.0, 2025; placa conmemorativa); https://es.wikipedia.org/wiki/Pantitlán_(estación) (CC BY-SA; única terminal elevada de dos andenes y tres vías)",
+  "estado_adn": "completo_rebanada"
+}

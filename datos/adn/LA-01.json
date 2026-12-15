@@ -1,0 +1,12 @@
+{
+  "id": "LA-01",
+  "nombre": "Pantitlán",
+  "linea": "A",
+  "tipo_anden": "terminal subterránea, dos andenes laterales y dos vías centrales",
+  "paleta_muros": "aplanado claro #D8D2C4 (estimado, provisional); señalización morada de línea #981D97; piso de mármol gris #6E6A63/#9A968E (estimado)",
+  "materiales": "concreto con aplanado, trabes preesforzadas vistas, muretes y barandales; piso de mármol pulido (familia Línea A)",
+  "cubierta": "nave subterránea con techo-lucernario central y puente central sobre los andenes; andén porticado con muros retranqueados",
+  "arte_rasgos": "andén porticado con luz cenital ritmada por intercolumnios; icono: dos banderas. Sin mural verificado en el andén de Línea A (la Alegoría de Elías Jáuregui está en el acceso de Línea 5)",
+  "referencias_foto": "https://inperfecto.com.mx/2019/10/20/ciudad-en-movimiento-la-linea-a/ (descripción arquitectónica de la terminal, puente central y lucernario); https://es.wikipedia.org/wiki/Pantitlán_(estación) (CC BY-SA; única subterránea de la Línea A, icono dos banderas); https://es.wikipedia.org/wiki/Línea_A_del_Metro_de_la_Ciudad_de_M%C3%A9xico (CC BY-SA; terminales de la línea con dos andenes laterales y dos vías centrales)",
+  "estado_adn": "parcial_rebanada"
+}

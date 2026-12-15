@@ -1,0 +1,12 @@
+id,nombre,osm,lat,lon,x_m,y_m,altura_m,fuente_altura,punto_de_vista,distancia_m,visible,confianza,notas
+palacio-deportes,Palacio de los Deportes,r20951534,19.405275,-99.099804,3402.4,-3027.5,6,defecto,L9-01,3103,sí,C,"línea de visión contra edificios de OSM, sin relieve"
+ciudad-deportiva,Ciudad Deportiva Magdalena Mixhuca,w346399050,19.402632,-99.089852,4447.4,-3325.2,12,por tipo (sports_centre),L9-01,2330,sí,C,"línea de visión contra edificios de OSM, sin relieve"
+velodromo,Velódromo Olímpico Agustín Melgar,w1173762984,19.409789,-99.103431,3022.8,-2524.6,30,por tipo (stadium),L9-01,3331,sí,C,"línea de visión contra edificios de OSM, sin relieve"
+autodromo,Autódromo Hermanos Rodríguez,w772754605,19.401119,-99.086444,4803.3,-3489.6,6,defecto,L9-01,2176,sí,C,"línea de visión contra edificios de OSM, sin relieve"
+estadio-gnp,Estadio GNP Seguros,w1315412542,19.404962,-99.095751,3826.0,-3060.9,6,defecto,L9-01,2727,no,P,"línea de visión contra edificios de OSM, sin relieve; tapa un edificio de 9 m a 2426 m del ojo"
+cetram-pantitlan,^CETRAM Pantitl[aá]n,,,,,,,,L9-01,,,P,no se encontró en OSM por nombre
+deportivo-leandro-valle,Deportivo Leandro Valle,w346399044,19.399372,-99.073312,6174.4,-3689.1,12,por tipo (sports_centre),LA-02,711,sí,C,"línea de visión contra edificios de OSM, sin relieve"
+mercado-jamaica,Mercado de Jamaica,w1164605686,19.408603,-99.122704,985.4,-2663.9,9,por tipo (marketplace),L4-02,288,sí,C,"línea de visión contra edificios de OSM, sin relieve"
+torre-latinoamericana,Torre Latinoamericana,w1095452896,19.433866,-99.140611,-872.8,155.0,6,defecto,L4-02,3229,sí,C,"línea de visión contra edificios de OSM, sin relieve"
+palacio-legislativo,^Palacio Legislativo,,,,,,,,L4-02,,,P,no se encontró en OSM por nombre
+penon-del-marques,^(Cerro del )?Pe[nñ][oó]n del Marqu[eé]s,,,,,,,,LA-03,,,P,no se encontró en OSM por nombre

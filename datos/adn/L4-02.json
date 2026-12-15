@@ -1,0 +1,12 @@
+{
+  "id": "L4-02",
+  "nombre": "Jamaica",
+  "linea": "4",
+  "tipo_anden": "laterales, dos andenes y dos vías (familia elevada Línea 4; provisional sin foto directa del andén de Jamaica)",
+  "paleta_muros": "provisional de familia Línea 4: paneles naranja #D96C1E en muros bajos del andén, banda de señalización cian #6BBBAE, concreto y estructura gris #9A9A96, cubierta translúcida clara #D9E2DE, piso gris #8E8E8A (hex estimados desde foto de estación hermana)",
+  "materiales": "viaducto elevado de concreto sobre Av. Congreso de la Unión, estructura metálica de cubierta, paneles de cerramiento, piso de loseta gris; pasillo de correspondencia a Línea 9 con muros de mármol beige y piso de mármol gris",
+  "cubierta": "cubierta elevada con franjas translúcidas/lucernarios que dejan entrar luz natural y luminarias fluorescentes (familia Línea 4, provisional)",
+  "arte_rasgos": "icono: mazorca de maíz; escultura exterior abstracta gris con tubos rojos y base roja junto a la estación; entorno del Mercado de Jamaica (flores) hacia el sur por Línea 9; vitrinas culturales y cibercentro en correspondencia según STC; sin mural verificado en andén Línea 4",
+  "referencias_foto": "https://commons.wikimedia.org/wiki/File:Metro_Jamaica_02.JPG (CC BY-SA 3.0, 2013; escultura exterior); https://commons.wikimedia.org/wiki/File:Transbordo_de_la_estaci%C3%B3n_Jamaica_del_Metro_de_la_Ciudad_de_M%C3%A9xico.jpg (CC BY-SA 4.0, 2025; pasillo de correspondencia, mármol beige/gris); https://commons.wikimedia.org/wiki/File:PlatformFrayServandoDF.JPG (dominio público; andén elevado familia Línea 4: laterales, paneles naranja, banda cian, lucernarios); https://www.metro.cdmx.gob.mx/la-red/linea-4/jamaica (STC oficial; icono mazorca, salidas, vitrinas y cibercentro)",
+  "estado_adn": "parcial_rebanada"
+}

@@ -1,0 +1,204 @@
+{
+  "modelo": "neumatico-clasico",
+  "variantes": [
+    "NM-79",
+    "NM-83A",
+    "NM-83B",
+    "NC-82",
+    "NE-92",
+    "NM-73",
+    "MP-68"
+  ],
+  "lineas": [
+    "2",
+    "3",
+    "4",
+    "5",
+    "6",
+    "7",
+    "8",
+    "9",
+    "B"
+  ],
+  "rodadura": "neumatica",
+  "captacion": {
+    "valor": "barra guía 750 V CC; retorno por rieles de seguridad",
+    "unidad": "",
+    "fuente": "T-STC-2004 (https://tesiunamdocumentos.dgb.unam.mx/ptb2005/11126/0344816/0344816.pdf)",
+    "confianza": "A"
+  },
+  "formacion": {
+    "carros": {
+      "valor": 9,
+      "unidad": "carros",
+      "fuente": "T-STC-2004 (https://tesiunamdocumentos.dgb.unam.mx/ptb2005/11126/0344816/0344816.pdf)",
+      "confianza": "A",
+      "nota": "M-R-N-N-PR-N-N-R-M"
+    },
+    "masa_vacio": {
+      "valor": 231.7,
+      "unidad": "t",
+      "fuente": "T-STC-2004 (https://tesiunamdocumentos.dgb.unam.mx/ptb2005/11126/0344816/0344816.pdf)",
+      "confianza": "A"
+    },
+    "masa_cargado": {
+      "valor": 338.8,
+      "unidad": "t",
+      "fuente": "T-STC-2004 (https://tesiunamdocumentos.dgb.unam.mx/ptb2005/11126/0344816/0344816.pdf)",
+      "confianza": "A"
+    },
+    "capacidad": {
+      "valor": 1530,
+      "unidad": "pasajeros",
+      "fuente": "T-STC-2004 (https://tesiunamdocumentos.dgb.unam.mx/ptb2005/11126/0344816/0344816.pdf)",
+      "confianza": "A"
+    }
+  },
+  "dinamica": {
+    "vmax_diseno": {
+      "valor": 80,
+      "unidad": "km/h",
+      "fuente": "T-STC-2004 (https://tesiunamdocumentos.dgb.unam.mx/ptb2005/11126/0344816/0344816.pdf)",
+      "confianza": "A"
+    },
+    "vmax_operativa": {
+      "valor": 70,
+      "unidad": "km/h",
+      "fuente": "T-STC-2004 (https://tesiunamdocumentos.dgb.unam.mx/ptb2005/11126/0344816/0344816.pdf)",
+      "confianza": "A",
+      "nota": "70 + 10 % en PA y CMC"
+    },
+    "aceleracion": {
+      "valor": 1.2,
+      "unidad": "m/s²",
+      "fuente": "T-STC-2004 (https://tesiunamdocumentos.dgb.unam.mx/ptb2005/11126/0344816/0344816.pdf)",
+      "confianza": "A",
+      "nota": "a 3/4 de carga"
+    },
+    "frenado_por_grado": {
+      "valor": {
+        "F1": 0.3,
+        "F4": 1.2,
+        "F6": 1.8
+      },
+      "unidad": "m/s²",
+      "fuente": "T-MP82-2010 (https://ru.dgb.unam.mx/bitstream/20.500.14330/TES01000661855/3/0661855_A1.pdf)",
+      "confianza": "A",
+      "nota": "interpolación lineal F1–F6; plantilla del MP-82"
+    },
+    "frenado_emergencia": {
+      "valor": 2.0,
+      "unidad": "m/s²",
+      "fuente": "T-STC-2004 (https://tesiunamdocumentos.dgb.unam.mx/ptb2005/11126/0344816/0344816.pdf)",
+      "confianza": "A",
+      "nota": "solo neumático"
+    },
+    "conjugacion": {
+      "valor": {
+        "electrico_desde_kmh": 20,
+        "solo_electrico_F1_F3_sobre_kmh": 12,
+        "electrico_neutralizado_bajo_kmh": 6
+      },
+      "unidad": "km/h",
+      "fuente": "T-STC-2004 (https://tesiunamdocumentos.dgb.unam.mx/ptb2005/11126/0344816/0344816.pdf)",
+      "confianza": "A"
+    },
+    "jerk_max": {
+      "valor": 1.0,
+      "unidad": "m/s³",
+      "fuente": "T-MP82-2010 (https://ru.dgb.unam.mx/bitstream/20.500.14330/TES01000661855/3/0661855_A1.pdf)",
+      "confianza": "A"
+    },
+    "traccion": {
+      "valor": "JH (levas) en originales; chopper SCR 'japonés' en NM-79/NC-82/NM-83/NE-92; chopper IGBT en rehabilitados",
+      "unidad": "",
+      "fuente": "T-FM86-2018 (https://ru.dgb.unam.mx/bitstream/20.500.14330/TES01000781499/3/0781499.pdf)",
+      "confianza": "M"
+    }
+  },
+  "manipulador": {
+    "tipo": {
+      "valor": "rotativo de 13 posiciones con arillo",
+      "unidad": "",
+      "fuente": "T-SIM-2019 (https://tesiunamdocumentos.dgb.unam.mx/ptd2019/marzo/0786339/0786339.pdf)",
+      "confianza": "A"
+    },
+    "senal_p_mA": {
+      "valor": {
+        "T5": 100,
+        "T4": 94,
+        "T3": 88,
+        "T2": 82,
+        "T1": 76,
+        "N": 70,
+        "F1": 62.5,
+        "F2": 55,
+        "F3": 47.5,
+        "F4": 40,
+        "F5": 32.5,
+        "F6": 25,
+        "FU": 0
+      },
+      "unidad": "mA",
+      "fuente": "T-STC-2004 (https://tesiunamdocumentos.dgb.unam.mx/ptb2005/11126/0344816/0344816.pdf)",
+      "confianza": "A"
+    },
+    "hombre_muerto_s": {
+      "valor": 3,
+      "unidad": "s",
+      "fuente": "T-SIM-2019 (https://tesiunamdocumentos.dgb.unam.mx/ptd2019/marzo/0786339/0786339.pdf)",
+      "confianza": "A"
+    }
+  },
+  "puertas": {
+    "secuencia": {
+      "valor": [
+        "T1 lado",
+        "OA",
+        "apertura",
+        "V anuncio",
+        "FD cierre"
+      ],
+      "unidad": "",
+      "fuente": "T-SIM-2019 (https://tesiunamdocumentos.dgb.unam.mx/ptd2019/marzo/0786339/0786339.pdf)",
+      "confianza": "A"
+    }
+  },
+  "cabina": {
+    "llaves": {
+      "valor": [
+        "C",
+        "DN",
+        "T1",
+        "OA",
+        "VR"
+      ],
+      "unidad": "",
+      "fuente": "T-SIM-2019 (https://tesiunamdocumentos.dgb.unam.mx/ptd2019/marzo/0786339/0786339.pdf)",
+      "confianza": "A"
+    },
+    "velocidad_en_pantalla": {
+      "valor": false,
+      "unidad": "",
+      "fuente": "T-SIM-2019 (https://tesiunamdocumentos.dgb.unam.mx/ptd2019/marzo/0786339/0786339.pdf)",
+      "confianza": "A",
+      "nota": "PA 135: velocímetro y señales laterales"
+    }
+  },
+  "sonidos": {
+    "aviso_puertas": {
+      "valor": {
+        "NM-73": "vibradores agudos y campana",
+        "NM-79": "tono monofónico",
+        "NM-83A": "digital",
+        "NM-83B": "campana",
+        "NC-82": "aviso distorsionado",
+        "NE-92": "repetición tipo morse"
+      },
+      "unidad": "",
+      "fuente": "es.wiki por modelo",
+      "confianza": "M"
+    }
+  },
+  "provisional": false
+}

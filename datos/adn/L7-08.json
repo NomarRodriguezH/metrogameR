@@ -1,0 +1,12 @@
+{
+  "id": "L7-08",
+  "nombre": "Auditorio",
+  "linea": "7",
+  "tipo_anden": "laterales, dos andenes y dos vías, separados por muro/columna central con ventanas entre sentidos",
+  "paleta_muros": "estado adoptado: remodelación reabierta 2026-05-18; granito/mármol negro #1C1C1E y gris #6F7276 en muros, piso y escaleras; celosía/vigas de madera en techo #8A5A33; señalización naranja de línea #E87722; vitrales multicolor en accesos (hex estimados desde prensa/foto)",
+  "materiales": "túnel profundo (~28-30 m) de sección compuesta con columna central; acabados 2026 de granito gris y negro, plafones negros marmoleados, techo decorativo de vigas de madera, luz cálida, torniquetes automáticos de puertas abatibles",
+  "cubierta": "bóveda de túnel profundo; en andén, techo renovado con estructura de apariencia de madera y luminarias lineales cálidas",
+  "arte_rasgos": "icono: fachada lateral del antiguo Auditorio Nacional; mural conservado Urbanhistorias del rock mexicano / Un viaje por el rock and roll de Jorge Flores Manjarrez; murales nuevos 2026 con deidades prehispánicas junto a escaleras entre andenes; vitrales 2026 en accesos de Reforma con colibrí, mazorca, nopal y ajolote; señalización bilingüe español/inglés",
+  "referencias_foto": "https://www.mexicodesconocido.com.mx/metro-auditorio-remodelacion.html (2026; granito gris/negro, vigas de madera, vitrales, reapertura 2026-05-18); https://www.elgrafico.mx/al-dia/2026/05/19/ya-abrieron-la-estacion-auditorio-de-la-linea-7-del-metro-cdmx-como-se-ve-despues-de-la-remodelacion/ (2026; plafones negros, murales, torniquetes); https://es.wikipedia.org/wiki/Auditorio_(estaci%C3%B3n_del_Metro_de_Ciudad_de_M%C3%A9xico) (CC BY-SA; túnel profundo, 2 andenes/2 vías, icono, mural de Flores Manjarrez, fechas de remodelación); https://commons.wikimedia.org/wiki/File:Metro_Auditorio_2025_14.jpg (CC BY-SA 4.0, 2025, estado previo a remodelación: túnel de acceso, concreto claro y piso de loseta rojiza; solo referencia de geometría)",
+  "estado_adn": "completo_rebanada"
+}

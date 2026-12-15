@@ -1,0 +1,68 @@
+{
+  "sistema": "PA135",
+  "lineas": [
+    "2",
+    "3",
+    "4",
+    "5",
+    "6",
+    "7",
+    "9"
+  ],
+  "portadora_khz": [
+    135,
+    135.5
+  ],
+  "codificacion_velocidad": "V = L / 0.3 s por la separación de cruces del tapiz (0.3–7 m); captores en el PR, cabina 67 m adelante",
+  "bajas_frecuencias_hz": {
+    "AM": 1140,
+    "OG": 1824,
+    "OD": 1680,
+    "SL": 1356,
+    "VM_50": 1260,
+    "AUR": 2112
+  },
+  "corte_enlace_s": 0.5,
+  "modos": {
+    "PA": {
+      "limite_kmh": 70,
+      "tolerancia": 0.1
+    },
+    "CMC": {
+      "limite_kmh": 70,
+      "tolerancia": 0.1,
+      "senal_alto": "tracción limitada a T1"
+    },
+    "CML": {
+      "limites_kmh": [
+        50,
+        25,
+        15
+      ],
+      "tolerancia": 0.1
+    },
+    "CMR": {
+      "limite_kmh": 35,
+      "tolerancia": 0.1,
+      "llave": "DN sostenida",
+      "protecciones": "solo sobrevelocidad"
+    },
+    "CL-T2": {
+      "limite_kmh": 35,
+      "protecciones": "ninguna; sobrevelocidad aplica F6",
+      "uso": "último recurso"
+    }
+  },
+  "regla": "toda degradación de modo la autoriza el PCC",
+  "senales_laterales": {
+    "lentes": "2–4 (rojo, verde, amarillo) más piloto blanca",
+    "tipos": [
+      "entrada",
+      "salida",
+      "intermediaria"
+    ],
+    "proteccion": "sección tapón: dos señales al alto"
+  },
+  "fuente": "T-2000 (https://tesiunamdocumentos.dgb.unam.mx/pd2000/287204/287204.pdf); T-SACEM c.2002 (https://tesiunamdocumentos.dgb.unam.mx/ppt2002/0300564/0300564.pdf); T-STC-2004 (https://tesiunamdocumentos.dgb.unam.mx/ptb2005/11126/0344816/0344816.pdf)",
+  "confianza": "A (c. 2000–2004)"
+}

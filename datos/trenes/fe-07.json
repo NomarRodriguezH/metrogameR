@@ -1,0 +1,176 @@
+{
+  "modelo": "FE-07",
+  "fabricante": "CAF",
+  "lineas": [
+    "A"
+  ],
+  "rodadura": "ferrea",
+  "captacion": {
+    "valor": "pantografo 750 V CC",
+    "unidad": "",
+    "fuente": "es.wiki FE-07 (https://es.wikipedia.org/wiki/FE-07)",
+    "confianza": "M"
+  },
+  "formacion": {
+    "carros": {
+      "valor": 9,
+      "unidad": "carros",
+      "fuente": "ficha STC FE-07 (resumen)",
+      "confianza": "A"
+    },
+    "longitud": {
+      "valor": null,
+      "unidad": "m",
+      "fuente": "",
+      "confianza": "NC"
+    },
+    "capacidad": {
+      "valor": 1750,
+      "unidad": "pasajeros",
+      "fuente": "es.wiki FE-07 (https://es.wikipedia.org/wiki/FE-07)",
+      "confianza": "M"
+    }
+  },
+  "dinamica": {
+    "vmax_diseno": {
+      "valor": 85,
+      "unidad": "km/h",
+      "fuente": "es.wiki FE-07 (https://es.wikipedia.org/wiki/FE-07)",
+      "confianza": "M"
+    },
+    "vmax_operativa": {
+      "valor": 80,
+      "unidad": "km/h",
+      "fuente": "es.wiki FE-07 (https://es.wikipedia.org/wiki/FE-07)",
+      "confianza": "M"
+    },
+    "aceleracion": {
+      "valor": 1.2,
+      "unidad": "m/s²",
+      "fuente": "es.wiki FE-07 (https://es.wikipedia.org/wiki/FE-07)",
+      "confianza": "M",
+      "nota": "posible copia entre artículos de Wikipedia"
+    },
+    "frenado_servicio": {
+      "valor": 1.1,
+      "unidad": "m/s²",
+      "fuente": "es.wiki FE-07 (https://es.wikipedia.org/wiki/FE-07)",
+      "confianza": "M"
+    },
+    "frenado_emergencia": {
+      "valor": 1.3,
+      "unidad": "m/s²",
+      "fuente": "es.wiki FE-07 (https://es.wikipedia.org/wiki/FE-07)",
+      "confianza": "M"
+    },
+    "freno_electrico": {
+      "valor": "regenerativo con chopper de frenado (>825 V)",
+      "unidad": "",
+      "fuente": "T-FM86-2018 (https://ru.dgb.unam.mx/bitstream/20.500.14330/TES01000781499/3/0781499.pdf)",
+      "confianza": "M"
+    },
+    "freno_neumatico": {
+      "valor": "disco",
+      "unidad": "",
+      "fuente": "reporte de investigación",
+      "confianza": "M"
+    },
+    "jerk_max": {
+      "valor": 1.0,
+      "unidad": "m/s³",
+      "fuente": "T-MP82-2010 (https://ru.dgb.unam.mx/bitstream/20.500.14330/TES01000661855/3/0661855_A1.pdf)",
+      "confianza": "B",
+      "nota": "plantilla"
+    },
+    "traccion": {
+      "valor": "VVVF IGBT Mitsubishi de 2 niveles; inversor 0–535 V, 0–140 Hz; motores asíncronos de unos 135 kW",
+      "unidad": "",
+      "fuente": "T-FM86-2018 (https://ru.dgb.unam.mx/bitstream/20.500.14330/TES01000781499/3/0781499.pdf)",
+      "confianza": "M"
+    }
+  },
+  "manipulador": {
+    "tipo": {
+      "valor": "manipulador CAF distinto al del FM-86; forma no confirmada",
+      "unidad": "",
+      "fuente": "T-FM86-2018 (https://ru.dgb.unam.mx/bitstream/20.500.14330/TES01000781499/3/0781499.pdf)",
+      "confianza": "NC",
+      "nota": "PROVISIONAL: en el juego se usa el del FM-86 rotulado"
+    },
+    "senal_p_mA": {
+      "valor": {
+        "T5": 100,
+        "T4": 94,
+        "T3": 88,
+        "T2": 82,
+        "T1": 76,
+        "N": 70,
+        "F1": 62.5,
+        "F2": 55,
+        "F3": 47.5,
+        "F4": 40,
+        "F5": 32.5,
+        "F6": 25,
+        "FU": 0
+      },
+      "unidad": "mA",
+      "fuente": "T-STC-2004 (https://tesiunamdocumentos.dgb.unam.mx/ptb2005/11126/0344816/0344816.pdf)",
+      "confianza": "B",
+      "nota": "se asume la misma codificación hasta tener referencia"
+    },
+    "hombre_muerto_s": {
+      "valor": 3,
+      "unidad": "s",
+      "fuente": "T-SIM-2019 (https://tesiunamdocumentos.dgb.unam.mx/ptd2019/marzo/0786339/0786339.pdf)",
+      "confianza": "B",
+      "nota": "se asume"
+    }
+  },
+  "puertas": {
+    "preparacion_max_kmh": {
+      "valor": 24,
+      "unidad": "km/h",
+      "fuente": "T-FM86-2018 (https://ru.dgb.unam.mx/bitstream/20.500.14330/TES01000781499/3/0781499.pdf)",
+      "confianza": "B",
+      "nota": "se asume igual al FM-86"
+    },
+    "apertura_auto_kmh": {
+      "valor": 6,
+      "unidad": "km/h",
+      "fuente": "T-FM86-2018 (https://ru.dgb.unam.mx/bitstream/20.500.14330/TES01000781499/3/0781499.pdf)",
+      "confianza": "B",
+      "nota": "se asume"
+    }
+  },
+  "cabina": {
+    "instrumentos": {
+      "valor": [
+        "caja LS de SACEM",
+        "registrador de eventos"
+      ],
+      "unidad": "",
+      "fuente": "T-FM86-2018 (https://ru.dgb.unam.mx/bitstream/20.500.14330/TES01000781499/3/0781499.pdf)",
+      "confianza": "M"
+    },
+    "llave_c": {
+      "valor": [
+        "PA",
+        "CMC",
+        "MAV"
+      ],
+      "unidad": "",
+      "fuente": "T-FM86-2018 (https://ru.dgb.unam.mx/bitstream/20.500.14330/TES01000781499/3/0781499.pdf)",
+      "confianza": "B"
+    }
+  },
+  "sonidos": {
+    "traccion": {
+      "valor": "VVVF IGBT: asíncrono → 3 pulsos → 1 pulso, hasta ~700 Hz",
+      "unidad": "",
+      "fuente": "reporte de investigación",
+      "confianza": "B",
+      "nota": "inferencia"
+    }
+  },
+  "provisional": true
+}
