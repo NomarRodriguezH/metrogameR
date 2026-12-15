@@ -742,6 +742,22 @@ una colaboración con el INCADE.
 | Colaboración con el INCADE | Buscarla después de la Fase 09B, con la rebanada como demostración |
 | Registros nominales en capacitación | No, hasta tener revisión legal |
 
+### H-47 · El relieve cercano: cerros junto a las líneas (agregado el 2026-12-15)
+
+**Problema.** El plan ponía las sierras y los volcanes solo en la banda lejana (> 12 km). Pero hay
+cerros a menos de 1.5 km de la vía, y son de lo más reconocible del viaje: el Cerro del Marqués
+(Peñón Viejo) junto a la Línea A, el Peñón de los Baños junto a Oceanía, el Cerro de la Estrella
+junto a la Línea 8 y el Tepeyac junto a Martín Carrera. El Ajusco se ve desde Universidad.
+
+**Resolución.** Relieve desde el DEM (Terrain Tiles públicos de AWS, con atribución) como capa
+propia de la Fase 11, una sola para toda la red, con altura sobre el fondo del valle. En las
+bandas 2 y 3, distancia y altura comprimidas con F (ángulo real); en la banda 1, posición como la
+ciudad y altura con F, ajustada con capturas en la Fase 12. Detalle en vista-ciudad §6.5.
+
+**Valida.** Nube: render N4 desde Canal de San Juan al oriente (el Marqués) y al sur (la
+Estrella). Dueño: reconocimiento visual. **Estado:** resuelto en el plan; se construye en las
+Fases 11 y 12.
+
 ---
 
 ## Resumen de lo que decide el dueño

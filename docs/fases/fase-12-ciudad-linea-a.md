@@ -46,6 +46,10 @@ lejos, el domo de cobre del Palacio de los Deportes y el horizonte de la ciudad 
    - Horizonte con `LevelOfDetail` SLIM si está disponible en producción. Si no, `Persistent` o
      `StreamingMesh`, según la medición. Se busca el estado vigente y se anota.
    - Cielo de respaldo por zona y franja.
+2b. **Relieve** (vista-ciudad §6.5, H-47): integrar los mosaicos de relieve de la Fase 11 bajo la
+    ciudad. Capturas desde Canal de San Juan al oriente (Cerro del Marqués) y al sur (Cerro de la
+    Estrella) y desde Pantitlán L9 (Peñón de los Baños). Decisión visual del dueño sobre la
+    altura de los cerros cercanos.
 3. **Tráfico** (`Cliente/Trafico.luau`):
    - reserva de `CantidadTraficoVisible` vehículos;
    - spawn y reciclaje dentro de `RadioTraficoStuds`;

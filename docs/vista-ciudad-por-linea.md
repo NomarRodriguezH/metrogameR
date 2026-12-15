@@ -420,6 +420,41 @@ inviable y barato.
   - Si el dispositivo no dibuja la banda 2, el jugador igual ve el horizonte en el cielo. A esa
     distancia el paralaje es mínimo y casi no se nota que es plano.
 
+### 6.5 Relieve: cerros y sierras (agregado el 2026-12-15, pedido del dueño)
+
+El relieve es parte de la silueta que reconoce el jugador y no siempre está lejos. Distancias
+medidas con OSM (cimas `natural=peak`) y el plano local de la base:
+
+| Relieve | Altura | Se ve desde | Distancia | Banda |
+|---|---:|---|---:|---|
+| Cerro del Marqués (Peñón Viejo) | 2 400 m | Línea A: Guelatao, Peñón Viejo; desde Canal de San Juan al oriente | 1.0 km de Guelatao; 6.5 km de Canal de San Juan | 1 en Guelatao, 2 en la rebanada |
+| Peñón de los Baños | 2 350 m | Líneas 5 y B (Oceanía); Pantitlán | 0.6 km de Oceanía; 3.0 km de Pantitlán | 1 y 2 |
+| Cerro de la Estrella | 2 460 m | Líneas 8 y 12; desde Agrícola Oriental y Canal de San Juan al sur | 1.4 km de Cerro de la Estrella (L8); 7.0 km de Canal de San Juan | 1 y 2 |
+| Cerro del Tepeyac | 2 275 m | Líneas 4 y 6 (Martín Carrera, La Villa) | 1.0 km de Martín Carrera | 1 |
+| Sierra de Santa Catarina | ~2 700 m | Línea A al oriente (Tepalcates–La Paz) | a confirmar con el DEM | 2 |
+| Sierra de Guadalupe | ~3 000 m | Norte de la red (Líneas 4, 6, B) | a confirmar | 2 y 3 |
+| Ajusco | ~3 900 m | Sur: Universidad (L3) y estaciones altas del sur | ~15 km de Universidad (cima aproximada) | 3 |
+| Popocatépetl e Iztaccíhuatl | > 5 000 m | Días claros, desde el oriente | > 60 km | 3 (y cielo) |
+
+**Cómo se construye.**
+
+1. **Fuente: DEM.** Los «Terrain Tiles» públicos de AWS (elevación derivada de SRTM y otras
+   fuentes abiertas, con atribución) responden desde la red de la nube; la tesela de la CDMX va
+   de 2 223 m en el valle a 2 932 m en los cerros cercanos. Se descargan con el pipeline de la
+   Fase 11, nunca a mano. No se usa Google Earth.
+2. **Una sola malla de relieve para toda la red,** igual que el horizonte: mosaicos de terreno
+   con la altura **sobre el fondo del valle** (cota de referencia de la base), así el suelo de la
+   ciudad sigue plano y los cerros se levantan de él.
+3. **Compresión.** En las bandas 2 y 3 se comprimen distancia y altura con el mismo F (mismo
+   ángulo que en la realidad, §6.2.5). En la banda 1 (el Marqués junto a Guelatao, el Tepeyac
+   junto a Martín Carrera) el cerro está casi encima de la vía: se comprime su posición como la
+   ciudad (hipótesis A) y su altura con F, y se revisa con capturas que no tape la vía ni quede
+   como un montículo. Es decisión visual del dueño en la Fase 12.
+4. **Las faldas urbanizadas** (el Marqués, la Estrella y el Tepeyac tienen casas hasta media
+   ladera) se cubren con la alfombra urbana de §6.2.3 sobre el relieve, no con edificios sueltos.
+5. **Referencias visuales.** Los cerros entran a `datos/referencias_visuales.csv` con su cima y
+   el tramo desde donde se ven (el Peñón ya está desde la Fase 01).
+
 ### 6.4 Dónde entra en el plan
 
 | Fase | Qué aporta |

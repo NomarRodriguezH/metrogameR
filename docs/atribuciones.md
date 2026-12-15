@@ -13,3 +13,4 @@ Registro por fuente de lo que entra al juego o a la base de datos.
 | INEGI | Términos de libre uso de INEGI | Fase 11, si se usa | Sí, según sus términos |
 | Copernicus DEM | Licencia Copernicus | Fase 11, si se usa | Sí, según su licencia |
 | ProfileStore (loleris, MAD STUDIO) 1.0.3 | Apache 2.0 | Guardado del jugador (Fase 07), `Paquetes/ProfileStore.luau` | No en el juego; se conserva la licencia en `licencias/ProfileStore-LICENSE` |
+| AWS Terrain Tiles (Mapzen/Joerd; SRTM y otras fuentes abiertas) | Abiertas con atribución (ver la documentación del conjunto) | **Planeado para la Fase 11:** relieve de cerros y sierras (H-47). Acceso comprobado desde la nube el 2026-12-15 | Sí, en créditos, según las fuentes de cada tesela |

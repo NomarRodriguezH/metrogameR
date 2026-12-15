@@ -103,6 +103,11 @@ No se juega todavía. Al cerrar:
 5c. **Cielos de respaldo.** Render de seis caras desde nuestra escena (día, atardecer y noche) en
     varias posiciones de referencia de la red. Se elige el número mínimo de variantes de cielo
     que no se note al cambiar de zona.
+5e. **Relieve desde el DEM** (vista-ciudad §6.5, H-47). Terrain Tiles públicos de AWS para la zona
+    metropolitana; mosaicos de terreno con la altura sobre el fondo del valle; cerros cercanos
+    (Marqués, Peñón de los Baños, Estrella, Tepeyac) con más resolución; sierras y volcanes en la
+    banda 3. Render N4 desde Canal de San Juan hacia el Marqués y la Estrella, desde Martín
+    Carrera hacia el Tepeyac y desde Universidad hacia el Ajusco.
 5d. **Costo medido.** Triángulos totales del horizonte y por mosaico, contra la estimación de §6.2.
 
 **Exportación y licencias**
