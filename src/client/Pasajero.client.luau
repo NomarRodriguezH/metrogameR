@@ -132,6 +132,12 @@ boton(inicio, Textos.inicio.botonConductor, function()
     intento({ tipo = "cambiarRol", rol = "conductor" })
     inicio.Visible = false -- Fase 09: Conductor.client muestra el menú de turno
 end)
+boton(inicio, Textos.capacitacionUI.boton, function()
+    -- Fase 09B: atributo local (no se replica) para que Conductor.client muestre los escenarios.
+    jugador:SetAttribute("MenuCapacitacion", true)
+    intento({ tipo = "cambiarRol", rol = "conductor" })
+    inicio.Visible = false
+end)
 boton(inicio, Textos.inicio.botonComoJugar, function()
     ayuda.Text = Textos.inicio.ayudaPasajero .. "\n" .. Textos.inicio.ayudaConductor
 end)

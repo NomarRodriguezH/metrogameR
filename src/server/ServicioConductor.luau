@@ -11,11 +11,14 @@
 -- El registro de conducción es local a la sesión del servidor (privacidad, §10.4).
 
 local Players = game:GetService("Players")
+local TextService = game:GetService("TextService")
 local ReplicatedStorage = game:GetService("ReplicatedStorage")
 local RunService = game:GetService("RunService")
 
 local Compartido = ReplicatedStorage.Compartido
 local Config = require(Compartido.Config)
+local Escenario = require(Compartido.Escenario)
+local EvaluacionProcedimiento = require(Compartido.EvaluacionProcedimiento)
 local Red = require(Compartido.Red)
 local ReguladorPCC = require(Compartido.ReguladorPCC)
 local SACEM = require(Compartido.SACEM)
@@ -25,6 +28,35 @@ local ServicioConductor = {}
 
 ServicioConductor.sesion = nil :: any
 ServicioConductor.regulador = nil :: any
+ServicioConductor.instructor = nil :: any -- se define en iniciar()
+
+-- Acciones del panel de instructor (Fase 09B §3.7) → acción del escenario.
+ServicioConductor.ACCIONES_INSTRUCTOR = {
+    autorizarCMC = { tipo = "autorizar", modo = "CMC" },
+    autorizarMAV = { tipo = "autorizar", modo = "MAV" },
+    autorizarPA = { tipo = "autorizar", modo = "PA" },
+    negarMAV = { tipo = "negar", modo = "MAV" },
+    dbo = { tipo = "dbo" },
+    marchaSeguridad = { tipo = "marchaSeguridad" },
+    energia = { tipo = "tension" },
+    pantografo = { tipo = "pantografo", arriba = false },
+    ocupacion = { tipo = "restriccion", id = "instructorOcupacion", clase = "alto", adelanteM = 250 },
+    liberarOcupacion = { tipo = "levantar", id = "instructorOcupacion" },
+    objeto = { tipo = "objeto", id = "instructorObjeto", adelanteM = 250 },
+    retirarObjeto = { tipo = "levantar", id = "instructorObjeto" },
+    lluvia = { tipo = "lluvia" },
+    pausa = { tipo = "pausa" },
+    mensaje = { tipo = "mensaje" },
+}
+
+-- ¿Puede abrir el panel? En Studio, cualquiera; fuera, la lista de Config en un servidor privado.
+local function esInstructor(jugador: Player): boolean
+    if RunService:IsStudio() then
+        return true
+    end
+    return game.PrivateServerId ~= "" and table.find(Config.v.InstructoresCapacitacion, jugador.UserId) ~= nil
+end
+ServicioConductor.esInstructor = esInstructor
 
 local ACCIONES_PUERTAS = { lado = true, preparar = true, anuncio = true, cerrar = true, secuencia = true }
 
@@ -36,8 +68,32 @@ local function registrarEsquemas()
         if d.accion ~= "pedir" then
             return false, "acción de turno inválida"
         end
+        if d.escenario ~= nil then
+            -- Fase 09B: capacitación. El escenario fija sentido y tren.
+            local ok = type(d.escenario) == "string" and table.find(Escenario.ids(), d.escenario) ~= nil
+            return ok, "escenario inválido"
+        end
         if not SesionConductor.RUTAS[d.sentido] or not SesionConductor.MODELOS[d.modelo] then
             return false, "turno inválido"
+        end
+        return true, nil
+    end)
+    Red.registrar("estacionamiento", function(d)
+        return type(d.activo) == "boolean", "estacionamiento inválido"
+    end)
+    Red.registrar("instructor", function(d)
+        if not ServicioConductor.ACCIONES_INSTRUCTOR[d.accion] then
+            return false, "acción de instructor inválida"
+        end
+        if d.datos ~= nil and type(d.datos) ~= "table" then
+            return false, "datos inválidos"
+        end
+        if d.aprendiz ~= nil and type(d.aprendiz) ~= "number" then
+            return false, "aprendiz inválido"
+        end
+        local texto = d.datos and d.datos.texto
+        if texto ~= nil and (type(texto) ~= "string" or #texto > 200) then
+            return false, "mensaje inválido"
         end
         return true, nil
     end)
@@ -129,6 +185,32 @@ function ServicioConductor.iniciar(red: Instance, servicioTrenes: any, guardado:
             return
         end
         enviar(jugador, resultado.mensajes or {})
+        local inf = resultado.informe
+        if inf then
+            -- Capacitación: informe solo al aprendiz; al guardado, solo el agregado anónimo.
+            -- El registro detallado (resultado.registro) se descarta aquí (§3.8).
+            local datos = guardado and guardado:datos(jugador)
+            if datos then
+                EvaluacionProcedimiento.guardarAgregado(datos, inf.escenario, inf.evaluacion)
+            end
+            local enviado = table.clone(inf)
+            enviado.evaluacion = nil
+            eventoJuego:FireClient(
+                jugador,
+                { tipo = "conductor", m = { tipo = "informe", informe = enviado } }
+            )
+            print(
+                string.format(
+                    "[CAPACITACION] %s termina %s (%s): %d %%, %s",
+                    jugador.Name,
+                    inf.escenario,
+                    inf.motivo,
+                    math.floor(inf.puntuacion * 100 + 0.5),
+                    if inf.aprobado then "aprobado" else "no aprobado"
+                )
+            )
+            return
+        end
         if resultado.pesos > 0 then
             local datos = guardado and guardado:datos(jugador)
             if datos then
@@ -167,6 +249,10 @@ function ServicioConductor.iniciar(red: Instance, servicioTrenes: any, guardado:
             return
         end
         local sesion = asegurar()
+        if d.tipo == "instructor" then
+            ServicioConductor.instructor(jugador, d)
+            return
+        end
         local esConduccion = d.tipo == "turno" or sesion.turnos.INTENCIONES[d.tipo]
         if not esConduccion then
             return
@@ -182,14 +268,16 @@ function ServicioConductor.iniciar(red: Instance, servicioTrenes: any, guardado:
                     return
                 end
                 local cabina = sesion:pedirTurno(jugador, {
-                    sentido = d.sentido,
-                    modelo = d.modelo,
+                    sentido = d.sentido or "ida",
+                    modelo = d.modelo or "fm-86",
                     asistencias = Config.v.AsistenciasPorDefecto,
+                    escenario = d.escenario,
                 })
                 if cabina then
                     jugador:SetAttribute("ConductorTren", cabina.tren)
                 else
-                    local ruta = SesionConductor.RUTAS[d.sentido]
+                    local pedido = sesion.pedidos[jugador]
+                    local ruta = SesionConductor.RUTAS[pedido and pedido.sentido or "ida"]
                     eventoJuego:FireClient(
                         jugador,
                         { tipo = "conductor", m = { tipo = "espera", estacion = ruta.origen } }
@@ -219,6 +307,99 @@ function ServicioConductor.iniciar(red: Instance, servicioTrenes: any, guardado:
         local sesion = asegurar()
         for _, fin in sesion:eventos(eventos) do
             cerrarTurno(fin.jugador, fin.resultado)
+        end
+    end)
+
+    -- Panel de instructor: acciones sobre el escenario de un aprendiz del mismo servidor.
+    function ServicioConductor.instructor(jugador: Player, d: any)
+        local ok, motivo = Red.validar(d)
+        if not ok or not esInstructor(jugador) then
+            warn("[INSTRUCTOR] rechazado " .. jugador.Name .. ": " .. tostring(motivo or "sin permiso"))
+            return
+        end
+        local sesion = asegurar()
+        local objetivo: Player? = nil
+        local cabina = nil
+        for j, c in sesion.cabinas do
+            if
+                c.escenario
+                and (d.aprendiz == nil or (typeof(j) == "Instance" and (j :: any).UserId == d.aprendiz))
+            then
+                objetivo, cabina = j :: any, c
+                break
+            end
+        end
+        if not objetivo or not cabina then
+            return
+        end
+        local base = ServicioConductor.ACCIONES_INSTRUCTOR[d.accion]
+        local datos = d.datos or {}
+        if base.tipo == "mensaje" then
+            local texto = datos.texto
+            if type(texto) ~= "string" or texto == "" then
+                return
+            end
+            local okF, filtrado = pcall(function()
+                local r = TextService:FilterStringAsync(texto, jugador.UserId)
+                return r:GetNonChatStringForUserAsync((objetivo :: Player).UserId)
+            end)
+            if okF and type(filtrado) == "string" then
+                cabina.registro:evento(sesion.motor.t, "instructor", { mensaje = true })
+                eventoJuego:FireClient(objetivo, {
+                    tipo = "conductor",
+                    m = { tipo = "radio", clave = "instructor", datos = { texto = filtrado } },
+                })
+            end
+            return
+        end
+        local accion = table.clone(base)
+        local tren = sesion.motor.trenes[cabina.tren]
+        -- Alternables: DBO, marcha de seguridad, energía, lluvia y pausa.
+        if base.tipo == "dbo" then
+            accion.activo = not cabina.regulador:enDBO(cabina.tren)
+        elseif base.tipo == "marchaSeguridad" then
+            accion.activa = not cabina.regulador:enMarchaSeguridad(tren.linea)
+        elseif base.tipo == "tension" then
+            accion.activa = tren.sinTension
+        elseif base.tipo == "lluvia" then
+            accion.activa = not tren.lluvia
+        elseif base.tipo == "pausa" then
+            accion.activa = not tren.pausado
+        end
+        Escenario.accion(cabina.escenario, accion)
+        print(string.format("[INSTRUCTOR] %s: %s", jugador.Name, d.accion))
+    end
+
+    -- Estado para los instructores (1 Hz): aprendices y su tren.
+    task.spawn(function()
+        while true do
+            task.wait(1)
+            local sesion = ServicioConductor.sesion
+            if sesion then
+                local lista = {}
+                for j, c in sesion.cabinas do
+                    if c.escenario and typeof(j) == "Instance" then
+                        local st = sesion:estado(j)
+                        table.insert(lista, {
+                            userId = (j :: any).UserId,
+                            nombre = (j :: any).DisplayName,
+                            escenario = c.escenario.def.id,
+                            tren = c.tren,
+                            v = st and st.v,
+                            modo = st and st.modo,
+                            siguiente = st and st.siguiente,
+                            pausado = st and st.pausado,
+                            sinTension = st and st.sinTension,
+                            dbo = st and st.dbo,
+                        })
+                    end
+                end
+                for _, p in Players:GetPlayers() do
+                    if esInstructor(p) then
+                        eventoJuego:FireClient(p, { tipo = "instructorEstado", aprendices = lista })
+                    end
+                end
+            end
         end
     end)
 

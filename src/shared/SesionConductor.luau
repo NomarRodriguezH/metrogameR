@@ -517,7 +517,7 @@ local LINEA = {
     detenidoEnRampa = true,
 }
 function SesionConductor.informe(cabina: Cabina, motivo: string): { [string]: any }
-    local esc = cabina.escenario
+    local esc: any = cabina.escenario
     Escenario.cerrar(esc)
     local r = EvaluacionProcedimiento.evaluar(cabina.registro, esc.def.procedimiento)
     local eventos = cabina.registro.eventos
@@ -608,7 +608,7 @@ function SesionConductor.estado(self: any, jugador: any): { [string]: any }?
         bocina = c.bocina > 0,
         marchaSeguridad = cabina.regulador:enMarchaSeguridad(tren.linea),
         escenario = cabina.escenario and cabina.escenario.def.id,
-        objeto = cabina.escenario and Escenario.objetoVisible(cabina.escenario),
+        objeto = if cabina.escenario then Escenario.objetoVisible(cabina.escenario :: any) else nil,
         sinTension = tren.sinTension,
         estacionamiento = c.estacionamiento,
         pausado = tren.pausado,

@@ -300,7 +300,9 @@ def main() -> int:
         for pa in e["procedimiento"]:
             if pa.get("tras") and pa["tras"] not in ids:
                 fallar(f"escenario {idx}", f"procedimiento.{pa['id']}.tras", f"no hay guion {pa['tras']}")
-    (SALIDA / "DatosEscenarios.luau").write_text(encabezado + "\nreturn " + luau({"Escenarios": escenarios, "Faltas": faltas}) + " :: any\n", encoding="utf-8")
+    # Datos heterogéneos (guion y acciones de forma libre): sin análisis de tipos en este módulo.
+    encabezado_esc = encabezado.replace("--!strict", "--!nocheck", 1)
+    (SALIDA / "DatosEscenarios.luau").write_text(encabezado_esc + "\nreturn " + luau({"Escenarios": escenarios, "Faltas": faltas}) + " :: any\n", encoding="utf-8")
 
     vialidades = {}
     for p in sorted((DATOS / "vialidades").glob("*.geojson")):
