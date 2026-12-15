@@ -1,0 +1,69 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<title>Visor de evidencia metrogame</title>
+<style>html,body{margin:0;background:#cfd8e3;overflow:hidden}canvas{display:block}</style>
+<script type="importmap">{"imports":{"three":"/node_modules/three/build/three.module.js"}}</script>
+</head>
+<body>
+<script type="module">
+import * as THREE from "three";
+
+// Parámetros por URL: escena (ruta JSON) y cámara (posición, mira y fov en studs).
+const q = new URLSearchParams(location.search);
+const escena = await (await fetch(q.get("escena"))).json();
+const cam = JSON.parse(q.get("camara"));
+
+const renderer = new THREE.WebGLRenderer({ antialias: true, preserveDrawingBuffer: true });
+renderer.setSize(innerWidth, innerHeight);
+renderer.setPixelRatio(1);
+document.body.appendChild(renderer.domElement);
+
+const scene = new THREE.Scene();
+scene.background = new THREE.Color(0xcfd8e3);
+scene.fog = new THREE.Fog(0xcfd8e3, 2000, 12000);
+scene.add(new THREE.HemisphereLight(0xffffff, 0x8a8478, 1.6));
+const sol = new THREE.DirectionalLight(0xffffff, 1.4);
+sol.position.set(300, 800, 200);
+scene.add(sol);
+
+const suelo = new THREE.Mesh(new THREE.PlaneGeometry(40000, 40000), new THREE.MeshLambertMaterial({ color: 0xb9b3a7 }));
+suelo.rotation.x = -Math.PI / 2;
+suelo.position.y = -0.05;
+scene.add(suelo);
+
+for (const p of escena.piezas) {
+  let geo;
+  if (p.forma === "Cylinder") {
+    // En Roblox el cilindro va a lo largo del eje X.
+    geo = new THREE.CylinderGeometry(p.tamano[1] / 2, p.tamano[1] / 2, p.tamano[0], 16);
+    geo.rotateZ(Math.PI / 2);
+  } else if (p.forma === "Ball") {
+    geo = new THREE.SphereGeometry(p.tamano[0] / 2, 16, 12);
+  } else {
+    geo = new THREE.BoxGeometry(p.tamano[0], p.tamano[1], p.tamano[2]);
+  }
+  const mat = new THREE.MeshLambertMaterial({
+    color: new THREE.Color(p.color[0], p.color[1], p.color[2]),
+    transparent: p.transparencia > 0,
+    opacity: 1 - p.transparencia,
+  });
+  const malla = new THREE.Mesh(geo, mat);
+  const c = p.cframe; // x, y, z, R00..R22 (Roblox CFrame:GetComponents)
+  const m = new THREE.Matrix4().set(c[3], c[4], c[5], c[0], c[6], c[7], c[8], c[1], c[9], c[10], c[11], c[2], 0, 0, 0, 1);
+  malla.applyMatrix4(m);
+  scene.add(malla);
+  const bordes = new THREE.LineSegments(new THREE.EdgesGeometry(geo), new THREE.LineBasicMaterial({ color: 0x222222, transparent: true, opacity: 0.35 }));
+  bordes.applyMatrix4(m);
+  scene.add(bordes);
+}
+
+const camara = new THREE.PerspectiveCamera(cam.fov ?? 70, innerWidth / innerHeight, 0.5, 50000);
+camara.position.set(...cam.posicion);
+camara.lookAt(...cam.mira);
+renderer.render(scene, camara);
+document.title = "listo";
+</script>
+</body>
+</html>

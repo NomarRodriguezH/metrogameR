@@ -1,0 +1,8 @@
+# Estándar adicional de Selene para metrogame: prohíbe wait/spawn/delay globales (usar task.*).
+globals:
+  wait:
+    removed: true
+  spawn:
+    removed: true
+  delay:
+    removed: true

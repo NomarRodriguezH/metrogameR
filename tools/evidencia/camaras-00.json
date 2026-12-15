@@ -1,0 +1,5 @@
+[
+  { "nombre": "fase00-cabina", "posicion": [-86, 9, -12.5], "mira": [300, 8, -12.5], "fov": 70 },
+  { "nombre": "fase00-anden", "posicion": [-30, 10, 4], "mira": [-160, 9, -12.5], "fov": 70 },
+  { "nombre": "fase00-cenital", "posicion": [0, 520, 60], "mira": [0, 0, -5], "fov": 60 }
+]

@@ -1,0 +1,9 @@
+build/
+sourcemap.json
+roblox.yml
+node_modules/
+tools/evidencia/node_modules/
+__pycache__/
+*.pyc
+.pytest_cache/
+evidencia/escena/*.json

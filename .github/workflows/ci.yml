@@ -1,0 +1,52 @@
+# CI de metrogame (docs/pruebas-en-la-nube.md). Corre en cada push y pull request.
+name: CI
+
+on:
+  push:
+  pull_request:
+
+jobs:
+  pruebas:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Herramientas (Rokit)
+        uses: CompeyDev/setup-rokit@v0.1.2
+
+      - name: Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Dependencias de Python
+        run: pip install -r requirements.txt
+
+      - name: N0 · Formato (StyLua)
+        run: stylua --check src tests tools/escena
+
+      - name: N0 · Análisis (Selene)
+        run: |
+          selene generate-roblox-std
+          selene src tests
+
+      - name: N0 · Tipos (luau-lsp)
+        run: |
+          rojo sourcemap default.project.json --output sourcemap.json
+          curl -sSL -o globalTypes.d.luau https://raw.githubusercontent.com/JohnnyMorganz/luau-lsp/main/scripts/globalTypes.d.luau
+          luau-lsp analyze --sourcemap=sourcemap.json --definitions=globalTypes.d.luau --base-luaurc=.luaurc src
+
+      - name: N1 y N3 · Pruebas con Lune
+        run: lune run tests/correr
+
+      - name: N2 · Datos
+        run: python -m pytest -q tests/datos
+
+      - name: N3 · Rojo build
+        run: rojo build default.project.json --output build/metrogame.rbxl
+
+      - name: Artefactos
+        uses: actions/upload-artifact@v4
+        with:
+          name: build
+          path: build/

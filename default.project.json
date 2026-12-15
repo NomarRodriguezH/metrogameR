@@ -1,0 +1,28 @@
+{
+  "name": "metrogame",
+  "tree": {
+    "$className": "DataModel",
+    "ReplicatedStorage": {
+      "Compartido": {
+        "$path": "src/shared"
+      }
+    },
+    "ServerScriptService": {
+      "Servidor": {
+        "$path": "src/server"
+      }
+    },
+    "StarterPlayer": {
+      "StarterPlayerScripts": {
+        "Cliente": {
+          "$path": "src/client"
+        }
+      }
+    },
+    "Workspace": {
+      "$properties": {
+        "StreamingEnabled": true
+      }
+    }
+  }
+}

@@ -1,0 +1,8 @@
+{
+  "name": "metrogame-evidencia",
+  "private": true,
+  "description": "Visor three.js para capturas de evidencia N4 (docs/pruebas-en-la-nube.md)",
+  "dependencies": {
+    "three": "0.187.0"
+  }
+}

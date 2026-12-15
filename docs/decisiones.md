@@ -57,3 +57,27 @@ Formato: fecha · decisión · motivo · fuente.
   en.wikipedia.org, metro.cdmx.gob.mx, www.metro.cdmx.gob.mx, ru.dgb.unam.mx y
   tesiunamdocumentos.dgb.unam.mx. El sitio del STC no responde desde la nube (bloqueo
   geográfico) · Aprobado por el dueño en pantalla.
+- 2026-12-15 · Versiones fijadas: Rojo 7.7.1, Lune 0.11.2, Selene 0.33.0, StyLua 2.7.0 y
+  luau-lsp 1.70.0 · Últimas estables en crates.io (2026-12-15); la de luau-lsp sale del listado de
+  Chocolatey y se confirma en la primera corrida de CI · crates.io y
+  https://community.chocolatey.org/packages/luau-lsp
+- 2026-12-15 · En la nube las herramientas se compilan desde crates.io (`tools/nube/instalar.sh`);
+  en CI se instalan con la acción `CompeyDev/setup-rokit@v0.1.2` · Las descargas de releases de
+  GitHub están bloqueadas en la red de la nube · https://github.com/CompeyDev/setup-rokit
+- 2026-12-15 · Arnés de Lune propio (`tests/arnes/Cargador.luau`): construye el árbol de Rojo
+  como instancias de `@lune/roblox` y ejecuta cada módulo con `luau.load` y un entorno con
+  `script`, `require(instancia)`, `game`, `workspace` y los tipos de Roblox · Así los módulos de
+  `src/` corren sin cambios en Lune y en Roblox · Código fuente de lune-std-luau 0.4.1
+  (`environment` e `injectGlobals`) y de lune-std-roblox 0.4.2.
+- 2026-12-15 · Mini marco de pruebas propio con salida TAP (`tests/arnes/Prueba.luau`) en lugar
+  de una librería · Ninguna librería mantenida corre igual en Lune y en Roblox sin adaptadores;
+  el marco cabe en 80 líneas · Revisión propia.
+- 2026-12-15 · Tipos con `luau-lsp analyze` más sourcemap de Rojo solo en CI · luau-lsp es C++ y
+  no se puede instalar en la nube sin releases de GitHub · https://github.com/JohnnyMorganz/luau-lsp
+- 2026-12-15 · Visor de evidencia: three.js 0.187.0 servido localmente (sin CDN) y Chromium de
+  Playwright con SwiftShader · Capturas reproducibles sin GPU · npm (three) y el Playwright del
+  entorno.
+- 2026-12-15 · Selene en la nube con un estándar ligero (`roblox-nube.yml` y `selene-nube.toml`)
+  y en CI con el estándar completo de Roblox · En la nube `selene generate-roblox-std` falla
+  porque su cliente HTTP (ureq con certificados fijos) no confía en el certificado del proxy; no
+  se desactiva TLS · Prueba directa en la sesión.

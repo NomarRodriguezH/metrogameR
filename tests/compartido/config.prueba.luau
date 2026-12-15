@@ -1,0 +1,30 @@
+-- N1: Config y utilidades, cargados como en Roblox (script.Parent).
+return function(t)
+	local mundo = t.Cargador.nuevo(".")
+	local Config = mundo.modulo("ReplicatedStorage.Compartido.Config")
+
+	t.probar("Config.validar sin problemas", function()
+		t.esperar(#Config.validar()).igual(0)
+	end)
+	t.probar("Config.v da los valores", function()
+		t.esperar(Config.v.MetrosPorStud).igual(0.28)
+	end)
+	t.probar("nombre desconocido lanza error", function()
+		t.esperar(function()
+			return Config.v.NoExiste
+		end).lanza("variable desconocida")
+	end)
+	t.probar("Config.v es de solo lectura", function()
+		t.esperar(function()
+			Config.v.MetrosPorStud = 1
+		end).lanza("solo lectura")
+	end)
+	t.probar("las definiciones están congeladas", function()
+		t.esperar(table.isfrozen(Config.definiciones)).verdadero()
+	end)
+	t.probar("require por texto está prohibido", function()
+		t.esperar(function()
+			mundo.requerir("./Config")
+		end).lanza("no rutas de texto")
+	end)
+end
