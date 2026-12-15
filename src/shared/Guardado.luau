@@ -1,7 +1,9 @@
 --!strict
 -- Esquema de guardado del jugador (Fase 07 §3.8). Versión actual: Guardado.v1.
 -- v1 = { version = 1, pesos, misionesRuta, misionesSecundarias, mejorCalificacionTurno,
---        estacionesVisitadas = { [id] = true }, ultimoRol }
+--        estacionesVisitadas = { [id] = true }, ultimoRol,
+--        capacitacion = { completados = { [escenario] = true }, mejor = { [escenario] = % } } }
+-- (capacitacion llega en la Fase 09B; la reconciliación lo agrega a los guardados existentes.)
 -- v0 (borrador de los requerimientos de Muse) = { Pesos, Estaciones = { id, … }, Rol }.
 -- migrar() lleva cualquier versión conocida a la actual sin perder datos y completa los campos
 -- que falten con la plantilla. Lo usa ServicioGuardado sobre ProfileStore.
@@ -15,6 +17,8 @@ export type V1 = {
     mejorCalificacionTurno: number,
     estacionesVisitadas: { [string]: boolean },
     ultimoRol: string,
+    -- Fase 09B: solo agregados anónimos de capacitación (nunca el registro de conducción).
+    capacitacion: { completados: { [string]: boolean }, mejor: { [string]: number } },
 }
 
 local Guardado = {}
@@ -30,6 +34,7 @@ function Guardado.plantilla(): V1
         mejorCalificacionTurno = 0,
         estacionesVisitadas = {},
         ultimoRol = "",
+        capacitacion = { completados = {}, mejor = {} },
     }
 end
 

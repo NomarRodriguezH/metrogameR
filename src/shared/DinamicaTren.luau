@@ -42,6 +42,7 @@ export type Limites = {
     pasajeros: number?, -- a bordo; nil = carga de referencia
     radio: number?, -- m reales de la curva; nil = recta
     sinTraccion: boolean?, -- pantógrafo abajo o puertas abiertas: solo freno
+    sinTension: boolean?, -- catenaria sin tensión: tampoco hay freno eléctrico (Fase 09B)
 }
 
 local DinamicaTren = {}
@@ -125,7 +126,7 @@ function DinamicaTren.paso(e: Estado, mando: number, dt: number, lim: Limites, e
     else
         local demanda = -aMando
         local electrico = 0
-        if not fu then
+        if not fu and not lim.sinTension then
             local vn = ficha.vConjugacion
             electrico = demanda * math.clamp((v - 0.5 * vn) / (0.5 * vn), 0, 1)
         end

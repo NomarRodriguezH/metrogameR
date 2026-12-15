@@ -1,0 +1,128 @@
+{
+  "tren": "fm-86",
+  "sistema": "SACEM",
+  "linea": "A",
+  "clima": "seco",
+  "hora": 12,
+  "id": "c08",
+  "sentido": "ida",
+  "destino": "LA-03",
+  "modoInicial": "PA",
+  "inspirado": "objeto en la vía",
+  "guion": [
+    {
+      "id": "cmc",
+      "cuando": {
+        "tipo": "inicio"
+      },
+      "acciones": [
+        {
+          "tipo": "autorizar",
+          "modo": "CMC"
+        }
+      ]
+    },
+    {
+      "id": "objeto",
+      "cuando": {
+        "tipo": "distancia",
+        "tras": "salida:LA-02",
+        "m": 60
+      },
+      "acciones": [
+        {
+          "tipo": "objeto",
+          "id": "objeto",
+          "adelanteM": 300
+        }
+      ]
+    },
+    {
+      "id": "retiro",
+      "cuando": {
+        "tipo": "radio",
+        "mensaje": "informe",
+        "tras": "objeto",
+        "detenido": true
+      },
+      "acciones": [
+        {
+          "tipo": "radio",
+          "clave": "retiroObjeto"
+        }
+      ]
+    },
+    {
+      "id": "libre",
+      "cuando": {
+        "tipo": "despuesDe",
+        "id": "retiro",
+        "s": 20
+      },
+      "acciones": [
+        {
+          "tipo": "levantar",
+          "id": "objeto"
+        },
+        {
+          "tipo": "radio",
+          "clave": "viaLibre"
+        }
+      ]
+    }
+  ],
+  "procedimiento": [
+    {
+      "id": "llaveCMC",
+      "evento": {
+        "tipo": "modo",
+        "modo": "CMC"
+      },
+      "criterio": "modos",
+      "peso": 0.1,
+      "obligatorio": true,
+      "tras": "cmc"
+    },
+    {
+      "id": "detencion",
+      "evento": {
+        "tipo": "detenidoAntes",
+        "id": "objeto"
+      },
+      "criterio": "incidentes",
+      "peso": 0.2,
+      "obligatorio": true,
+      "tras": "objeto"
+    },
+    {
+      "id": "informe",
+      "evento": {
+        "tipo": "radio",
+        "mensaje": "informe"
+      },
+      "criterio": "comunicacion",
+      "peso": 0.15,
+      "obligatorio": true,
+      "tras": "objeto",
+      "plazo": 120
+    },
+    {
+      "id": "llegada",
+      "evento": {
+        "tipo": "llegada",
+        "estacion": "LA-03"
+      },
+      "criterio": "parada",
+      "peso": 0.1,
+      "obligatorio": true
+    }
+  ],
+  "fin": {
+    "exito": {
+      "tipo": "llegada",
+      "estacion": "LA-03"
+    },
+    "tiempoMaxS": 900
+  },
+  "fuente": "escenario del juego, inspirado en hechos documentados sin nombres, números de tren, fechas ni víctimas (conduccion-y-capacitacion.md §8)"
+}

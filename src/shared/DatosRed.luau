@@ -1,12 +1,12 @@
 --!strict
 -- GENERADO por tools/datos/importar.py el 2026-12-15: no editar a mano.
--- Hash de los datos de origen: 3858488c990f1105 · versión de esquema 1.
+-- Hash de los datos de origen: 93d28a7b592f2b10 · versión de esquema 1.
 -- Coordenadas en metros reales del plano local; la conversión a studs es de Escala.
 
 return {
     Meta = {
         generado = "2026-12-15",
-        hashDatos = "3858488c990f1105",
+        hashDatos = "93d28a7b592f2b10",
         versionEsquema = 1,
         origen = "Zócalo/Tenochtitlan (L2-13); x al oriente, y al norte; metros reales",
         fuentes = "SGIRPC CDMX, STC, Wikipedia (CC BY-SA), OpenStreetMap (ODbL); ver docs/atribuciones.md",

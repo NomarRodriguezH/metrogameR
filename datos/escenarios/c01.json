@@ -1,0 +1,91 @@
+{
+  "tren": "fm-86",
+  "sistema": "SACEM",
+  "linea": "A",
+  "clima": "seco",
+  "hora": 12,
+  "id": "c01",
+  "sentido": "ida",
+  "destino": "LA-03",
+  "modoInicial": "PA",
+  "inspirado": "servicio normal en PA",
+  "guion": [
+    {
+      "id": "dbo",
+      "cuando": {
+        "tipo": "inicio"
+      },
+      "acciones": [
+        {
+          "tipo": "dbo",
+          "activo": true
+        }
+      ]
+    },
+    {
+      "id": "salida",
+      "cuando": {
+        "tipo": "despuesDe",
+        "id": "dbo",
+        "s": 20
+      },
+      "acciones": [
+        {
+          "tipo": "dbo",
+          "activo": false
+        }
+      ]
+    }
+  ],
+  "procedimiento": [
+    {
+      "id": "esperaOrden",
+      "evento": {
+        "tipo": "puertas",
+        "accion": "aviso"
+      },
+      "criterio": "comunicacion",
+      "peso": 0.15,
+      "obligatorio": true,
+      "tras": "salida"
+    },
+    {
+      "id": "anuncioPantitlan",
+      "evento": {
+        "tipo": "anuncio",
+        "estacion": "LA-01"
+      },
+      "criterio": "puertas",
+      "peso": 0.1,
+      "obligatorio": true
+    },
+    {
+      "id": "anuncioAgricola",
+      "evento": {
+        "tipo": "anuncio",
+        "estacion": "LA-02"
+      },
+      "criterio": "puertas",
+      "peso": 0.1,
+      "obligatorio": true
+    },
+    {
+      "id": "llegada",
+      "evento": {
+        "tipo": "llegada",
+        "estacion": "LA-03"
+      },
+      "criterio": "parada",
+      "peso": 0.1,
+      "obligatorio": true
+    }
+  ],
+  "fin": {
+    "exito": {
+      "tipo": "llegada",
+      "estacion": "LA-03"
+    },
+    "tiempoMaxS": 900
+  },
+  "fuente": "escenario del juego, inspirado en hechos documentados sin nombres, números de tren, fechas ni víctimas (conduccion-y-capacitacion.md §8)"
+}

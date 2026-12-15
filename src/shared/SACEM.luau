@@ -103,13 +103,18 @@ function SACEM.paso(st: Estado, dt: number, e: Entrada): { Evento }
     local eventos: { Evento } = {}
     st.objetivo, st.supervision = SACEM.objetivo(st, e)
     st.pitido = math.max(0, st.pitido - dt)
+    if st.modo == "PA" then
+        -- En PA conduce el automático bajo la protección de SACEM: no hay sobrevelocidad que
+        -- sancionar al conductor (sí el FU por hombre muerto o por modo).
+        st.enExceso = false
+    end
     if st.fu then
         if e.detenido and e.manipuladorFU then
             st.fu = false
             st.fuCausa = nil
             table.insert(eventos, { tipo = "rearme" })
         end
-    else
+    elseif st.modo ~= "PA" then
         local exceso = e.vKmh - st.supervision
         if exceso > SACEM.MARGEN_FU_KMH then
             table.insert(eventos, SACEM.disparar(st, "sobrevelocidad") :: Evento)

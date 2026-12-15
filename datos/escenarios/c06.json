@@ -1,0 +1,136 @@
+{
+  "tren": "fm-86",
+  "sistema": "SACEM",
+  "linea": "A",
+  "clima": "seco",
+  "hora": 12,
+  "id": "c06",
+  "sentido": "ida",
+  "destino": "LA-03",
+  "modoInicial": "PA",
+  "inspirado": "ocupación intempestiva de un circuito de vía",
+  "guion": [
+    {
+      "id": "cmc",
+      "cuando": {
+        "tipo": "inicio"
+      },
+      "acciones": [
+        {
+          "tipo": "autorizar",
+          "modo": "CMC"
+        }
+      ]
+    },
+    {
+      "id": "ocupacion",
+      "cuando": {
+        "tipo": "distancia",
+        "tras": "salida:LA-02",
+        "m": 80
+      },
+      "acciones": [
+        {
+          "tipo": "restriccion",
+          "id": "circuito",
+          "clase": "alto",
+          "adelanteM": 260
+        }
+      ]
+    },
+    {
+      "id": "manual",
+      "cuando": {
+        "tipo": "radio",
+        "mensaje": "informe",
+        "tras": "ocupacion",
+        "detenido": true
+      },
+      "acciones": [
+        {
+          "tipo": "autorizar",
+          "modo": "MAV"
+        },
+        {
+          "tipo": "zona",
+          "id": "circuito",
+          "v": 15,
+          "largoM": 150
+        },
+        {
+          "tipo": "radio",
+          "clave": "avanceManual",
+          "datos": {
+            "velocidad": 15
+          }
+        }
+      ]
+    }
+  ],
+  "procedimiento": [
+    {
+      "id": "llaveCMC",
+      "evento": {
+        "tipo": "modo",
+        "modo": "CMC"
+      },
+      "criterio": "modos",
+      "peso": 0.1,
+      "obligatorio": true,
+      "tras": "cmc"
+    },
+    {
+      "id": "detencion",
+      "evento": {
+        "tipo": "detenidoAntes",
+        "id": "circuito"
+      },
+      "criterio": "senales",
+      "peso": 0.2,
+      "obligatorio": true,
+      "tras": "ocupacion"
+    },
+    {
+      "id": "informe",
+      "evento": {
+        "tipo": "radio",
+        "mensaje": "informe"
+      },
+      "criterio": "comunicacion",
+      "peso": 0.15,
+      "obligatorio": true,
+      "tras": "ocupacion",
+      "plazo": 120
+    },
+    {
+      "id": "llaveMAV",
+      "evento": {
+        "tipo": "modo",
+        "modo": "MAV"
+      },
+      "criterio": "modos",
+      "peso": 0.15,
+      "obligatorio": true,
+      "tras": "manual",
+      "plazo": 90
+    },
+    {
+      "id": "llegada",
+      "evento": {
+        "tipo": "llegada",
+        "estacion": "LA-03"
+      },
+      "criterio": "parada",
+      "peso": 0.1,
+      "obligatorio": true
+    }
+  ],
+  "fin": {
+    "exito": {
+      "tipo": "llegada",
+      "estacion": "LA-03"
+    },
+    "tiempoMaxS": 900
+  },
+  "fuente": "escenario del juego, inspirado en hechos documentados sin nombres, números de tren, fechas ni víctimas (conduccion-y-capacitacion.md §8)"
+}

@@ -1488,6 +1488,16 @@ local definiciones: { Definicion } = {
         estado = "propuesto",
     },
     {
+        nombre = "InstructoresCapacitacion",
+        grupo = "Capacitacion",
+        valor = {},
+        unidad = "UserId",
+        rango = nil,
+        proposito = "Jugadores que pueden abrir el panel de instructor en un servidor privado",
+        nota = "Fase 09B; en Studio, cualquiera. Lista vacía: nadie fuera de Studio",
+        estado = "propuesto",
+    },
+    {
         nombre = "MasaPasajeroKg",
         grupo = "Tren",
         valor = 70,

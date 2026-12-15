@@ -1,0 +1,188 @@
+{
+  "fuente": "T-SACEM c.2002 (https://tesiunamdocumentos.dgb.unam.mx/ppt2002/0300564/0300564.pdf) para los códigos DAM; el resto son del juego",
+  "nota": "peso: fracción que se descuenta de la puntuación (0–1). grave: termina el escenario. origen: nombres de falta del registro de conducción que se traducen a este código.",
+  "codigos": [
+    {
+      "codigo": "ausencia_hm_pa",
+      "dam": true,
+      "criterio": "senales",
+      "peso": 0.15,
+      "grave": false,
+      "origen": [
+        "ausenciaHMenPA"
+      ]
+    },
+    {
+      "codigo": "retroceso",
+      "dam": true,
+      "criterio": "incidentes",
+      "peso": 0.5,
+      "grave": true,
+      "origen": [
+        "retroceso"
+      ]
+    },
+    {
+      "codigo": "sobrepaso_punto_meta",
+      "dam": true,
+      "criterio": "parada",
+      "peso": 0.2,
+      "grave": false,
+      "origen": [
+        "rebasada"
+      ]
+    },
+    {
+      "codigo": "senal_rebasada",
+      "dam": true,
+      "criterio": "senales",
+      "peso": 0.5,
+      "grave": true,
+      "origen": [
+        "senalRebasada"
+      ]
+    },
+    {
+      "codigo": "colision_objeto",
+      "dam": false,
+      "criterio": "incidentes",
+      "peso": 0.5,
+      "grave": true,
+      "origen": [
+        "colisionObjeto"
+      ]
+    },
+    {
+      "codigo": "conmutacion_sin_autorizacion",
+      "dam": true,
+      "criterio": "modos",
+      "peso": 0.5,
+      "grave": true,
+      "origen": [
+        "modoSinAutorizacion"
+      ]
+    },
+    {
+      "codigo": "fu_conductor",
+      "dam": true,
+      "criterio": "velocidad",
+      "peso": 0.5,
+      "grave": true,
+      "origen": [
+        "fuConductor"
+      ]
+    },
+    {
+      "codigo": "pitido",
+      "dam": false,
+      "criterio": "velocidad",
+      "peso": 0.05,
+      "grave": false,
+      "origen": [
+        "pitido"
+      ]
+    },
+    {
+      "codigo": "velocidad_zona",
+      "dam": false,
+      "criterio": "velocidad",
+      "peso": 0.1,
+      "grave": false,
+      "origen": [
+        "velocidadZona"
+      ]
+    },
+    {
+      "codigo": "parada_imprecisa",
+      "dam": false,
+      "criterio": "parada",
+      "peso": 0.05,
+      "grave": false,
+      "origen": [
+        "paradaImprecisa"
+      ]
+    },
+    {
+      "codigo": "lado_incorrecto",
+      "dam": false,
+      "criterio": "puertas",
+      "peso": 0.2,
+      "grave": false,
+      "origen": [
+        "ladoIncorrecto"
+      ]
+    },
+    {
+      "codigo": "secuencia_puertas",
+      "dam": false,
+      "criterio": "puertas",
+      "peso": 0.08,
+      "grave": false,
+      "origen": [
+        "oaVelocidad",
+        "cierreSinAnuncio"
+      ]
+    },
+    {
+      "codigo": "traccion_con_puertas",
+      "dam": false,
+      "criterio": "puertas",
+      "peso": 0.15,
+      "grave": false,
+      "origen": [
+        "traccionConPuertas"
+      ]
+    },
+    {
+      "codigo": "salida_sin_autorizacion",
+      "dam": false,
+      "criterio": "senales",
+      "peso": 0.2,
+      "grave": false,
+      "origen": [
+        "salidaSinAutorizacion"
+      ]
+    },
+    {
+      "codigo": "orden_incorrecta_aceptada",
+      "dam": false,
+      "criterio": "incidentes",
+      "peso": 0.3,
+      "grave": false,
+      "origen": [
+        "ordenIncorrectaAceptada"
+      ]
+    },
+    {
+      "codigo": "pantografo_en_marcha",
+      "dam": false,
+      "criterio": "modos",
+      "peso": 0.1,
+      "grave": false,
+      "origen": [
+        "pantografoEnMarcha"
+      ]
+    },
+    {
+      "codigo": "frenazo",
+      "dam": false,
+      "criterio": "suavidad",
+      "peso": 0.03,
+      "grave": false,
+      "origen": [
+        "frenazo"
+      ]
+    },
+    {
+      "codigo": "patinaje",
+      "dam": false,
+      "criterio": "suavidad",
+      "peso": 0.02,
+      "grave": false,
+      "origen": [
+        "patinaje",
+        "deslizamiento"
+      ]
+    }
+  ]
+}

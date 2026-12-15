@@ -43,7 +43,16 @@ export type Tren = {
     reduccion: boolean, -- el objetivo está por debajo del límite actual (baja adelante)
     radio: number?, -- m reales de la curva en la cabeza
     ocupacion: number?, -- NPC y jugadores a bordo (Fase 08)
+    -- Fase 09B: estado del tren en un escenario de capacitación.
+    restricciones: { Restriccion }, -- alto (fin de autoridad) o zona de velocidad, solo para este tren
+    lluvia: boolean, -- lluvia sobre este tren (además de la global)
+    sinTension: boolean, -- catenaria sin tensión: sin tracción ni freno eléctrico
+    pausado: boolean, -- el instructor pausó el escenario
 }
+
+-- Restricción temporal de un tren (Fase 09B): «alto» corta la autoridad en s0 (la ve SACEM);
+-- «velocidad» limita a v entre s0 y s1. Posiciones de la cabeza, en studs de la arista.
+export type Restriccion = { id: string, clase: string, arista: number, s0: number, s1: number, v: number }
 
 export type Evento = { tipo: string, tren: number, [string]: any }
 
@@ -96,6 +105,10 @@ function MotorTrenes.crear(self: any, linea: string, aristaNombre: string, s: nu
         reduccion = false,
         radio = nil,
         ocupacion = nil,
+        restricciones = {},
+        lluvia = false,
+        sinTension = false,
+        pausado = false,
     }
     -- Siguiente parada: la primera por delante del centro.
     tren.parada = self.grafo:paradaDesde(a, s)
@@ -335,6 +348,15 @@ function MotorTrenes._adelante(
             end
         end
         local lim = g:limite(a.id, s)
+        for _, r in tren.restricciones do
+            if r.arista == a.id then
+                if r.clase == "alto" and s >= r.s0 and (recorrido == 0 or s - MUESTRA < r.s0) then
+                    return math.max(recorrido - (s - r.s0), 0), limites, paradaObj, paradaDist
+                elseif r.clase == "velocidad" and s >= r.s0 and s <= r.s1 then
+                    lim = math.min(lim, r.v)
+                end
+            end
+        end
         if lim ~= ultimoLimite then
             table.insert(limites, { recorrido, lim })
             ultimoLimite = lim
@@ -477,7 +499,7 @@ function MotorTrenes._pasoTren(self: any, tren: Tren, dt: number, eventos: { Eve
     ) + Config.v.LongitudCantonMetros / g.F / mps
     local libre, limites, paradaObj, paradaDist = self:_adelante(tren, alcance)
     tren.distanciaLibre = libre
-    local limiteActual = g:limite(tren.est.arista, tren.est.s)
+    local limiteActual = self:_limiteEn(tren, tren.est.arista, tren.est.s)
     local entrada = {
         v = tren.est.v,
         aMando = tren.est.aMando,
@@ -508,8 +530,10 @@ function MotorTrenes._pasoTren(self: any, tren: Tren, dt: number, eventos: { Eve
         ficha = tren.ficha,
         vmaxArista = limiteActual,
         pendiente = g:pendiente(arista, tren.est.s),
-        lluvia = self.lluvia,
-        descubierto = self.lluvia and g:descubierto(arista, tren.est.s),
+        lluvia = self.lluvia or tren.lluvia,
+        descubierto = (self.lluvia or tren.lluvia) and g:descubierto(arista, tren.est.s),
+        sinTraccion = tren.sinTension,
+        sinTension = tren.sinTension,
         -- La carga solo cambia la masa del tren con conductor: el servicio automático sigue el
         -- perfil de Horario calculado a la carga de referencia (pantallas de la Fase 05).
         pasajeros = if tren.conducido and tren.ocupacion
@@ -582,9 +606,24 @@ function MotorTrenes.paso(self: any, dt: number): { Evento }
     local eventos: { Evento } = self.eventosPendientes or {}
     self.eventosPendientes = nil
     for _, tren in self.trenes do
-        self:_pasoTren(tren, dt, eventos)
+        if not tren.pausado then
+            self:_pasoTren(tren, dt, eventos)
+        end
     end
     return eventos
+end
+
+-- Límite (studs/s) en s de la arista para el tren: el de la vía y sus zonas de velocidad, medidas
+-- desde la cabeza (Fase 09B).
+function MotorTrenes._limiteEn(self: any, tren: Tren, arista: number, s: number): number
+    local lim = self.grafo:limite(arista, s)
+    local cabeza = s + self.grafo.largoTren / 2
+    for _, r in tren.restricciones do
+        if r.clase == "velocidad" and r.arista == arista and cabeza >= r.s0 and cabeza <= r.s1 then
+            lim = math.min(lim, r.v)
+        end
+    end
+    return lim
 end
 
 -- Segundos hasta que el tren sale de su parada (puertas incluidas) o reaparece del portal.

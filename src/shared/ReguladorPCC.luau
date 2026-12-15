@@ -23,6 +23,7 @@ ReguladorPCC.MENSAJES_CONDUCTOR = {
     solicitarPA = true,
     solicitarMAV = true,
     informe = true,
+    rechazarOrden = true, -- Fase 09B: rechazar una orden que viola el procedimiento
 }
 
 function ReguladorPCC.nuevo()

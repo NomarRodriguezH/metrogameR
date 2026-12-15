@@ -30,6 +30,7 @@ export type Estado = {
     vg: boolean,
     inhibicion: string?, -- motivo por el que se corta la tracción pedida
     bocina: number,
+    estacionamiento: boolean, -- freno de estacionamiento (Fase 09B)
 }
 
 export type Contexto = {
@@ -65,6 +66,7 @@ function Conductor.nuevo(ficha: FichaTren.Ficha, modo: string, opciones: Opcione
         vg = false,
         inhibicion = nil,
         bocina = 0,
+        estacionamiento = false,
     }
 end
 
@@ -125,6 +127,13 @@ function Conductor.intencion(c: Estado, d: any, ctx: Contexto): ({ Evento }, Pue
             c.vg = true
             table.insert(ev, { tipo = "vg" })
         end
+    elseif d.tipo == "estacionamiento" then
+        if d.activo and not detenido then
+            table.insert(ev, { tipo = "rechazo", motivo = "estacionamientoEnMarcha" })
+        else
+            c.estacionamiento = d.activo == true
+            table.insert(ev, { tipo = "estacionamiento", activo = c.estacionamiento })
+        end
     elseif d.tipo == "bocina" then
         c.bocina = 1
         table.insert(ev, { tipo = "bocina" })
@@ -136,6 +145,9 @@ function Conductor.intencion(c: Estado, d: any, ctx: Contexto): ({ Evento }, Pue
         end
         if accion == "secuencia" then
             accion = "asistida"
+        end
+        if (accion == "cerrar" or accion == "anuncio") and ctx.dbo then
+            falta(ev, "salidaSinAutorizacion", { accion = accion })
         end
         local e2, cmd = PuertasConductor.accion(c.puertas, accion, d.lado, ctx.puertas)
         for _, x in e2 do
@@ -162,6 +174,9 @@ function Conductor.paso(
     if requiere and not c.arillo then
         if not c.alarmaHM then
             c.alarmaHM = true
+            if c.sacem.modo == "PA" then
+                falta(ev, "ausenciaHMenPA")
+            end
             table.insert(ev, { tipo = "alarmaHombreMuerto", activa = true })
         end
         c.sinArillo += dt
@@ -215,6 +230,8 @@ function Conductor.paso(
     local inhibicion: string? = nil
     if ctx.puertas.fase ~= "cerradas" then
         inhibicion = "puertas"
+    elseif c.estacionamiento then
+        inhibicion = "estacionamiento"
     elseif not c.pantografo then
         inhibicion = "pantografo"
     elseif ctx.dbo and detenido and not c.vg then
@@ -225,12 +242,17 @@ function Conductor.paso(
             table.insert(ev, { tipo = "inhibicion", motivo = inhibicion })
             if inhibicion == "puertas" then
                 falta(ev, "traccionConPuertas")
+            elseif inhibicion == "dbo" then
+                falta(ev, "salidaSinAutorizacion", { accion = "traccion" })
             end
         end
         mando = 0
         c.inhibicion = inhibicion
     else
         c.inhibicion = nil
+    end
+    if c.estacionamiento and not emergencia then
+        return -1, false, ev, cmd -- el estacionamiento sostiene el tren
     end
     if c.sacem.modo == "PA" and not emergencia then
         if inhibicion == "puertas" or (inhibicion == "dbo") then

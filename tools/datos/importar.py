@@ -6,6 +6,7 @@ Genera (no se editan a mano):
   pasillos, terminales, referencias visuales, trazas de las 12 líneas (metros reales del plano
   local) y niveles por tipo de segmento.
 - src/shared/DatosTrenes.luau: fichas de tren y de sistema de control.
+- src/shared/DatosEscenarios.luau: escenarios de capacitación y códigos de falta (Fase 09B).
 - src/shared/DatosVialidades.luau: vialidades de los corredores (plano local en metros).
 - tests/datos/textos_esperados.json: textos exactos de la sección 11 de los requerimientos.
 
@@ -226,6 +227,7 @@ def main() -> int:
     entradas = sorted([p for p in DATOS.glob("*.csv")] + [p for p in DATOS.glob("*.json")] + list((DATOS / "adn").glob("*.json"))
                       + list((DATOS / "adn" / "juego").glob("*.json"))
                       + list((DATOS / "trenes").glob("*.json")) + list((DATOS / "control").glob("*.json"))
+                      + list((DATOS / "escenarios").glob("*.json"))
                       + list((DATOS / "vialidades").glob("*.geojson")) + [DATOS / "crudos" / "sgirpc_metro_lineas.geojson"])
     h = hashlib.sha256()
     for p in entradas:
@@ -286,6 +288,19 @@ def main() -> int:
     trenes = {p.stem: json.loads(p.read_text(encoding="utf-8")) for p in sorted((DATOS / "trenes").glob("*.json")) if p.name != "esquema.json"}
     control = {p.stem: json.loads(p.read_text(encoding="utf-8")) for p in sorted((DATOS / "control").glob("*.json")) if p.name != "esquema.json"}
     (SALIDA / "DatosTrenes.luau").write_text(encabezado + "\nreturn " + luau({"Trenes": trenes, "Control": control}) + " :: any\n", encoding="utf-8")
+
+    # Fase 09B: escenarios de capacitación y códigos de falta.
+    escenarios = {p.stem: json.loads(p.read_text(encoding="utf-8")) for p in sorted((DATOS / "escenarios").glob("*.json"))}
+    faltas = json.loads((DATOS / "faltas.json").read_text(encoding="utf-8"))
+    for idx, e in escenarios.items():
+        for campo in ("id", "sentido", "destino", "modoInicial", "guion", "procedimiento", "fin"):
+            if campo not in e:
+                fallar(f"escenario {idx}", campo, "falta")
+        ids = {gu["id"] for gu in e["guion"]}
+        for pa in e["procedimiento"]:
+            if pa.get("tras") and pa["tras"] not in ids:
+                fallar(f"escenario {idx}", f"procedimiento.{pa['id']}.tras", f"no hay guion {pa['tras']}")
+    (SALIDA / "DatosEscenarios.luau").write_text(encabezado + "\nreturn " + luau({"Escenarios": escenarios, "Faltas": faltas}) + " :: any\n", encoding="utf-8")
 
     vialidades = {}
     for p in sorted((DATOS / "vialidades").glob("*.geojson")):

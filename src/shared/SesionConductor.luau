@@ -17,9 +17,12 @@ local Calificacion = require(script.Parent.Calificacion)
 local Conductor = require(script.Parent.Conductor)
 local Config = require(script.Parent.Config)
 local DinamicaTren = require(script.Parent.DinamicaTren)
+local Escenario = require(script.Parent.Escenario)
+local EvaluacionProcedimiento = require(script.Parent.EvaluacionProcedimiento)
 local FichaTren = require(script.Parent.FichaTren)
 local PuertasConductor = require(script.Parent.PuertasConductor)
 local RegistroConduccion = require(script.Parent.RegistroConduccion)
+local ReguladorPCC = require(script.Parent.ReguladorPCC)
 local SACEM = require(script.Parent.SACEM)
 local Turnos = require(script.Parent.Turnos)
 
@@ -27,6 +30,7 @@ export type Pedido = {
     sentido: string, -- "ida" | "vuelta"
     modelo: string, -- "fm-86" | "fe-07"
     asistencias: { puertas: boolean, arillo: boolean, guiaParada: boolean }?,
+    escenario: string?, -- Fase 09B: modo capacitación con este escenario
 }
 
 export type Cabina = {
@@ -45,6 +49,10 @@ export type Cabina = {
     desliza: boolean,
     conArillo: boolean,
     mensajes: { { [string]: any } }, -- para el cliente (eventos fiables)
+    regulador: any, -- el PCC del turno (propio en capacitación)
+    escenario: any?, -- Escenario.Estado (Fase 09B)
+    intenciones: { { paso: number, d: any } }, -- para la repetición determinista
+    pasoInicio: number,
 }
 
 local SesionConductor = {}
@@ -66,6 +74,8 @@ function SesionConductor.nuevo(motor: any, servicio: any?, regulador: any, perfi
         turnos = Turnos.nuevo(),
         cabinas = {} :: { [any]: Cabina },
         pedidos = {} :: { [any]: Pedido },
+        pasos = 0, -- pasos de simulación (índice de la repetición)
+        dt = 0.1,
         terminados = {} :: { { jugador: any, resultado: any, motivo: string } },
     }, SesionConductor)
 end
@@ -99,6 +109,11 @@ end
 function SesionConductor.pedirTurno(self: any, jugador: any, pedido: Pedido): Cabina?
     assert(RUTAS[pedido.sentido], "SesionConductor: sentido inválido")
     assert(SesionConductor.MODELOS[pedido.modelo], "SesionConductor: modelo inválido")
+    if pedido.escenario then
+        local def = Escenario.cargar(pedido.escenario)
+        pedido.sentido = def.sentido
+        pedido.modelo = def.tren
+    end
     if self.cabinas[jugador] then
         return self.cabinas[jugador]
     end
@@ -114,6 +129,10 @@ function SesionConductor._iniciar(self: any, jugador: any, id: number, pedido: P
     local motor = self.motor
     local tren = motor.trenes[id]
     local ruta = RUTAS[pedido.sentido]
+    local def = if pedido.escenario then Escenario.cargar(pedido.escenario) else nil
+    if def then
+        ruta = { origen = ruta.origen, destino = def.destino }
+    end
     local turno = self.turnos:asignar(jugador, id, "A", ruta.destino, motor.t, pedido.modelo)
     assert(turno, "SesionConductor: tren o jugador ocupado")
     self.pedidos[jugador] = nil
@@ -129,13 +148,17 @@ function SesionConductor._iniciar(self: any, jugador: any, id: number, pedido: P
     local asist = pedido.asistencias or Config.v.AsistenciasPorDefecto
     local opciones =
         { arillo = asist.arillo, puertasAsistidas = asist.puertas, guiaParada = asist.guiaParada }
+    if def then
+        -- Modo capacitación: sin asistencias y arillo siempre activo.
+        opciones = { arillo = true, puertasAsistidas = false, guiaParada = false }
+    end
     local cabina: Cabina = {
         jugador = jugador,
         tren = id,
         pedido = pedido,
         origen = ruta.origen,
         destino = ruta.destino,
-        conductor = Conductor.nuevo(tren.ficha, "PA", opciones),
+        conductor = Conductor.nuevo(tren.ficha, if def then def.modoInicial else "PA", opciones),
         calificacion = Calificacion.nuevo(opciones.arillo),
         registro = RegistroConduccion.nuevo(),
         fichaOriginal = original,
@@ -145,10 +168,18 @@ function SesionConductor._iniciar(self: any, jugador: any, id: number, pedido: P
         desliza = false,
         conArillo = opciones.arillo,
         mensajes = {},
+        regulador = if def then ReguladorPCC.nuevo() else self.regulador,
+        escenario = nil,
+        intenciones = {},
+        pasoInicio = self.pasos,
     }
     self.cabinas[jugador] = cabina
-    self.regulador:registrar(id, "A")
-    self.regulador:autorizar(id, "CMC", ruta.destino)
+    cabina.regulador:registrar(id, "A")
+    if def then
+        cabina.escenario = Escenario.nuevo(def, cabina, motor)
+    else
+        cabina.regulador:autorizar(id, "CMC", ruta.destino)
+    end
     cabina.registro:evento(motor.t, "turno", {
         tren = id,
         modelo = pedido.modelo,
@@ -162,6 +193,7 @@ function SesionConductor._iniciar(self: any, jugador: any, id: number, pedido: P
         modelo = pedido.modelo,
         destino = ruta.destino,
         provisional = tren.ficha.provisional,
+        escenario = pedido.escenario,
     })
     return cabina
 end
@@ -174,7 +206,7 @@ function SesionConductor._contexto(self: any, cabina: Cabina): Conductor.Context
     local vKmh = tren.est.v * mps * 3.6
     local p, err = motor:paradaCercana(cabina.tren)
     local enAnden = p ~= nil and math.abs(err :: number) * mps <= Config.v.ToleranciaAperturaPuertasM
-    local regulador = self.regulador
+    local regulador = cabina.regulador
     local id = cabina.tren
     local fichaPuertas = tren.ficha
     return {
@@ -253,8 +285,12 @@ function SesionConductor.intencion(self: any, jugador: any, d: any): (boolean, s
     if not cabina then
         return true, nil -- no es de conducción
     end
+    table.insert(cabina.intenciones, { paso = self.pasos, d = table.clone(d) })
+    if d.tipo == "asistencias" and cabina.escenario then
+        return true, nil -- capacitación: sin asistencias
+    end
     if d.tipo == "radio" then
-        self.regulador:radio(cabina.tren, d.mensaje, cabina.destino)
+        cabina.regulador:radio(cabina.tren, d.mensaje, cabina.destino)
         cabina.registro:evento(self.motor.t, "radio", { mensaje = d.mensaje })
         return true, nil
     elseif d.tipo == "asistencias" then
@@ -285,6 +321,8 @@ end
 function SesionConductor.paso(self: any, dt: number)
     local motor = self.motor
     local mps = Config.v.MetrosPorStud
+    self.pasos += 1
+    self.dt = dt
     -- Pedidos en espera.
     for jugador, pedido in self.pedidos do
         local id = self:_trenDisponible(pedido)
@@ -295,6 +333,9 @@ function SesionConductor.paso(self: any, dt: number)
     for _, cabina in self.cabinas do
         local tren = motor.trenes[cabina.tren]
         local c = cabina.conductor
+        if tren.pausado then
+            continue
+        end
         local mando, emergencia, ev, cmd = Conductor.paso(c, dt, self:_contexto(cabina))
         self:_faltas(cabina, ev)
         self:_puertas(cabina, cmd)
@@ -322,7 +363,7 @@ function SesionConductor.paso(self: any, dt: number)
         cabina.patina = tren.est.patina == true
         cabina.desliza = tren.est.desliza == true
         -- Radio del PCC.
-        for _, m in self.regulador:tomarMensajes(cabina.tren) do
+        for _, m in cabina.regulador:tomarMensajes(cabina.tren) do
             cabina.registro:evento(motor.t, "pcc", m)
             table.insert(cabina.mensajes, { tipo = "radio", clave = m.clave, datos = m.datos })
         end
@@ -344,7 +385,8 @@ function SesionConductor.eventos(
             cabina.registro:evento(self.motor.t, e.tipo, e)
             if e.tipo == "salida" and e.estacion == cabina.origen and not cabina.tSalida then
                 cabina.tSalida = self.motor.t
-            elseif e.tipo == "llegada" and e.conductor then
+            elseif e.tipo == "llegada" then
+                -- Con conductor toda llegada es suya (en PA la detiene el automático).
                 local errorM = (e.error or 0) * mps
                 cabina.calificacion:parada(errorM)
                 cabina.calificacion:puertasAbiertas()
@@ -368,6 +410,20 @@ function SesionConductor.eventos(
                 end
             elseif e.tipo == "rebasada" then
                 table.insert(cabina.mensajes, { tipo = "rebasada", estacion = e.estacion })
+                cabina.registro:evento(self.motor.t, "falta", { tipo = "falta", falta = "rebasada" })
+            end
+        end
+    end
+    -- Escenarios de capacitación: guion, vigilancia y fin.
+    for jugador, cabina in self.cabinas do
+        if cabina.escenario then
+            local fin = Escenario.paso(cabina.escenario, self.dt)
+            if fin then
+                table.insert(terminados, {
+                    jugador = jugador,
+                    resultado = self:terminar(jugador, fin),
+                    motivo = fin,
+                })
             end
         end
     end
@@ -413,10 +469,15 @@ function SesionConductor.terminar(self: any, jugador: any, motivo: string): any?
     end
     motor:conducir(id, false)
     tren.ficha = cabina.fichaOriginal
+    -- Lo que dejó el escenario se limpia: el tren vuelve al servicio tal cual.
+    tren.restricciones = {}
+    tren.lluvia = false
+    tren.sinTension = false
+    tren.pausado = false
     if self.servicio then
         self.servicio:devolverTren(id)
     end
-    self.regulador:baja(id)
+    cabina.regulador:baja(id)
     local resultado = cabina.calificacion:resultado()
     cabina.registro:evento(motor.t, "finTurno", { motivo = motivo, total = resultado.total })
     resultado.motivo = motivo
@@ -424,9 +485,68 @@ function SesionConductor.terminar(self: any, jugador: any, motivo: string): any?
     if motivo ~= "destino" then
         resultado.pesos = 0
     end
+    if cabina.escenario then
+        resultado.pesos = 0 -- la capacitación no paga
+        resultado.informe = SesionConductor.informe(cabina, if motivo == "destino" then "exito" else motivo)
+    end
     table.insert(cabina.mensajes, { tipo = "turno", estado = "fin", motivo = motivo })
     resultado.mensajes = cabina.mensajes
+    resultado.registro = cabina.registro -- local a la sesión: nunca se guarda (§3.8)
+    resultado.intenciones = cabina.intenciones
+    resultado.pasoInicio = cabina.pasoInicio
     return resultado
+end
+
+-- Informe del escenario (Fase 09B §3.4): evaluación, línea de tiempo, serie de velocidad y pista
+-- para la repetición. Va solo al aprendiz; el registro detallado no se guarda.
+local LINEA = {
+    modo = true,
+    radio = true,
+    pcc = true,
+    puertas = true,
+    llegada = true,
+    salida = true,
+    guion = true,
+    falta = true,
+    fu = true,
+    rearme = true,
+    estacionamiento = true,
+    pantografo = true,
+    anuncio = true,
+    detenidoAntes = true,
+    detenidoEnRampa = true,
+}
+function SesionConductor.informe(cabina: Cabina, motivo: string): { [string]: any }
+    local esc = cabina.escenario
+    Escenario.cerrar(esc)
+    local r = EvaluacionProcedimiento.evaluar(cabina.registro, esc.def.procedimiento)
+    local eventos = cabina.registro.eventos
+    local t0 = if #eventos > 0 then eventos[1].t else 0
+    local linea = {}
+    for _, e in eventos do
+        if LINEA[e.tipo] then
+            local d = e.datos or {}
+            table.insert(linea, {
+                t = math.floor((e.t - t0) * 10 + 0.5) / 10,
+                tipo = e.tipo,
+                detalle = d.falta or d.modo or d.mensaje or d.accion or d.estacion or d.id or d.clave,
+            })
+        end
+    end
+    return {
+        escenario = esc.def.id,
+        motivo = motivo,
+        aprobado = r.aprobado and motivo == "exito",
+        puntuacion = r.puntuacion,
+        criterios = r.criterios,
+        pasos = r.pasos,
+        faltas = r.faltas,
+        grave = r.grave,
+        linea = linea,
+        muestras = esc.muestras,
+        pista = esc.pista,
+        evaluacion = r,
+    }
 end
 
 -- Mensajes pendientes del jugador (los vacía).
@@ -472,12 +592,12 @@ function SesionConductor.estado(self: any, jugador: any): { [string]: any }?
         lop = c.puertas.preparada,
         lado = c.puertas.lado,
         puertas = if tren.fase == "parada" then tren.puertas.fase else "cerradas",
-        dbo = self.regulador:enDBO(cabina.tren),
+        dbo = cabina.regulador:enDBO(cabina.tren),
         inhibicion = c.inhibicion,
         patina = tren.est.patina == true or tren.est.desliza == true,
         mf = mf,
         me = me,
-        volt = if c.pantografo then 750 else 0,
+        volt = if c.pantografo and not tren.sinTension then 750 else 0,
         siguiente = p and p.estacion or motor:siguienteParada(cabina.tren),
         distancia = if err then -err * mps else nil, -- m al punto de paro (+ falta, − pasado)
         andenIzquierda = p and p.izquierda or false,
@@ -486,7 +606,12 @@ function SesionConductor.estado(self: any, jugador: any): { [string]: any }?
         frente = a.sentido,
         asistencias = c.opciones,
         bocina = c.bocina > 0,
-        marchaSeguridad = self.regulador:enMarchaSeguridad(tren.linea),
+        marchaSeguridad = cabina.regulador:enMarchaSeguridad(tren.linea),
+        escenario = cabina.escenario and cabina.escenario.def.id,
+        objeto = cabina.escenario and Escenario.objetoVisible(cabina.escenario),
+        sinTension = tren.sinTension,
+        estacionamiento = c.estacionamiento,
+        pausado = tren.pausado,
     }
 end
 

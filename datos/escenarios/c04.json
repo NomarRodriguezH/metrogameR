@@ -1,0 +1,124 @@
+{
+  "tren": "fm-86",
+  "sistema": "SACEM",
+  "linea": "A",
+  "clima": "seco",
+  "hora": 12,
+  "id": "c04",
+  "sentido": "ida",
+  "destino": "LA-02",
+  "modoInicial": "PA",
+  "inspirado": "inundación entre Pantitlán y Agrícola Oriental",
+  "guion": [
+    {
+      "id": "cmc",
+      "cuando": {
+        "tipo": "inicio"
+      },
+      "acciones": [
+        {
+          "tipo": "autorizar",
+          "modo": "CMC"
+        }
+      ]
+    },
+    {
+      "id": "agua",
+      "cuando": {
+        "tipo": "distancia",
+        "tras": "salida:LA-01",
+        "m": 120
+      },
+      "acciones": [
+        {
+          "tipo": "restriccion",
+          "id": "agua",
+          "clase": "alto",
+          "adelanteM": 260
+        },
+        {
+          "tipo": "radio",
+          "clave": "inundacion"
+        }
+      ]
+    },
+    {
+      "id": "avance",
+      "cuando": {
+        "tipo": "radio",
+        "mensaje": "informe",
+        "tras": "agua",
+        "detenido": true
+      },
+      "acciones": [
+        {
+          "tipo": "zona",
+          "id": "agua",
+          "v": 10,
+          "largoM": 120
+        },
+        {
+          "tipo": "radio",
+          "clave": "avanceZona",
+          "datos": {
+            "velocidad": 10
+          }
+        }
+      ]
+    }
+  ],
+  "procedimiento": [
+    {
+      "id": "llaveCMC",
+      "evento": {
+        "tipo": "modo",
+        "modo": "CMC"
+      },
+      "criterio": "modos",
+      "peso": 0.1,
+      "obligatorio": true,
+      "tras": "cmc"
+    },
+    {
+      "id": "detencion",
+      "evento": {
+        "tipo": "detenidoAntes",
+        "id": "agua"
+      },
+      "criterio": "incidentes",
+      "peso": 0.2,
+      "obligatorio": true,
+      "tras": "agua"
+    },
+    {
+      "id": "informe",
+      "evento": {
+        "tipo": "radio",
+        "mensaje": "informe"
+      },
+      "criterio": "comunicacion",
+      "peso": 0.15,
+      "obligatorio": true,
+      "tras": "agua",
+      "plazo": 120
+    },
+    {
+      "id": "llegada",
+      "evento": {
+        "tipo": "llegada",
+        "estacion": "LA-02"
+      },
+      "criterio": "parada",
+      "peso": 0.1,
+      "obligatorio": true
+    }
+  ],
+  "fin": {
+    "exito": {
+      "tipo": "llegada",
+      "estacion": "LA-02"
+    },
+    "tiempoMaxS": 900
+  },
+  "fuente": "escenario del juego, inspirado en hechos documentados sin nombres, números de tren, fechas ni víctimas (conduccion-y-capacitacion.md §8)"
+}

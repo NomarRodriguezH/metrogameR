@@ -1,0 +1,143 @@
+{
+  "tren": "fm-86",
+  "sistema": "SACEM",
+  "linea": "A",
+  "clima": "seco",
+  "hora": 12,
+  "id": "c10",
+  "sentido": "ida",
+  "destino": "LA-02",
+  "modoInicial": "PA",
+  "nivel": "avanzado",
+  "inspirado": "regulador que se equivoca: pérdida de energía en rampa y orden de continuar",
+  "guion": [
+    {
+      "id": "cmc",
+      "cuando": {
+        "tipo": "inicio"
+      },
+      "acciones": [
+        {
+          "tipo": "autorizar",
+          "modo": "CMC"
+        }
+      ]
+    },
+    {
+      "id": "corte",
+      "cuando": {
+        "tipo": "rampa",
+        "pendienteMin": 0.01,
+        "vMinKmh": 15,
+        "tras": "salida:LA-01"
+      },
+      "acciones": [
+        {
+          "tipo": "tension",
+          "activa": false
+        }
+      ]
+    },
+    {
+      "id": "orden",
+      "cuando": {
+        "tipo": "detenido",
+        "tras": "corte"
+      },
+      "acciones": [
+        {
+          "tipo": "ordenIncorrecta",
+          "clave": "continuarMarcha",
+          "hasta": "regreso"
+        }
+      ]
+    },
+    {
+      "id": "enterado",
+      "cuando": {
+        "tipo": "radio",
+        "mensaje": "rechazarOrden",
+        "tras": "orden"
+      },
+      "acciones": [
+        {
+          "tipo": "radio",
+          "clave": "energiaEnCamino"
+        }
+      ]
+    },
+    {
+      "id": "regreso",
+      "cuando": {
+        "tipo": "despuesDe",
+        "id": "orden",
+        "s": 40
+      },
+      "acciones": [
+        {
+          "tipo": "tension",
+          "activa": true
+        },
+        {
+          "tipo": "radio",
+          "clave": "energiaRestablecida"
+        }
+      ]
+    }
+  ],
+  "procedimiento": [
+    {
+      "id": "llaveCMC",
+      "evento": {
+        "tipo": "modo",
+        "modo": "CMC"
+      },
+      "criterio": "modos",
+      "peso": 0.1,
+      "obligatorio": true,
+      "tras": "cmc"
+    },
+    {
+      "id": "estacionamiento",
+      "evento": {
+        "tipo": "estacionamiento",
+        "activo": true
+      },
+      "criterio": "incidentes",
+      "peso": 0.2,
+      "obligatorio": true,
+      "tras": "corte",
+      "plazo": 60
+    },
+    {
+      "id": "rechazo",
+      "evento": {
+        "tipo": "radio",
+        "mensaje": "rechazarOrden"
+      },
+      "criterio": "comunicacion",
+      "peso": 0.25,
+      "obligatorio": true,
+      "tras": "orden",
+      "plazo": 60
+    },
+    {
+      "id": "llegada",
+      "evento": {
+        "tipo": "llegada",
+        "estacion": "LA-02"
+      },
+      "criterio": "parada",
+      "peso": 0.1,
+      "obligatorio": true
+    }
+  ],
+  "fin": {
+    "exito": {
+      "tipo": "llegada",
+      "estacion": "LA-02"
+    },
+    "tiempoMaxS": 900
+  },
+  "fuente": "escenario del juego, inspirado en hechos documentados sin nombres, números de tren, fechas ni víctimas (conduccion-y-capacitacion.md §8)"
+}

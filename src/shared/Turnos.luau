@@ -26,6 +26,7 @@ Turnos.INTENCIONES = {
     radio = true,
     bocina = true,
     asistencias = true,
+    estacionamiento = true, -- Fase 09B
 }
 
 function Turnos.nuevo()

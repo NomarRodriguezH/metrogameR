@@ -1,0 +1,79 @@
+{
+  "tren": "fm-86",
+  "sistema": "SACEM",
+  "linea": "A",
+  "clima": "seco",
+  "hora": 12,
+  "id": "c03",
+  "sentido": "ida",
+  "destino": "LA-03",
+  "modoInicial": "PA",
+  "inspirado": "lluvia: el PCC declara marcha de seguridad",
+  "guion": [
+    {
+      "id": "lluvia",
+      "cuando": {
+        "tipo": "llegada",
+        "estacion": "LA-02"
+      },
+      "acciones": [
+        {
+          "tipo": "lluvia",
+          "activa": true
+        },
+        {
+          "tipo": "marchaSeguridad",
+          "activa": true
+        },
+        {
+          "tipo": "radio",
+          "clave": "ordenMAV"
+        }
+      ]
+    }
+  ],
+  "procedimiento": [
+    {
+      "id": "solicitaMAV",
+      "evento": {
+        "tipo": "radio",
+        "mensaje": "solicitarMAV"
+      },
+      "criterio": "comunicacion",
+      "peso": 0.15,
+      "obligatorio": true,
+      "tras": "lluvia",
+      "plazo": 90
+    },
+    {
+      "id": "llaveMAV",
+      "evento": {
+        "tipo": "modo",
+        "modo": "MAV"
+      },
+      "criterio": "modos",
+      "peso": 0.2,
+      "obligatorio": true,
+      "tras": "lluvia",
+      "plazo": 120
+    },
+    {
+      "id": "llegada",
+      "evento": {
+        "tipo": "llegada",
+        "estacion": "LA-03"
+      },
+      "criterio": "parada",
+      "peso": 0.1,
+      "obligatorio": true
+    }
+  ],
+  "fin": {
+    "exito": {
+      "tipo": "llegada",
+      "estacion": "LA-03"
+    },
+    "tiempoMaxS": 900
+  },
+  "fuente": "escenario del juego, inspirado en hechos documentados sin nombres, números de tren, fechas ni víctimas (conduccion-y-capacitacion.md §8)"
+}
