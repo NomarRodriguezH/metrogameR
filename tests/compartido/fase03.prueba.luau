@@ -21,9 +21,9 @@ return function(t)
     }
 
     t.probar(
-        "ciclo Pantitlán → portal → Pantitlán completo en las 3 escalas (criterio 1, N3)",
+        "ciclo Pantitlán → portal → Pantitlán completo con la escala fijada y las comparadas (criterio 1, N3)",
         function()
-            for _, F in Config.v.EscalasCandidatas do
+            for _, F in { 1.5, 2, 2.5 } do
                 local ruta = Cinematica.ruta(Traza.nuevo("A", F))
                 local e = Cinematica.simular(ruta, 2)
                 t.esperar(#e.registro).igual(12)

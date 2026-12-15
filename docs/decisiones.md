@@ -168,3 +168,8 @@ Formato: fecha · decisión · motivo · fuente.
   su medio tamaño) del eje de A o de 9, y las huellas de OSM del complejo de Pantitlán (140 m) ·
   En el nodo las dos referencias se mapean distinto y un edificio ubicado respecto a la A caía
   sobre el andén de la 9 · `MapeoCiudad.despejar`, `tools/datos/ciudad.py`.
+- 2026-12-15 · **Decisión del dueño (cierre de la Fase 03): F = 2, hipótesis de ciudad A, trenes de
+  9 carros.** 1.5 y 2.5 se retiran de `EscalasCandidatas`; las cuatro variables quedan «fijo». La
+  hipótesis B sigue en el menú de pruebas solo para comparar · Con F = 2 los tramos de la rebanada
+  duran 71 y 51 s (objetivo 45–75 s) y no hay tramos inviables en la red; la B amontona cajas
+  junto al andén y sobre Zaragoza · `evidencia/fase-03/mediciones.md` y capturas.

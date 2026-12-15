@@ -109,19 +109,20 @@ return function(t)
         t.esperar(#Escala.tramosInviables(DatosRed.Tramos, 2.5)).igual(3)
     end)
 
-    t.probar("cambio de escala en caliente avisa a los oyentes", function()
+    t.probar("cambio de escala en caliente avisa a los oyentes; las descartadas se rechazan", function()
         local recibido = nil
         local desconectar = Escala.cambio(function(f)
             recibido = f
         end)
-        Escala.fijarCandidata(1.5)
-        t.esperar(recibido).igual(1.5)
-        t.esperar(Escala.metrosAStuds(1556.4)).cerca(1556.4 / 1.5 / 0.28, 1e-6)
         Escala.fijarCandidata(2)
+        t.esperar(recibido).igual(2)
+        t.esperar(Escala.metrosAStuds(1556.4)).cerca(1556.4 / 2 / 0.28, 1e-6)
         desconectar()
-        t.esperar(function()
-            Escala.fijarCandidata(3)
-        end).lanza("no es candidata")
+        for _, descartada in { 1.5, 2.5, 3 } do
+            t.esperar(function()
+                Escala.fijarCandidata(descartada)
+            end).lanza("no es candidata")
+        end
     end)
 
     t.probar("velocidad del HUD a escala de avatar (H-10)", function()

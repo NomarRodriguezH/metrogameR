@@ -26,7 +26,9 @@ local function redondear(x, n)
     return math.floor(x * f + 0.5) / f
 end
 
-for _, F in Config.v.EscalasCandidatas do
+-- Comparación de la Fase 03: se conservan las tres candidatas aunque el dueño ya fijó F = 2.
+local ESCALAS_COMPARADAS = { 1.5, 2, 2.5 }
+for _, F in ESCALAS_COMPARADAS do
     local geo = Geo.nuevo(F)
     local e = Cinematica.simular(geo.ruta, 1)
     local tramos = {}

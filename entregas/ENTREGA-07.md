@@ -37,23 +37,22 @@ llega a una parada, una línea `[MEDICION] F = 2 tramo … simulado … s, reloj
 1. **Viaje de pie (criterios 1 y 4).** Apareces en el vestíbulo de Pantitlán A. Baja al andén,
    espera el tren (sale cada ciclo tras 60 s en la terminal), súbete y viaja **de pie** hasta el
    portal y de regreso. Menú → «Iniciar recorrido medido» reinicia el tren en Pantitlán y te lleva
-   al andén. Graba un video corto por escala (menú → «Cambiar escala candidata»). Anota:
+   al andén. Graba un video corto (la escala ya está fijada en F = 2). Anota:
    - si el personaje resbala al arrancar, a velocidad máxima o al frenar;
    - si la pantalla se funde a negro con «El tren continúa fuera de la rebanada de prueba» al
      entrar al portal y si regresas en el mismo carro;
    - si puedes salir por las puertas en marcha (no deberías) y entrar con el tren detenido.
 2. **Tiempos del servidor (criterio 2).** Copia de la consola las líneas `[MEDICION]` de un ciclo
-   completo en cada escala.
-3. **Transbordo a pie (criterio 2).** En cada escala: desde el pie de la escalera del andén de
-   Pantitlán A, camina por el vestíbulo y el pasillo hasta el andén de la Línea 9. Mide el tiempo
-   (cronómetro o «Registrar medición» al salir y al llegar). Simulado: 54.5 s (F = 1.5), 40.5 s
-   (F = 2), 32.1 s (F = 2.5).
+   completo (simulado con F = 2: 71.5, 51.0 y 33.3 s de ida).
+3. **Transbordo a pie (criterio 2).** Desde el pie de la escalera del andén de Pantitlán A, camina
+   por el vestíbulo y el pasillo hasta el andén de la Línea 9. Mide el tiempo (cronómetro o
+   «Registrar medición» al salir y al llegar). Simulado con F = 2: 40.5 s.
 4. **Tráfico (criterio 5).** En Agrícola Oriental mira la Calz. Zaragoza: coches en ambos sentidos
    sin cruzarse. Video corto.
 5. **Celular (criterio 6).** Emulador de dispositivo, un Android de gama baja de la lista de
-   Studio. Anota los cuadros por segundo en Pantitlán, Agrícola Oriental y Canal de San Juan, en
-   cada escala (hipótesis A; si da tiempo, también la B).
-6. **Capturas reales** de las cuatro cámaras en la escala que más te guste: cabina al salir del
+   Studio. Anota los cuadros por segundo en Pantitlán, Agrícola Oriental y Canal de San Juan con la
+   hipótesis A (si da tiempo, también la B).
+6. **Capturas reales** de las cuatro cámaras: cabina al salir del
    túnel, andén de Agrícola Oriental hacia Zaragoza, andén de Canal de San Juan con el puente del
    Periférico y andén de la Línea 9 hacia el oriente.
 7. **Hipótesis B.** Menú → «Cambiar hipótesis de ciudad», repite una captura desde el tren.
@@ -63,7 +62,7 @@ llega a una parada, una línea `[MEDICION] F = 2 tramo … simulado … s, reloj
 ## Guía de celular (para el dueño)
 
 1. Abre el lugar de pruebas publicado (o la copia de equipo) en tu celular.
-2. En cada escala, viaja de Pantitlán a Canal de San Juan de pie mirando por la ventana.
+2. Viaja de Pantitlán a Canal de San Juan de pie mirando por la ventana.
 3. Anota: ¿se siente corto, correcto o largo? ¿La ciudad parece maqueta? ¿Se traba?
 
 ## Informe de cierre de la Fase 03
@@ -78,7 +77,7 @@ llega a una parada, una línea `[MEDICION] F = 2 tramo … simulado … s, reloj
 | 4 | El jugador de pie no resbala a velocidad máxima ni al frenar | Implementado (plataforma móvil del cliente). **Pendiente de Studio** | Paso 1 de Studio |
 | 5 | Tráfico en ambos sentidos de Zaragoza sin cruzarse | N1 y N4: **cumplido** en las calzadas principales (los retornos cortos sí se cruzan a nivel: sin semáforos todavía). N6: **pendiente** | `fase03.prueba.luau`, capturas, paso 4 de Studio |
 | 6 | Cuadros por segundo con el emulador de celular de gama baja | **Pendiente de Studio** | Paso 5 |
-| 7 | Decisión del dueño registrada y escalas descartadas retiradas de `Config` | **Pendiente del dueño** | Ver «Decisión» abajo |
+| 7 | Decisión del dueño registrada y escalas descartadas retiradas de `Config` | **Cumplido:** F = 2, hipótesis A, 9 carros (2026-12-15) | `docs/decisiones.md`, `Config.luau` |
 
 **Mediciones N3:**
 
@@ -97,9 +96,11 @@ llega a una parada, una línea `[MEDICION] F = 2 tramo … simulado … s, reloj
 Tiempos con FM-86 (1.0 m/s² en aceleración y frenado), 70 km/h y 30 km/h en el cruce de
 Pantitlán; Pantitlán → Agrícola incluye la salida lenta por la terminal.
 
-**Decisión (puerta del dueño), con recomendación:**
+**Decisión del dueño (2026-12-15): F = 2, hipótesis A y 9 carros**, como se recomendó. Las
+escalas 1.5 y 2.5 se retiraron de `Config`; las mediciones y capturas de las tres quedan como
+evidencia de la comparación.
 
-| Decisión | Recomendación | Por qué |
+| Decisión | Elegido | Por qué |
 |---|---|---|
 | F | **2** | Los dos tramos quedan en 71 y 51 s, dentro del objetivo de 45–75 s. Con 1.5, Pantitlán → Agrícola pasa de 85 s; con 2.5 quedan 3 tramos inviables en otras líneas (Fase 02) |
 | Tiempo objetivo entre estaciones | 45–75 s | Se cumple con F = 2 sin tocar la velocidad (H-07) |
@@ -140,7 +141,9 @@ Pantitlán; Pantitlán → Agrícola incluye la salida lenta por la terminal.
 6. En el nodo de Pantitlán, edificios ubicados respecto a una línea caían sobre el andén de la
    otra (tapaban la vista de la Línea 9); ahora el mapeo despeja la vía y los andenes de ambas.
 
-**Pruebas:** 81 de Lune (N1 y N3; 41 nuevas) y 27 de datos (N2; 5 nuevas), todas en verde. StyLua
+**Pruebas:** 61 de Lune (N1 y N3; con la escala fijada, la escena se prueba con F = 2 en las dos
+hipótesis; antes de la decisión fueron 81 con las tres escalas) y 27 de datos (N2), todas en
+verde. StyLua
 y Selene sin avisos; `rojo build` correcto.
 
 **No verificado en la nube:** Studio (pasos de arriba), la CI en GitHub y el análisis de tipos
