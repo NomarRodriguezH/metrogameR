@@ -112,6 +112,7 @@ return function(t)
             j.presente = false
         end
         t.esperar(s:cargar(j)).igual(nil)
+        t.esperar(#esperas).igual(1)
         t.esperar(j.expulsado).igual(nil)
         t.esperar(next(a.activas)).igual(nil)
     end)
