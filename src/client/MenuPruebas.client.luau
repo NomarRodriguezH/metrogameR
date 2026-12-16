@@ -1,6 +1,7 @@
 --!strict
--- Menú de pruebas mínimo del cliente (Fase 02 §3.13). Aparece solo si el servidor marca al
--- jugador con el atributo PuedeProbar (Studio o administradores).
+-- Menú de pruebas del cliente (Fase 02 §3.13; diseño de la Fase 17 en HUD/MenuPruebas). Aparece
+-- solo si el servidor marca al jugador con el atributo PuedeProbar (Studio o
+-- Config.AdministradoresPrueba); el servidor vuelve a revisar cada acción.
 
 local Players = game:GetService("Players")
 local ReplicatedStorage = game:GetService("ReplicatedStorage")
@@ -11,104 +12,101 @@ local DatosRed = require(Compartido:WaitForChild("DatosRed"))
 local Red = require(Compartido:WaitForChild("Red"))
 local Textos = require(Compartido:WaitForChild("Textos"))
 
+local HUD = script.Parent:WaitForChild("HUD")
+local Componentes = require(HUD:WaitForChild("Componentes"))
+local MenuPruebas = require(HUD:WaitForChild("MenuPruebas"))
+local Tema = require(HUD:WaitForChild("Tema"))
+
 local jugador = Players.LocalPlayer
 local red = Red.obtener(ReplicatedStorage)
 local intencion = red:WaitForChild("Intencion") :: RemoteEvent
 local eventoJuego = red:WaitForChild("EventoJuego") :: RemoteEvent
 local estado = red:WaitForChild("EstadoServicio")
 
-local function construir()
-    local gui = Instance.new("ScreenGui")
-    gui.Name = "MenuPruebas"
-    gui.ResetOnSpawn = false
-    local marco = Instance.new("Frame")
-    marco.Size = UDim2.fromOffset(280, 546)
-    marco.Position = UDim2.new(0, 12, 0.5, -273)
-    marco.BackgroundColor3 = Color3.fromRGB(25, 25, 30)
-    marco.BackgroundTransparency = 0.15
-    marco.Parent = gui
-    local lista = Instance.new("UIListLayout")
-    lista.Padding = UDim.new(0, 6)
-    lista.Parent = marco
-    local function etiqueta(texto: string): TextLabel
-        local t = Instance.new("TextLabel")
-        t.Size = UDim2.new(1, 0, 0, 28)
-        t.BackgroundTransparency = 1
-        t.TextColor3 = Color3.new(1, 1, 1)
-        t.TextScaled = true
-        t.Text = texto
-        t.Parent = marco
-        return t
-    end
-    local function boton(texto: string, accion: () -> ()): TextButton
-        local b = Instance.new("TextButton")
-        b.Size = UDim2.new(1, -12, 0, 40)
-        b.BackgroundColor3 = Color3.fromRGB(152, 29, 151)
-        b.TextColor3 = Color3.new(1, 1, 1)
-        b.TextScaled = true
-        b.Text = texto
-        b.Activated:Connect(accion)
-        b.Parent = marco
-        return b
-    end
-    etiqueta(Textos.pruebas.titulo)
-    local escala =
-        etiqueta(Textos.f(Textos.pruebas.escalaActiva, { factor = estado:GetAttribute("EscalaActiva") }))
-    estado:GetAttributeChangedSignal("EscalaActiva"):Connect(function()
-        escala.Text = Textos.f(Textos.pruebas.escalaActiva, { factor = estado:GetAttribute("EscalaActiva") })
-    end)
-    boton(Textos.pruebas.cambiarEscala, function()
-        intencion:FireServer({ tipo = "pruebas", accion = "cambiarEscala" })
-    end)
-    local hipotesis = etiqueta(
-        Textos.f(Textos.pruebas.hipotesisActiva, { hipotesis = estado:GetAttribute("HipotesisActiva") })
-    )
-    estado:GetAttributeChangedSignal("HipotesisActiva"):Connect(function()
-        hipotesis.Text =
-            Textos.f(Textos.pruebas.hipotesisActiva, { hipotesis = estado:GetAttribute("HipotesisActiva") })
-    end)
-    boton(Textos.pruebas.cambiarHipotesis, function()
-        intencion:FireServer({ tipo = "pruebas", accion = "cambiarHipotesis" })
-    end)
-    local reloj = etiqueta("")
-    local function actualizarReloj()
-        local m = estado:GetAttribute("Reloj")
-        if type(m) == "number" then
-            reloj.Text = Textos.f(Textos.pruebas.relojActual, {
-                hora = string.format("%02d:%02d", (m // 60) % 24, math.floor(m) % 60),
-                franja = tostring(estado:GetAttribute("Franja") or ""),
-            })
+local function pedir(accion: string, extra: { [string]: any }?)
+    local d: { [string]: any } = { tipo = "pruebas", accion = accion }
+    if extra then
+        for k, v in extra do
+            d[k] = v
         end
     end
-    estado:GetAttributeChangedSignal("Reloj"):Connect(actualizarReloj)
-    actualizarReloj()
+    intencion:FireServer(d)
+end
+
+local function construir()
+    local gui = Componentes.pantalla("MenuPruebas", Tema.orden.pruebas)
+    local m = MenuPruebas.construir(gui)
+    m.abrir.Activated:Connect(function()
+        m.raiz.Visible = true
+        m.abrir.Visible = false
+    end)
+    m.cerrar.Activated:Connect(function()
+        m.raiz.Visible = false
+        m.abrir.Visible = true
+    end)
+
+    local function pintar()
+        m.escala.Text =
+            Textos.f(Textos.pruebas.escalaActiva, { factor = estado:GetAttribute("EscalaActiva") })
+        m.hipotesis.Text =
+            Textos.f(Textos.pruebas.hipotesisActiva, { hipotesis = estado:GetAttribute("HipotesisActiva") })
+        local reloj = estado:GetAttribute("Reloj")
+        m.reloj.Text = if type(reloj) == "number"
+            then Textos.f(Textos.pruebas.relojActual, {
+                hora = string.format("%02d:%02d", (reloj // 60) % 24, math.floor(reloj) % 60),
+                franja = tostring(estado:GetAttribute("Franja") or ""),
+            })
+            else ""
+    end
+    for _, atributo in { "EscalaActiva", "HipotesisActiva", "Reloj" } do
+        estado:GetAttributeChangedSignal(atributo):Connect(pintar)
+    end
+    pintar()
+
+    -- Acciones que solo piden al servidor.
+    for _, a in MenuPruebas.ACCIONES do
+        local b = m.botones[a.accion]
+        if a.accion == "registrarMedicion" then
+            b.Activated:Connect(function()
+                pedir("registrarMedicion", { descripcion = "posición" })
+            end)
+        elseif a.accion ~= "irEstacion" and a.accion ~= "acelerarReloj" and a.accion ~= "capaDepuracion" then
+            b.Activated:Connect(function()
+                pedir(a.accion)
+            end)
+        end
+    end
+
+    -- Acelerar reloj: el botón dice el siguiente factor.
     local factores = Config.v.AceleracionesReloj
     local indice = 1
-    local acelerar: TextButton
-    acelerar = boton(Textos.f(Textos.pruebas.acelerarReloj, { factor = factores[2] }), function()
-        intencion:FireServer({ tipo = "pruebas", accion = "acelerarReloj" })
+    local acelerar = m.botones.acelerarReloj
+    acelerar.Text = Textos.f(Textos.pruebas.acelerarReloj, { factor = factores[2] })
+    acelerar.Activated:Connect(function()
+        pedir("acelerarReloj")
         indice = (indice % #factores) + 1
         acelerar.Text =
             Textos.f(Textos.pruebas.acelerarReloj, { factor = factores[(indice % #factores) + 1] })
     end)
-    boton(Textos.pruebas.forzarPico, function()
-        intencion:FireServer({ tipo = "pruebas", accion = "forzarPico" })
+
+    -- Ir a estación: recorre las de la rebanada.
+    local i = 1
+    local destinos = DatosRed.Rebanada
+    local ir = m.botones.irEstacion
+    local function rotular()
+        ir.Text =
+            Textos.f(Textos.pruebas.irEstacionNombre, { estacion = DatosRed.Estaciones[destinos[i]].nombre })
+    end
+    rotular()
+    ir.Activated:Connect(function()
+        pedir("irEstacion", { estacion = destinos[i] })
+        i = (i % #destinos) + 1
+        rotular()
     end)
-    boton(Textos.pruebas.activarLluvia, function()
-        intencion:FireServer({ tipo = "pruebas", accion = "activarLluvia" })
-    end)
-    boton(Textos.pruebas.activarObjeto, function()
-        intencion:FireServer({ tipo = "pruebas", accion = "activarObjeto" })
-    end)
-    boton(Textos.pruebas.alternarDBO, function()
-        intencion:FireServer({ tipo = "pruebas", accion = "alternarDBO" })
-    end)
-    boton(Textos.pruebas.alternarMarchaSeguridad, function()
-        intencion:FireServer({ tipo = "pruebas", accion = "alternarMarchaSeguridad" })
-    end)
+
     -- Capa de depuración (Fase 06, H-03): muestra los rótulos «PROVISIONAL» de la escena.
     local depuracion = false
-    boton(Textos.pruebas.capaDepuracion, function()
+    m.botones.capaDepuracion.Activated:Connect(function()
         depuracion = not depuracion
         for _, x in workspace:GetDescendants() do
             if x.Name == "RotuloProvisional" and x:IsA("BillboardGui") then
@@ -116,32 +114,7 @@ local function construir()
             end
         end
     end)
-    boton(Textos.pruebas.iniciarRecorrido, function()
-        intencion:FireServer({ tipo = "pruebas", accion = "iniciarRecorrido" })
-    end)
-    local i = 1
-    local destinos = DatosRed.Rebanada
-    local ir: TextButton
-    ir = boton(Textos.pruebas.irEstacion .. " " .. DatosRed.Estaciones[destinos[i]].nombre, function()
-        intencion:FireServer({ tipo = "pruebas", accion = "irEstacion", estacion = destinos[i] })
-        i = (i % #destinos) + 1
-        ir.Text = Textos.pruebas.irEstacion .. " " .. DatosRed.Estaciones[destinos[i]].nombre
-    end)
-    boton(Textos.pruebas.irAuditorio, function()
-        intencion:FireServer({ tipo = "pruebas", accion = "irAuditorio" })
-    end)
-    boton(Textos.pruebas.irCorredorB, function()
-        intencion:FireServer({ tipo = "pruebas", accion = "irCorredorB" })
-    end)
-    boton(Textos.pruebas.irJamaica, function()
-        intencion:FireServer({ tipo = "pruebas", accion = "irJamaica" })
-    end)
-    boton(Textos.pruebas.volverPantitlan, function()
-        intencion:FireServer({ tipo = "pruebas", accion = "volverPantitlan" })
-    end)
-    boton(Textos.pruebas.registrarMedicion, function()
-        intencion:FireServer({ tipo = "pruebas", accion = "registrarMedicion", descripcion = "posición" })
-    end)
+
     eventoJuego.OnClientEvent:Connect(function(datos)
         if type(datos) == "table" and datos.tipo == "aviso" then
             print("[aviso] " .. tostring(datos.texto))

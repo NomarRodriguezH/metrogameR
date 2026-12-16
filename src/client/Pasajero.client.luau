@@ -1,11 +1,10 @@
 --!strict
--- Interfaz del pasajero (Fase 07; diseño provisional legible en celular, el final es de la Fase 17).
--- - Pantalla inicial (§11.1): título, subtítulo, estado del servicio y botones de rol.
--- - HUD (§11.2): misión, ruta, hora límite con cuenta, recompensa, siguiente estación, restantes,
---   objeto perdido y pesos. Solo lee atributos del jugador.
+-- Interfaz del pasajero (Fase 07; diseño final de la Fase 17 con los componentes de Cliente/HUD).
+-- - Pantalla inicial (§11.1): título, subtítulo, estado del servicio, rol, «Cómo jugar» y créditos.
+-- - HUD (§11.2): tarjeta de misión, botonera (Menú, Mapa, Vista) y avisos. Solo lee atributos.
+-- - Modo vista (§3.7): con V, el botón Vista o a bordo en superficie, queda solo lo esencial.
 -- - Menú (M): ofertas, abandonar, reaparecer y cambiar de rol con confirmación.
 -- - Mapa (Tab), correr (Shift), «Sentarse» en el tren y marcador suave del objeto perdido.
--- - Avisos y resumen desde EventoJuego.
 
 local ContextActionService = game:GetService("ContextActionService")
 local Players = game:GetService("Players")
@@ -19,279 +18,196 @@ local DibujoMapa = require(Compartido:WaitForChild("DibujoMapa"))
 local Red = require(Compartido:WaitForChild("Red"))
 local Textos = require(Compartido:WaitForChild("Textos"))
 
+local EstadoCliente = require(script.Parent.EstadoCliente)
+local HUD = script.Parent:WaitForChild("HUD")
+local ComoJugar = require(HUD:WaitForChild("ComoJugar"))
+local Componentes = require(HUD:WaitForChild("Componentes"))
+local Creditos = require(HUD:WaitForChild("Creditos"))
+local HUDPasajero = require(HUD:WaitForChild("HUDPasajero"))
+local Inicio = require(HUD:WaitForChild("Inicio"))
+local Tema = require(HUD:WaitForChild("Tema"))
+
 local jugador = Players.LocalPlayer
 local red = Red.obtener(ReplicatedStorage)
 local intencion = red:WaitForChild("Intencion") :: RemoteEvent
 local eventoJuego = red:WaitForChild("EventoJuego") :: RemoteEvent
 local estadoServicio = red:WaitForChild("EstadoServicio")
-
-local FUENTE = Font.fromEnum(Enum.Font.BuilderSansBold)
-local MORADO = Color3.fromRGB(152, 29, 151)
-
-local gui = Instance.new("ScreenGui")
-gui.Name = "Pasajero"
-gui.ResetOnSpawn = false
-gui.IgnoreGuiInset = false
-gui.Parent = jugador:WaitForChild("PlayerGui")
-
-local function etiqueta(padre: Instance, texto: string, alto: number?): TextLabel
-    local t = Instance.new("TextLabel")
-    t.Size = UDim2.new(1, -12, 0, alto or 26)
-    t.BackgroundTransparency = 1
-    t.TextColor3 = Color3.new(1, 1, 1)
-    t.TextScaled = true
-    t.TextXAlignment = Enum.TextXAlignment.Left
-    t.FontFace = FUENTE
-    t.Text = texto
-    t.Parent = padre
-    return t
-end
-
-local function boton(padre: Instance, texto: string, fn: () -> (), alto: number?): TextButton
-    local b = Instance.new("TextButton")
-    b.Size = UDim2.new(1, -12, 0, alto or 40)
-    b.BackgroundColor3 = MORADO
-    b.TextColor3 = Color3.new(1, 1, 1)
-    b.TextScaled = true
-    b.FontFace = FUENTE
-    b.Text = texto
-    b.Activated:Connect(fn)
-    b.Parent = padre
-    return b
-end
-
-local function panel(nombre: string, tam: UDim2, pos: UDim2, ancla: Vector2?): Frame
-    local f = Instance.new("Frame")
-    f.Name = nombre
-    f.Size = tam
-    f.Position = pos
-    f.AnchorPoint = ancla or Vector2.zero
-    f.BackgroundColor3 = Color3.fromRGB(22, 22, 28)
-    f.BackgroundTransparency = 0.15
-    f.Parent = gui
-    local lista = Instance.new("UIListLayout")
-    lista.Padding = UDim.new(0, 6)
-    lista.HorizontalAlignment = Enum.HorizontalAlignment.Center
-    lista.Parent = f
-    local relleno = Instance.new("UIPadding")
-    relleno.PaddingTop = UDim.new(0, 8)
-    relleno.PaddingLeft = UDim.new(0, 6)
-    relleno.Parent = f
-    return f
-end
+local playerGui = jugador:WaitForChild("PlayerGui")
 
 local function intento(datos: { [string]: any })
     intencion:FireServer(datos)
 end
 
--- ===== Avisos y resumen =====
-local avisos = panel("Avisos", UDim2.fromOffset(520, 0), UDim2.new(0.5, 0, 0, 8), Vector2.new(0.5, 0))
-avisos.AutomaticSize = Enum.AutomaticSize.Y
-avisos.BackgroundTransparency = 1
-local function avisar(texto: string)
-    local t = etiqueta(avisos, texto, 30)
-    t.BackgroundTransparency = 0.2
-    t.BackgroundColor3 = Color3.fromRGB(30, 30, 36)
-    t.TextXAlignment = Enum.TextXAlignment.Center
-    task.delay(6, function()
-        t:Destroy()
-    end)
+local function dispositivo(): ComoJugar.Dispositivo
+    if string.find(UserInputService:GetLastInputType().Name, "Gamepad") then
+        return "mando"
+    end
+    if UserInputService.TouchEnabled and not UserInputService.KeyboardEnabled then
+        return "celular"
+    end
+    return "pc"
 end
 
-local resumen =
-    panel("Resumen", UDim2.fromOffset(460, 240), UDim2.fromScale(0.5, 0.45), Vector2.new(0.5, 0.5))
-resumen.Visible = false
-local resumenTexto = etiqueta(resumen, "", 120)
-resumenTexto.TextWrapped = true
-boton(resumen, Textos.pasajeroUI.cerrar, function()
-    resumen.Visible = false
-end)
+-- ===== Pantalla inicial (§11.1), «Cómo jugar» y créditos =====
+local guiInicio = Componentes.pantalla("Inicio", Tema.orden.inicio)
+local inicio = Inicio.construir(guiInicio)
+local creditos = Creditos.construir(guiInicio)
+local ayuda: ComoJugar.Refs? = nil
+guiInicio.Parent = playerGui
 
--- ===== Pantalla inicial (§11.1) =====
-local inicio = panel("Inicio", UDim2.fromOffset(460, 400), UDim2.fromScale(0.5, 0.5), Vector2.new(0.5, 0.5))
-etiqueta(inicio, Textos.inicio.titulo, 50).TextXAlignment = Enum.TextXAlignment.Center
-etiqueta(inicio, Textos.inicio.subtitulo, 28).TextXAlignment = Enum.TextXAlignment.Center
-local estadoTexto = etiqueta(inicio, Textos.inicio.servicioOperacion, 24)
-estadoTexto.TextXAlignment = Enum.TextXAlignment.Center
 local function actualizarEstado()
-    local e = estadoServicio:GetAttribute("EventoActivo")
-    -- Fase 10: EventoActivo es un JSON { tipo, linea, fase, … }.
-    estadoTexto.Text = if type(e) == "string" and string.find(e, '"tipo":"lluvia"', 1, true)
-        then Textos.inicio.servicioLluvia
-        elseif type(e) == "string" and e ~= "" then Textos.inicio.servicioEvento
-        else Textos.inicio.servicioOperacion
+    Inicio.mostrarEstado(inicio, estadoServicio:GetAttribute("EventoActivo"))
 end
 estadoServicio:GetAttributeChangedSignal("EventoActivo"):Connect(actualizarEstado)
 actualizarEstado()
-local ayuda = etiqueta(inicio, "", 70)
-ayuda.TextWrapped = true
-boton(inicio, Textos.inicio.botonPasajero, function()
+
+local function mostrarInicio(visible: boolean)
+    inicio.raiz.Visible = visible
+    creditos.raiz.Visible = false
+    if ayuda then
+        ayuda.raiz.Visible = false
+    end
+end
+
+inicio.pasajero.Activated:Connect(function()
     intento({ tipo = "cambiarRol", rol = "pasajero" })
-    inicio.Visible = false
+    mostrarInicio(false)
 end)
-boton(inicio, Textos.inicio.botonConductor, function()
+inicio.conductor.Activated:Connect(function()
     intento({ tipo = "cambiarRol", rol = "conductor" })
-    inicio.Visible = false -- Fase 09: Conductor.client muestra el menú de turno
+    mostrarInicio(false) -- Fase 09: Conductor.client muestra el menú de turno
 end)
-boton(inicio, Textos.capacitacionUI.boton, function()
+inicio.capacitacion.Activated:Connect(function()
     -- Fase 09B: atributo local (no se replica) para que Conductor.client muestre los escenarios.
     jugador:SetAttribute("MenuCapacitacion", true)
     intento({ tipo = "cambiarRol", rol = "conductor" })
-    inicio.Visible = false
+    mostrarInicio(false)
 end)
-boton(inicio, Textos.inicio.botonComoJugar, function()
-    ayuda.Text = Textos.inicio.ayudaPasajero .. "\n" .. Textos.inicio.ayudaConductor
+inicio.comoJugar.Activated:Connect(function()
+    -- Se construye al abrir, con los controles del dispositivo que se está usando.
+    if ayuda then
+        ayuda.raiz:Destroy()
+    end
+    local a = ComoJugar.construir(guiInicio, dispositivo())
+    a.volver.Activated:Connect(function()
+        a.raiz.Visible = false
+        inicio.raiz.Visible = true
+    end)
+    ayuda = a
+    inicio.raiz.Visible = false
+    a.raiz.Visible = true
+end)
+inicio.creditos.Activated:Connect(function()
+    inicio.raiz.Visible = false
+    creditos.raiz.Visible = true
+end)
+creditos.volver.Activated:Connect(function()
+    creditos.raiz.Visible = false
+    inicio.raiz.Visible = true
 end)
 
 -- ===== HUD (§11.2) =====
-local hud = panel("HUD", UDim2.fromOffset(330, 0), UDim2.new(1, -12, 0, 60), Vector2.new(1, 0))
-hud.AutomaticSize = Enum.AutomaticSize.Y
-local lMision = etiqueta(hud, "")
-local lRuta = etiqueta(hud, "")
-local lLimite = etiqueta(hud, "")
-local lRecompensa = etiqueta(hud, "")
-local lSiguiente = etiqueta(hud, "")
-local lRestantes = etiqueta(hud, "")
-local lObjeto = etiqueta(hud, "")
-local lPesos = etiqueta(hud, "")
+local guiHUD = Componentes.pantalla("Pasajero", Tema.orden.hud)
+local hud = HUDPasajero.construir(guiHUD)
+local guiDialogo = Componentes.pantalla("PasajeroDialogos", Tema.orden.dialogo)
+local menu = HUDPasajero.menu(guiDialogo)
+local resumen = HUDPasajero.resumen(guiDialogo)
+local confirmar = HUDPasajero.confirmar(guiDialogo)
+guiHUD.Parent = playerGui
+guiDialogo.Parent = playerGui
 
-local function formatoTiempo(s: number): string
-    s = math.max(0, math.floor(s))
-    return string.format("%d:%02d", s // 60, s % 60)
+local function avisar(texto: string)
+    local a = HUDPasajero.avisar(hud, texto, "info", Config.v.MaxAvisosVisibles)
+    task.delay(Config.v.DuracionAvisoSegundos, function()
+        if a.Parent then
+            a:Destroy()
+        end
+    end)
+end
+
+local function enRolPasajero(): boolean
+    return jugador:GetAttribute("Rol") ~= "conductor"
 end
 
 RunService.Heartbeat:Connect(function()
-    local a = function(n: string): any
-        return jugador:GetAttribute(n)
-    end
-    local estado = a("MisionEstado")
-    local activa = estado == "aceptada" or estado == "enCurso"
-    lMision.Text = if activa then Textos.f(Textos.pasajero.mision, { destino = a("MisionDestino") }) else ""
-    lRuta.Text = if activa
-        then Textos.f(Textos.pasajero.ruta, { origen = a("MisionOrigen"), destino = a("MisionDestino") })
-        else ""
-    local limite = a("MisionLimite")
-    if activa and type(limite) == "number" then
-        local quedan = limite - workspace:GetServerTimeNow()
+    local a = jugador:GetAttributes()
+    local quedan: number? = nil
+    local hora = ""
+    if type(a.MisionLimite) == "number" then
+        quedan = a.MisionLimite - workspace:GetServerTimeNow()
         local reloj = estadoServicio:GetAttribute("Reloj")
         local ritmo = estadoServicio:GetAttribute("RelojRitmo")
-        local hora = ""
         if type(reloj) == "number" and type(ritmo) == "number" then
-            local m = (reloj + quedan * ritmo) % 1440
+            local m = (reloj + (quedan :: number) * ritmo) % 1440
             hora = string.format("%02d:%02d", m // 60, math.floor(m) % 60)
         end
-        lLimite.Text = Textos.f(Textos.pasajero.horaLimite, { hora = hora, tiempo = formatoTiempo(quedan) })
-    else
-        lLimite.Text = ""
     end
-    lRecompensa.Text = if activa
-        then Textos.f(Textos.pasajero.recompensa, { pesos = a("MisionRecompensa") })
-        else ""
-    local sig = a("MisionSiguiente")
-    lSiguiente.Text = if activa and sig
-        then Textos.f(Textos.pasajero.siguienteEstacion, { estacion = sig })
-        else ""
-    local rest = a("MisionRestantes")
-    lRestantes.Text = if activa and rest then Textos.f(Textos.pasajeroUI.restantes, { n = rest }) else ""
-    local obj = a("ObjetoEstado")
-    if obj == "aceptada" or obj == "enCurso" then
-        lObjeto.Text = if a("ObjetoRecogido")
-            then Textos.f(Textos.pasajero.entrega, { estacion = a("ObjetoDestino") })
-            else Textos.f(Textos.pasajero.misionSecundaria, { estacion = a("ObjetoEn") })
-    else
-        lObjeto.Text = ""
-    end
-    lPesos.Text = Textos.f(Textos.pasajeroUI.pesos, { pesos = a("Pesos") or 0 })
-    for _, l in { lMision, lRuta, lLimite, lRecompensa, lSiguiente, lRestantes, lObjeto } do
-        l.Visible = l.Text ~= ""
-    end
+    -- Modo vista: pedido por el jugador o automático a bordo con cielo abierto (§1.1).
+    local vista = EstadoCliente.modoVista or (EstadoCliente.aBordo ~= nil and EstadoCliente.cieloAbierto)
+    HUDPasajero.aplicar(hud, HUDPasajero.lineas(a, quedan, hora), vista)
+    guiHUD.Enabled = enRolPasajero() and not inicio.raiz.Visible
 end)
 
 -- ===== Menú de misiones (M) =====
-local menu = panel("Menu", UDim2.fromOffset(420, 0), UDim2.fromScale(0.5, 0.5), Vector2.new(0.5, 0.5))
-menu.AutomaticSize = Enum.AutomaticSize.Y
-menu.Visible = false
-local ofertas: { any } = {}
-local confirmar =
-    panel("Confirmar", UDim2.fromOffset(380, 150), UDim2.fromScale(0.5, 0.5), Vector2.new(0.5, 0.5))
-confirmar.Visible = false
-etiqueta(confirmar, Textos.pasajeroUI.confirmarCambio, 50).TextWrapped = true
-boton(confirmar, Textos.pasajeroUI.si, function()
-    confirmar.Visible = false
-    menu.Visible = false
-    inicio.Visible = true
-end)
-boton(confirmar, Textos.pasajeroUI.no, function()
-    confirmar.Visible = false
-end)
+local ofertas: { HUDPasajero.Oferta } = {}
 
-local function construirMenu()
-    for _, x in menu:GetChildren() do
-        if x:IsA("GuiObject") then
-            x:Destroy()
-        end
-    end
-    etiqueta(menu, Textos.pasajeroUI.menuMisiones, 32).TextXAlignment = Enum.TextXAlignment.Center
-    for _, o in ofertas do
-        local texto = if o.tipo == "objeto"
-            then Textos.f(Textos.pasajero.misionSecundaria, { estacion = o.origen })
-            else Textos.f(Textos.pasajero.mision, { destino = o.destino }) .. " · " .. Textos.f(
-                Textos.pasajero.recompensa,
-                { pesos = o.recompensa }
-            )
-        etiqueta(menu, texto, 24).TextWrapped = true
-        boton(menu, Textos.pasajeroUI.aceptar, function()
+local function construirOfertas()
+    for _, x in HUDPasajero.ofertas(menu, ofertas) do
+        local o = x.oferta
+        x.boton.Activated:Connect(function()
             intento({ tipo = "aceptarMision", id = o.id })
-            menu.Visible = false
-        end, 32)
+            menu.raiz.Visible = false
+        end)
     end
-    boton(menu, Textos.pasajeroUI.abandonar, function()
-        intento({ tipo = "abandonarMision", cual = "ruta" })
-    end, 32)
-    boton(menu, Textos.pasajeroUI.reaparecer, function()
-        intento({ tipo = "reaparecer" })
-        menu.Visible = false
-    end, 32)
-    boton(menu, Textos.pasajeroUI.cambiarRol, function()
-        local estado = jugador:GetAttribute("MisionEstado")
-        if estado == "aceptada" or estado == "enCurso" or jugador:GetAttribute("ObjetoEstado") then
-            confirmar.Visible = true
-        else
-            menu.Visible = false
-            inicio.Visible = true
-        end
-    end, 32)
-    boton(menu, Textos.pasajeroUI.cerrar, function()
-        menu.Visible = false
-    end, 32)
 end
-construirMenu()
+construirOfertas()
+
+menu.abandonar.Activated:Connect(function()
+    intento({ tipo = "abandonarMision", cual = "ruta" })
+end)
+menu.reaparecer.Activated:Connect(function()
+    intento({ tipo = "reaparecer" })
+    menu.raiz.Visible = false
+end)
+menu.cambiarRol.Activated:Connect(function()
+    local estado = jugador:GetAttribute("MisionEstado")
+    if estado == "aceptada" or estado == "enCurso" or jugador:GetAttribute("ObjetoEstado") then
+        confirmar.raiz.Visible = true
+    else
+        menu.raiz.Visible = false
+        mostrarInicio(true)
+    end
+end)
+menu.cerrar.Activated:Connect(function()
+    menu.raiz.Visible = false
+end)
+confirmar.si.Activated:Connect(function()
+    confirmar.raiz.Visible = false
+    menu.raiz.Visible = false
+    mostrarInicio(true)
+end)
+confirmar.no.Activated:Connect(function()
+    confirmar.raiz.Visible = false
+end)
+resumen.cerrar.Activated:Connect(function()
+    resumen.raiz.Visible = false
+end)
 
 eventoJuego.OnClientEvent:Connect(function(datos: any)
     if type(datos) ~= "table" then
         return
     end
     if datos.tipo == "aviso" and type(datos.texto) == "string" then
-        avisar(datos.texto)
+        if enRolPasajero() then
+            avisar(datos.texto)
+        end
     elseif datos.tipo == "mision" then
         if datos.estado == "ofertas" then
             ofertas = datos.datos or {}
-            construirMenu()
-            menu.Visible = true
+            construirOfertas()
+            menu.raiz.Visible = true
         elseif datos.estado == "completada" then
-            local d = datos.datos
-            local texto = Textos.f(Textos.pasajero.misionCompletada, { destino = d.destino, pesos = d.pago })
-            if d.bono and d.bono > 0 then
-                texto ..= "\n" .. Textos.f(Textos.pasajero.bono, { pesos = d.bono })
-            end
-            if d.estaciones then
-                texto ..= "\n" .. Textos.f(
-                    Textos.pasajeroUI.estacionesSelladas,
-                    { estaciones = table.concat(d.estaciones, " · ") }
-                )
-            end
-            resumenTexto.Text = texto
-            resumen.Visible = true
+            HUDPasajero.mostrarResumen(resumen, datos.datos)
         end
     end
 end)
@@ -299,34 +215,54 @@ end)
 -- ===== Mapa (Tab) =====
 local mapa = Instance.new("Frame")
 mapa.Name = "Mapa"
-mapa.Size = UDim2.fromScale(0.7, 0.7)
+mapa.Size = UDim2.fromScale(0.9, 0.85)
 mapa.Position = UDim2.fromScale(0.5, 0.5)
 mapa.AnchorPoint = Vector2.new(0.5, 0.5)
 mapa.BackgroundColor3 = Color3.fromRGB(245, 245, 240)
 mapa.Visible = false
-mapa.Parent = gui
+mapa.Parent = guiDialogo
 local proporcion = Instance.new("UIAspectRatioConstraint")
 proporcion.AspectRatio = 1.4
 proporcion.Parent = mapa
-DibujoMapa.dibujar(mapa, 1.4, FUENTE)
+local esquina = Instance.new("UICorner")
+esquina.CornerRadius = UDim.new(0, Tema.radio)
+esquina.Parent = mapa
+DibujoMapa.dibujar(mapa, 1.4, Tema.fuenteNegrita)
 
 local function alternar(f: GuiObject)
     f.Visible = not f.Visible
 end
+local function alternarVista()
+    EstadoCliente.modoVista = not EstadoCliente.modoVista
+end
+hud.menu.Activated:Connect(function()
+    alternar(menu.raiz)
+end)
+hud.mapa.Activated:Connect(function()
+    alternar(mapa)
+end)
+hud.vista.Activated:Connect(alternarVista)
+
+-- Teclas y mando (en pantalla táctil se usan los botones de la botonera).
 ContextActionService:BindAction("MenuPasajero", function(_, estado)
-    if estado == Enum.UserInputState.Begin then
-        alternar(menu)
+    if estado == Enum.UserInputState.Begin and enRolPasajero() then
+        alternar(menu.raiz)
     end
-    return Enum.ContextActionResult.Sink
-end, true, Enum.KeyCode.M)
-ContextActionService:SetTitle("MenuPasajero", "M")
+    return Enum.ContextActionResult.Pass
+end, false, Enum.KeyCode.M, Enum.KeyCode.ButtonY)
 ContextActionService:BindAction("MapaRebanada", function(_, estado)
-    if estado == Enum.UserInputState.Begin then
+    if estado == Enum.UserInputState.Begin and enRolPasajero() then
         alternar(mapa)
     end
-    return Enum.ContextActionResult.Sink
-end, true, Enum.KeyCode.Tab)
-ContextActionService:SetTitle("MapaRebanada", Textos.pasajeroUI.mapa)
+    return Enum.ContextActionResult.Pass
+end, false, Enum.KeyCode.Tab, Enum.KeyCode.ButtonSelect)
+ContextActionService:BindAction("ModoVista", function(_, estado)
+    -- En la cabina, V es el VG: el conductor tiene su propia vista exterior.
+    if estado == Enum.UserInputState.Begin and enRolPasajero() then
+        alternarVista()
+    end
+    return Enum.ContextActionResult.Pass
+end, false, Enum.KeyCode.V, Enum.KeyCode.DPadDown)
 
 -- ===== Correr (Shift o botón) =====
 local corriendo = false
@@ -350,10 +286,9 @@ ContextActionService:BindAction("Correr", function(_, estado, entrada)
     end
     aplicarCarrera()
     return Enum.ContextActionResult.Pass
-end, true, Enum.KeyCode.LeftShift)
+end, true, Enum.KeyCode.LeftShift, Enum.KeyCode.ButtonL3)
 ContextActionService:SetTitle("Correr", Textos.pasajeroUI.correr)
 jugador.CharacterAdded:Connect(aplicarCarrera)
-local _ = UserInputService
 
 -- ===== Sentarse (E frente a una banca del tren local) =====
 local function preparar(banca: Instance)

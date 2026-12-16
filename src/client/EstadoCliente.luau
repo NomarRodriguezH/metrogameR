@@ -16,6 +16,8 @@ local EstadoCliente = {
     tiempoTrafico = 0, -- Fase 10: tiempo del tráfico (avanza más lento con lluvia)
     aBordo = nil :: number?, -- Fase 16: id del tren en el que va el jugador (audio del interior)
     cabina = nil :: any, -- Fase 16: último estado de la cabina del conductor (Conductor.client)
+    cieloAbierto = false, -- Fase 17: sin techo sobre el jugador (AudioCliente lo calcula)
+    modoVista = false, -- Fase 17: el jugador pidió el modo vista (V o botón Vista)
 }
 
 return EstadoCliente

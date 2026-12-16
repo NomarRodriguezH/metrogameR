@@ -1,6 +1,5 @@
 --!strict
--- Conductor en el cliente (Fase 09 §3.4–3.6; diseño provisional legible en celular, el final es de
--- la Fase 17).
+-- Conductor en el cliente (Fase 09 §3.4–3.6; interfaz final de la Fase 17 en Cliente/HUD/HUDConductor).
 -- - Menú de turno al elegir «Soy conductor»: ida o regreso, FM-86 o FE-07 (PROVISIONAL).
 -- - Cabina del FM-86 (ModeloCabina) en el carro de cabeza, colocada tras el dibujo de los trenes
 --   (EstadoCliente.posDibujo); cambio de cabina automático al invertir el sentido en la terminal.
@@ -27,7 +26,6 @@ local UserInputService = game:GetService("UserInputService")
 local Compartido = ReplicatedStorage:WaitForChild("Compartido")
 local Config = require(Compartido:WaitForChild("Config"))
 local DatosRed = require(Compartido:WaitForChild("DatosRed"))
-local FichaTren = require(Compartido:WaitForChild("FichaTren"))
 local ModeloCabina = require(Compartido:WaitForChild("ModeloCabina"))
 local Red = require(Compartido:WaitForChild("Red"))
 local SACEM = require(Compartido:WaitForChild("SACEM"))
@@ -40,9 +38,10 @@ local intencion = red:WaitForChild("Intencion") :: RemoteEvent
 local eventoJuego = red:WaitForChild("EventoJuego") :: RemoteEvent
 local canalEstado = red:WaitForChild("EstadoConductor") :: UnreliableRemoteEvent
 
-local FUENTE = Font.fromEnum(Enum.Font.BuilderSansBold)
-local MORADO = Color3.fromRGB(152, 29, 151)
-local FONDO = Color3.fromRGB(24, 24, 30)
+local HUD = script.Parent:WaitForChild("HUD")
+local Componentes = require(HUD:WaitForChild("Componentes"))
+local HUDConductor = require(HUD:WaitForChild("HUDConductor"))
+local Tema = require(HUD:WaitForChild("Tema"))
 
 local function mandar(d: { [string]: any })
     intencion:FireServer(d)
@@ -53,41 +52,15 @@ local function nombre(id: string?): string
     return if e then e.nombre else (id or "")
 end
 
--- ===== Interfaz =====
-local gui = Instance.new("ScreenGui")
-gui.Name = "Conductor"
-gui.ResetOnSpawn = false
-gui.IgnoreGuiInset = true
-gui.Parent = jugador:WaitForChild("PlayerGui")
-
-local function etiqueta(padre: Instance, texto: string, tam: UDim2, pos: UDim2): TextLabel
-    local t = Instance.new("TextLabel")
-    t.Size = tam
-    t.Position = pos
-    t.BackgroundColor3 = FONDO
-    t.BackgroundTransparency = 0.25
-    t.TextColor3 = Color3.new(1, 1, 1)
-    t.FontFace = FUENTE
-    t.TextScaled = true
-    t.Text = texto
-    t.Parent = padre
-    return t
-end
-
-local function boton(padre: Instance, texto: string, tam: UDim2, pos: UDim2, fn: () -> ()): TextButton
-    local b = Instance.new("TextButton")
-    b.Size = tam
-    b.Position = pos
-    b.BackgroundColor3 = MORADO
-    b.TextColor3 = Color3.new(1, 1, 1)
-    b.FontFace = FUENTE
-    b.TextScaled = true
-    b.Text = texto
-    b.AutoButtonColor = true
-    b.Parent = padre
-    b.Activated:Connect(fn)
-    return b
-end
+-- ===== Interfaz (Cliente/HUD/HUDConductor) =====
+local guiDialogo = Componentes.pantalla("ConductorDialogos", Tema.orden.dialogo)
+local guiCabina = Componentes.pantalla("Conductor", Tema.orden.cabina)
+local menuT = HUDConductor.menuTurno(guiDialogo)
+local sel = HUDConductor.selector(guiDialogo)
+local resultado = HUDConductor.resultado(guiDialogo)
+local ui = HUDConductor.cabina(guiCabina, HUDConductor.sistema("A"))
+guiDialogo.Parent = jugador:WaitForChild("PlayerGui")
+guiCabina.Parent = jugador:WaitForChild("PlayerGui")
 
 -- Dispositivo para la ayuda y los mandos en pantalla.
 local function dispositivo(): string
@@ -109,201 +82,65 @@ local function textoAyuda(): string
 end
 
 -- Menú de turno.
-local menu = Instance.new("Frame")
-menu.Size = UDim2.fromOffset(440, 360)
-menu.Position = UDim2.fromScale(0.5, 0.5)
-menu.AnchorPoint = Vector2.new(0.5, 0.5)
-menu.BackgroundColor3 = FONDO
-menu.Visible = false
-menu.Parent = gui
-etiqueta(menu, Textos.cabina.turnoMenu, UDim2.new(1, -20, 0, 40), UDim2.fromOffset(10, 10))
 local pedido = { sentido = "ida", modelo = "fm-86" }
-local bIda: TextButton, bVuelta: TextButton, bFM: TextButton, bFE: TextButton
 local function pintarMenu()
-    bIda.BackgroundColor3 = if pedido.sentido == "ida" then MORADO else FONDO
-    bVuelta.BackgroundColor3 = if pedido.sentido == "vuelta" then MORADO else FONDO
-    bFM.BackgroundColor3 = if pedido.modelo == "fm-86" then MORADO else FONDO
-    bFE.BackgroundColor3 = if pedido.modelo == "fe-07" then MORADO else FONDO
+    HUDConductor.pintarMenu(menuT, pedido.sentido, pedido.modelo)
 end
-bIda = boton(menu, Textos.cabina.turnoIda, UDim2.new(1, -20, 0, 36), UDim2.fromOffset(10, 60), function()
+menuT.ida.Activated:Connect(function()
     pedido.sentido = "ida"
     pintarMenu()
 end)
-bVuelta = boton(
-    menu,
-    Textos.cabina.turnoVuelta,
-    UDim2.new(1, -20, 0, 36),
-    UDim2.fromOffset(10, 100),
-    function()
-        pedido.sentido = "vuelta"
-        pintarMenu()
-    end
-)
-bFM = boton(menu, Textos.cabina.flotaFM86, UDim2.new(0.5, -15, 0, 36), UDim2.fromOffset(10, 145), function()
+menuT.vuelta.Activated:Connect(function()
+    pedido.sentido = "vuelta"
+    pintarMenu()
+end)
+menuT.fm86.Activated:Connect(function()
     pedido.modelo = "fm-86"
     pintarMenu()
 end)
-bFE = boton(menu, Textos.cabina.flotaFE07, UDim2.new(0.5, -15, 0, 36), UDim2.new(0.5, 5, 0, 145), function()
+menuT.fe07.Activated:Connect(function()
     pedido.modelo = "fe-07"
     pintarMenu()
 end)
 pintarMenu()
-local ayudaMenu = etiqueta(menu, "", UDim2.new(1, -20, 0, 80), UDim2.fromOffset(10, 190))
-ayudaMenu.TextWrapped = true
-local estadoMenu = etiqueta(menu, "", UDim2.new(1, -20, 0, 28), UDim2.fromOffset(10, 275))
-boton(menu, Textos.cabina.tomarTurno, UDim2.new(1, -20, 0, 40), UDim2.fromOffset(10, 310), function()
+menuT.tomar.Activated:Connect(function()
     mandar({ tipo = "turno", accion = "pedir", sentido = pedido.sentido, modelo = pedido.modelo })
 end)
 
 -- Selector de escenarios de capacitación (Fase 09B): aviso obligatorio y lista C1–C10.
-local selector = Instance.new("Frame")
-selector.Size = UDim2.fromOffset(520, 470)
-selector.Position = UDim2.fromScale(0.5, 0.5)
-selector.AnchorPoint = Vector2.new(0.5, 0.5)
-selector.BackgroundColor3 = FONDO
-selector.Visible = false
-selector.Parent = gui
-etiqueta(selector, Textos.capacitacionUI.elige, UDim2.new(1, -20, 0, 34), UDim2.fromOffset(10, 8))
-local avisoSel =
-    etiqueta(selector, Textos.capacitacion.aviso, UDim2.new(1, -20, 0, 40), UDim2.fromOffset(10, 46))
-avisoSel.BackgroundColor3 = Color3.fromRGB(120, 70, 10)
-avisoSel.TextWrapped = true
-local listaEsc = Instance.new("ScrollingFrame")
-listaEsc.Size = UDim2.new(1, -20, 0, 250)
-listaEsc.Position = UDim2.fromOffset(10, 94)
-listaEsc.BackgroundTransparency = 1
-listaEsc.AutomaticCanvasSize = Enum.AutomaticSize.Y
-listaEsc.CanvasSize = UDim2.new()
-listaEsc.Parent = selector
-local capaLista = Instance.new("UIListLayout")
-capaLista.Padding = UDim.new(0, 4)
-capaLista.Parent = listaEsc
-local descEsc = etiqueta(selector, "", UDim2.new(1, -20, 0, 48), UDim2.fromOffset(10, 350))
-descEsc.TextWrapped = true
-local estadoSel = etiqueta(selector, "", UDim2.new(1, -20, 0, 22), UDim2.fromOffset(10, 400))
 local escenarioElegido = "c01"
-local botonesEsc: { [string]: TextButton } = {}
-for i = 1, 10 do
-    local id = string.format("c%02d", i)
-    botonesEsc[id] = boton(listaEsc, Textos.escenarios[id], UDim2.new(1, -8, 0, 30), UDim2.new(), function()
+for id, b in sel.botones do
+    b.Activated:Connect(function()
         escenarioElegido = id
-        descEsc.Text = Textos.escenarios[id .. "d"]
-        for otro, b in botonesEsc do
-            b.BackgroundColor3 = if otro == id then MORADO else FONDO
-        end
+        HUDConductor.elegirEscenario(sel, id)
     end)
-    botonesEsc[id].BackgroundColor3 = if id == "c01" then MORADO else FONDO
 end
-descEsc.Text = Textos.escenarios.c01d
-boton(selector, Textos.capacitacionUI.empezar, UDim2.new(1, -20, 0, 36), UDim2.fromOffset(10, 426), function()
+HUDConductor.elegirEscenario(sel, escenarioElegido)
+sel.empezar.Activated:Connect(function()
     mandar({ tipo = "turno", accion = "pedir", escenario = escenarioElegido })
 end)
 
--- HUD de cabina.
-local hud = Instance.new("Frame")
-hud.Size = UDim2.fromScale(1, 1)
-hud.BackgroundTransparency = 1
-hud.Visible = false
-hud.Parent = gui
-local lVel = etiqueta(hud, "", UDim2.fromOffset(220, 44), UDim2.fromOffset(12, 12))
-local lObj = etiqueta(hud, "", UDim2.fromOffset(220, 28), UDim2.fromOffset(12, 58))
-local lModo = etiqueta(hud, "", UDim2.fromOffset(220, 28), UDim2.fromOffset(12, 88))
-local lSig = etiqueta(hud, "", UDim2.fromOffset(320, 28), UDim2.fromOffset(12, 118))
-local lGuia = etiqueta(hud, "", UDim2.fromOffset(320, 28), UDim2.fromOffset(12, 148))
-local lPuertas = etiqueta(hud, "", UDim2.fromOffset(320, 28), UDim2.fromOffset(12, 178))
-local lPos = etiqueta(hud, "", UDim2.fromOffset(90, 44), UDim2.fromOffset(236, 12))
-local lProvisional =
-    etiqueta(hud, Textos.cabina.provisional, UDim2.new(0.5, 0, 0, 26), UDim2.new(0.25, 0, 0, 8))
-lProvisional.BackgroundColor3 = Color3.fromRGB(150, 90, 10)
-local alarma = etiqueta(hud, "", UDim2.new(0.5, 0, 0, 54), UDim2.new(0.25, 0, 0.2, 0))
-alarma.BackgroundColor3 = Color3.fromRGB(180, 20, 20)
-alarma.Visible = false
-local destello = Instance.new("Frame")
-destello.Size = UDim2.fromScale(1, 1)
-destello.BackgroundColor3 = Color3.fromRGB(255, 130, 20)
-destello.BackgroundTransparency = 1
-destello.Parent = hud
-local radioLog = Instance.new("Frame")
-radioLog.Size = UDim2.fromOffset(420, 150)
-radioLog.Position = UDim2.new(0, 12, 1, -162)
-radioLog.BackgroundTransparency = 1
-radioLog.Parent = hud
-local lista = Instance.new("UIListLayout")
-lista.VerticalAlignment = Enum.VerticalAlignment.Bottom
-lista.Parent = radioLog
-local toasts = Instance.new("Frame")
-toasts.Size = UDim2.new(0.4, 0, 0, 160)
-toasts.Position = UDim2.new(0.3, 0, 0.3, 0)
-toasts.BackgroundTransparency = 1
-toasts.Parent = hud
-Instance.new("UIListLayout").Parent = toasts
-local ayudaHud = etiqueta(hud, "", UDim2.new(0.6, 0, 0, 22), UDim2.new(0.2, 0, 1, -26))
-ayudaHud.BackgroundTransparency = 0.6
-
-local function linea(padre: Instance, texto: string, color: Color3?, segundos: number)
-    local t = etiqueta(padre, texto, UDim2.new(1, 0, 0, 26), UDim2.new())
-    t.TextXAlignment = Enum.TextXAlignment.Left
-    if color then
-        t.BackgroundColor3 = color
-    end
-    if #padre:GetChildren() > 7 then
-        for _, x in padre:GetChildren() do
-            if x:IsA("TextLabel") then
-                x:Destroy()
-                break
-            end
+-- Radio, avisos y resultado.
+local function radio(texto: string)
+    local t = HUDConductor.linea(ui.radioLog, texto, "radio", 4)
+    task.delay(20, function()
+        if t.Parent then
+            t:Destroy()
         end
-    end
-    task.delay(segundos, function()
-        t:Destroy()
     end)
 end
-local function radio(texto: string)
-    linea(radioLog, texto, Color3.fromRGB(20, 60, 90), 20)
-end
 local function toast(texto: string, grave: boolean?)
-    linea(toasts, texto, if grave then Color3.fromRGB(150, 20, 20) else FONDO, 5)
+    local t =
+        HUDConductor.linea(ui.avisos, texto, if grave then "grave" else "info", Config.v.MaxAvisosVisibles)
+    task.delay(Config.v.DuracionAvisoSegundos, function()
+        if t.Parent then
+            t:Destroy()
+        end
+    end)
 end
-
--- Panel de resultado del turno.
-local resultado = Instance.new("Frame")
-resultado.Size = UDim2.fromOffset(480, 230)
-resultado.Position = UDim2.fromScale(0.5, 0.45)
-resultado.AnchorPoint = Vector2.new(0.5, 0.5)
-resultado.BackgroundColor3 = FONDO
-resultado.Visible = false
-resultado.Parent = gui
-local lResultado = etiqueta(resultado, "", UDim2.new(1, -20, 0, 60), UDim2.fromOffset(10, 10))
-local lComponentes = etiqueta(resultado, "", UDim2.new(1, -20, 0, 90), UDim2.fromOffset(10, 76))
-lComponentes.TextWrapped = true
-boton(resultado, Textos.pasajeroUI.cerrar, UDim2.new(1, -20, 0, 40), UDim2.fromOffset(10, 180), function()
-    resultado.Visible = false
+resultado.cerrar.Activated:Connect(function()
+    resultado.raiz.Visible = false
 end)
-
--- Botonera de cabina (celular y ratón): puertas, modo, radio, asistencias.
-local botonera = Instance.new("Frame")
-botonera.Size = UDim2.fromOffset(220, 400)
-botonera.Position = UDim2.new(1, -232, 0.5, -200)
-botonera.BackgroundTransparency = 1
-botonera.Parent = hud
-local grid = Instance.new("UIGridLayout")
-grid.CellSize = UDim2.fromOffset(104, 44)
-grid.CellPadding = UDim2.fromOffset(6, 6)
-grid.Parent = botonera
-local menuRadio = Instance.new("Frame")
-menuRadio.Size = UDim2.fromOffset(240, 240)
-menuRadio.Position = UDim2.new(1, -480, 0.5, -120)
-menuRadio.BackgroundColor3 = FONDO
-menuRadio.Visible = false
-menuRadio.Parent = hud
-Instance.new("UIListLayout").Parent = menuRadio
-local menuAsist = Instance.new("Frame")
-menuAsist.Size = UDim2.fromOffset(300, 170)
-menuAsist.Position = UDim2.new(1, -540, 0.5, -85)
-menuAsist.BackgroundColor3 = FONDO
-menuAsist.Visible = false
-menuAsist.Parent = hud
-Instance.new("UIListLayout").Parent = menuAsist
 
 -- ===== Estado =====
 local st: { [string]: any }? = nil
@@ -377,109 +214,72 @@ local function cicloModo()
     mandar({ tipo = "llaveC", modo = orden[(i % 3) + 1] })
 end
 
--- Botonera.
-local botones: { { any } } = {
-    {
-        Textos.cabina.ladoIzquierdo,
-        function()
-            puertas("lado", "izquierda")
-        end,
-    },
-    {
-        Textos.cabina.ladoDerecho,
-        function()
-            puertas("lado", "derecha")
-        end,
-    },
-    {
-        Textos.cabina.preparar,
-        function()
-            puertas("preparar")
-        end,
-    },
-    {
-        Textos.cabina.anuncio,
-        function()
-            puertas("anuncio")
-        end,
-    },
-    {
-        Textos.cabina.cierre,
-        function()
-            puertas("cerrar")
-        end,
-    },
-    {
-        Textos.cabina.secuencia,
-        function()
-            puertas("secuencia")
-        end,
-    },
-    { Textos.cabina.llaveC, cicloModo },
-    {
-        Textos.cabina.vg,
-        function()
-            mandar({ tipo = "vg" })
-        end,
-    },
-    {
-        Textos.cabina.bocina,
-        function()
-            mandar({ tipo = "bocina" })
-        end,
-    },
-    {
-        Textos.cabina.pantografo,
-        function()
-            mandar({ tipo = "pantografo", arriba = not (st and st.panto) })
-        end,
-    },
-    {
-        Textos.cabina.radio,
-        function()
-            menuRadio.Visible = not menuRadio.Visible
-        end,
-    },
-    {
-        Textos.cabina.asistencias,
-        function()
-            -- Capacitación: sin asistencias.
-            menuAsist.Visible = not menuAsist.Visible and not (st and st.escenario)
-        end,
-    },
-    {
-        Textos.capacitacionUI.estacionamiento,
-        function()
-            mandar({ tipo = "estacionamiento", activo = not (st and st.estacionamiento) })
-        end,
-    },
-}
-for _, b in botones do
-    boton(botonera, b[1], UDim2.new(), UDim2.new(), b[2])
+-- Botonera (celular y ratón): puertas, modo, radio, asistencias, estacionamiento y vista.
+local function alternarVista()
+    -- Capacitación: vista de cabina obligatoria.
+    vistaExterior = not vistaExterior and not (st and st.escenario)
+    HUDConductor.vista(ui, vistaExterior, dispositivo() == "celular")
 end
-for _, m in
-    {
-        "enterado",
-        "solicitarSalida",
-        "solicitarCMC",
-        "solicitarPA",
-        "solicitarMAV",
-        "informe",
-        "rechazarOrden",
-    }
-do
-    local clave = "menu" .. string.upper(string.sub(m, 1, 1)) .. string.sub(m, 2)
-    boton(menuRadio, Textos.radio[clave] or m, UDim2.new(1, 0, 0, 36), UDim2.new(), function()
+local ACCION_BOTON: { [string]: () -> () } = {
+    ladoIzquierdo = function()
+        puertas("lado", "izquierda")
+    end,
+    ladoDerecho = function()
+        puertas("lado", "derecha")
+    end,
+    preparar = function()
+        puertas("preparar")
+    end,
+    anuncio = function()
+        puertas("anuncio")
+    end,
+    cierre = function()
+        puertas("cerrar")
+    end,
+    secuencia = function()
+        puertas("secuencia")
+    end,
+    llaveC = cicloModo,
+    vg = function()
+        mandar({ tipo = "vg" })
+    end,
+    bocina = function()
+        mandar({ tipo = "bocina" })
+    end,
+    pantografo = function()
+        mandar({ tipo = "pantografo", arriba = not (st and st.panto) })
+    end,
+    radio = function()
+        ui.menuRadio.Visible = not ui.menuRadio.Visible
+    end,
+    asistencias = function()
+        -- Capacitación: sin asistencias.
+        ui.menuAsist.Visible = not ui.menuAsist.Visible and not (st and st.escenario)
+    end,
+    estacionamiento = function()
+        mandar({ tipo = "estacionamiento", activo = not (st and st.estacionamiento) })
+    end,
+    vista = alternarVista,
+}
+for clave, b in ui.botones do
+    b.Activated:Connect(ACCION_BOTON[clave])
+end
+for m, b in ui.botonesRadio do
+    b.Activated:Connect(function()
         mandar({ tipo = "radio", mensaje = m })
-        menuRadio.Visible = false
+        ui.menuRadio.Visible = false
     end)
 end
-local function botonAsist(texto: string, clave: string)
-    local b: TextButton
-    b = boton(menuAsist, "", UDim2.new(1, 0, 0, 40), UDim2.new(), function()
+for _, a in HUDConductor.ASISTENCIAS do
+    local b = ui.botonesAsist[a.clave]
+    b.Activated:Connect(function()
+        local clave = a.clave
         asist[clave] = not asist[clave]
         mandar({ tipo = "asistencias", [clave] = asist[clave] })
-        b.Text = texto .. ": " .. (if asist[clave] then "✓" else "✗")
+        b.Text = Textos.f(
+            if asist[clave] then Textos.cabina.asistActiva else Textos.cabina.asistInactiva,
+            { asistencia = a.texto }
+        )
         if clave == "arillo" and not asist.arillo then
             toast(
                 Textos.f(
@@ -489,34 +289,12 @@ local function botonAsist(texto: string, clave: string)
             )
         end
     end)
-    b.Text = texto .. ": ✓"
 end
-botonAsist(Textos.cabina.asistPuertas, "puertas")
-botonAsist(Textos.cabina.asistArillo, "arillo")
-botonAsist(Textos.cabina.asistGuia, "guiaParada")
 
 -- Palanca táctil con muescas (celular): tocarla es empuñar el arillo.
-local palanca = Instance.new("Frame")
-palanca.Size = UDim2.fromOffset(90, 320)
-palanca.Position = UDim2.new(0, 20, 0.5, -120)
-palanca.BackgroundColor3 = Color3.fromRGB(40, 44, 48)
-palanca.BackgroundTransparency = 0.2
-palanca.Visible = false
-palanca.Parent = hud
-local muescas: { TextLabel } = {}
-for i = 5, -7, -1 do
-    local k = 5 - i
-    local t = etiqueta(
-        palanca,
-        FichaTren.nombrePosicion(i),
-        UDim2.new(1, -10, 0, 22),
-        UDim2.fromOffset(5, 4 + k * 24)
-    )
-    t.BackgroundTransparency = 0.6
-    muescas[i + 8] = t
-end
+local palanca = ui.palanca
 local function posDesdeY(y: number): number
-    local rel = (y - palanca.AbsolutePosition.Y - 4) / 24
+    local rel = (y - palanca.AbsolutePosition.Y) / math.max(palanca.AbsoluteSize.Y / 13, 1)
     return 5 - math.clamp(math.floor(rel), 0, 12)
 end
 local toquePalanca: InputObject? = nil
@@ -588,12 +366,11 @@ local function accion(_: string, estado: Enum.UserInputState, input: InputObject
     elseif k == Enum.KeyCode.P then
         mandar({ tipo = "pantografo", arriba = not (st and st.panto) })
     elseif k == Enum.KeyCode.T or k == Enum.KeyCode.ButtonX then
-        menuRadio.Visible = not menuRadio.Visible
+        ui.menuRadio.Visible = not ui.menuRadio.Visible
     elseif k == Enum.KeyCode.K then
         cicloModo()
     elseif k == Enum.KeyCode.C then
-        -- Capacitación: vista de cabina obligatoria.
-        vistaExterior = not vistaExterior and not (st and st.escenario)
+        alternarVista()
     elseif k == Enum.KeyCode.N then
         mandar({ tipo = "estacionamiento", activo = not (st and st.estacionamiento) })
     end
@@ -707,17 +484,19 @@ local function entrar()
         return
     end
     enCabina = true
-    menu.Visible = false
-    selector.Visible = false
-    resultado.Visible = false
+    menuT.raiz.Visible = false
+    sel.raiz.Visible = false
+    resultado.raiz.Visible = false
     local c = ModeloCabina.nuevo()
     c.modelo.Parent = workspace
     crearVisucab(c)
     cab = c
     ultimaMatriz = ""
-    hud.Visible = true
-    palanca.Visible = dispositivo() == "celular"
-    ayudaHud.Text = textoAyuda()
+    ui.raiz.Visible = true
+    vistaExterior = false
+    HUDConductor.dispositivo(ui, dispositivo() == "celular")
+    HUDConductor.vista(ui, false, dispositivo() == "celular")
+    ui.ayuda.Text = textoAyuda()
     local ctl = controles()
     if ctl then
         ctl:Disable()
@@ -744,7 +523,9 @@ local function salir()
         cab.modelo:Destroy()
         cab = nil
     end
-    hud.Visible = false
+    ui.raiz.Visible = false
+    ui.menuRadio.Visible = false
+    ui.menuAsist.Visible = false
     st = nil
     origenCab = nil
     local ctl = controles()
@@ -805,10 +586,10 @@ RunService.PreRender:Connect(function()
 end)
 UserInputService.LastInputTypeChanged:Connect(function()
     if enCabina then
-        palanca.Visible = dispositivo() == "celular"
-        ayudaHud.Text = textoAyuda()
+        HUDConductor.dispositivo(ui, dispositivo() == "celular")
+        ui.ayuda.Text = textoAyuda()
     end
-    ayudaMenu.Text = textoAyuda()
+    menuT.ayuda.Text = textoAyuda()
 end)
 
 -- ===== Estado del servidor =====
@@ -829,86 +610,12 @@ canalEstado.OnClientEvent:Connect(function(e: any)
     if e.pos ~= posLocal and os.clock() - ultimoEmpuje > 0.3 then
         posLocal = e.pos
     end
-    lVel.Text = Textos.f(Textos.conductor.velocidad, { velocidad = math.floor(e.v + 0.5) })
-    lObj.Text = Textos.f(Textos.cabina.objetivo, { velocidad = math.floor((e.objetivo or 0) + 0.5) })
-    lModo.Text = Textos.f(Textos.cabina.modo, { modo = e.modo })
-    lPos.Text = FichaTren.nombrePosicion(e.pos)
-    lPos.BackgroundColor3 = if e.pos > 0
-        then Color3.fromRGB(30, 120, 50)
-        elseif e.pos < 0 then Color3.fromRGB(150, 110, 20)
-        else FONDO
-    if e.pos == -7 then
-        lPos.BackgroundColor3 = Color3.fromRGB(170, 20, 20)
-    end
-    lSig.Text = Textos.f(Textos.cabina.siguiente, { estacion = nombre(e.siguiente) })
-        .. " · "
-        .. Textos.f(Textos.cabina.destino, { estacion = nombre(e.destino) })
-    lGuia.Visible = e.asistencias
-        and e.asistencias.guiaParada
-        and e.distancia ~= nil
-        and math.abs(e.distancia) < 400
-    if e.distancia then
-        lGuia.Text = Textos.f(Textos.cabina.guiaParada, { metros = string.format("%.1f", e.distancia) })
-        lGuia.BackgroundColor3 = if math.abs(e.distancia) <= Config.v.ToleranciaParadaJuegoM
-            then Color3.fromRGB(30, 120, 50)
-            else FONDO
-    end
-    lPuertas.Text = (
-        if e.puertas == "cerradas"
-            then Textos.conductor.puertasCerradas
-            elseif e.puertas == "cerrando" then Textos.conductor.cerrandoPuertas
-            else Textos.conductor.puertasAbiertas
-    )
-        .. (if e.lop then " · " .. Textos.cabina.lop else "")
-        .. (if e.lado == "izquierda" then " · T1" elseif e.lado == "derecha" then " · T2" else "")
-    lProvisional.Visible = e.provisional == true
-    for i = -7, 5 do
-        local t = muescas[i + 8]
-        t.BackgroundTransparency = if i == e.pos then 0 else 0.6
-    end
+    HUDConductor.pintar(ui, e)
     EstadoCliente.cabina = e -- Fase 16: sonidos de cabina (FU, hombre muerto, pitido de SACEM)
-    -- Alarmas grandes.
-    if e.fu then
-        alarma.Visible = true
-        alarma.Text = if e.fuCausa == "sobrevelocidad"
-            then Textos.cabina.fuSobrevelocidad
-            elseif e.fuCausa == "hombreMuerto" then Textos.cabina.fuHombreMuerto
-            elseif e.fuCausa == "modo" then Textos.cabina.fuModo
-            else Textos.cabina.fu
-        if e.v < 0.5 then
-            alarma.Text ..= "\n" .. Textos.cabina.rearme
-        end
-    elseif e.alarmaHM then
-        alarma.Visible = true
-        alarma.Text = Textos.capacitacion.hombreMuerto
-            .. string.format(
-                " (%.1f s)",
-                math.max(0, Config.v.TiempoHombreMuertoSegundos - (e.sinArillo or 0))
-            )
-    elseif e.dbo then
-        alarma.Visible = true
-        alarma.Text = Textos.capacitacion.noSalida
-    elseif e.objeto then
-        alarma.Visible = true
-        alarma.Text = if e.escenario
-            then Textos.f(Textos.capacitacionUI.objetoAdelante, { metros = math.floor(e.objeto) })
-            else Textos.conductor.objetoEnVias
-    elseif e.zonaAgua then
-        alarma.Visible = true
-        alarma.Text = Textos.conductor.restriccionInundacion
-    elseif e.sinTension then
-        alarma.Visible = true
-        alarma.Text = Textos.capacitacionUI.sinTension
-    elseif e.patina then
-        alarma.Visible = true
-        alarma.Text = Textos.cabina.patinaje
-    else
-        alarma.Visible = false
-    end
     if e.pitido and not ultimoPitido then
-        destello.BackgroundTransparency = 0.6
+        ui.destello.BackgroundTransparency = 0.6
         task.delay(0.15, function()
-            destello.BackgroundTransparency = 1
+            ui.destello.BackgroundTransparency = 1
         end)
     end
     ultimoPitido = e.pitido == true
@@ -948,12 +655,12 @@ eventoJuego.OnClientEvent:Connect(function(d: any)
     end
     local m = d.m
     if m.tipo == "espera" then
-        estadoMenu.Text = Textos.f(Textos.cabina.esperandoTren, { estacion = nombre(m.estacion) })
-        estadoSel.Text = estadoMenu.Text
+        menuT.estado.Text = Textos.f(Textos.cabina.esperandoTren, { estacion = nombre(m.estacion) })
+        sel.estado.Text = menuT.estado.Text
     elseif m.tipo == "turno" and m.estado == "inicio" then
-        estadoMenu.Text = ""
-        estadoSel.Text = ""
-        selector.Visible = false
+        menuT.estado.Text = ""
+        sel.estado.Text = ""
+        sel.raiz.Visible = false
         toast(Textos.f(Textos.conductor.turno, { terminal = nombre(m.destino) }))
     elseif m.tipo == "turno" and m.estado == "fin" then
         salir()
@@ -962,30 +669,14 @@ eventoJuego.OnClientEvent:Connect(function(d: any)
             toast(Textos.cabina.finSinPago)
         end
         if capacitacion then
-            selector.Visible = true -- el informe se abre encima (Informe.client)
+            sel.raiz.Visible = true -- el informe se abre encima (Informe.client)
         elseif m.motivo ~= "destino" then
-            menu.Visible = jugador:GetAttribute("Rol") == "conductor"
+            menuT.raiz.Visible = jugador:GetAttribute("Rol") == "conductor"
         end
     elseif m.tipo == "resultado" then
         salir()
-        local c = m.componentes or {}
-        local function p(n: string): string
-            local x = c[n]
-            return if x then string.format("%d/%d", x.puntos, x.maximo) else "-"
-        end
-        lResultado.Text = Textos.f(Textos.conductor.finTurno, { calificacion = m.total, pesos = m.pesos })
-        lComponentes.Text = Textos.f(Textos.cabina.componentesTurno, {
-            p("paradas"),
-            p("puertas"),
-            p("puntualidad"),
-            p("velocidad"),
-            p("modos"),
-            p("seguridad"),
-            p("suavidad"),
-            p("eventos"),
-        })
-        resultado.Visible = true
-        menu.Visible = jugador:GetAttribute("Rol") == "conductor"
+        HUDConductor.mostrarResultado(resultado, m)
+        menuT.raiz.Visible = jugador:GetAttribute("Rol") == "conductor"
     elseif m.tipo == "radio" then
         local plantilla = Textos.radio[m.clave]
         if plantilla then
@@ -1037,17 +728,17 @@ end)
 local function revisarRol()
     local conductor = jugador:GetAttribute("Rol") == "conductor"
     if not conductor then
-        menu.Visible = false
-        selector.Visible = false
+        menuT.raiz.Visible = false
+        sel.raiz.Visible = false
         jugador:SetAttribute("MenuCapacitacion", nil)
         if enCabina then
             mandar({ tipo = "turno", accion = "terminar" })
         end
     elseif not enCabina and jugador:GetAttribute("ConductorTren") == nil then
-        ayudaMenu.Text = textoAyuda()
+        menuT.ayuda.Text = textoAyuda()
         local capacitacion = jugador:GetAttribute("MenuCapacitacion") == true
-        menu.Visible = not capacitacion
-        selector.Visible = capacitacion
+        menuT.raiz.Visible = not capacitacion
+        sel.raiz.Visible = capacitacion
     end
 end
 jugador:GetAttributeChangedSignal("Rol"):Connect(revisarRol)

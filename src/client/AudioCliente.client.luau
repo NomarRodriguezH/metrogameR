@@ -106,8 +106,13 @@ local function zona(raiz: BasePart)
     local p = raiz.Position
     local prof = -p.Y * mps
     local aBordo = EstadoCliente.aBordo ~= nil
-    filtro.FilterDescendantsInstances = { jugador.Character :: Instance, emisor }
+    -- Sin el tren: a bordo, el techo que cuenta es el del túnel o la estación.
+    local trenes = workspace:FindFirstChild("TrenesLocales")
+    filtro.FilterDescendantsInstances = if trenes
+        then { jugador.Character :: Instance, emisor, trenes }
+        else { jugador.Character :: Instance, emisor }
     local techo = workspace:Raycast(p, Vector3.new(0, 60, 0), filtro) ~= nil
+    EstadoCliente.cieloAbierto = not techo -- Fase 17: el HUD se compacta a bordo en superficie
     local enEstacion = false
     local escaleraCerca: BasePart? = nil
     local gente = 0
