@@ -2,6 +2,18 @@
 
 Lo mantiene el chat maestro. Última actualización: 2026-12-16.
 
+## Modo de trabajo
+
+Desde el 2026-12-16, por decisión del dueño, la nube trabaja en **modo autónomo**:
+
+- Toma las decisiones técnicas sin preguntar y las anota en `docs/decisiones.md` con su motivo.
+- Pasa a la siguiente fase en cuanto la anterior está completa y entregada (pruebas en verde,
+  evidencia, `ENTREGA-NN.md` y paquete).
+- Solo escala al dueño lo que no es técnico (cuentas, dinero, marca, revisión legal) y sigue con
+  lo demás.
+- Una tarea programada («Metro CDMX: continuar el plan de fases», cada hora) reactiva la sesión
+  tras el límite de uso.
+
 ## Fase en curso
 
 - **Fase 00 — Herramientas:** entregada (entrega 04). Espera la verificación en Studio y la CI.
