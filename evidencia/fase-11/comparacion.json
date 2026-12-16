@@ -1,0 +1,588 @@
+{
+ "LA": [
+  {
+   "bloque": "LA-01",
+   "s0": 0.0,
+   "s1": 500.0,
+   "fuentes": {
+    "osm": {
+     "edificios": 29,
+     "cobertura": 0.048,
+     "gigantes": 0,
+     "con_altura": 0.0,
+     "altura_mediana_m": 6.0,
+     "triangulos": 467,
+     "origen": {
+      "OpenStreetMap": 29,
+      "Microsoft ML Buildings": 0,
+      "Google Open Buildings": 0
+     }
+    },
+    "fusion": {
+     "edificios": 483,
+     "cobertura": 0.265,
+     "gigantes": 0,
+     "con_altura": 0.0,
+     "altura_mediana_m": 6.0,
+     "triangulos": 6846,
+     "origen": {
+      "OpenStreetMap": 29,
+      "Microsoft ML Buildings": 270,
+      "Google Open Buildings": 184
+     }
+    }
+   },
+   "recomendada": "fusion"
+  },
+  {
+   "bloque": "LA-02",
+   "s0": 500.0,
+   "s1": 1000.0,
+   "fuentes": {
+    "osm": {
+     "edificios": 18,
+     "cobertura": 0.026,
+     "gigantes": 0,
+     "con_altura": 0.889,
+     "altura_mediana_m": 6.0,
+     "triangulos": 282,
+     "origen": {
+      "OpenStreetMap": 18,
+      "Microsoft ML Buildings": 0,
+      "Google Open Buildings": 0
+     }
+    },
+    "fusion": {
+     "edificios": 561,
+     "cobertura": 0.35,
+     "gigantes": 0,
+     "con_altura": 0.029,
+     "altura_mediana_m": 6.0,
+     "triangulos": 7785,
+     "origen": {
+      "OpenStreetMap": 18,
+      "Microsoft ML Buildings": 315,
+      "Google Open Buildings": 228
+     }
+    }
+   },
+   "recomendada": "fusion"
+  },
+  {
+   "bloque": "LA-03",
+   "s0": 1000.0,
+   "s1": 1500.0,
+   "fuentes": {
+    "osm": {
+     "edificios": 20,
+     "cobertura": 0.029,
+     "gigantes": 0,
+     "con_altura": 0.0,
+     "altura_mediana_m": 6.0,
+     "triangulos": 470,
+     "origen": {
+      "OpenStreetMap": 20,
+      "Microsoft ML Buildings": 0,
+      "Google Open Buildings": 0
+     }
+    },
+    "fusion": {
+     "edificios": 329,
+     "cobertura": 0.332,
+     "gigantes": 3,
+     "con_altura": 0.0,
+     "altura_mediana_m": 6.0,
+     "triangulos": 5564,
+     "origen": {
+      "OpenStreetMap": 20,
+      "Microsoft ML Buildings": 166,
+      "Google Open Buildings": 143
+     }
+    }
+   },
+   "recomendada": "fusion"
+  },
+  {
+   "bloque": "LA-04",
+   "s0": 1500.0,
+   "s1": 2000.0,
+   "fuentes": {
+    "osm": {
+     "edificios": 27,
+     "cobertura": 0.049,
+     "gigantes": 0,
+     "con_altura": 0.0,
+     "altura_mediana_m": 9.0,
+     "triangulos": 291,
+     "origen": {
+      "OpenStreetMap": 27,
+      "Microsoft ML Buildings": 0,
+      "Google Open Buildings": 0
+     }
+    },
+    "fusion": {
+     "edificios": 409,
+     "cobertura": 0.399,
+     "gigantes": 7,
+     "con_altura": 0.0,
+     "altura_mediana_m": 6.0,
+     "triangulos": 6100,
+     "origen": {
+      "OpenStreetMap": 27,
+      "Microsoft ML Buildings": 170,
+      "Google Open Buildings": 212
+     }
+    }
+   },
+   "recomendada": "fusion"
+  },
+  {
+   "bloque": "LA-05",
+   "s0": 2000.0,
+   "s1": 2500.0,
+   "fuentes": {
+    "osm": {
+     "edificios": 57,
+     "cobertura": 0.17,
+     "gigantes": 4,
+     "con_altura": 0.193,
+     "altura_mediana_m": 9.0,
+     "triangulos": 1131,
+     "origen": {
+      "OpenStreetMap": 57,
+      "Microsoft ML Buildings": 0,
+      "Google Open Buildings": 0
+     }
+    },
+    "fusion": {
+     "edificios": 442,
+     "cobertura": 0.424,
+     "gigantes": 7,
+     "con_altura": 0.025,
+     "altura_mediana_m": 6.0,
+     "triangulos": 6805,
+     "origen": {
+      "OpenStreetMap": 57,
+      "Microsoft ML Buildings": 152,
+      "Google Open Buildings": 233
+     }
+    }
+   },
+   "recomendada": "fusion"
+  },
+  {
+   "bloque": "LA-06",
+   "s0": 2500.0,
+   "s1": 3000.0,
+   "fuentes": {
+    "osm": {
+     "edificios": 15,
+     "cobertura": 0.054,
+     "gigantes": 1,
+     "con_altura": 0.0,
+     "altura_mediana_m": 6.0,
+     "triangulos": 195,
+     "origen": {
+      "OpenStreetMap": 15,
+      "Microsoft ML Buildings": 0,
+      "Google Open Buildings": 0
+     }
+    },
+    "fusion": {
+     "edificios": 517,
+     "cobertura": 0.356,
+     "gigantes": 4,
+     "con_altura": 0.0,
+     "altura_mediana_m": 6.0,
+     "triangulos": 6625,
+     "origen": {
+      "OpenStreetMap": 15,
+      "Microsoft ML Buildings": 123,
+      "Google Open Buildings": 379
+     }
+    }
+   },
+   "recomendada": "fusion"
+  },
+  {
+   "bloque": "LA-07",
+   "s0": 3000.0,
+   "s1": 3500.0,
+   "fuentes": {
+    "osm": {
+     "edificios": 18,
+     "cobertura": 0.075,
+     "gigantes": 1,
+     "con_altura": 0.056,
+     "altura_mediana_m": 7.5,
+     "triangulos": 327,
+     "origen": {
+      "OpenStreetMap": 18,
+      "Microsoft ML Buildings": 0,
+      "Google Open Buildings": 0
+     }
+    },
+    "fusion": {
+     "edificios": 318,
+     "cobertura": 0.411,
+     "gigantes": 7,
+     "con_altura": 0.003,
+     "altura_mediana_m": 6.0,
+     "triangulos": 5049,
+     "origen": {
+      "OpenStreetMap": 18,
+      "Microsoft ML Buildings": 170,
+      "Google Open Buildings": 130
+     }
+    }
+   },
+   "recomendada": "fusion"
+  },
+  {
+   "bloque": "LA-08",
+   "s0": 3500.0,
+   "s1": 3661.9346706098086,
+   "fuentes": {
+    "osm": {
+     "edificios": 9,
+     "cobertura": 0.121,
+     "gigantes": 1,
+     "con_altura": 0.0,
+     "altura_mediana_m": 6.0,
+     "triangulos": 201,
+     "origen": {
+      "OpenStreetMap": 9,
+      "Microsoft ML Buildings": 0,
+      "Google Open Buildings": 0
+     }
+    },
+    "fusion": {
+     "edificios": 103,
+     "cobertura": 0.406,
+     "gigantes": 2,
+     "con_altura": 0.0,
+     "altura_mediana_m": 6.0,
+     "triangulos": 1678,
+     "origen": {
+      "OpenStreetMap": 9,
+      "Microsoft ML Buildings": 47,
+      "Google Open Buildings": 47
+     }
+    }
+   },
+   "recomendada": "fusion"
+  }
+ ],
+ "L9": [
+  {
+   "bloque": "L9-01",
+   "s0": 0.0,
+   "s1": 500.0,
+   "fuentes": {
+    "osm": {
+     "edificios": 220,
+     "cobertura": 0.252,
+     "gigantes": 3,
+     "con_altura": 0.0,
+     "altura_mediana_m": 6.0,
+     "triangulos": 2818,
+     "origen": {
+      "OpenStreetMap": 220,
+      "Microsoft ML Buildings": 0,
+      "Google Open Buildings": 0
+     }
+    },
+    "fusion": {
+     "edificios": 536,
+     "cobertura": 0.398,
+     "gigantes": 3,
+     "con_altura": 0.0,
+     "altura_mediana_m": 6.0,
+     "triangulos": 7286,
+     "origen": {
+      "OpenStreetMap": 220,
+      "Microsoft ML Buildings": 173,
+      "Google Open Buildings": 143
+     }
+    }
+   },
+   "recomendada": "fusion"
+  },
+  {
+   "bloque": "L9-02",
+   "s0": 500.0,
+   "s1": 1000.0,
+   "fuentes": {
+    "osm": {
+     "edificios": 512,
+     "cobertura": 0.394,
+     "gigantes": 1,
+     "con_altura": 0.0,
+     "altura_mediana_m": 6.0,
+     "triangulos": 5816,
+     "origen": {
+      "OpenStreetMap": 512,
+      "Microsoft ML Buildings": 0,
+      "Google Open Buildings": 0
+     }
+    },
+    "fusion": {
+     "edificios": 581,
+     "cobertura": 0.425,
+     "gigantes": 1,
+     "con_altura": 0.0,
+     "altura_mediana_m": 9.0,
+     "triangulos": 6650,
+     "origen": {
+      "OpenStreetMap": 512,
+      "Microsoft ML Buildings": 15,
+      "Google Open Buildings": 54
+     }
+    }
+   },
+   "recomendada": "osm"
+  },
+  {
+   "bloque": "L9-03",
+   "s0": 1000.0,
+   "s1": 1202.0352991909326,
+   "fuentes": {
+    "osm": {
+     "edificios": 308,
+     "cobertura": 0.507,
+     "gigantes": 0,
+     "con_altura": 0.0,
+     "altura_mediana_m": 6.0,
+     "triangulos": 3362,
+     "origen": {
+      "OpenStreetMap": 308,
+      "Microsoft ML Buildings": 0,
+      "Google Open Buildings": 0
+     }
+    },
+    "fusion": {
+     "edificios": 312,
+     "cobertura": 0.512,
+     "gigantes": 0,
+     "con_altura": 0.0,
+     "altura_mediana_m": 6.0,
+     "triangulos": 3402,
+     "origen": {
+      "OpenStreetMap": 308,
+      "Microsoft ML Buildings": 0,
+      "Google Open Buildings": 4
+     }
+    }
+   },
+   "recomendada": "osm"
+  }
+ ],
+ "JAM": [
+  {
+   "bloque": "JAM-01",
+   "s0": 0.0,
+   "s1": 211.27496727377732,
+   "fuentes": {
+    "osm": {
+     "edificios": 4,
+     "cobertura": 0.028,
+     "gigantes": 0,
+     "con_altura": 1.0,
+     "altura_mediana_m": 12.0,
+     "triangulos": 40,
+     "origen": {
+      "OpenStreetMap": 4,
+      "Microsoft ML Buildings": 0,
+      "Google Open Buildings": 0
+     }
+    },
+    "fusion": {
+     "edificios": 440,
+     "cobertura": 0.383,
+     "gigantes": 0,
+     "con_altura": 0.009,
+     "altura_mediana_m": 9.0,
+     "triangulos": 5495,
+     "origen": {
+      "OpenStreetMap": 4,
+      "Microsoft ML Buildings": 40,
+      "Google Open Buildings": 396
+     }
+    }
+   },
+   "recomendada": "fusion"
+  }
+ ],
+ "LB": [
+  {
+   "bloque": "LB-01",
+   "s0": 0.0,
+   "s1": 500.0,
+   "fuentes": {
+    "osm": {
+     "edificios": 15,
+     "cobertura": 0.011,
+     "gigantes": 0,
+     "con_altura": 0.0,
+     "altura_mediana_m": 6.0,
+     "triangulos": 165,
+     "origen": {
+      "OpenStreetMap": 15,
+      "Microsoft ML Buildings": 0,
+      "Google Open Buildings": 0
+     }
+    },
+    "fusion": {
+     "edificios": 345,
+     "cobertura": 0.342,
+     "gigantes": 0,
+     "con_altura": 0.0,
+     "altura_mediana_m": 6.0,
+     "triangulos": 6006,
+     "origen": {
+      "OpenStreetMap": 15,
+      "Microsoft ML Buildings": 269,
+      "Google Open Buildings": 61
+     }
+    }
+   },
+   "recomendada": "fusion"
+  },
+  {
+   "bloque": "LB-02",
+   "s0": 500.0,
+   "s1": 1000.0,
+   "fuentes": {
+    "osm": {
+     "edificios": 6,
+     "cobertura": 0.015,
+     "gigantes": 0,
+     "con_altura": 0.833,
+     "altura_mediana_m": 6.0,
+     "triangulos": 90,
+     "origen": {
+      "OpenStreetMap": 6,
+      "Microsoft ML Buildings": 0,
+      "Google Open Buildings": 0
+     }
+    },
+    "fusion": {
+     "edificios": 432,
+     "cobertura": 0.373,
+     "gigantes": 5,
+     "con_altura": 0.012,
+     "altura_mediana_m": 6.0,
+     "triangulos": 6891,
+     "origen": {
+      "OpenStreetMap": 6,
+      "Microsoft ML Buildings": 218,
+      "Google Open Buildings": 208
+     }
+    }
+   },
+   "recomendada": "fusion"
+  },
+  {
+   "bloque": "LB-03",
+   "s0": 1000.0,
+   "s1": 1500.0,
+   "fuentes": {
+    "osm": {
+     "edificios": 31,
+     "cobertura": 0.095,
+     "gigantes": 0,
+     "con_altura": 0.161,
+     "altura_mediana_m": 6.0,
+     "triangulos": 475,
+     "origen": {
+      "OpenStreetMap": 31,
+      "Microsoft ML Buildings": 0,
+      "Google Open Buildings": 0
+     }
+    },
+    "fusion": {
+     "edificios": 360,
+     "cobertura": 0.282,
+     "gigantes": 0,
+     "con_altura": 0.014,
+     "altura_mediana_m": 6.0,
+     "triangulos": 4752,
+     "origen": {
+      "OpenStreetMap": 31,
+      "Microsoft ML Buildings": 165,
+      "Google Open Buildings": 164
+     }
+    }
+   },
+   "recomendada": "fusion"
+  },
+  {
+   "bloque": "LB-04",
+   "s0": 1500.0,
+   "s1": 2000.0,
+   "fuentes": {
+    "osm": {
+     "edificios": 6,
+     "cobertura": 0.009,
+     "gigantes": 0,
+     "con_altura": 0.0,
+     "altura_mediana_m": 7.5,
+     "triangulos": 81,
+     "origen": {
+      "OpenStreetMap": 6,
+      "Microsoft ML Buildings": 0,
+      "Google Open Buildings": 0
+     }
+    },
+    "fusion": {
+     "edificios": 526,
+     "cobertura": 0.331,
+     "gigantes": 4,
+     "con_altura": 0.0,
+     "altura_mediana_m": 6.0,
+     "triangulos": 8314,
+     "origen": {
+      "OpenStreetMap": 6,
+      "Microsoft ML Buildings": 362,
+      "Google Open Buildings": 158
+     }
+    }
+   },
+   "recomendada": "fusion"
+  },
+  {
+   "bloque": "LB-05",
+   "s0": 2000.0,
+   "s1": 2389.7893860708373,
+   "fuentes": {
+    "osm": {
+     "edificios": 7,
+     "cobertura": 0.014,
+     "gigantes": 0,
+     "con_altura": 0.0,
+     "altura_mediana_m": 6.0,
+     "triangulos": 91,
+     "origen": {
+      "OpenStreetMap": 7,
+      "Microsoft ML Buildings": 0,
+      "Google Open Buildings": 0
+     }
+    },
+    "fusion": {
+     "edificios": 272,
+     "cobertura": 0.411,
+     "gigantes": 9,
+     "con_altura": 0.0,
+     "altura_mediana_m": 6.0,
+     "triangulos": 4691,
+     "origen": {
+      "OpenStreetMap": 7,
+      "Microsoft ML Buildings": 116,
+      "Google Open Buildings": 149
+     }
+    }
+   },
+   "recomendada": "fusion"
+  }
+ ]
+}
