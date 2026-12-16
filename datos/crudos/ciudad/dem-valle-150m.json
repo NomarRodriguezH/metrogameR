@@ -1,0 +1,18 @@
+{
+  "fuente": "Copernicus DEM GLO-30 (s3://copernicus-dem-30m), teselas N19 W100 y N19 W099",
+  "licencia": "© DLR e.V. 2010-2014 y © Airbus Defence and Space GmbH 2014-2018, provisto bajo COPERNICUS por la Unión Europea y la ESA; uso libre con atribución",
+  "descarga": "2026-12-16",
+  "caja": [
+    -99.8,
+    19.0,
+    -98.55,
+    19.8
+  ],
+  "paso_m": 150.0,
+  "ancho": 875,
+  "alto": 590,
+  "altura_minima_m": 1808.0,
+  "escala_m": 0.1,
+  "altura_maxima_m": 5408.13671875,
+  "nota": "fila 0 = norte; altura = minimo + valor × escala (superficie, incluye edificios y árboles)"
+}
