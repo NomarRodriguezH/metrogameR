@@ -15,9 +15,9 @@ manifiesto de cada corredor (`estadisticas.triangulos_referencias`). Renders con
 
 ## Equilibrio silueta / triángulos
 
-- **Palacio de los Deportes.** Con 8 segmentos la cúpula se lee como pirámide; con 16 × 4 se
-  lee como cúpula desde el andén de L9 (`fase11-l9-anden.png`) y cuesta 174 triángulos. Más
-  segmentos no cambian la silueta a esa distancia.
+- **Palacio de los Deportes.** Con 16 × 4 segmentos se lee como cúpula desde el andén de L9
+  (`fase11-l9-anden.png`) y cuesta 174 triángulos. No se probaron variantes con menos segmentos;
+  a esa distancia la silueta ocupa pocos píxeles y más segmentos no aportan.
 - **Mercado de Jamaica.** Lo reconocible es la serie de bóvedas; 6 segmentos por bóveda bastan.
   Las naves van a lo ancho del rectángulo mínimo del polígono.
 - **CETRAM.** Las columnas cada 10 m costaban 3 200 triángulos sin cambio visible desde la vía;
