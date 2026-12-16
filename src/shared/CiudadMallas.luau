@@ -62,16 +62,17 @@ function CiudadMallas.mallas(corredor: string): { Malla }
     assert(datos, "CiudadMallas: corredor desconocido " .. corredor)
     local lista: { Malla } = {}
     for i, m in datos.Mallas do
+        local v = m.v
         lista[i] = {
-            nombre = m[1],
-            bloque = m[2],
-            capa = m[3],
-            material = m[4],
-            color = colorHex(m[5]),
-            centro = Vector3.new(m[6], m[7], m[8]),
+            nombre = m.n,
+            bloque = m.b,
+            capa = m.c,
+            material = m.m,
+            color = colorHex(m.h),
+            centro = Vector3.new(v[1], v[2], v[3]),
             -- Una malla plana (calle) tiene alto 0: MeshPart necesita un mínimo positivo.
-            tamano = Vector3.new(math.max(m[9], 0.05), math.max(m[10], 0.05), math.max(m[11], 0.05)),
-            triangulos = m[12],
+            tamano = Vector3.new(math.max(v[4], 0.05), math.max(v[5], 0.05), math.max(v[6], 0.05)),
+            triangulos = v[7],
         }
     end
     cache[corredor] = lista

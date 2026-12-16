@@ -147,16 +147,17 @@ function IntegracionCiudad.aplicar(
         end
         local modelos: { [string]: Model } = {}
         for _, m in mallas do
-            local modelo = modelos[m.bloque]
+            local modelo: Model? = modelos[m.bloque]
             if not modelo then
-                modelo = Instance.new("Model")
-                modelo.Name = "Mallas_" .. m.bloque
+                local nuevo = Instance.new("Model")
+                nuevo.Name = "Mallas_" .. m.bloque
                 if corredor ~= "horizonte" then
-                    modelo.ModelStreamingMode = Enum.ModelStreamingMode.Atomic
+                    nuevo.ModelStreamingMode = Enum.ModelStreamingMode.Atomic
                 end
-                modelo:SetAttribute("Capa", m.capa)
-                modelo.Parent = contenedor
-                modelos[m.bloque] = modelo
+                nuevo:SetAttribute("Capa", m.capa)
+                nuevo.Parent = contenedor
+                modelos[m.bloque] = nuevo
+                modelo = nuevo
             end
             local p = partes[m.nombre]:Clone()
             preparar(p, m)

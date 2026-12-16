@@ -45,7 +45,8 @@ def mallas() -> None:
     L = ["--!strict",
          "-- GENERADO por tools/ciudad/datos_luau.py: no editar a mano.",
          f"-- Hash de los manifiestos: {_hash(rutas)}.",
-         "-- Mallas: { nombre, bloque, capa, material, color (hex), cx, cy, cz, sx, sy, sz, triangulos }",
+         "-- Mallas: { n = nombre, b = bloque, c = capa, m = material, h = color (hex),",
+         "--          v = { cx, cy, cz, sx, sy, sz, triangulos } }",
          "-- Centro y tamaño en studs del mundo (hipótesis A, F = 2). El nombre es el del objeto en el",
          "-- paquete .glb que importa la sesión de Studio.",
          "",
@@ -60,9 +61,9 @@ def mallas() -> None:
             for a in b["archivos"]:
                 bloque, resto = a["archivo"].split("/")
                 nombre = f"{bloque}__{resto.removesuffix('.obj')}"
-                vals = [texto(nombre), texto(bloque), texto(b["capa"]), texto(a["material"]), texto(a["color"]),
-                        *(n(v) for v in a["centro_studs"]), *(n(v) for v in a["tamano_studs"]), str(a["triangulos"])]
-                L.append("                { " + ", ".join(vals) + " },")
+                v = [*(n(x) for x in a["centro_studs"]), *(n(x) for x in a["tamano_studs"]), str(a["triangulos"])]
+                L.append(f"                {{ n = {texto(nombre)}, b = {texto(bloque)}, c = {texto(b['capa'])}, "
+                         f"m = {texto(a['material'])}, h = {texto(a['color'])}, v = {{ {', '.join(v)} }} }},")
         L.append("            },")
         L.append("        },")
     L += ["    },", "}", ""]
