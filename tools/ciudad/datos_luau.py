@@ -114,6 +114,18 @@ def carriles() -> None:
             L.append("            { " + ", ".join(n(v) for v in (*a, *b)) + " },")
         L.append("        },")
         L.append("    },")
+    # Medidas de los vehículos y la persona (OBJ en studs, X hacia adelante, origen en el eje
+    # trasero): largo, alto, ancho y centro de la caja respecto al origen.
+    L.append("    Vehiculos = {")
+    for f in sorted((ASSETS / "vehiculos").glob("*.obj")):
+        vs = [list(map(float, x.split()[1:4])) for x in f.read_text().splitlines() if x.startswith("v ")]
+        mn = [min(v[i] for v in vs) for i in range(3)]
+        mx = [max(v[i] for v in vs) for i in range(3)]
+        tam = [mx[i] - mn[i] for i in range(3)]
+        cen = [(mx[i] + mn[i]) / 2 for i in range(3)]
+        L.append(f"        {f.stem} = {{ largo = {n(tam[0])}, alto = {n(tam[1])}, ancho = {n(tam[2])}, "
+                 f"cx = {n(cen[0])}, cy = {n(cen[1])}, cz = {n(cen[2])} }},")
+    L.append("    },")
     L += ["}", ""]
     CARRILES.write_text("\n".join(L), encoding="utf-8")
 

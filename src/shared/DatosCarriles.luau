@@ -9435,4 +9435,14 @@ return {
             { 10186.45, 0, 3055.2, 10718.29, 0, 3399.04 },
         },
     },
+    Vehiculos = {
+        autobus = { largo = 42.86, alto = 10.83, ancho = 9.07, cx = 10.71, cy = 5.66, cz = 0 },
+        carga = { largo = 30.04, alto = 11.19, ancho = 8.71, cx = 11.45, cy = 5.83, cz = 0 },
+        compacto = { largo = 13.93, alto = 5.02, ancho = 6.21, cx = 4.29, cy = 2.67, cz = 0 },
+        microbus = { largo = 26.86, alto = 9.09, ancho = 8, cx = 7.68, cy = 4.74, cz = 0 },
+        moto = { largo = 7.14, alto = 5.71, ancho = 1.43, cx = 2.5, cy = 2.86, cz = 0 },
+        persona = { largo = 1.29, alto = 6.14, ancho = 0.86, cx = 0, cy = 3.07, cz = 0 },
+        sedan = { largo = 16.43, alto = 5.02, ancho = 6.21, cx = 5.54, cy = 2.67, cz = 0 },
+        taxi = { largo = 16.5, alto = 5.02, ancho = 6.21, cx = 5.54, cy = 2.67, cz = 0 },
+    },
 }
