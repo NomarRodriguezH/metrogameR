@@ -53,16 +53,19 @@ Desde el 2026-12-16, por decisión del dueño, la nube trabaja en **modo autóno
   Espera la verificación en Studio (recorrido, tren de paso, capturas al poniente con calidad 1, 5 y
   10 a las 13:00 y 20:00, comparación con foto) y la opinión del dueño (¿se reconoce como elevada de
   la Línea 4? ¿convence el horizonte?).
+- **Fase 14 — Arquetipo Auditorio Línea 7:** entregada (entrega 19). Espera la verificación en
+  Studio (recorrido calle → andén grabado y cronometrado, tren de paso, capturas comparadas con
+  prensa y Commons) y la opinión del dueño (¿se reconoce como estación profunda de la Línea 7?).
 
 ## Siguiente
 
-**Fase 14 — Arquetipo Auditorio Línea 7.** Arranca en modo autónomo.
+**Fase 15 — Corredor B en Ecatepec.** Arranca en modo autónomo.
 
 ## Esperando al dueño
 
 | # | Qué | Desde |
 |---|---|---|
-| 1 | Integrar `entrega-18.bundle` (trae 04 a 17) y hacer las verificaciones en Studio de las Fases 00, 02 a 13 y 09B (la 12 y la 13 incluyen importar la ciudad) | 2026-12-16 |
+| 1 | Integrar `entrega-19.bundle` (trae 04 a 18) y hacer las verificaciones en Studio de las Fases 00, 02 a 14 y 09B (la 12 y la 13 incluyen importar la ciudad) | 2026-12-16 |
 | 2 | Elegir dónde guardar el repositorio sin GitHub desde la nube (GitLab con espejo o artifact privado) | 2026-12-15 |
 | 3 | Sensación de conducción del FM-86 (tras probar un turno) | 2026-12-15 |
 | 4 | Opinión sobre la ciudad: fuente por zona, si «se siente CDMX» y si se reconoce el tramo (renders de `evidencia/fase-11/` y `evidencia/fase-12/`) | 2026-12-16 |
@@ -94,6 +97,7 @@ Vacía.
 | 16 | 2026-12-16 | más `fase/11-pipeline-ciudad` | Enviada: Fase 11 (más `ciudad-assets-16.tar.gz`) |
 | 17 | 2026-12-16 | más `fase/12-ciudad-la` | Enviada: Fase 12 (más `ciudad-assets-17.tar.gz`) |
 | 18 | 2026-12-16 | más `fase/13-jamaica-l4` | Enviada: Fase 13 (más `ciudad-assets-18.tar.gz`) |
+| 19 | 2026-12-16 | más `fase/14-auditorio-l7` | Enviada: Fase 14 |
 
 Última vuelta recibida: ninguna.
 

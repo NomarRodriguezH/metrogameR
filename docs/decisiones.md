@@ -517,3 +517,21 @@ Formato: fecha · decisión · motivo · fuente.
   35 m y los preajustes de `Atmosphere`: con esos valores la silueta ya se reconoce, así que no se
   movieron (no se probaron otros). La comparación con foto con licencia queda para Studio (Commons
   no está en la red de la nube) y es la que decide si se ajustan.
+- 2026-12-16 · **Fase 14 · La familia profunda arma sus propios accesos:** `GeneradorAndenes` no pone
+  el lucernario, las escaleras a la calle ni las luminarias genéricas cuando la familia es
+  `siete_profunda` (atributo `AccesoPropio`); la familia construye la nave (plafón a 7 m sobre el
+  riel con hueco sobre las escaleras), el vestíbulo profundo a 8.5 m sobre el riel y el acceso de
+  ~100 m hasta Reforma. La profundidad y los tramos de escalera son los reales (fase-14 §3.3); la
+  base da −25 m por tipo de construcción (la ficha dice 28-30 m): rotulado como provisional.
+- 2026-12-16 · **Muro central con ventanas** de 0.3 m entre las vías (entreeje 3.6 m, carros de 2.9 m:
+  quedan 0.2 m por lado). Ventanas entre 1.8 y 3.4 m sobre el riel (a la altura de los ojos desde
+  el andén), con montantes cada 4 m.
+- 2026-12-16 · **Luz de Auditorio:** solo las luminarias del andén llevan `PointLight` con sombras;
+  vestíbulo, pasillos y tramos van con tiras de material Neon (fase-14 §3.6).
+- 2026-12-16 · **Arte de Auditorio como paneles de motivo** (bandas de color, sin texto ni copia de las
+  obras) y vitrales como vidrio de color con pictogramas propios (colibrí, mazorca, nopal, ajolote).
+- 2026-12-16 · **Tren de paso generalizado** (`TrenPaso.ESCENAS`): L4 en Jamaica (6 carros, frentes
+  cian) y L7 en Auditorio (9 carros, caja naranja); origen por escena en
+  `EstadoServicio.TrenPasoOrigen_<clave>`.
+- 2026-12-16 · **Velocidad de la escalera eléctrica** en `Config.VelocidadEscaleraElectricaStuds`
+  (2 studs/s = 0.56 m/s); antes fija en 0.75 m/s en `Modulos`. Afecta también a Pantitlán L9 y Jamaica.
