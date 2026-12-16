@@ -111,22 +111,16 @@ function Audio.reproducir(clave: string, contexto: Contexto?): Sound?
 end
 
 -- Voz de un anuncio (texto de la sección 11.4 o de llegada).
-function Audio.voz(texto: string)
+-- Una frase con archivo de respaldo (Ids.Voz). Devuelve el Sound o nil si no hay archivo subido.
+local function vozArchivo(texto: string): Sound?
+    local clave = Ids.Voz[texto]
+    return if clave then Audio.reproducir(clave) else nil
+end
+
+-- Una frase con la voz del motor: AudioTextToSpeech conectado a la salida con un Wire. Devuelve la
+-- instancia ya cargada o nil si el motor no pudo (sin servicio, sin voz, texto rechazado).
+local function vozMotor(texto: string): Instance?
     local cfg = Config.v.VozAnuncios
-    if cfg.modo == "archivos" then
-        local clave = Ids.Voz[texto]
-        local s = clave and Audio.reproducir(clave)
-        if s then
-            hablando += 1
-            ducking()
-            s.Ended:Connect(function()
-                hablando -= 1
-                ducking()
-            end)
-        end
-        return
-    end
-    -- Motor: AudioTextToSpeech conectado a la salida del dispositivo con un Wire.
     local tts = Instance.new("AudioTextToSpeech")
     tts.Text = texto
     tts.VoiceId = cfg.voz
@@ -139,23 +133,63 @@ function Audio.voz(texto: string)
     salida.Parent = tts
     cable.Parent = tts
     tts.Parent = SoundService
-    task.spawn(function()
-        local ok = pcall(function()
-            tts:LoadAsync()
-        end)
-        if not ok then
-            tts:Destroy()
-            return
+    local ok = pcall(function()
+        tts:LoadAsync()
+    end)
+    if not ok then
+        tts:Destroy()
+        return nil
+    end
+    tts.Ended:Connect(function()
+        tts:Destroy()
+    end)
+    tts:Play()
+    return tts
+end
+
+-- Cola de anuncios: una frase a la vez, en orden; las repetidas seguidas se descartan.
+local cola: { string } = {}
+local atendiendo = false
+local function atender()
+    atendiendo = true
+    while #cola > 0 do
+        local texto = table.remove(cola, 1) :: string
+        local sonido: Instance? = nil
+        if Config.v.VozAnuncios.modo == "motor" then
+            sonido = vozMotor(texto)
         end
-        hablando += 1
-        ducking()
-        tts.Ended:Connect(function()
+        if not sonido then
+            sonido = vozArchivo(texto) -- modo «archivos» o respaldo si el motor falló
+        end
+        if sonido then
+            hablando += 1
+            ducking()
+            local limite = os.clock() + 15
+            while sonido.Parent ~= nil and os.clock() < limite do
+                task.wait(0.1)
+            end
+            if sonido.Parent ~= nil then
+                sonido:Destroy()
+            end
             hablando -= 1
             ducking()
-            tts:Destroy()
-        end)
-        tts:Play()
-    end)
+            task.wait(0.25)
+        end
+    end
+    atendiendo = false
+end
+
+function Audio.voz(texto: string)
+    if cola[#cola] == texto then
+        return
+    end
+    table.insert(cola, texto)
+    if #cola > 3 then
+        table.remove(cola, 1) -- anuncios viejos ya no sirven
+    end
+    if not atendiendo then
+        task.spawn(atender)
+    end
 end
 
 function Audio.hablando(): boolean
