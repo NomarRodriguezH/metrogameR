@@ -637,6 +637,10 @@ llegar a la Fase 16, se compara.
 
 **Estado:** resuelto. La elección de voz la decide el dueño en la Fase 16.
 
+**Fase 16 (2026-12-16).** Roblox sí ofrece voz en el motor (`AudioTextToSpeech`). Se usa por
+defecto, con respaldo de archivos generados con espeak-ng (licencia abierta). Ver
+`docs/decisiones.md`.
+
 ### H-38 · Textos nuevos que piden las resoluciones
 
 | Clave | Texto |

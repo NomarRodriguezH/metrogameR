@@ -552,3 +552,41 @@ Formato: fecha · decisión · motivo · fuente.
   PROVISIONAL) y la ciudad de mallas del corredor LB; se llega con «Ir a corredor Línea B ·
   Ecatepec». Los trenes de paso de la Línea B (opcionales, §1.1) no se hicieron: el tren de paso
   actual para en una sola estación; quedan para cuando el corredor tenga juego.
+- 2026-12-16 · **Fase 16 · Voz de los anuncios en el motor por defecto (H-37):** Roblox ofrece voz
+  sintetizada en el motor, `AudioTextToSpeech` (propiedades `Text`, `VoiceId`, `Speed`, `Pitch`;
+  `LoadAsync` y `Play`), que suena por un `Wire` hacia `AudioDeviceOutput` (volcado de la API en
+  https://github.com/MaximumADHD/Roblox-Client-Tracker, `API-Dump.json`). Comparación: el motor no
+  gasta subidas ni cuota, dice cualquier frase (anuncios nuevos sin regenerar archivos) y su voz es
+  neuronal; los archivos funcionan sin depender del servicio. Se usa el motor
+  (`Config.VozAnuncios.modo = "motor"`, voz `"102"`) y, si `LoadAsync` falla, la misma frase sale
+  del archivo de respaldo. La voz de respaldo se genera con **espeak-ng 1.51 (es-419)**: Piper no
+  se pudo descargar (Hugging Face no está en la red de la nube) y MBROLA tiene licencia no
+  comercial. Los `VoiceId` en español (101 masculina, 102 femenina) salen del tutorial de Roblox y
+  se confirman en Studio; create.roblox.com no está en la red de la nube. La elección final de voz
+  es del dueño (fase-16 §9).
+- 2026-12-16 · **Efectos por síntesis propia** (`tools/audio/sintetizar.py`, numpy y `wave`): 37
+  efectos, CC0 como obra del proyecto; ninguna grabación. La tracción sigue la ficha
+  (`conduccion-y-capacitacion.md` §9): FM-86 chopper de 438 Hz; FE-07 VVVF con escalones de
+  portadora al arrancar; neumático clásico de tono fijo; MP-82 con progresiones; SACEM pitido de 1 s
+  y tono continuo en FU; arillo con dos tonos alternos. Avisos de cierre por modelo según
+  `datos/trenes/*.json` → `sonidos.aviso_puertas`: FM-86 tono monofónico, FE-07 aviso digital
+  genérico (la ficha no lo describe), neumático con campana. Ninguno copia el aviso real.
+- 2026-12-16 · **Modelo en el sonido:** los trenes de servicio no mandan su modelo al cliente (el
+  paquete de trenes no cambia), así que en la Línea A suenan a FM-86; el tren que conduce el jugador
+  usa el modelo de su cabina (FE-07 con su VVVF y aviso digital).
+- 2026-12-16 · **WAV en hojas para la subida:** los 69 sonidos se juntan en 4 archivos
+  (`tools/audio/hojas.py`, ≤ 100 s cada uno, medio segundo de silencio entre sonidos) y el cliente
+  toca cada uno con `Sound.PlaybackRegion`/`LoopRegion` y `PlaybackRegionsEnabled` (existen en el
+  volcado de la API). Motivo: la subida de audio tiene cuota mensual por cuenta y 69 archivos la
+  agotarían. Se queda WAV mono de 16 bits a 44.1 kHz porque la nube no tiene codificador OGG/MP3;
+  si Studio rechazara WAV, se convierte la hoja a OGG en Windows (Audacity) sin cambiar las
+  regiones. Las dos hojas de voz solo hacen falta con `VozAnuncios.modo = "archivos"`.
+- 2026-12-16 · **Mezcla (MezclaAudio, puro):** grupos con prioridad voz 4 > efectos 3 > tren 2 >
+  ambiente 1; con 24 sonidos (`MaxSonidosSimultaneos`) se corta el más viejo de menor prioridad y
+  un ambiente nunca corta una voz. El caso peor de bucles a la vez es 8 (ambiente, murmullo,
+  lluvia, escalera, tres capas de rodadura y tracción) y 16 durante un fundido, por debajo del tope.
+  Ducking: ambiente a 0.35 y tren a 0.6 (`Config`) mientras habla la voz. Anuncios en cola, uno a la vez.
+- 2026-12-16 · **Zonas de ambiente sin volúmenes nuevos:** el cliente decide la zona con lo que ya
+  hay (a bordo; profundidad por la altura del jugador respecto a la calle; techo por un rayo hacia
+  arriba; estación por partes cercanas llamadas Anden/Vestibulo) y funde en 2 s el volumen
+  de cada sonido (`Config.FundidoAudioSegundos`). Ningún mensaje nuevo entre cliente y servidor.

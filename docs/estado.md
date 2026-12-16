@@ -59,20 +59,24 @@ Desde el 2026-12-16, por decisión del dueño, la nube trabaja en **modo autóno
 - **Fase 15 — Corredor B en Ecatepec:** entregada (entrega 20, con `ciudad-assets-20.tar.gz`).
   Espera la importación de los paquetes (ahora con LB) y el recorrido con cámara libre en Studio,
   y la decisión del dueño sobre la fuente ganadora en la periferia (recomendada: fusión).
+- **Fase 16 — Audio:** entregada (entrega 21, con `audio-21.tar.gz`). Espera la subida de las
+  hojas de audio y el recorrido con sonido en Studio, y dos decisiones del dueño: la voz (motor
+  `102` recomendada) y el camino de subida (recomendado: la sesión de Studio sube 2 hojas).
 
 ## Siguiente
 
-**Fase 16 — Audio.** Arranca en modo autónomo.
+**Fase 17 — HUD final.** Arranca en modo autónomo.
 
 ## Esperando al dueño
 
 | # | Qué | Desde |
 |---|---|---|
-| 1 | Integrar `entrega-20.bundle` (trae 04 a 19) y hacer las verificaciones en Studio de las Fases 00, 02 a 15 y 09B (la 12, 13 y 15 incluyen importar la ciudad con `ciudad-assets-20.tar.gz`) | 2026-12-16 |
+| 1 | Integrar `entrega-21.bundle` (trae 04 a 20) y hacer las verificaciones en Studio de las Fases 00, 02 a 16 y 09B (la 12, 13 y 15 incluyen importar la ciudad con `ciudad-assets-20.tar.gz`; la 16, subir las hojas de `audio-21.tar.gz`) | 2026-12-16 |
 | 2 | Elegir dónde guardar el repositorio sin GitHub desde la nube (GitLab con espejo o artifact privado) | 2026-12-15 |
 | 3 | Sensación de conducción del FM-86 (tras probar un turno) | 2026-12-15 |
 | 4 | Opinión sobre la ciudad: fuente por zona (también la periferia de la Fase 15), si «se siente CDMX» y si se reconoce el tramo (renders de `evidencia/fase-11/` y `evidencia/fase-12/`) | 2026-12-16 |
 | 5 | INCADE (si se busca colaboración y cuándo) y registros nominales (requiere revisión legal) | 2026-12-15 |
+| 6 | Fase 16: elegir la voz de los anuncios (recomendada la voz del motor `102`, tras oírla en Studio) y el camino de subida del audio (recomendado: la sesión de Studio sube las 2 hojas de efectos) | 2026-12-16 |
 
 ## Cola de verificación en Studio
 
@@ -102,6 +106,7 @@ Vacía.
 | 18 | 2026-12-16 | más `fase/13-jamaica-l4` | Enviada: Fase 13 (más `ciudad-assets-18.tar.gz`) |
 | 19 | 2026-12-16 | más `fase/14-auditorio-l7` | Enviada: Fase 14 |
 | 20 | 2026-12-16 | más `fase/15-corredor-b` | Enviada: Fase 15 (más `ciudad-assets-20.tar.gz`) |
+| 21 | 2026-12-16 | más `fase/16-audio` | Enviada: Fase 16 (más `audio-21.tar.gz`) |
 
 Última vuelta recibida: ninguna.
 

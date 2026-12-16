@@ -108,7 +108,7 @@ function MezclaAudio.ducking(grupo: string, hablando: boolean): number
     if grupo == "ambiente" then
         return Config.v.DuckingAmbienteVoz
     elseif grupo == "tren" then
-        return 0.6
+        return Config.v.DuckingTrenVoz
     end
     return 1
 end

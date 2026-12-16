@@ -15,6 +15,10 @@ Registro por fuente de lo que entra al juego o a la base de datos.
 | INEGI | Términos de libre uso de INEGI | No se usa: su servidor no responde desde la nube | — |
 | Copernicus DEM GLO-30 | Licencia Copernicus (uso libre con atribución) | **En uso desde la Fase 11:** relieve de cerros, sierras y volcanes (H-47) y horizonte | **Sí:** «Contiene datos de Copernicus DEM: © DLR e.V. 2010-2014 y © Airbus Defence and Space GmbH 2014-2018, provisto bajo COPERNICUS por la Unión Europea y la ESA» |
 | ProfileStore (loleris, MAD STUDIO) 1.0.3 | Apache 2.0 | Guardado del jugador (Fase 07), `Paquetes/ProfileStore.luau` | No en el juego; se conserva la licencia en `licencias/ProfileStore-LICENSE` |
+| Audio de efectos y ambientes (`tools/audio/sintetizar.py`) | CC0 (obra del proyecto) | **Fase 16:** 37 efectos y ambientes sintetizados con numpy; ninguna grabación, ninguna voz ni tono oficial del STC (`assets/audio/catalogo.json` lista fuente, licencia y sha256 de cada uno) | No |
+| espeak-ng 1.51 (voz es-419) | GPL-3.0 el programa; el audio que genera no queda bajo GPL | **Fase 16:** voz de respaldo de los anuncios (32 frases), solo si falla o se desactiva la voz del motor | No (se menciona en créditos por cortesía) |
+| Roblox `AudioTextToSpeech` | Términos de Roblox | **Fase 16:** voz de los anuncios dentro del juego | No |
+| MBROLA | No comercial | No se usa | — |
 | AWS Terrain Tiles (Mapzen/Joerd; SRTM y otras fuentes abiertas) | Abiertas con atribución | No se usa: se eligió Copernicus DEM (mejor resolución) | — |
 
 ## Textos de créditos para la Fase 17
@@ -30,3 +34,8 @@ Para la pantalla de créditos (mapa y ciudad):
 
 Las mallas de ciudad son una obra derivada de bases ODbL: si se distribuyen fuera del juego, se
 distribuyen bajo ODbL.
+
+Para la pantalla de créditos (audio):
+
+> Sonidos sintetizados por el proyecto. Voz de anuncios: síntesis de voz de Roblox (respaldo:
+> espeak-ng). Ningún sonido ni voz proviene del Sistema de Transporte Colectivo.

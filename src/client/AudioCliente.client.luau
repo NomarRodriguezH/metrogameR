@@ -24,7 +24,7 @@ local red = Red.obtener(ReplicatedStorage)
 local eventoJuego = red:WaitForChild("EventoJuego") :: RemoteEvent
 local mps = Config.v.MetrosPorStud
 local KMH = 3.6 * mps -- studs/s → km/h
-local FUNDIDO = TweenInfo.new(2, Enum.EasingStyle.Sine)
+local FUNDIDO = TweenInfo.new(Config.v.FundidoAudioSegundos, Enum.EasingStyle.Sine)
 
 -- ===== Voz =====
 local textosEvento = {
@@ -111,7 +111,7 @@ local function zona(raiz: BasePart)
     local enEstacion = false
     local escaleraCerca: BasePart? = nil
     local gente = 0
-    for _, parte in workspace:GetPartBoundsInRadius(p, 60) do
+    for _, parte in workspace:GetPartBoundsInRadius(p, Config.v.RadioZonaAudioStuds) do
         if parte.Name == "Anden" or parte.Name == "Vestibulo" then
             enEstacion = true
         elseif parte.Name == "EscaleraElectrica" and not escaleraCerca then
@@ -185,10 +185,12 @@ local function sonidosTren(id: number, tren: any, cerca: boolean, aBordo: boolea
         end
     end
     -- Frenado al llegar: desacelerando por debajo de 30 km/h.
-    local frena = math.abs(tren.v) < math.abs(previo.v) - 0.02 and kmh < 30 and kmh > 3
+    local frena = math.abs(tren.v) < math.abs(previo.v) - 0.02
+        and kmh < Config.v.VelocidadAvisoLlegadaKmh
+        and kmh > 3
     if (aBordo or cerca) and frena and not previo.frenando then
         Audio.reproducir(s.frenado, { padre = if aBordo then nil else emisor :: Instance? })
-        if cerca and not aBordo and os.clock() - ultimoLlegando > 30 then
+        if cerca and not aBordo and os.clock() - ultimoLlegando > Config.v.EsperaAvisoLlegadaSegundos then
             ultimoLlegando = os.clock()
             Audio.voz(Textos.anden.trenLlegando)
         end
@@ -207,7 +209,7 @@ local function sonidosTren(id: number, tren: any, cerca: boolean, aBordo: boolea
             and not PaqueteTrenes.bit(antes, PaqueteTrenes.CERRANDO)
         then
             Audio.reproducir(s.avisoCierre, { padre = if aBordo then nil else emisor :: Instance? })
-            task.delay(1.2, function()
+            task.delay(Config.v.RetrasoCierrePuertasSegundos, function()
                 Audio.reproducir("puertas_cerrar", { padre = if aBordo then nil else emisor :: Instance? })
             end)
         end
@@ -256,7 +258,7 @@ RunService.Heartbeat:Connect(function(dt: number)
     end
     local aBordo = EstadoCliente.aBordo
     for id, tren in EstadoCliente.trenes do
-        local cerca = id == mejorId and mejor < 300 and aBordo == nil
+        local cerca = id == mejorId and mejor < Config.v.DistanciaAudioTrenStuds and aBordo == nil
         if cerca then
             local marcos = EstadoCliente.marcos[id]
             emisor.CFrame = marcos[math.ceil(#marcos / 2)]
