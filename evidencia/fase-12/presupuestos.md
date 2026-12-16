@@ -61,6 +61,22 @@ Total: 88 063 triángulos en 217 piezas. Bloque más denso: **LA-06-cercana** (2
 
 Total: 41 650 triángulos en 112 piezas. Bloque más denso: **L9-01-cercana** (14 883 triángulos  25% del presupuesto).
 
+## JAM
+
+| Bloque | Capa | Triángulos | Piezas | Malla mayor | Dentro |
+|---|---|---:|---:|---:|---|
+| JAM-01-cercana | cercana | 20 070 | 17 | 7 340 | sí |
+| JAM-01-media | media | 1 060 | 4 | 310 | sí |
+| JAM-02-cercana | cercana | 20 375 | 32 | 6 710 | sí |
+| JAM-02-media | media | 810 | 4 | 240 | sí |
+| JAM-03-cercana | cercana | 11 534 | 18 | 3 696 | sí |
+| JAM-03-media | media | 890 | 4 | 270 | sí |
+| JAM-06-cercana | cercana | 180 | 1 | 180 | sí |
+| JAM-07-cercana | cercana | 50 | 2 | 40 | sí |
+| JAM-08-cercana | cercana | 50 | 2 | 40 | sí |
+
+Total: 55 019 triángulos en 84 piezas. Bloque más denso: **JAM-02-cercana** (20 375 triángulos  34% del presupuesto).
+
 ## horizonte
 
 | Bloque | Capa | Triángulos | Piezas | Malla mayor | Dentro |
@@ -118,4 +134,5 @@ Total: 136 852 triángulos en 97 piezas. Bloque más denso: **H00-01** (7 440 tr
 |---|---:|---:|---:|---|
 | LA | 27 | 88 063 | 217 | LA-06-cercana (26 839) |
 | L9 | 15 | 41 650 | 112 | L9-01-cercana (14 883) |
+| JAM | 9 | 55 019 | 84 | JAM-02-cercana (20 375) |
 | horizonte | 44 | 136 852 | 97 | H00-01 (7 440) |

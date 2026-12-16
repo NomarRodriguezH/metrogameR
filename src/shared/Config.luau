@@ -1495,6 +1495,16 @@ local definiciones: { Definicion } = {
         estado = "propuesto",
     },
     {
+        nombre = "GenerarEscena13",
+        grupo = "Pruebas",
+        valor = true,
+        unidad = "bool",
+        rango = nil,
+        proposito = "Genera la escena de Jamaica Línea 4 (Fase 13) en su lugar del mapa, con el tren de paso",
+        nota = "Fase 13; se llega con el menú de pruebas",
+        estado = "propuesto",
+    },
+    {
         nombre = "GenerarEscena03",
         grupo = "Pruebas",
         valor = true,

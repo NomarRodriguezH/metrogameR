@@ -88,6 +88,8 @@ local ACCIONES_PRUEBAS = {
     alternarMarchaSeguridad = true, -- Fase 09
     activarLluvia = true, -- Fase 10
     activarObjeto = true, -- Fase 10
+    irJamaica = true, -- Fase 13
+    volverPantitlan = true, -- Fase 13
 }
 Red.registrar("pruebas", function(d)
     if not ACCIONES_PRUEBAS[d.accion] then

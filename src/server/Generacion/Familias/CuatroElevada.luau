@@ -28,6 +28,12 @@ function CuatroElevada.generar(ctx: Modulos.Ctx)
         Modulos.mobiliario(ctx, lat + (if lat > 0 then 1.0 else -1.0))
     end
     Modulos.columnas(ctx, ctx.andenes, alto)
+    -- Andenes laterales: provisional de familia (sin foto directa del andén de Jamaica, H-03).
+    for _, p in ctx.bloque:GetChildren() do
+        if p.Name == "Anden" and p:IsA("BasePart") then
+            Modulos.rotuloProvisional(ctx, p, "tipo_anden")
+        end
+    end
 
     -- Paneles bajos naranja en el borde exterior de cada andén y la banda cian encima.
     local naranja = Modulos.color(ctx, "panel", "#D96C1E")
@@ -63,20 +69,28 @@ function CuatroElevada.generar(ctx: Modulos.Ctx)
         local paso = (ctx.L + 4) / CuatroElevada.FRANJAS
         for i = 1, CuatroElevada.FRANJAS do
             local a = -(ctx.L + 4) / 2 + paso * (i - 0.5)
-            ctx.caja("Lucernario", a, lat, ctx.piso + alto + 0.32, Vector3.new(m(ancho - 1), m(0.06), m(paso * 0.55)), {
-                color = claro,
-                material = Enum.Material.Glass,
-                transparencia = 0.45,
-                colision = false,
-            })
+            ctx.caja(
+                "Lucernario",
+                a,
+                lat,
+                ctx.piso + alto + 0.32,
+                Vector3.new(m(ancho - 1), m(0.06), m(paso * 0.55)),
+                {
+                    color = claro,
+                    material = Enum.Material.Glass,
+                    transparencia = 0.45,
+                    colision = false,
+                }
+            )
         end
         -- Luminarias fluorescentes bajo la cubierta.
         local x = -ctx.L / 2 + 8
         while x <= ctx.L / 2 - 8 do
-            local luz = ctx.caja("Luminaria", x, lat, ctx.piso + alto - 0.1, Vector3.new(m(0.15), m(0.05), m(2.4)), {
-                color = Color3.fromRGB(120, 120, 118),
-                colision = false,
-            })
+            local luz =
+                ctx.caja("Luminaria", x, lat, ctx.piso + alto - 0.1, Vector3.new(m(0.15), m(0.05), m(2.4)), {
+                    color = Color3.fromRGB(120, 120, 118),
+                    colision = false,
+                })
             local foco = Instance.new("PointLight")
             foco.Range = 14
             foco.Brightness = 1
@@ -137,11 +151,22 @@ function CuatroElevada.generar(ctx: Modulos.Ctx)
             color = color,
             colision = false,
         })
-        Modulos.texto(panel, Textos.f(Textos.anden.correspondencia, { linea = "9" }), color, Color3.fromRGB(20, 20, 20))
-        Cajas.caja(ctx.bloque, "FranjaCorrespondencia", cf * CFrame.new(0, -m(0.7), 0), Vector3.new(m(1), m(0.25), m(0.08)), {
-            color = Color3.fromHex(DatosRed.Lineas["9"].color_hex),
-            colision = false,
-        })
+        Modulos.texto(
+            panel,
+            Textos.f(Textos.anden.correspondencia, { linea = "9" }),
+            color,
+            Color3.fromRGB(20, 20, 20)
+        )
+        Cajas.caja(
+            ctx.bloque,
+            "FranjaCorrespondencia",
+            cf * CFrame.new(0, -m(0.7), 0),
+            Vector3.new(m(1), m(0.25), m(0.08)),
+            {
+                color = Color3.fromHex(DatosRed.Lineas["9"].color_hex),
+                colision = false,
+            }
+        )
     end
 
     -- Vista híbrida: por encima de los paneles bajos, a ambos lados y hasta el horizonte.

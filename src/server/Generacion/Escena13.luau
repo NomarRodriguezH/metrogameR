@@ -12,6 +12,7 @@ local Compartido = ReplicatedStorage.Compartido
 local Config = require(Compartido.Config)
 local Escala = require(Compartido.Escala)
 local GeometriaRebanada = require(Compartido.GeometriaRebanada)
+local TrenPaso = require(Compartido.TrenPaso)
 
 local Cajas = require(script.Parent.Cajas)
 local GeneradorAndenes = require(script.Parent.GeneradorAndenes)
@@ -20,16 +21,22 @@ local IntegracionCiudad = require(script.Parent.IntegracionCiudad)
 
 local Escena13 = {}
 
-Escena13.LINEA = "4"
-Escena13.ESTACION = "L4-02"
-Escena13.MITAD_METROS = 450 -- m reales de viaducto a cada lado del andén hasta el portal
-Escena13.CARROS = 6 -- trenes de la Línea 4 (NM-73AR / NM-73BR)
+Escena13.LINEA = TrenPaso.ESCENA.linea
+Escena13.ESTACION = TrenPaso.ESCENA.estacion
+Escena13.MITAD_METROS = TrenPaso.ESCENA.mitadMetros -- m reales de viaducto a cada lado del andén
+Escena13.CARROS = TrenPaso.ESCENA.carros -- trenes de la Línea 4 (NM-73AR / NM-73BR)
 Escena13.ANCHO_AVENIDA_METROS = 34 -- Av. Congreso de la Unión, ambos sentidos
 
 export type Opciones = { escala: number?, hipotesis: string?, mallas: Instance? }
 
 function Escena13.geometria(F: number)
-    return GeometriaRebanada.tramoCorto(F, Escena13.LINEA, Escena13.ESTACION, Escena13.MITAD_METROS, Escena13.CARROS)
+    return GeometriaRebanada.tramoCorto(
+        F,
+        Escena13.LINEA,
+        Escena13.ESTACION,
+        Escena13.MITAD_METROS,
+        Escena13.CARROS
+    )
 end
 
 function Escena13.generar(padre: Instance, opciones: Opciones?): Model

@@ -23,7 +23,9 @@ export type Rango = {
 local GeometriaRebanada = {}
 GeometriaRebanada.__index = GeometriaRebanada
 
-local LINEAS = {
+type DefLinea = { terminal: string, ultima: string, siguiente: string, estaciones: { string } }
+
+local LINEAS: { [string]: DefLinea } = {
     A = {
         terminal = "LA-01",
         ultima = "LA-03",
@@ -71,7 +73,13 @@ end
 -- Tramo corto de paso (Fase 13): una estación intermedia con un portal en cada sentido, a
 -- `mitadMetros` reales del centro del andén (comprimidos con F). Mismo contrato que nuevo(),
 -- así que GeneradorVia y GeneradorAndenes lo usan sin cambios de interfaz.
-function GeometriaRebanada.tramoCorto(F: number, linea: string, estacion: string, mitadMetros: number, carros: number?)
+function GeometriaRebanada.tramoCorto(
+    F: number,
+    linea: string,
+    estacion: string,
+    mitadMetros: number,
+    carros: number?
+)
     local mps = Config.v.MetrosPorStud
     local tr = Traza.nuevo(linea, F)
     local n = carros or Config.v.CantidadCochesTren

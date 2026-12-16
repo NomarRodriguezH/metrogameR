@@ -110,4 +110,20 @@ if Config.v.GenerarEscena03 then
     end)
 end
 
+if Config.v.GenerarEscena13 then
+    -- Fase 13: arquetipo Jamaica Línea 4 con su tren de paso (no toca la rebanada ni su servicio).
+    local Escena13 = require(script.Parent.Generacion.Escena13)
+    local ServicioTrenPaso = require(script.Parent.ServicioTrenPaso)
+    local jamaica = Escena13.generar(workspace)
+    ServicioTrenPaso.iniciar(red, Escena13.geometria(Escala.factor()))
+    Pruebas.alIrJamaica(function()
+        return jamaica:GetAttribute("Aparicion")
+    end)
+    Escala.cambio(function()
+        jamaica:Destroy()
+        jamaica = Escena13.generar(workspace)
+        ServicioTrenPaso.iniciar(red, Escena13.geometria(Escala.factor()))
+    end)
+end
+
 Pruebas.iniciar(red, eventoJuego)

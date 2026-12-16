@@ -127,6 +127,12 @@ local function construir()
         i = (i % #destinos) + 1
         ir.Text = Textos.pruebas.irEstacion .. " " .. DatosRed.Estaciones[destinos[i]].nombre
     end)
+    boton(Textos.pruebas.irJamaica, function()
+        intencion:FireServer({ tipo = "pruebas", accion = "irJamaica" })
+    end)
+    boton(Textos.pruebas.volverPantitlan, function()
+        intencion:FireServer({ tipo = "pruebas", accion = "volverPantitlan" })
+    end)
     boton(Textos.pruebas.registrarMedicion, function()
         intencion:FireServer({ tipo = "pruebas", accion = "registrarMedicion", descripcion = "posición" })
     end)

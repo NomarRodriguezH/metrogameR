@@ -77,33 +77,28 @@
    }
   },
   "JAM": {
-   "archivos": 71,
+   "archivos": 84,
    "reproducible": true,
    "distintos": [],
    "malla_mas_pesada": {
-    "archivo": "JAM-02-cercana/tinaco_0.obj",
-    "triangulos": 4972
+    "archivo": "JAM-01-cercana/banqueta_0.obj",
+    "triangulos": 7340
    },
    "bloque_mas_pesado": {
     "bloque": "JAM-02-cercana",
-    "triangulos": 13802
+    "triangulos": 20375
    },
-   "triangulos_total": 24358,
+   "triangulos_total": 55019,
    "presupuesto_por_bloque": {
-    "JAM--1-cercana": 150,
-    "JAM--2-cercana": 290,
-    "JAM--3-cercana": 50,
-    "JAM-00-cercana": 620,
-    "JAM-01-cercana": 6276,
-    "JAM-01-media": 920,
-    "JAM-02-cercana": 13802,
-    "JAM-02-media": 820,
-    "JAM-03-cercana": 70,
-    "JAM-03-media": 660,
-    "JAM-05-cercana": 320,
-    "JAM-08-cercana": 200,
-    "JAM-09-cercana": 110,
-    "JAM-10-cercana": 70
+    "JAM-01-cercana": 20070,
+    "JAM-01-media": 1060,
+    "JAM-02-cercana": 20375,
+    "JAM-02-media": 810,
+    "JAM-03-cercana": 11534,
+    "JAM-03-media": 890,
+    "JAM-06-cercana": 180,
+    "JAM-07-cercana": 50,
+    "JAM-08-cercana": 50
    }
   },
   "LB": {

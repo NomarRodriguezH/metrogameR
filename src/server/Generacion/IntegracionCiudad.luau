@@ -120,7 +120,8 @@ function IntegracionCiudad.aplicar(
     raiz.Name = "CiudadMallas"
     local cubiertos: { CiudadMallas.Bloque } = {}
 
-    for _, corredor in corredores or { "LA", "L9", "horizonte" } do
+    local lista: { string } = corredores or { "LA", "L9", "horizonte" }
+    for _, corredor in lista do
         local mallas = CiudadMallas.mallas(corredor)
         local faltan = 0
         for _, m in mallas do

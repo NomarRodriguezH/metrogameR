@@ -40,6 +40,12 @@ local function irEstacion(jugador: Player, id: string)
 end
 
 local recorridoMedido: ((jugador: Player) -> ())? = nil
+local posJamaica: (() -> any)? = nil
+
+-- El arranque conecta aquí la aparición en Jamaica (Fase 13).
+function Pruebas.alIrJamaica(fn: () -> any)
+    posJamaica = fn
+end
 
 -- El arranque conecta aquí el tren simple (Fase 03).
 function Pruebas.alIniciarRecorrido(fn: (jugador: Player) -> ())
@@ -149,6 +155,13 @@ function Pruebas.iniciar(red: Instance, eventoJuego: RemoteEvent)
             eventoJuego:FireClient(jugador, { tipo = "aviso", texto = Textos.pruebas.recorridoIniciado })
         elseif datos.accion == "irEstacion" then
             irEstacion(jugador, datos.estacion)
+        elseif datos.accion == "irJamaica" then
+            local pos = posJamaica and posJamaica()
+            if typeof(pos) == "Vector3" and jugador.Character then
+                jugador.Character:PivotTo(CFrame.new(pos))
+            end
+        elseif datos.accion == "volverPantitlan" then
+            irEstacion(jugador, "LA-01")
         elseif datos.accion == "registrarMedicion" then
             local medicion = {
                 t = os.time(),

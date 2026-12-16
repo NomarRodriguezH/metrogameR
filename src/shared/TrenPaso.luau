@@ -13,7 +13,8 @@
 
 local Config = require(script.Parent.Config)
 
-export type Tramo = { distancia: number, duracion: number, aTiempo: number, vmax: number, a: number, b: number }
+export type Tramo =
+    { distancia: number, duracion: number, aTiempo: number, vmax: number, a: number, b: number }
 
 export type Plan = {
     traza: any,
@@ -42,6 +43,8 @@ export type Estado = {
 local TrenPaso = {}
 
 TrenPaso.MOVER_PUERTAS = 2.5 -- s que tardan en abrir o cerrar
+-- Escena de la Fase 13 (la comparten Escena13 en el servidor y el dibujo en el cliente).
+TrenPaso.ESCENA = { linea = "4", estacion = "L4-02", mitadMetros = 450, carros = 6 }
 
 -- Perfil de reposo a reposo: acelera con a, crucero a vmax, frena con b.
 local function tramo(distancia: number, vmax: number, a: number, b: number): Tramo

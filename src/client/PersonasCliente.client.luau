@@ -95,7 +95,11 @@ local function reconstruir()
     if activo then
         local carriles, c = TraficoCalle.preparar({ DatosCarriles.LA, DatosCarriles.L9, DatosCarriles.JAM })
         cruces = c
-        rutas, filas = PersonasCalle.preparar({ DatosCarriles.LA, DatosCarriles.L9, DatosCarriles.JAM }, cruces, carriles)
+        rutas, filas = PersonasCalle.preparar(
+            { DatosCarriles.LA, DatosCarriles.L9, DatosCarriles.JAM },
+            cruces,
+            carriles
+        )
     end
 end
 reconstruir()
