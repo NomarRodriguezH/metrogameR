@@ -1,0 +1,13 @@
+id,nombre,lat,lon,altura_m,silueta,osm,fuente,confianza,notas
+torre-latinoamericana,Torre Latinoamericana,19.43388889,-99.14055556,182.0,antena,r19455323,es.wikipedia (altura máxima 182 m; arquitectónica 166 m) y OSM,A,
+torre-reforma,Torre Reforma,19.4246,-99.1743,246.0,trapecio,w217330154,es.wikipedia y OSM (height 246),A,
+torre-bbva,Torre BBVA México,19.42285,-99.17504,235.0,prisma,w1173440068,OSM (partes de 225 a 240 m en Reforma 510),B,coordenadas del edificio en OSM sin nombre; es.wikipedia sin coordenadas
+torre-mayor,Torre Mayor,19.42416667,-99.17555556,228.0,curva,w1187884777,es.wikipedia (coordenadas) y OSM (partes de 228 y 230 m),B,
+chapultepec-uno,Chapultepec Uno,19.424359,-99.176037,241.0,prisma,w508030259,OSM (height 241),B,
+mitikah,Torre Mítikah,19.359141,-99.168646,267.0,afilada,w674370738,OSM (height 267),B,
+torre-insignia,Torre Insignia,19.4545369,-99.1511089,128.0,piramide,,es.wikipedia (128 m con antena),A,
+wtc,World Trade Center Ciudad de México,19.39466667,-99.17386111,207.0,cilindro,w312329503,es.wikipedia (210 m con antena) y OSM (207 m),A,
+torre-pemex,Torre Ejecutiva Pemex,19.438889,-99.174722,211.3,prisma,,es.wikipedia (altura arquitectónica 211.3 m),A,
+torre-altus,Torre Altus (Santa Fe),19.3802,-99.2674,195.0,prisma,,es.wikipedia (coordenadas); altura de referencia,C,altura sin fuente verificada en la nube (Wikipedia limitó las consultas); verificar
+torre-prisma,Torre Prisma,19.4353,-99.1486,120.4,prisma,,es.wikipedia (120.4 m con antena),A,
+torre-caballito,Torre del Caballito,19.436197,-99.149339,135.0,prisma,,es.wikipedia (coordenadas); altura de referencia,C,altura sin fuente verificada en la nube; verificar

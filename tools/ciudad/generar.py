@@ -325,7 +325,8 @@ def exportar(acu: G.Acumulador, corredor: str, salida: Path, meta: dict) -> dict
             )
             sha = hashlib.sha256(ruta.read_bytes()).hexdigest()
             bpy.data.objects.remove(ob)
-            b = bloques.setdefault(bloque, {"bloque": bloque, "capa": bloque.split("-")[-1], "archivos": [],
+            capa = bloque.split("-")[-1] if corredor != "horizonte" else ("horizonte" if bloque.startswith("H") else "lejana")
+            b = bloques.setdefault(bloque, {"bloque": bloque, "capa": capa, "archivos": [],
                                              "triangulos": 0, "materiales": [], "centro_studs": None})
             b["archivos"].append({"archivo": f"{bloque}/{nombre}.obj", "material": material, "triangulos": len(malla.t),
                                   "centro_studs": list(centro), "sha256": sha})
