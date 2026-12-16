@@ -1,0 +1,42 @@
+{
+ "compacto": {
+  "triangulos": 100,
+  "presupuesto": 150,
+  "dentro": true
+ },
+ "sedan": {
+  "triangulos": 100,
+  "presupuesto": 150,
+  "dentro": true
+ },
+ "taxi": {
+  "triangulos": 110,
+  "presupuesto": 150,
+  "dentro": true
+ },
+ "microbus": {
+  "triangulos": 110,
+  "presupuesto": 250,
+  "dentro": true
+ },
+ "autobus": {
+  "triangulos": 100,
+  "presupuesto": 300,
+  "dentro": true
+ },
+ "carga": {
+  "triangulos": 110,
+  "presupuesto": 250,
+  "dentro": true
+ },
+ "moto": {
+  "triangulos": 40,
+  "presupuesto": 80,
+  "dentro": true
+ },
+ "persona": {
+  "triangulos": 30,
+  "presupuesto": 60,
+  "dentro": true
+ }
+}

@@ -170,7 +170,9 @@ def _cupula(acu, mp, pts, bloque, stats):
     s, l, tg = mp.sl(cx, cy)
     X, Z = mp.mundo_centro(s, l, tg)
     cercana = abs(l) <= C.RADIO_CERCANA
-    radio = 66.0 if cercana else 66.0 / 2  # m: cúpula de unos 130 m de diámetro
+    # Cúpula de unos 130 m de diámetro. Fuera de la capa cercana una referencia icónica se reduce
+    # solo por 1/√F (como el frente cercano), no por 1/F: si no, desde L9 queda como un punto.
+    radio = 66.0 if cercana else 66.0 / 2 ** 0.5
     alto = 30.0 * (1 if cercana else C.EXAGERACION)
     b = bloque(s, "cercana" if cercana else "media")
     m = acu.malla(b, "cupula_cobre", 16 * 4 * 2 + 16)

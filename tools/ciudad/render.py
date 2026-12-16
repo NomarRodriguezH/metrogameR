@@ -28,11 +28,14 @@ SALIDA = C.RAIZ / "evidencia" / "fase-11"
 CAMARAS = {
     "agricola-cabina": ("LA", "LA-02", 40, 1.2, 3.0, 0, 70),
     "canal-cabina": ("LA", "LA-03", 40, 1.2, 3.0, 0, 70),
-    "l9-anden": ("L9", "L9-01", -60, 6.0, 9.5, 180, 70),
+    "l9-anden": ("L9", "L9-01", 0, -7.0, 11.0, "palacio", 60),
     "la-aerea": ("LA", "LA-02", -250, -180, 120, 25, 60),
     "lb-aerea": ("LB", "LB-18", -250, -180, 120, 25, 60),
     "jam-aerea": ("JAM", "L9-06", -250, -180, 120, 25, 60),
 }
+
+
+OBJETIVOS = {"palacio": (19.405275, -99.099804)}
 
 
 def escena(bpy, corredor: str):
@@ -66,7 +69,15 @@ def camara(bpy, mp: M.Mapeo, estacion: str, ds: float, lat: float, alto: float, 
     x, y = mp.plano.xy(lo, la)
     s, _, tg = mp.sl(x, y)
     X, Z = mp.mundo_centro(s + ds, lat, tg)
-    ang = math.atan2(-tg[1], tg[0]) + math.radians(rumbo)  # rumbo en el plano XZ del juego
+    if isinstance(rumbo, str):
+        # Mirar hacia una referencia (lat, lon) mapeada con la hipótesis A.
+        lat_r, lon_r = OBJETIVOS[rumbo]
+        xr, yr = mp.plano.xy(lon_r, lat_r)
+        sr, lr, tgr = mp.sl(xr, yr)
+        Xr, Zr = mp.mundo_centro(sr, lr, tgr)
+        ang = math.atan2(Zr - Z, Xr - X)
+    else:
+        ang = math.atan2(-tg[1], tg[0]) + math.radians(rumbo)  # rumbo en el plano XZ del juego
     cam = bpy.data.cameras.new("Camara")
     cam.angle = math.radians(fov)
     cam.clip_end = 20000

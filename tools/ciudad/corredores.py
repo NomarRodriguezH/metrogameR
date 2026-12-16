@@ -44,9 +44,12 @@ def puntos(corredor: str) -> list[tuple[float, float]]:
     c = CORREDORES[corredor]
     pts = [est[i] for i in c["estaciones"]]
     if c["prolongacion"] > 0:
-        a = pts[-2] if len(pts) > 1 else est[c["rumbo_de"]]
-        b = pts[-1]
-        # Con una sola estación la prolongación va en sentido contrario a la siguiente.
+        if len(pts) > 1:
+            a, b = pts[-2], pts[-1]
+        else:
+            # a → b apunta de la estación de rumbo a la del corredor; con signo −1, hacia el rumbo.
+            a, b = est[c["rumbo_de"]], pts[-1]
+        # Con una sola estación, hacia la estación de rumbo (el portal queda de ese lado).
         signo = 1 if len(pts) > 1 else -1
         dlat, dlon = (b[0] - a[0]) * signo, (b[1] - a[1]) * signo
         largo = math.hypot(dlat * 111_000, dlon * 111_000 * math.cos(math.radians(b[0])))
