@@ -889,7 +889,12 @@ canalEstado.OnClientEvent:Connect(function(e: any)
         alarma.Text = Textos.capacitacion.noSalida
     elseif e.objeto then
         alarma.Visible = true
-        alarma.Text = Textos.f(Textos.capacitacionUI.objetoAdelante, { metros = math.floor(e.objeto) })
+        alarma.Text = if e.escenario
+            then Textos.f(Textos.capacitacionUI.objetoAdelante, { metros = math.floor(e.objeto) })
+            else Textos.conductor.objetoEnVias
+    elseif e.zonaAgua then
+        alarma.Visible = true
+        alarma.Text = Textos.conductor.restriccionInundacion
     elseif e.sinTension then
         alarma.Visible = true
         alarma.Text = Textos.capacitacionUI.sinTension
@@ -1014,6 +1019,13 @@ eventoJuego.OnClientEvent:Connect(function(d: any)
                     Textos.cabina.paradaError,
                     { metros = string.format("%.1f", math.abs(m.errorM)) }
                 )
+        )
+    elseif m.tipo == "respuestaEvento" then
+        toast(
+            if m.correcta
+                then Textos.f(Textos.cabina.respuestaCorrecta, { puntos = Config.v.PuntosRespuestaEvento })
+                else Textos.cabina.respuestaIncorrecta,
+            not m.correcta
         )
     elseif m.tipo == "rebasada" then
         toast(Textos.f(Textos.cabina.rebasada, { estacion = nombre(m.estacion) }), true)

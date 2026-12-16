@@ -10,12 +10,17 @@ local RunService = game:GetService("RunService")
 local Compartido = ReplicatedStorage:WaitForChild("Compartido")
 local Config = require(Compartido:WaitForChild("Config"))
 local Red = require(Compartido:WaitForChild("Red"))
+local EstadoCliente = require(script.Parent:WaitForChild("EstadoCliente"))
 
 local red = Red.obtener(ReplicatedStorage)
 local estado = red:WaitForChild("EstadoServicio")
 
 local atmosfera = Lighting:FindFirstChildOfClass("Atmosphere") or Instance.new("Atmosphere")
 atmosfera.Parent = Lighting
+-- Fase 10: nubes de tormenta (en Terrain), sin cobertura fuera de la lluvia.
+local nubes = workspace.Terrain:FindFirstChildOfClass("Clouds") or Instance.new("Clouds")
+nubes.Cover = 0
+nubes.Parent = workspace.Terrain
 
 local minutos = estado:GetAttribute("Reloj") or Config.v.HoraInicioServidor * 60
 local ultimoServidor = minutos
@@ -64,11 +69,21 @@ RunService.RenderStepped:Connect(function(dt: number)
     local franja = estado:GetAttribute("Franja")
     local preajuste = Config.v.PreajustesAtmosfera[franja] or Config.v.PreajustesAtmosfera.valle
     local k = math.min(1, dt / 5)
-    atmosfera.Density += (preajuste.densidad - atmosfera.Density) * k
-    atmosfera.Haze += (preajuste.bruma - atmosfera.Haze) * k
-    atmosfera.Color = mezclar(atmosfera.Color, Color3.fromHex(preajuste.color), k)
-    Lighting.Brightness += (preajuste.brillo - Lighting.Brightness) * k
-    Lighting.OutdoorAmbient = mezclar(Lighting.OutdoorAmbient, Color3.fromHex(preajuste.ambiente), k)
+    -- Fase 10: con lluvia se mezcla la atmósfera de tormenta (EstadoCliente.lluvia, 0–1).
+    local l = EstadoCliente.lluvia
+    local tormenta = Config.v.PreajusteTormenta
+    local densidad = preajuste.densidad + (tormenta.densidad - preajuste.densidad) * l
+    local bruma = preajuste.bruma + (tormenta.bruma - preajuste.bruma) * l
+    local brillo = preajuste.brillo + (tormenta.brillo - preajuste.brillo) * l
+    local color = mezclar(Color3.fromHex(preajuste.color), Color3.fromHex(tormenta.color), l)
+    local ambiente = mezclar(Color3.fromHex(preajuste.ambiente), Color3.fromHex(tormenta.ambiente), l)
+    atmosfera.Density += (densidad - atmosfera.Density) * k
+    atmosfera.Haze += (bruma - atmosfera.Haze) * k
+    atmosfera.Color = mezclar(atmosfera.Color, color, k)
+    Lighting.Brightness += (brillo - Lighting.Brightness) * k
+    Lighting.OutdoorAmbient = mezclar(Lighting.OutdoorAmbient, ambiente, k)
+    nubes.Cover = tormenta.nubes * l
+    nubes.Density = 0.3 + 0.5 * l
 
     local esNoche = hora < 6.4 or hora >= 19.2
     if esNoche ~= noche then

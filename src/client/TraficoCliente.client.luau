@@ -13,6 +13,7 @@ local Config = require(Compartido:WaitForChild("Config"))
 local MapeoCiudad = require(Compartido:WaitForChild("MapeoCiudad"))
 local Red = require(Compartido:WaitForChild("Red"))
 local Trafico = require(Compartido:WaitForChild("Trafico"))
+local EstadoCliente = require(script.Parent:WaitForChild("EstadoCliente"))
 
 local jugador = Players.LocalPlayer
 local red = Red.obtener(ReplicatedStorage)
@@ -70,7 +71,11 @@ estado:GetAttributeChangedSignal("HipotesisActiva"):Connect(reconstruir)
 
 local espera = 0
 RunService.Heartbeat:Connect(function(dt: number)
-    local t = workspace:GetServerTimeNow()
+    -- Fase 10: con lluvia el tráfico va más lento (EstadoCliente.tiempoTrafico avanza con el
+    -- factor); sin EventosCliente, la hora del servidor.
+    local t = if EstadoCliente.tiempoTrafico > 0
+        then EstadoCliente.tiempoTrafico
+        else workspace:GetServerTimeNow()
     espera -= dt
     if espera <= 0 then
         espera = Config.v.RefrescoTraficoSegundos

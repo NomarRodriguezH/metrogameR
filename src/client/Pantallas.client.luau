@@ -22,6 +22,27 @@ local estadoServicio = red:WaitForChild("EstadoServicio")
 type Pantalla = { parte: BasePart, texto: TextLabel, eta: number?, calculado: number }
 
 local pantallas: { Pantalla } = {}
+
+-- Fase 10: texto del evento de servicio (alterna con el tiempo de llegada cada 4 s) y
+-- «Servicio restablecido» durante 20 s al terminar.
+local textoEvento: string? = nil
+local restablecidoHasta = 0
+local function leerEvento()
+    local e = estadoServicio:GetAttribute("EventoActivo")
+    local antes = textoEvento
+    if type(e) == "string" and string.find(e, '"tipo":"lluvia"', 1, true) then
+        textoEvento = Textos.anden.lluvia
+    elseif type(e) == "string" and string.find(e, '"tipo":"objeto"', 1, true) then
+        textoEvento = Textos.anden.objetoEnVias
+    else
+        textoEvento = nil
+        if antes then
+            restablecidoHasta = os.clock() + 20
+        end
+    end
+end
+estadoServicio:GetAttributeChangedSignal("EventoActivo"):Connect(leerEvento)
+leerEvento()
 local perfiles: { [string]: Horario.Perfil } = {}
 local grafoPerfiles: any = nil
 
@@ -159,7 +180,12 @@ RunService.Heartbeat:Connect(function(dt: number)
         end
         local direccion = p.parte:GetAttribute("Direccion") or ""
         local eta = p.eta
-        if eta then
+        local turnoEvento = math.floor(os.clock() / 4) % 2 == 0
+        if textoEvento and turnoEvento then
+            p.texto.Text = textoEvento
+        elseif os.clock() < restablecidoHasta and turnoEvento then
+            p.texto.Text = Textos.anden.restablecimiento
+        elseif eta then
             local quedan = eta - (ahora - p.calculado)
             if quedan <= Config.v.AvisoTrenLlegandoSegundos then
                 p.texto.Text = Textos.anden.trenLlegando

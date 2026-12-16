@@ -115,7 +115,8 @@ local estadoTexto = etiqueta(inicio, Textos.inicio.servicioOperacion, 24)
 estadoTexto.TextXAlignment = Enum.TextXAlignment.Center
 local function actualizarEstado()
     local e = estadoServicio:GetAttribute("EventoActivo")
-    estadoTexto.Text = if e == "lluvia"
+    -- Fase 10: EventoActivo es un JSON { tipo, linea, fase, … }.
+    estadoTexto.Text = if type(e) == "string" and string.find(e, '"tipo":"lluvia"', 1, true)
         then Textos.inicio.servicioLluvia
         elseif type(e) == "string" and e ~= "" then Textos.inicio.servicioEvento
         else Textos.inicio.servicioOperacion

@@ -114,15 +114,14 @@ function Eventos.paso(self: any, dt: number, dMin: number): { Cambio }
     if dMin > 0 then
         for _, linea in Eventos.LINEAS do
             if not self.activos[linea] then
-                for _, par in
-                    {
-                        { "lluvia", Config.v.ProbabilidadEventoLluvia },
-                        { "objeto", Config.v.ProbabilidadObjetoEnVias },
-                    }
-                do
-                    local p = 1 - (1 - par[2]) ^ dMin
+                local probabilidades: { [string]: number } = {
+                    lluvia = Config.v.ProbabilidadEventoLluvia,
+                    objeto = Config.v.ProbabilidadObjetoEnVias,
+                }
+                for _, tipo in { "lluvia", "objeto" } do
+                    local p = 1 - (1 - probabilidades[tipo]) ^ dMin
                     if not self.activos[linea] and self:_azar() < p then
-                        for _, c in self:activar(par[1], linea) or {} do
+                        for _, c in self:activar(tipo, linea) or {} do
                             table.insert(cambios, c)
                         end
                     end

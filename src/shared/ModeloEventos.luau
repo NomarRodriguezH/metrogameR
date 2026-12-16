@@ -82,7 +82,8 @@ function ModeloEventos.objeto(cf: CFrame, zona: number): Model
         cf * CFrame.new(m(-0.3), m(0.4), 0),
         Color3.fromRGB(25, 25, 25)
     )
-    llanta.Shape = Enum.PartType.Cylinder
+    local rueda = llanta :: Part
+    rueda.Shape = Enum.PartType.Cylinder
     parte(
         modelo,
         "Caja",
