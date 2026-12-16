@@ -183,19 +183,33 @@ def construir(corredor: str) -> tuple[G.Acumulador, dict, dict]:
     # Vialidades de la capa cercana: calle, banquetas, camellón con árboles, postes y cables.
     vias = json.load(open(C.DATOS / "vialidades" / f"{VIALIDADES[corredor]}.geojson", encoding="utf-8"))
     lineas = [f for f in vias["features"] if f["geometry"]["type"] == "LineString"]
-    for ft in sorted(lineas, key=lambda f: (f["properties"].get("osm_id") or 0, f["geometry"]["coordinates"][0])):
+    lineas.sort(key=lambda f: (f["properties"].get("osm_id") or 0, f["geometry"]["coordinates"][0]))
+    # Cruces: nodos compartidos por dos o más vialidades, con el medio ancho mayor que llega a
+    # ellos. Ahí se cortan banquetas y camellones para que no atraviesen la calle transversal.
+    cruces: dict[tuple, float] = {}
+    usos: dict[tuple, int] = {}
+    for ft in lineas:
+        if ft["properties"].get("bridge"):
+            continue
+        medio = _ancho_total(ft["properties"]) / 2
+        for q in {tuple(c) for c in ft["geometry"]["coordinates"]}:
+            usos[q] = usos.get(q, 0) + 1
+            cruces[q] = max(cruces.get(q, 0.0), medio)
+    cruces = {q: r for q, r in cruces.items() if usos[q] >= 2}
+    for k, ft in enumerate(lineas):
         pr = ft["properties"]
         if pr.get("bridge"):
             continue  # los puentes los modela referencias.py
         coords = ft["geometry"]["coordinates"]
-        linea, s_lista = [], []
+        linea, s_lista, corte = [], [], []
+        pr = dict(pr, _orden=k)
         for lon, lat in coords:
             x, y = mp.plano.xy(lon, lat)
             s, l, tg = mp.sl(x, y)
             if abs(l) > C.RADIO_CERCANA or not (s_min <= s <= s_max) or not visible(corredor, s, est_s):
                 if len(linea) >= 2:
-                    _calle(acu, linea, s_lista, pr, bloque, stats, corredor)
-                linea, s_lista = [], []
+                    _calle(acu, linea, s_lista, pr, bloque, stats, corredor, corte)
+                linea, s_lista, corte = [], [], []
                 continue
             # La vía va en el camellón central (Calz. Zaragoza): ninguna calle sobre el corredor de
             # vías; si OSM trae el eje encima, la calle se recorre a un lado.
@@ -204,8 +218,9 @@ def construir(corredor: str) -> tuple[G.Acumulador, dict, dict]:
                 l = math.copysign(libre, l if l != 0 else 1.0)
             linea.append(mp.mundo_centro(s, l, tg))
             s_lista.append(s)
+            corte.append(cruces.get((lon, lat), 0.0))
         if len(linea) >= 2:
-            _calle(acu, linea, s_lista, pr, bloque, stats, corredor)
+            _calle(acu, linea, s_lista, pr, bloque, stats, corredor, corte)
     # Puestos y paraderos junto a las estaciones (sobre la banqueta de la vía más cercana).
     for k, sid in enumerate(C.CORREDORES[corredor]["estaciones"]):
         lat, lon = est[sid]
@@ -231,21 +246,67 @@ def construir(corredor: str) -> tuple[G.Acumulador, dict, dict]:
     return acu, stats, {"s0": s0}
 
 
-def _calle(acu, linea, s_lista, pr, bloque, stats, corredor):
+JERARQUIA = {"motorway": 5, "trunk": 4, "primary": 3, "secondary": 2, "tertiary": 1}
+
+
+def _ancho_total(pr) -> float:
     carriles = max(int(pr.get("lanes") or 2), 1)
-    ancho = carriles * 3.2
+    avenida = pr.get("highway") in ("trunk", "primary", "secondary", "motorway") and carriles >= 4
+    return carriles * 3.2 + (3.0 if avenida else 0.0)
+
+
+def _recortar(linea, corte, extra: float):
+    """Tramos de la polilínea sin los `corte[i] + extra` metros alrededor de cada cruce."""
+    tramos, actual = [], []
+    for i in range(len(linea) - 1):
+        (x0, z0), (x1, z1) = linea[i], linea[i + 1]
+        largo = math.hypot(x1 - x0, z1 - z0)
+        if largo < 1e-6:
+            continue
+        r0 = (corte[i] + extra) / MPS if corte[i] else 0.0
+        r1 = (corte[i + 1] + extra) / MPS if corte[i + 1] else 0.0
+        t0, t1 = r0 / largo, 1 - r1 / largo
+        if t0 >= t1:
+            if len(actual) >= 2:
+                tramos.append(actual)
+            actual = []
+            continue
+        a = (x0 + (x1 - x0) * t0, z0 + (z1 - z0) * t0)
+        b = (x0 + (x1 - x0) * t1, z0 + (z1 - z0) * t1)
+        if t0 > 0 or not actual:
+            if len(actual) >= 2:
+                tramos.append(actual)
+            actual = [a]
+        actual.append(b)
+        if t1 < 1:
+            tramos.append(actual)
+            actual = []
+    if len(actual) >= 2:
+        tramos.append(actual)
+    return tramos
+
+
+def _calle(acu, linea, s_lista, pr, bloque, stats, corredor, corte=None):
+    corte = corte or [0.0] * len(linea)
+    carriles = max(int(pr.get("lanes") or 2), 1)
     s_med = s_lista[len(s_lista) // 2]
     b = bloque(s_med, "cercana")
     avenida = pr.get("highway") in ("trunk", "primary", "secondary", "motorway") and carriles >= 4
     camellon = 3.0 if avenida else 0.0
-    total = ancho + camellon
+    total = _ancho_total(pr)
     n = len(linea) - 1
-    G.cinta(acu.malla(b, "calle", 2 * n), linea, total / MPS, 0.02)
+    # Altura del asfalto por jerarquía y orden: dos calles que se cruzan nunca quedan coplanares
+    # (en Roblox parpadearían). Diferencias de 4 mm, invisibles a la vista.
+    y = 0.02 + (JERARQUIA.get(pr.get("highway"), 0) * 4 + pr.get("_orden", 0) % 4) * 0.004 / MPS
+    G.cinta(acu.malla(b, "calle", 2 * n), linea, total / MPS, y)
     for lado in (1, -1):
-        G.cinta(acu.malla(b, "banqueta", 10 * n), G.desplazar(linea, lado * (total / 2 + 1.0) / MPS), 2.0 / MPS, 0.0, 0.15 / MPS)
+        for tramo in _recortar(G.desplazar(linea, lado * (total / 2 + 1.0) / MPS), corte, 2.5):
+            G.cinta(acu.malla(b, "banqueta", 10 * len(tramo)), tramo, 2.0 / MPS, 0.0, 0.15 / MPS)
     if avenida:
-        G.cinta(acu.malla(b, "camellon", 10 * n), linea, camellon / MPS, 0.0, 0.2 / MPS)
-        for i, (x, z, _) in enumerate(G.muestrear(linea, 15 / MPS)):
+        for tramo in _recortar(linea, corte, 2.5):
+            G.cinta(acu.malla(b, "camellon", 10 * len(tramo)), tramo, camellon / MPS, 0.0, 0.2 / MPS)
+        arboles = [q for tramo in _recortar(linea, corte, 6.0) for q in G.muestrear(tramo, 15 / MPS)]
+        for i, (x, z, _) in enumerate(arboles):
             G.caja(acu.malla(b, "tronco", 12), (x, 0.2 / MPS, z), (0.25 / MPS, 2.2 / MPS, 0.25 / MPS))
             G.copa(acu.malla(b, "copa", 8), (x, 1.8 / MPS, z), 1.8 / MPS, 3.6 / MPS)
             stats["arboles"] += 1

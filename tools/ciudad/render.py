@@ -32,10 +32,47 @@ CAMARAS = {
     "la-aerea": ("LA", "LA-02", -250, -180, 120, 25, 60),
     "lb-aerea": ("LB", "LB-18", -250, -180, 120, 25, 60),
     "jam-aerea": ("JAM", "L9-06", -250, -180, 120, 25, 60),
+    # Referencias (§3.4): ("ref", corredor, objetivo, distancia m, altura m, azimut°, campo de visión).
+    "ref-palacio": ("ref", "L9", "palacio", 230, 70, 200, 55),
+    "ref-arboleda": ("ref", "L9", "deportiva", 520, 160, 230, 60),
+    "ref-cetram": ("ref", "L9", "cetram", 220, 80, 160, 60),
+    "ref-mercado": ("ref", "JAM", "jamaica", 200, 70, 300, 55),
+    "ref-puente-periferico": ("ref", "LA", "periferico", 160, 45, 120, 60),
 }
 
 
-OBJETIVOS = {"palacio": (19.405275, -99.099804)}
+OBJETIVOS = {"palacio": (19.405275, -99.099804), "periferico": (19.398067, -99.058351)}
+
+
+def _objetivo(clave):
+    """(lat, lon) de un objetivo: fijo, o el centroide de un área de referencias.py."""
+    if clave in OBJETIVOS:
+        return OBJETIVOS[clave]
+    import referencias as R
+
+    pts = R._osm()["areas"][clave]
+    return sum(q[1] for q in pts) / len(pts), sum(q[0] for q in pts) / len(pts)
+
+
+def camara_ref(bpy, mp: M.Mapeo, objetivo: str, dist: float, alto: float, azimut: float, fov: float):
+    """Cámara oblicua que mira a una referencia desde `dist` m y `alto` m, con azimut en el plano."""
+    la, lo = _objetivo(objetivo)
+    x, y = mp.plano.xy(lo, la)
+    s, l, tg = mp.sl(x, y)
+    X, Z = mp.mundo_centro(s, l, tg)
+    a = math.radians(azimut)
+    cx, cz = X + math.cos(a) * dist / MPS, Z + math.sin(a) * dist / MPS
+    cam = bpy.data.cameras.new("Camara")
+    cam.angle = math.radians(fov)
+    cam.clip_end = 20000
+    ob = bpy.data.objects.new("Camara", cam)
+    bpy.context.scene.collection.objects.link(ob)
+    ob.location = (cx, -cz, alto / MPS)
+    dx, dy = X - cx, -Z + cz
+    incl = 90 - math.degrees(math.atan2(alto - 8, dist))
+    ob.rotation_euler = (math.radians(incl), 0, math.atan2(dy, dx) - math.pi / 2)
+    bpy.context.scene.camera = ob
+    return ob
 
 
 def escena(bpy, corredor: str):
@@ -128,14 +165,18 @@ def main():
     SALIDA.mkdir(parents=True, exist_ok=True)
     por = {}
     for n in nombres:
-        por.setdefault(CAMARAS[n][0], []).append(n)
+        por.setdefault(CAMARAS[n][1] if CAMARAS[n][0] == "ref" else CAMARAS[n][0], []).append(n)
     for corredor, lista in por.items():
         bpy.ops.wm.read_factory_settings(use_empty=True)
         preparar(bpy, a.motor)
         mp, _ = escena(bpy, corredor)
         for n in lista:
-            _, est, ds, lat, alto, rumbo, fov = CAMARAS[n]
-            ob = camara(bpy, mp, est, ds, lat, alto, rumbo, fov)
+            if CAMARAS[n][0] == "ref":
+                _, _, obj, dist, alto, azi, fov = CAMARAS[n]
+                ob = camara_ref(bpy, mp, obj, dist, alto, azi, fov)
+            else:
+                _, est, ds, lat, alto, rumbo, fov = CAMARAS[n]
+                ob = camara(bpy, mp, est, ds, lat, alto, rumbo, fov)
             bpy.context.scene.render.filepath = str(SALIDA / f"fase11-{n}.png")
             bpy.ops.render.render(write_still=True)
             bpy.data.objects.remove(ob)

@@ -16,6 +16,7 @@ import math
 import alturas as A
 import corredores as C
 import geometria as G
+import mapeo as M
 
 MPS = G.MPS
 IDS_AREA = {"cetram": ("w", 43705661), "palacio": ("r", 20951534), "deportiva": ("w", 346399050), "jamaica": ("w", 1164605686)}
@@ -68,6 +69,10 @@ def agregar(acu: G.Acumulador, corredor: str, mp, bloque, stats: dict):
     datos = _osm()
     x0, y0, x1, y1 = C.caja(corredor, C.RADIO_MEDIA + 2500)
     stats.setdefault("referencias", {})
+    tris = stats.setdefault("triangulos_referencias", {})
+
+    def total():
+        return sum(len(m.t) for lista in acu.mallas.values() for m in lista)
 
     def dentro(lon, lat, caja=(x0, y0, x1, y1)):
         if not (caja[0] <= lon <= caja[2] and caja[1] <= lat <= caja[3]):
@@ -91,6 +96,7 @@ def agregar(acu: G.Acumulador, corredor: str, mp, bloque, stats: dict):
         if len(pts_mundo) < 2:
             continue
         peatonal = p["highway"] == "footway"
+        antes = total()
         ancho = 2.6 if peatonal else max(int(p["lanes"] or 2), 2) * 3.2 + 1.0
         alto = 5.6 if peatonal else 6.8 * (2 if p["layer"] == "2" else 1)
         b = bloque(s_lista[len(s_lista) // 2], "cercana")
@@ -102,19 +108,17 @@ def agregar(acu: G.Acumulador, corredor: str, mp, bloque, stats: dict):
                 G.caja(acu.malla(b, "puente", 12), (x, 0, z), (3.0 / MPS, alto / MPS, 3.0 / MPS))
         for x, z, _ in G.muestrear(pts_mundo, 25 / MPS):
             G.caja(acu.malla(b, "puente", 12), (x, 0, z), (1.2 / MPS, (alto - 0.8) / MPS, 1.2 / MPS))
-        stats["referencias"]["puentes_peatonales" if peatonal else "puentes_vehiculares"] = (
-            stats["referencias"].get("puentes_peatonales" if peatonal else "puentes_vehiculares", 0) + 1)
+        clave = "puentes_peatonales" if peatonal else "puentes_vehiculares"
+        stats["referencias"][clave] = stats["referencias"].get(clave, 0) + 1
+        tris[clave] = tris.get(clave, 0) + total() - antes
 
     areas = datos["areas"]
     # CETRAM Pantitlán: cubiertas largas paralelas al eje mayor del polígono.
-    if "cetram" in areas and dentro(*areas["cetram"][0]):
-        _cetram(acu, mp, areas["cetram"], bloque, stats)
-    if "palacio" in areas and dentro(*areas["palacio"][0]):
-        _cupula(acu, mp, areas["palacio"], bloque, stats)
-    if "deportiva" in areas and dentro(*areas["deportiva"][0]):
-        _arboleda(acu, mp, areas["deportiva"], bloque, stats)
-    if "jamaica" in areas and dentro(*areas["jamaica"][0]):
-        _mercado(acu, mp, areas["jamaica"], bloque, stats)
+    for clave, funcion in (("cetram", _cetram), ("palacio", _cupula), ("deportiva", _arboleda), ("jamaica", _mercado)):
+        if clave in areas and dentro(*areas[clave][0]):
+            antes = total()
+            funcion(acu, mp, areas[clave], bloque, stats)
+            tris[clave] = total() - antes
 
 
 def _plano(mp, pts):
@@ -140,25 +144,50 @@ def _ejes(pl):
     return (cx, cy), u, largo, ancho
 
 
+def _rigido(mp, cx, cy, u, largo, ancho):
+    """Rectángulo colocado como pieza rígida: centro mapeado con la hipótesis A, orientación del
+    eje mayor según el mapeo local y tamaño real × F^−0.5 (como el frente de la capa cercana).
+    Devuelve las cuatro esquinas (X, Z) en el orden a, b (a lo largo), c, d."""
+    s, l, tg = mp.sl(cx, cy)
+    X, Z = mp.mundo_centro(s, l, tg)
+    paso = 20.0
+    s2, l2, tg2 = mp.sl(cx + u[0] * paso, cy + u[1] * paso)
+    X2, Z2 = mp.mundo_centro(s2, l2, tg2)
+    du = (X2 - X, Z2 - Z)
+    n = math.hypot(*du)
+    if n < 1e-6:  # fuera de la punta del eje: la orientación del plano (Z = −y)
+        du, n = (u[0], -u[1]), 1.0
+    du = (du[0] / n, du[1] / n)
+    dv = (-du[1], du[0])
+    k = M.F ** -0.5 / MPS
+    L, A_ = largo * k / 2, ancho * k / 2
+    return [(X + du[0] * a * L + dv[0] * c * A_, Z + du[1] * a * L + dv[1] * c * A_)
+            for a, c in ((-1, -1), (1, -1), (1, 1), (-1, 1))]
+
+
 def _cetram(acu, mp, pts, bloque, stats):
+    """Cubiertas largas paralelas al eje mayor del polígono del CETRAM.
+
+    El CETRAM está en la punta del corredor L9 (Pantitlán): ahí la proyección sobre el eje se pega
+    al extremo y mapear esquinas o filas por separado las abre en abanico. Se coloca rígido con
+    _rigido y las filas se trazan dentro de ese rectángulo."""
     (cx, cy), u, largo, ancho = _ejes(_plano(mp, pts))
-    v = (-u[1], u[0])
+    s_c = mp.sl(cx, cy)[0]
+    (ax, az), (bx, bz), (qx, qz), (dx, dz) = _rigido(mp, cx, cy, u, largo, ancho)
+
+    def punto(t, f):
+        x0, z0 = ax + (bx - ax) * t, az + (bz - az) * t
+        x1, z1 = dx + (qx - dx) * t, dz + (qz - dz) * t
+        return (x0 + (x1 - x0) * f, z0 + (z1 - z0) * f)
+
     filas = max(2, int(ancho // 14))
-    n = 0
+    bl = bloque(s_c, "cercana")
     for i in range(filas):
-        d = (i - (filas - 1) / 2) * 14
-        a = (cx + v[0] * d - u[0] * largo * 0.4, cy + v[1] * d - u[1] * largo * 0.4)
-        b = (cx + v[0] * d + u[0] * largo * 0.4, cy + v[1] * d + u[1] * largo * 0.4)
-        linea, s_med = [], 0.0
-        for x, y in (a, b):
-            s, l, tg = mp.sl(x, y)
-            linea.append(mp.mundo_centro(s, l, tg))
-            s_med = s
-        bl = bloque(s_med, "cercana")
+        f = (i + 0.5) / filas
+        linea = [punto(0.1, f), punto(0.9, f)]
         G.cinta(acu.malla(bl, "cetram_techo", 12), linea, 7.0 / MPS, 4.2 / MPS, 0.35 / MPS)
-        for x, z, _ in G.muestrear(linea, 10 / MPS):
+        for x, z, _ in G.muestrear(linea, 20 / MPS):  # columnas cada 20 m: silueta igual, mitad de triángulos
             G.caja(acu.malla(bl, "cetram_columna", 12), (x, 0, z), (0.35 / MPS, 4.2 / MPS, 0.35 / MPS))
-            n += 1
         G.cinta(acu.malla(bl, "banqueta", 12), linea, 3.0 / MPS, 0.0, 0.2 / MPS)
     stats["referencias"]["cetram_andenes"] = filas
 
