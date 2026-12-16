@@ -41,6 +41,12 @@ end
 
 local recorridoMedido: ((jugador: Player) -> ())? = nil
 local posJamaica: (() -> any)? = nil
+local posAuditorio: (() -> any)? = nil
+
+-- El arranque conecta aquí la aparición en Auditorio (Fase 14).
+function Pruebas.alIrAuditorio(fn: () -> any)
+    posAuditorio = fn
+end
 
 -- El arranque conecta aquí la aparición en Jamaica (Fase 13).
 function Pruebas.alIrJamaica(fn: () -> any)
@@ -157,6 +163,11 @@ function Pruebas.iniciar(red: Instance, eventoJuego: RemoteEvent)
             irEstacion(jugador, datos.estacion)
         elseif datos.accion == "irJamaica" then
             local pos = posJamaica and posJamaica()
+            if typeof(pos) == "Vector3" and jugador.Character then
+                jugador.Character:PivotTo(CFrame.new(pos))
+            end
+        elseif datos.accion == "irAuditorio" then
+            local pos = posAuditorio and posAuditorio()
             if typeof(pos) == "Vector3" and jugador.Character then
                 jugador.Character:PivotTo(CFrame.new(pos))
             end

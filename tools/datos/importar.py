@@ -174,12 +174,13 @@ def textos_esperados() -> dict:
     return salida
 
 
-FAMILIAS = {"A_superficie", "A_subterranea_terminal", "nueve_elevada_terminal", "cuatro_elevada"}
+FAMILIAS = {"A_superficie", "A_subterranea_terminal", "nueve_elevada_terminal", "cuatro_elevada",
+            "siete_profunda"}
 MATERIALES = {"Concrete", "Marble", "Metal", "Glass", "SmoothPlastic", "DiamondPlate", "Granite", "Slate", "Plastic",
               "Wood", "Brick", "CorrodedMetal", "Fabric", "Neon"}
-CUBIERTAS = {"boveda_canon", "lucernario", "plafon_perforado", "losa_plana"}
+CUBIERTAS = {"boveda_canon", "lucernario", "plafon_perforado", "losa_plana", "vigas_madera"}
 COLUMNAS = {"triada_tubos", "porticada", "rectangular", "circular"}
-ICONOS = {"espigas", "canoa", "banderas", "mazorca", "generico"}
+ICONOS = {"espigas", "canoa", "banderas", "mazorca", "auditorio", "generico"}
 HEX = re.compile(r"^#[0-9A-Fa-f]{6}$")
 
 

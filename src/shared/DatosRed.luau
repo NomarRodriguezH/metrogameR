@@ -1,12 +1,12 @@
 --!strict
 -- GENERADO por tools/datos/importar.py el 2026-12-16: no editar a mano.
--- Hash de los datos de origen: 3fd633c268e5c360 · versión de esquema 1.
+-- Hash de los datos de origen: 918a6fec07568c3c · versión de esquema 1.
 -- Coordenadas en metros reales del plano local; la conversión a studs es de Escala.
 
 return {
     Meta = {
         generado = "2026-12-16",
-        hashDatos = "3fd633c268e5c360",
+        hashDatos = "918a6fec07568c3c",
         versionEsquema = 1,
         origen = "Zócalo/Tenochtitlan (L2-13); x al oriente, y al norte; metros reales",
         fuentes = "SGIRPC CDMX, STC, Wikipedia (CC BY-SA), OpenStreetMap (ODbL); ver docs/atribuciones.md",
@@ -5185,6 +5185,65 @@ return {
                 "x_anden_m",
                 "y_anden_m",
                 "fuente_anden",
+            },
+            adn = {
+                id = "L7-08",
+                fuente = "datos/adn/L7-08.json (estado de la remodelación reabierta el 2026-05-18; hex estimados desde prensa y foto; Fase 14)",
+                familia = "siete_profunda",
+                paleta = {
+                    muro = "#1C1C1E",
+                    granito_gris = "#6F7276",
+                    piso_a = "#3A3B3E",
+                    piso_b = "#6F7276",
+                    madera = "#8A5A33",
+                    senal = "#E87722",
+                    columna = "#2A2A2D",
+                    cubierta = "#141416",
+                },
+                materiales = {
+                    muro = "Granite",
+                    piso = "Granite",
+                    madera = "Wood",
+                    columna = "Granite",
+                    cubierta = "Marble",
+                },
+                cubierta = "vigas_madera",
+                columnas = {
+                    tipo = "rectangular",
+                    separacion_m = 6,
+                    ancho_m = 0.4,
+                },
+                piso = "liso",
+                icono = "auditorio",
+                arte = "mural_musical_y_deidades",
+                rasgos = {
+                    "muro_central_con_ventanas",
+                    "techo_vigas_madera",
+                    "acceso_largo_reforma",
+                    "vitrales_acceso",
+                    "torniquetes_automaticos",
+                    "senalizacion_bilingue",
+                },
+                provisionales = {
+                    {
+                        campo = "icono",
+                        valor = "auditorio",
+                        foto = "dibujo definitivo y revisión de derechos (H-33): foto del ícono (fachada lateral del antiguo Auditorio Nacional)",
+                        tipo = "por_confirmar",
+                    },
+                    {
+                        campo = "arte",
+                        valor = "paneles de motivo (mural musical, deidades, vitrales)",
+                        foto = "paneles de motivo y paleta, sin copiar las obras (H-03, fase-14 §3.2); fotos de prensa 2026 citadas en la ficha",
+                        tipo = "por_confirmar",
+                    },
+                    {
+                        campo = "nivel_riel",
+                        valor = "-25 m",
+                        foto = "profundidad medida (la ficha dice ~28-30 m; la base usa -25 m por tipo de construcción)",
+                        tipo = "familia",
+                    },
+                },
             },
         },
         ["L7-09"] = {

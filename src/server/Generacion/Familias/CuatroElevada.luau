@@ -137,7 +137,7 @@ function CuatroElevada.generar(ctx: Modulos.Ctx)
     local vest = ctx.bloque:GetAttribute("Vestibulo")
     if typeof(vest) == "Vector3" then
         ctx.puntos.spawn = vest
-        Modulos.torniquetes(ctx, vest + ctx.t * ctx.haciaLinea * m(4), m(8), 4)
+        Modulos.torniquetes(ctx, vest + ctx.t * ctx.haciaLinea * m(4), 8, 4)
         local cfPaso = CFrame.lookAt(
             vest - ctx.derecha * m(ctx.anchoTotal + 2),
             vest - ctx.derecha * m(ctx.anchoTotal + 3)

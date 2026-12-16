@@ -115,14 +115,30 @@ if Config.v.GenerarEscena13 then
     local Escena13 = require(script.Parent.Generacion.Escena13)
     local ServicioTrenPaso = require(script.Parent.ServicioTrenPaso)
     local jamaica = Escena13.generar(workspace)
-    ServicioTrenPaso.iniciar(red, Escena13.geometria(Escala.factor()))
+    ServicioTrenPaso.iniciar(red, Escena13.geometria(Escala.factor()), "L4")
     Pruebas.alIrJamaica(function()
         return jamaica:GetAttribute("Aparicion")
     end)
     Escala.cambio(function()
         jamaica:Destroy()
         jamaica = Escena13.generar(workspace)
-        ServicioTrenPaso.iniciar(red, Escena13.geometria(Escala.factor()))
+        ServicioTrenPaso.iniciar(red, Escena13.geometria(Escala.factor()), "L4")
+    end)
+end
+
+if Config.v.GenerarEscena14 then
+    -- Fase 14: arquetipo Auditorio Línea 7 (túnel profundo) con su tren de paso.
+    local Escena14 = require(script.Parent.Generacion.Escena14)
+    local ServicioTrenPaso = require(script.Parent.ServicioTrenPaso)
+    local auditorio = Escena14.generar(workspace)
+    ServicioTrenPaso.iniciar(red, Escena14.geometria(Escala.factor()), "L7")
+    Pruebas.alIrAuditorio(function()
+        return auditorio:GetAttribute("Aparicion")
+    end)
+    Escala.cambio(function()
+        auditorio:Destroy()
+        auditorio = Escena14.generar(workspace)
+        ServicioTrenPaso.iniciar(red, Escena14.geometria(Escala.factor()), "L7")
     end)
 end
 

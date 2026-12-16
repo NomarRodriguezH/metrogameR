@@ -24,6 +24,7 @@ local GENERADORES = {
     ["09"] = "ServerScriptService.Servidor.Generacion.Escena03",
     ["10"] = "ServerScriptService.Servidor.Generacion.Escena03",
     ["13"] = "ServerScriptService.Servidor.Generacion.Escena13",
+    ["14"] = "ServerScriptService.Servidor.Generacion.Escena14",
 }
 local ruta = GENERADORES[nn]
 if not ruta then
@@ -69,6 +70,10 @@ elseif nn == "13" then
     -- Jamaica L4: estación desde el ADN y el tren de paso detenido con puertas abiertas.
     local escena = mundo.modulo(ruta).generar(ws, { escala = 2, hipotesis = "A" })
     camaras = require("./camaras13")(mundo, escena)
+elseif nn == "14" then
+    -- Auditorio L7: estación profunda desde el ADN, acceso largo y tren de paso detenido.
+    local escena = mundo.modulo(ruta).generar(ws, { escala = 2 })
+    camaras = require("./camaras14")(mundo, escena)
 elseif nn == "04" then
     -- Escena en gris con un tren en cada estación y las puertas abiertas (criterio 2).
     local escena = mundo.modulo(ruta).generar(ws, { ciudad = false })

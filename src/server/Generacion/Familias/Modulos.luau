@@ -347,7 +347,7 @@ function Modulos.escaleraElectrica(ctx: Ctx, abajo: Vector3, arriba: Vector3, la
     })
     local dir = (b - a).Unit
     p:SetAttribute("Direccion", if sube then dir else -dir)
-    p:SetAttribute("Velocidad", 0.75 / Config.v.MetrosPorStud)
+    p:SetAttribute("Velocidad", Config.v.VelocidadEscaleraElectricaStuds)
     -- Pasamanos.
     for _, s in { -1, 1 } do
         local off = ctx.derecha * m(s * 0.7) + Vector3.new(0, m(1), 0)
@@ -506,6 +506,32 @@ function Modulos.pictograma(ctx: Ctx, cf: CFrame, lado: number, icono: string, c
         end
         trazo(-0.02, -0.38, -0.25, 0.05, 0.05)
         trazo(0.02, -0.38, 0.25, 0.05, 0.05)
+    elseif icono == "auditorio" then
+        -- Fachada lateral del antiguo Auditorio Nacional (provisional, H-33): cubierta y pórtico.
+        trazo(-0.38, 0.2, 0.38, 0.2, 0.08)
+        trazo(-0.3, 0.28, 0.3, 0.28, 0.06)
+        for _, x in { -0.3, -0.15, 0, 0.15, 0.3 } do
+            trazo(x, -0.3, x, 0.16, 0.05)
+        end
+        trazo(-0.38, -0.34, 0.38, -0.34, 0.06)
+    elseif icono == "colibri" then
+        trazo(-0.25, 0, 0.15, 0.05, 0.14)
+        trazo(0.15, 0.05, 0.4, 0.1, 0.03)
+        trazo(-0.1, 0.05, -0.25, 0.35, 0.08)
+        trazo(-0.25, 0, -0.4, -0.15, 0.06)
+    elseif icono == "nopal" then
+        trazo(0, -0.4, 0, 0, 0.22)
+        trazo(0, 0, -0.2, 0.3, 0.16)
+        trazo(0, 0, 0.22, 0.25, 0.16)
+    elseif icono == "ajolote" then
+        trazo(-0.35, 0, 0.25, 0, 0.14)
+        trazo(0.25, 0, 0.38, 0.05, 0.12)
+        for _, x in { -0.2, 0.1 } do
+            trazo(x, 0, x - 0.08, -0.18, 0.04)
+        end
+        for _, y in { 0.12, 0.05, -0.02 } do
+            trazo(0.32, y, 0.42, y + 0.1, 0.02)
+        end
     elseif icono == "banderas" then
         for _, x in { -0.2, 0.15 } do
             trazo(x, -0.4, x, 0.35, 0.04)

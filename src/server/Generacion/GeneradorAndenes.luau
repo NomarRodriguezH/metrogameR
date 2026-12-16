@@ -24,6 +24,7 @@ local Familias = {
     A_subterranea_terminal = require(script.Parent.Familias.ASubterraneaTerminal),
     nueve_elevada_terminal = require(script.Parent.Familias.NueveElevadaTerminal),
     cuatro_elevada = require(script.Parent.Familias.CuatroElevada),
+    siete_profunda = require(script.Parent.Familias.SieteProfunda),
 }
 local G = Cajas.GRIS
 
@@ -123,7 +124,12 @@ function GeneradorAndenes.generar(padre: Instance, opciones: Opciones?): Model
         end
         anchoTotal = math.max(anchoTotal, E / 2 + libre) + 0.6
 
-        if subterranea then
+        -- Fase 14: la familia profunda (L7) arma sus propios accesos, vestíbulo y luminarias.
+        local adnBase = DatosRed.Estaciones[id].adn
+        local accesoPropio = adnBase ~= nil and adnBase.familia == "siete_profunda"
+        if accesoPropio then
+            bloque:SetAttribute("AccesoPropio", true)
+        elseif subterranea then
             -- Lucernario a nivel de calle sobre la nave (deja libre el extremo de las escaleras).
             local largoEsc = (-(riel * mps) - piso) / pend
             local largoLuz = L - largoEsc - 6
@@ -311,7 +317,8 @@ function GeneradorAndenes.generar(padre: Instance, opciones: Opciones?): Model
         local alturaLuz = if subterranea
             then -(riel * mps) - 0.6
             else Config.v.AlturaCubiertaMetros + piso - 0.3
-        for _, lat in andenes do
+        local latsLuz: { number } = if accesoPropio then {} else andenes
+        for _, lat in latsLuz do
             local a = -L / 2 + 10
             while a <= L / 2 - 10 do
                 local luz = caja("Luminaria", a, lat, alturaLuz, Vector3.new(m(0.3), m(0.1), m(1.2)), {

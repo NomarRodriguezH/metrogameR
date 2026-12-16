@@ -43,8 +43,30 @@ export type Estado = {
 local TrenPaso = {}
 
 TrenPaso.MOVER_PUERTAS = 2.5 -- s que tardan en abrir o cerrar
--- Escena de la Fase 13 (la comparten Escena13 en el servidor y el dibujo en el cliente).
-TrenPaso.ESCENA = { linea = "4", estacion = "L4-02", mitadMetros = 450, carros = 6 }
+-- Escenas con tren de paso (las comparten las escenas del servidor y el dibujo del cliente).
+-- carroceria: color de la caja del tren (librea provisional, H-03); nil = gris del modelo base.
+export type Escena = {
+    linea: string,
+    estacion: string,
+    mitadMetros: number,
+    carros: number,
+    frente: string,
+    carroceria: string?,
+}
+TrenPaso.ESCENAS = {
+    -- Fase 13: Jamaica, Línea 4 (NM-73, 6 carros), frentes cian.
+    L4 = { linea = "4", estacion = "L4-02", mitadMetros = 450, carros = 6, frente = "#6BBBAE" },
+    -- Fase 14: Auditorio, Línea 7 (9 carros), tren naranja.
+    L7 = {
+        linea = "7",
+        estacion = "L7-08",
+        mitadMetros = 450,
+        carros = 9,
+        frente = "#E87722",
+        carroceria = "#E36A1E",
+    },
+} :: { [string]: Escena }
+TrenPaso.ESCENA = TrenPaso.ESCENAS.L4
 
 -- Perfil de reposo a reposo: acelera con a, crucero a vmax, frena con b.
 local function tramo(distancia: number, vmax: number, a: number, b: number): Tramo
