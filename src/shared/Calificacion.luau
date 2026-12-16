@@ -10,7 +10,8 @@
 -- - velocidad: respeto al objetivo del VISUCAB (cada pitido descuenta);
 -- - modos: llave C con autorización y uso del equipo (pantógrafo);
 -- - seguridad: FU por causa del conductor;
--- - suavidad: frenazos, patinajes y deslizamientos (el jerk del manipulador ya está limitado).
+-- - suavidad: frenazos, patinajes y deslizamientos (el jerk del manipulador ya está limitado);
+-- - eventos (Fase 10): respuesta al objeto en la vía.
 -- Total en 0–100; con el arillo desactivado, tope TopeCalificacionSinArillo.
 -- Pura: sin servicios de Roblox.
 
@@ -27,7 +28,8 @@ export type Resultado = {
 local Calificacion = {}
 Calificacion.__index = Calificacion
 
-Calificacion.ORDEN = { "paradas", "puertas", "puntualidad", "velocidad", "modos", "seguridad", "suavidad" }
+Calificacion.ORDEN =
+    { "paradas", "puertas", "puntualidad", "velocidad", "modos", "seguridad", "suavidad", "eventos" }
 
 -- Falta → (componente, Config de la deducción).
 local FALTAS: { [string]: { string } } = {
@@ -57,6 +59,7 @@ function Calificacion.nuevo(conArillo: boolean)
             modos = { puntos = v.PuntosModos, maximo = v.PuntosModos },
             seguridad = { puntos = v.PenalizacionFUConductor, maximo = v.PenalizacionFUConductor },
             suavidad = { puntos = v.PuntosSuavidad, maximo = v.PuntosSuavidad },
+            eventos = { puntos = 0, maximo = 0 }, -- Fase 10: respuesta a eventos
         } :: { [string]: Componente },
         faltas = {} :: { [string]: number },
     }
@@ -90,6 +93,19 @@ function Calificacion.puntualidad(self: any, retraso: number)
     comp.maximo += Config.v.PuntosPuntualidad
     if math.abs(retraso) <= Config.v.VentanaPuntualidadSegundos then
         comp.puntos += Config.v.PuntosPuntualidad
+    end
+end
+
+-- Respuesta a un evento (Fase 10 §3.5): parar antes de la zona del objeto sin frenazo suma
+-- PuntosRespuestaEvento; entrar a la zona (emergencia automática) descuenta
+-- PenalizacionEntradaZonaObjeto. Una respuesta por evento.
+function Calificacion.respuestaEvento(self: any, correcta: boolean)
+    local comp = self.componentes.eventos
+    comp.maximo += Config.v.PuntosRespuestaEvento
+    if correcta then
+        comp.puntos += Config.v.PuntosRespuestaEvento
+    else
+        comp.puntos -= Config.v.PenalizacionEntradaZonaObjeto
     end
 end
 

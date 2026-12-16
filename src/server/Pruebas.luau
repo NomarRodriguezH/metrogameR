@@ -51,6 +51,12 @@ local indiceAceleracion = 1
 
 local forzarPico: (() -> ())? = nil
 local alternarDBO: (() -> ())? = nil
+local activarEvento: ((tipo: string) -> ())? = nil
+
+-- El arranque conecta aquí los eventos de servicio (Fase 10).
+function Pruebas.alActivarEvento(fn: (tipo: string) -> ())
+    activarEvento = fn
+end
 local alternarMarcha: (() -> ())? = nil
 
 -- El arranque conecta aquí el DBO y la marcha de seguridad del PCC (Fase 09).
@@ -105,6 +111,10 @@ function Pruebas.iniciar(red: Instance, eventoJuego: RemoteEvent)
                 tipo = "aviso",
                 texto = Textos.f(Textos.pruebas.hipotesisActiva, { hipotesis = h }),
             })
+        elseif datos.accion == "activarLluvia" or datos.accion == "activarObjeto" then
+            if activarEvento then
+                activarEvento(if datos.accion == "activarLluvia" then "lluvia" else "objeto")
+            end
         elseif datos.accion == "alternarDBO" then
             if alternarDBO then
                 alternarDBO()

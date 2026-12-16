@@ -976,6 +976,7 @@ eventoJuego.OnClientEvent:Connect(function(d: any)
             p("modos"),
             p("seguridad"),
             p("suavidad"),
+            p("eventos"),
         })
         resultado.Visible = true
         menu.Visible = jugador:GetAttribute("Rol") == "conductor"

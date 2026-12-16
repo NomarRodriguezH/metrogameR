@@ -53,6 +53,8 @@ export type Cabina = {
     escenario: any?, -- Escenario.Estado (Fase 09B)
     intenciones: { { paso: number, d: any } }, -- para la repetición determinista
     pasoInicio: number,
+    frenazoJustificadoHasta: number, -- Fase 10: la emergencia automática no es frenazo (H-31)
+    objetoResuelto: boolean, -- Fase 10: ya se calificó la respuesta al objeto en la vía
 }
 
 local SesionConductor = {}
@@ -172,6 +174,8 @@ function SesionConductor._iniciar(self: any, jugador: any, id: number, pedido: P
         escenario = nil,
         intenciones = {},
         pasoInicio = self.pasos,
+        frenazoJustificadoHasta = -math.huge,
+        objetoResuelto = false,
     }
     self.cabinas[jugador] = cabina
     cabina.regulador:registrar(id, "A")
@@ -350,6 +354,7 @@ function SesionConductor.paso(self: any, dt: number)
         if
             a < -Config.v.UmbralFrenazo
             and motor.t - cabina.ultimoFrenazo >= Config.v.EnfriamientoFrenazoSegundos
+            and motor.t >= cabina.frenazoJustificadoHasta
         then
             cabina.ultimoFrenazo = motor.t
             self:_faltas(cabina, { { tipo = "falta", falta = "frenazo", a = a } })
@@ -362,6 +367,20 @@ function SesionConductor.paso(self: any, dt: number)
         end
         cabina.patina = tren.est.patina == true
         cabina.desliza = tren.est.desliza == true
+        -- Fase 10: parar a tiempo ante el objeto en la vía (sin frenazo reciente) suma puntos.
+        local dObj = self:_objetoAdelante(cabina)
+        if
+            dObj
+            and not cabina.objetoResuelto
+            and tren.fase == "marcha"
+            and tren.est.v * mps < 0.05
+            and motor.t - cabina.ultimoFrenazo > Config.v.EnfriamientoFrenazoSegundos
+        then
+            cabina.objetoResuelto = true
+            cabina.calificacion:respuestaEvento(true)
+            cabina.registro:evento(motor.t, "respuestaEvento", { correcta = true, distanciaM = dObj })
+            table.insert(cabina.mensajes, { tipo = "respuestaEvento", correcta = true })
+        end
         -- Radio del PCC.
         for _, m in cabina.regulador:tomarMensajes(cabina.tren) do
             cabina.registro:evento(motor.t, "pcc", m)
@@ -408,6 +427,14 @@ function SesionConductor.eventos(
                         motivo = "destino",
                     })
                 end
+            elseif e.tipo == "zonaObjeto" then
+                -- Entró a la zona: emergencia automática justificada y penalización.
+                cabina.frenazoJustificadoHasta = self.motor.t + 15
+                if not cabina.objetoResuelto then
+                    cabina.objetoResuelto = true
+                    cabina.calificacion:respuestaEvento(false)
+                    table.insert(cabina.mensajes, { tipo = "respuestaEvento", correcta = false })
+                end
             elseif e.tipo == "rebasada" then
                 table.insert(cabina.mensajes, { tipo = "rebasada", estacion = e.estacion })
                 cabina.registro:evento(self.motor.t, "falta", { tipo = "falta", falta = "rebasada" })
@@ -428,6 +455,38 @@ function SesionConductor.eventos(
         end
     end
     return terminados
+end
+
+-- Distancia (m) de la cabeza al objeto del evento en la misma arista, si está a la vista.
+function SesionConductor._objetoAdelante(self: any, cabina: Cabina): number?
+    local motor = self.motor
+    if not motor.objetos then
+        return nil
+    end
+    local tren = motor.trenes[cabina.tren]
+    local mps = Config.v.MetrosPorStud
+    local cabeza = tren.est.s + motor.grafo.largoTren / 2
+    for _, r in motor.objetos do
+        if r.arista == tren.est.arista then
+            local d = (r.s0 - cabeza) * mps
+            if d >= -2 and d <= Config.v.VistaObjetoMetros then
+                return d
+            end
+        end
+    end
+    return nil
+end
+
+-- Evento de servicio (Fase 10): queda en el registro de cada conductor (para la Fase 09B) y, con
+-- un objeto nuevo, se abre su respuesta.
+function SesionConductor.eventoServicio(self: any, tipo: string, fase: string, _e: any)
+    for _, cabina in self.cabinas do
+        cabina.registro:evento(self.motor.t, "evento", { evento = tipo, fase = fase })
+        if tipo == "objeto" and fase == "anunciado" then
+            cabina.objetoResuelto = false
+        end
+        table.insert(cabina.mensajes, { tipo = "evento", evento = tipo, fase = fase })
+    end
 end
 
 -- Retraso (s) contra el horario ideal desde la salida del origen, o nil sin referencia.
@@ -608,7 +667,11 @@ function SesionConductor.estado(self: any, jugador: any): { [string]: any }?
         bocina = c.bocina > 0,
         marchaSeguridad = cabina.regulador:enMarchaSeguridad(tren.linea),
         escenario = cabina.escenario and cabina.escenario.def.id,
-        objeto = if cabina.escenario then Escenario.objetoVisible(cabina.escenario :: any) else nil,
+        objeto = if cabina.escenario
+            then Escenario.objetoVisible(cabina.escenario :: any)
+            else self:_objetoAdelante(cabina),
+        zonaAgua = motor.grafo:zonaEn(tren.est.arista, tren.est.s + motor.grafo.largoTren / 2)
+            == "inundacion",
         sinTension = tren.sinTension,
         estacionamiento = c.estacionamiento,
         pausado = tren.pausado,

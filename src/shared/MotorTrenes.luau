@@ -48,6 +48,7 @@ export type Tren = {
     lluvia: boolean, -- lluvia sobre este tren (además de la global)
     sinTension: boolean, -- catenaria sin tensión: sin tracción ni freno eléctrico
     pausado: boolean, -- el instructor pausó el escenario
+    zonaObjeto: string?, -- Fase 10: objeto en cuya zona entró (una vez por objeto)
 }
 
 -- Restricción temporal de un tren (Fase 09B): «alto» corta la autoridad en s0 (la ve SACEM);
@@ -72,6 +73,7 @@ function MotorTrenes.nuevo(grafo: any, ficha: string?)
         controlador = nil :: any, -- Fase 05: ServicioAutomatico (esperaParada, esperaPortal)
         ocupacion = {} :: { [number]: number },
         lluvia = false,
+        objetos = nil :: { [string]: Restriccion }?, -- Fase 10: objetos en la vía (eventos)
     }, MotorTrenes)
 end
 
@@ -348,6 +350,16 @@ function MotorTrenes._adelante(
             end
         end
         local lim = g:limite(a.id, s)
+        -- Fase 10: un objeto en la vía es fin de autoridad para el automático (frena antes y
+        -- espera); el conductor tiene que verlo.
+        if self.objetos and not tren.conducido then
+            for _, r in self.objetos do
+                if r.arista == a.id and s >= r.s0 and (recorrido == 0 or s - MUESTRA < r.s0) then
+                    local margen = Config.v.DistanciaSeguridadTrenesMetros / g.F / Config.v.MetrosPorStud
+                    return math.max(recorrido - (s - r.s0) - margen, 0), limites, paradaObj, paradaDist
+                end
+            end
+        end
         for _, r in tren.restricciones do
             if r.arista == a.id then
                 if r.clase == "alto" and s >= r.s0 and (recorrido == 0 or s - MUESTRA < r.s0) then
@@ -518,6 +530,19 @@ function MotorTrenes._pasoTren(self: any, tren: Tren, dt: number, eventos: { Eve
     local emergencia = false
     if tren.mandoExterno then
         mando, emergencia = tren.mandoExterno.mando, tren.mandoExterno.emergencia
+        -- Fase 10: entrar a la zona del objeto dispara la emergencia automática.
+        if self.objetos and tren.est.v > 0 then
+            local cabeza = tren.est.s + g.largoTren / 2
+            for id, r in self.objetos do
+                if r.arista == tren.est.arista and cabeza >= r.s0 and cabeza <= r.s1 + g.largoTren then
+                    emergencia = true
+                    if tren.zonaObjeto ~= id then
+                        tren.zonaObjeto = id
+                        table.insert(eventos, { tipo = "zonaObjeto", tren = tren.id, objeto = id })
+                    end
+                end
+            end
+        end
         -- Respaldo del motor: sin autoridad por delante (otro tren), frenado de urgencia.
         if libre and libre < 1 and tren.est.v > 0 then
             emergencia = true

@@ -465,11 +465,53 @@ function GrafoVia.arista(self: any, nombre: string): Arista
     return a
 end
 
--- Velocidad máxima (studs/s) en s de la arista.
+-- Velocidad máxima (studs/s) en s de la arista, con las zonas de velocidad de los eventos.
 function GrafoVia.limite(self: any, arista: number, s: number): number
     local a = self.aristas[arista]
     local k = math.clamp(math.floor(s / PASO_LIMITE) + 1, 1, #a.limites)
-    return a.limites[k]
+    local lim = a.limites[k]
+    local zonas = self.zonas
+    if zonas then
+        local d = a.d0 + a.sentido * s
+        for _, z in zonas do
+            if z.linea == a.linea and d >= z.d0 and d <= z.d1 then
+                lim *= z.factor
+            end
+        end
+    end
+    return lim
+end
+
+-- Zona de velocidad de un evento (Fase 10): entre d0 y d1 de la traza de la línea, el límite se
+-- multiplica por `factor`.
+function GrafoVia.fijarZona(self: any, id: string, linea: string, d0: number, d1: number, factor: number)
+    self.zonas = self.zonas or {}
+    self.zonas[id] = { linea = linea, d0 = math.min(d0, d1), d1 = math.max(d0, d1), factor = factor }
+end
+
+function GrafoVia.quitarZona(self: any, id: string)
+    if self.zonas then
+        self.zonas[id] = nil
+        if next(self.zonas) == nil then
+            self.zonas = nil
+        end
+    end
+end
+
+-- ¿Hay una zona de evento en s de la arista? Devuelve su id.
+function GrafoVia.zonaEn(self: any, arista: number, s: number): string?
+    local zonas = self.zonas
+    if not zonas then
+        return nil
+    end
+    local a = self.aristas[arista]
+    local d = a.d0 + a.sentido * s
+    for id, z in zonas do
+        if z.linea == a.linea and d >= z.d0 and d <= z.d1 then
+            return id
+        end
+    end
+    return nil
 end
 
 -- Pendiente (fracción, + cuesta arriba en el sentido de la arista) en s.

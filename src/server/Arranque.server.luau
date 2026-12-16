@@ -91,6 +91,12 @@ if Config.v.GenerarEscena03 then
     ServicioConductor.iniciar(red, ServicioTrenes, sesion)
     Pruebas.alAlternarDBO(ServicioConductor.alternarDBO)
     Pruebas.alAlternarMarchaSeguridad(ServicioConductor.alternarMarchaSeguridad)
+    -- Fase 10: eventos de servicio (lluvia e inundación, objeto en vías).
+    local ServicioEventos = require(script.Parent.ServicioEventos)
+    ServicioEventos.iniciar(red, ServicioTrenes, ServicioConductor)
+    Pruebas.alActivarEvento(function(tipo)
+        ServicioEventos.activar(tipo)
+    end)
     -- Fase 06: barreras de salidas y bordes, y regreso al andén tras caer a la vía.
     require(script.Parent.Barreras).iniciar(red, require(Compartido.Textos))
     Pruebas.alAcelerarReloj(ServicioTrenes.acelerarReloj)
