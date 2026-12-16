@@ -50,3 +50,51 @@ def test_ids_luau_al_dia():
     ids = (RAIZ / "src" / "shared" / "Audio" / "Ids.luau").read_text(encoding="utf-8")
     for c in CATALOGO:
         assert f'["{c["clave"]}"]' in ids
+
+
+HOJAS = json.loads((RAIZ / "assets" / "audio" / "hojas.json").read_text(encoding="utf-8"))
+BUILD = RAIZ / "build" / "audio"
+
+
+def test_hojas_cubren_todo_sin_traslapes():
+    regiones = HOJAS["sonidos"]
+    assert set(regiones) == {c["clave"] for c in CATALOGO}
+    nombres = {h["nombre"] for h in HOJAS["hojas"]}
+    por_hoja = {}
+    for c in CATALOGO:
+        r = regiones[c["clave"]]
+        assert r["hoja"] in nombres
+        assert abs((r["fin"] - r["inicio"]) - c["duracion"]) < 0.02, c["clave"]
+        assert r["inicio"] >= 0.5
+        por_hoja.setdefault(r["hoja"], []).append((r["inicio"], r["fin"]))
+    for lista in por_hoja.values():
+        lista.sort()
+        for (_, fin), (ini, _) in zip(lista, lista[1:]):
+            assert ini - fin >= 0.49  # medio segundo de silencio entre vecinos
+    # La voz nunca comparte hoja con los efectos (con la voz del motor no se sube).
+    for c in CATALOGO:
+        assert regiones[c["clave"]]["hoja"].startswith("hoja_voz") == (c["grupo"] == "voz")
+    assert len(HOJAS["hojas"]) <= 6
+
+
+def test_archivos_generados_coinciden_y_suenan():
+    """Solo donde está build/audio (la nube o quien corrió sintetizar.py y hojas.py)."""
+    import hashlib
+    import wave
+
+    import pytest
+
+    if not BUILD.exists():
+        pytest.skip("build/audio no está: corre tools/audio/sintetizar.py y hojas.py")
+    np = pytest.importorskip("numpy")
+    for c in CATALOGO:
+        ruta = BUILD / c["archivo"]
+        assert hashlib.sha256(ruta.read_bytes()).hexdigest() == c["sha256"], c["clave"]
+        with wave.open(str(ruta), "rb") as w:
+            x = np.frombuffer(w.readframes(w.getnframes()), dtype="<i2").astype(float) / 32768
+        pico, rms = np.abs(x).max(), np.sqrt((x ** 2).mean())
+        assert pico < 0.999, f"{c['clave']}: recorte"
+        assert rms > 0.01, f"{c['clave']}: casi silencio"
+    for h in HOJAS["hojas"]:
+        ruta = BUILD / "hojas" / h["archivo"]
+        assert hashlib.sha256(ruta.read_bytes()).hexdigest() == h["sha256"], h["nombre"]

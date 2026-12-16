@@ -76,6 +76,12 @@ function Audio.reproducir(clave: string, contexto: Contexto?): Sound?
     local s = Instance.new("Sound")
     s.Name = clave
     s.SoundId = "rbxassetid://" .. def.id
+    if def.fin > def.inicio then
+        -- Sonido dentro de una hoja (tools/audio/hojas.py): se toca solo su región.
+        s.PlaybackRegionsEnabled = true
+        s.PlaybackRegion = NumberRange.new(def.inicio, def.fin)
+        s.LoopRegion = NumberRange.new(def.inicio, def.fin)
+    end
     s.SoundGroup = grupos[def.grupo]
     s.Looped = if c.bucle == nil then def.bucle else c.bucle
     s.Volume = c.volumen or 1
@@ -93,6 +99,14 @@ function Audio.reproducir(clave: string, contexto: Contexto?): Sound?
         quitar(s)
     end)
     s:Play()
+    if not s.Looped then
+        -- Respaldo por si Ended no llega al terminar una región.
+        task.delay(def.duracion / math.max(s.PlaybackSpeed, 0.05) + 0.5, function()
+            if s.Parent then
+                s:Destroy()
+            end
+        end)
+    end
     return s
 end
 

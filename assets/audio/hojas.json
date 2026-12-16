@@ -1,0 +1,375 @@
+{
+ "hojas": [
+  {
+   "nombre": "hoja_efectos_1",
+   "archivo": "hoja_efectos_1.wav",
+   "duracion": 97.09,
+   "sha256": "57a4bba00a939c238dafd6e9c02009daa2eededf78882563a37892aa3e87c80b"
+  },
+  {
+   "nombre": "hoja_efectos_2",
+   "archivo": "hoja_efectos_2.wav",
+   "duracion": 100.34,
+   "sha256": "776f7568afa9d89753d3dbb7a267be2e051e521564ea4601550f47b1e65282df"
+  },
+  {
+   "nombre": "hoja_voz_1",
+   "archivo": "hoja_voz_1.wav",
+   "duracion": 100.371,
+   "sha256": "e3bbb7fc47c7fe7b5da2a366edd901756a1b83530335d211a6c787f8d9a6abce"
+  },
+  {
+   "nombre": "hoja_voz_2",
+   "archivo": "hoja_voz_2.wav",
+   "duracion": 9.418,
+   "sha256": "0e13b52c1c7d595bfaf3632672a67d3bdfeef8118564fefe91a86aa79d0f3bd7"
+  }
+ ],
+ "sonidos": {
+  "traccion_fm86": {
+   "hoja": "hoja_efectos_1",
+   "inicio": 0.5,
+   "fin": 4.3
+  },
+  "traccion_neumatico": {
+   "hoja": "hoja_efectos_1",
+   "inicio": 4.8,
+   "fin": 8.6
+  },
+  "traccion_fe07_arranque": {
+   "hoja": "hoja_efectos_1",
+   "inicio": 9.1,
+   "fin": 13.6
+  },
+  "traccion_fe07": {
+   "hoja": "hoja_efectos_1",
+   "inicio": 14.1,
+   "fin": 17.9
+  },
+  "traccion_mp82": {
+   "hoja": "hoja_efectos_1",
+   "inicio": 18.4,
+   "fin": 22.4
+  },
+  "sacem_pitido": {
+   "hoja": "hoja_efectos_1",
+   "inicio": 22.9,
+   "fin": 23.9
+  },
+  "sacem_fu": {
+   "hoja": "hoja_efectos_1",
+   "inicio": 24.4,
+   "fin": 27.15
+  },
+  "arillo_alarma": {
+   "hoja": "hoja_efectos_1",
+   "inicio": 27.65,
+   "fin": 29.6
+  },
+  "rodadura_ferrea_baja": {
+   "hoja": "hoja_efectos_1",
+   "inicio": 30.1,
+   "fin": 35.85
+  },
+  "rodadura_ferrea_media": {
+   "hoja": "hoja_efectos_1",
+   "inicio": 36.35,
+   "fin": 42.1
+  },
+  "rodadura_ferrea_alta": {
+   "hoja": "hoja_efectos_1",
+   "inicio": 42.6,
+   "fin": 48.35
+  },
+  "rodadura_neumatica_baja": {
+   "hoja": "hoja_efectos_1",
+   "inicio": 48.85,
+   "fin": 54.6
+  },
+  "rodadura_neumatica_media": {
+   "hoja": "hoja_efectos_1",
+   "inicio": 55.1,
+   "fin": 60.85
+  },
+  "rodadura_neumatica_alta": {
+   "hoja": "hoja_efectos_1",
+   "inicio": 61.35,
+   "fin": 67.1
+  },
+  "frenado_ferreo": {
+   "hoja": "hoja_efectos_1",
+   "inicio": 67.6,
+   "fin": 70.6
+  },
+  "frenado_neumatico": {
+   "hoja": "hoja_efectos_1",
+   "inicio": 71.1,
+   "fin": 74.1
+  },
+  "frenado_emergencia_ferreo": {
+   "hoja": "hoja_efectos_1",
+   "inicio": 74.6,
+   "fin": 78.1
+  },
+  "frenado_emergencia_neumatico": {
+   "hoja": "hoja_efectos_1",
+   "inicio": 78.6,
+   "fin": 82.1
+  },
+  "puertas_abrir": {
+   "hoja": "hoja_efectos_1",
+   "inicio": 82.6,
+   "fin": 84.2
+  },
+  "puertas_cerrar": {
+   "hoja": "hoja_efectos_1",
+   "inicio": 84.7,
+   "fin": 86.3
+  },
+  "aviso_cierre": {
+   "hoja": "hoja_efectos_1",
+   "inicio": 86.8,
+   "fin": 88.24
+  },
+  "aviso_cierre_fm86": {
+   "hoja": "hoja_efectos_1",
+   "inicio": 88.74,
+   "fin": 90.34
+  },
+  "aviso_cierre_fe07": {
+   "hoja": "hoja_efectos_1",
+   "inicio": 90.84,
+   "fin": 92.04
+  },
+  "aviso_cierre_neumatico": {
+   "hoja": "hoja_efectos_1",
+   "inicio": 92.54,
+   "fin": 94.19
+  },
+  "claxon": {
+   "hoja": "hoja_efectos_1",
+   "inicio": 94.69,
+   "fin": 95.89
+  },
+  "torniquete": {
+   "hoja": "hoja_efectos_1",
+   "inicio": 96.39,
+   "fin": 97.09
+  },
+  "escalera_electrica": {
+   "hoja": "hoja_efectos_2",
+   "inicio": 0.5,
+   "fin": 5.25
+  },
+  "paso": {
+   "hoja": "hoja_efectos_2",
+   "inicio": 5.75,
+   "fin": 5.84
+  },
+  "murmullo": {
+   "hoja": "hoja_efectos_2",
+   "inicio": 6.34,
+   "fin": 15.84
+  },
+  "ambiente_tunel": {
+   "hoja": "hoja_efectos_2",
+   "inicio": 16.34,
+   "fin": 27.84
+  },
+  "ambiente_subterranea": {
+   "hoja": "hoja_efectos_2",
+   "inicio": 28.34,
+   "fin": 39.84
+  },
+  "ambiente_superficie": {
+   "hoja": "hoja_efectos_2",
+   "inicio": 40.34,
+   "fin": 51.84
+  },
+  "ambiente_elevada": {
+   "hoja": "hoja_efectos_2",
+   "inicio": 52.34,
+   "fin": 63.84
+  },
+  "ambiente_interior_tren": {
+   "hoja": "hoja_efectos_2",
+   "inicio": 64.34,
+   "fin": 75.84
+  },
+  "lluvia_intemperie": {
+   "hoja": "hoja_efectos_2",
+   "inicio": 76.34,
+   "fin": 83.84
+  },
+  "lluvia_techo": {
+   "hoja": "hoja_efectos_2",
+   "inicio": 84.34,
+   "fin": 91.84
+  },
+  "lluvia_tren": {
+   "hoja": "hoja_efectos_2",
+   "inicio": 92.34,
+   "fin": 99.84
+  },
+  "voz_anden_trenLlegando": {
+   "hoja": "hoja_voz_1",
+   "inicio": 0.5,
+   "fin": 3.9837
+  },
+  "voz_anden_accesoCerrado": {
+   "hoja": "hoja_voz_1",
+   "inicio": 4.4837,
+   "fin": 7.5304
+  },
+  "voz_anden_salidaCerrada": {
+   "hoja": "hoja_voz_1",
+   "inicio": 8.0304,
+   "fin": 11.1902
+  },
+  "voz_anden_lluvia": {
+   "hoja": "hoja_voz_1",
+   "inicio": 11.6902,
+   "fin": 14.5835
+  },
+  "voz_anden_restablecimiento": {
+   "hoja": "hoja_voz_1",
+   "inicio": 15.0835,
+   "fin": 17.831
+  },
+  "voz_anden_objetoEnVias": {
+   "hoja": "hoja_voz_1",
+   "inicio": 18.331,
+   "fin": 20.6579
+  },
+  "voz_anden_avisoBarrera": {
+   "hoja": "hoja_voz_1",
+   "inicio": 21.1579,
+   "fin": 23.7122
+  },
+  "voz_anden_sinServicio": {
+   "hoja": "hoja_voz_1",
+   "inicio": 24.2122,
+   "fin": 28.6525
+  },
+  "voz_proximo_A_pantitln": {
+   "hoja": "hoja_voz_1",
+   "inicio": 29.1525,
+   "fin": 32.0313
+  },
+  "voz_proximo_A_lapaz": {
+   "hoja": "hoja_voz_1",
+   "inicio": 32.5313,
+   "fin": 35.0974
+  },
+  "voz_proximo_9_tacubaya": {
+   "hoja": "hoja_voz_1",
+   "inicio": 35.5974,
+   "fin": 38.4849
+  },
+  "voz_siguiente_LA-01": {
+   "hoja": "hoja_voz_1",
+   "inicio": 38.9849,
+   "fin": 41.9109
+  },
+  "voz_estacion_LA-01": {
+   "hoja": "hoja_voz_1",
+   "inicio": 42.4109,
+   "fin": 47.9316
+  },
+  "voz_siguiente_LA-02": {
+   "hoja": "hoja_voz_1",
+   "inicio": 48.4316,
+   "fin": 51.8335
+  },
+  "voz_estacion_LA-02": {
+   "hoja": "hoja_voz_1",
+   "inicio": 52.3335,
+   "fin": 54.5839
+  },
+  "voz_siguiente_LA-03": {
+   "hoja": "hoja_voz_1",
+   "inicio": 55.0839,
+   "fin": 58.6272
+  },
+  "voz_estacion_LA-03": {
+   "hoja": "hoja_voz_1",
+   "inicio": 59.1272,
+   "fin": 61.5971
+  },
+  "voz_estacion_L9-01": {
+   "hoja": "hoja_voz_1",
+   "inicio": 62.0971,
+   "fin": 67.3448
+  },
+  "voz_siguiente_L7-08": {
+   "hoja": "hoja_voz_1",
+   "inicio": 67.8448,
+   "fin": 70.6996
+  },
+  "voz_estacion_L7-08": {
+   "hoja": "hoja_voz_1",
+   "inicio": 71.1996,
+   "fin": 72.9221
+  },
+  "voz_siguiente_L4-02": {
+   "hoja": "hoja_voz_1",
+   "inicio": 73.4221,
+   "fin": 76.2312
+  },
+  "voz_estacion_L4-02": {
+   "hoja": "hoja_voz_1",
+   "inicio": 76.7312,
+   "fin": 80.9776
+  },
+  "voz_siguiente_LB-17": {
+   "hoja": "hoja_voz_1",
+   "inicio": 81.4776,
+   "fin": 84.2568
+  },
+  "voz_estacion_LB-17": {
+   "hoja": "hoja_voz_1",
+   "inicio": 84.7568,
+   "fin": 86.399
+  },
+  "voz_siguiente_LB-18": {
+   "hoja": "hoja_voz_1",
+   "inicio": 86.899,
+   "fin": 89.7545
+  },
+  "voz_estacion_LB-18": {
+   "hoja": "hoja_voz_1",
+   "inicio": 90.2545,
+   "fin": 91.9858
+  },
+  "voz_siguiente_LB-19": {
+   "hoja": "hoja_voz_1",
+   "inicio": 92.4858,
+   "fin": 95.3
+  },
+  "voz_estacion_LB-19": {
+   "hoja": "hoja_voz_1",
+   "inicio": 95.8,
+   "fin": 97.4812
+  },
+  "voz_correspondencia_1": {
+   "hoja": "hoja_voz_1",
+   "inicio": 97.9812,
+   "fin": 100.3713
+  },
+  "voz_correspondencia_5": {
+   "hoja": "hoja_voz_2",
+   "inicio": 0.5,
+   "fin": 3.0987
+  },
+  "voz_correspondencia_9": {
+   "hoja": "hoja_voz_2",
+   "inicio": 3.5987,
+   "fin": 6.1574
+  },
+  "voz_correspondencia_A": {
+   "hoja": "hoja_voz_2",
+   "inicio": 6.6574,
+   "fin": 8.9181
+  }
+ }
+}
