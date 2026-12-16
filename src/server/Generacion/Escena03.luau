@@ -13,10 +13,12 @@ local GeneradorAndenes = require(script.Parent.GeneradorAndenes)
 local GeneradorCiudad = require(script.Parent.GeneradorCiudad)
 local GeneradorPasillo = require(script.Parent.GeneradorPasillo)
 local GeneradorVia = require(script.Parent.GeneradorVia)
+local IntegracionCiudad = require(script.Parent.IntegracionCiudad)
 
 local Escena03 = {}
 
-export type Opciones = { escala: number?, hipotesis: string?, ciudad: boolean? }
+-- mallas: fuente de las MeshParts importadas (por defecto ServerStorage.CiudadImportada).
+export type Opciones = { escala: number?, hipotesis: string?, ciudad: boolean?, mallas: Instance? }
 
 function Escena03.generar(padre: Instance, opciones: Opciones?): Model
     local F = (opciones and opciones.escala) or Escala.factor()
@@ -42,6 +44,8 @@ function Escena03.generar(padre: Instance, opciones: Opciones?): Model
             modelo,
             { escala = F, hipotesis = hip, geometria = geo, aberturas = aberturas }
         )
+        -- Fase 12: la ciudad de mallas reemplaza a las cajas donde ya se importó.
+        IntegracionCiudad.aplicar(modelo, F, hip, opciones and opciones.mallas)
     end
 
     -- Aparición en el vestíbulo de Pantitlán A.
