@@ -375,3 +375,28 @@ Formato: fecha · decisión · motivo · fuente.
   que debe estar en el mismo servidor ·
   https://create.roblox.com/docs/reference/engine/classes/TextFilterResult ·
   https://create.roblox.com/docs/ui/text-filtering
+- 2026-12-16 · **Frecuencia de eventos (H-32):** `ProbabilidadEventoLluvia` baja de 0.02 a 0.0006 y
+  `ProbabilidadObjetoEnVias` de 0.03 a 0.001, por minuto de reloj de juego y por línea · Con el
+  día de 40 minutos pasan 36 minutos de juego por minuto real: 0.02 daba lluvia casi siempre.
+  0.0006 da lluvia en ≈ 1 de cada 3 sesiones de 20 minutos (recomendación al dueño, Fase 10 §9;
+  prueba N1 de frecuencia). **Pendiente de decisión del dueño.**
+- 2026-12-16 · Segmento inundable de la Línea A: 575–735 m de juego desde Pantitlán, la trinchera a
+  cielo abierto a la salida del túnel (cota −3 m, el punto descubierto más bajo del perfil) y la
+  superficie que le sigue · Provisional (`SegmentoInundableLA`); el túnel es más bajo, pero no
+  se ve y no es donde se inunda en la realidad (a nivel de Zaragoza).
+- 2026-12-16 · La zona de velocidad de la inundación vive en `GrafoVia` (`fijarZona`): afecta al
+  límite de todos los trenes que cruzan ese tramo de la traza, en ambos sentidos · El horario y
+  las pantallas no la anticipan; por eso las pantallas dicen «Servicio lento por lluvia».
+- 2026-12-16 · Objeto en vías: preferentemente delante de un tren en marcha, más allá de 1.5 ×
+  su distancia de frenado (+30 m) y de la vista del conductor (200 m); fuera de los andenes y
+  nunca encima de un tren · Así el evento se ve (si caía lejos se retiraba antes de que llegara
+  nadie). Para el automático es fin de autoridad (frena antes y espera); para el conductor no
+  (SACEM no lo ve): lo ve a `VistaObjetoMetros` y, si entra a la zona, el motor dispara la
+  emergencia, que no cuenta como frenazo (H-31).
+- 2026-12-16 · Agua como piezas de vidrio azul transparentes por tramos sobre la traza, que suben
+  hasta `NivelAguaMaxStuds` · El agua de Terrain es cara de animar; se revisa en la fase de arte.
+  La lluvia es un `ParticleEmitter` en un volumen sobre la cámara que se apaga con un rayo hacia
+  arriba (techo); el sonido queda como gancho vacío para la Fase 16.
+- 2026-12-16 · `EstadoServicio.EventoActivo` pasa de una palabra a un JSON
+  `{ tipo, linea, fase, t, duracion, nivel, objeto, inicio }` (contrato de la Fase 10 §4); el
+  cliente anima agua y trabajador con `inicio` sin más tráfico de red.

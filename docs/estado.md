@@ -1,6 +1,6 @@
 # Estado del proyecto
 
-Lo mantiene el chat maestro. Última actualización: 2026-12-15.
+Lo mantiene el chat maestro. Última actualización: 2026-12-16.
 
 ## Fase en curso
 
@@ -28,19 +28,21 @@ Lo mantiene el chat maestro. Última actualización: 2026-12-15.
 - **Fase 09B — Modo capacitación:** entregada (entrega 14), antes de la Fase 10 por pedido del
   dueño (con versiones mínimas de lluvia, objeto e inundación por tren). Espera la verificación en
   Studio (C1, C3, C7, C10; instructor con 2 clientes).
+- **Fase 10 — Eventos:** entregada (entrega 15). Espera la verificación en Studio y la decisión
+  del dueño sobre la frecuencia de eventos (recomendado: lluvia en 1 de cada 3 sesiones).
 
 ## Siguiente
 
-**Fase 10 — Eventos.** Necesita la aprobación del dueño.
+**Fase 11 — Pipeline de ciudad fuera de Studio.** Necesita la aprobación del dueño.
 
 ## Esperando al dueño
 
 | # | Qué | Desde |
 |---|---|---|
-| 1 | Integrar `entrega-14.bundle` (trae 04 a 13) y hacer las verificaciones en Studio de las Fases 00, 02 a 09 y 09B | 2026-12-15 |
+| 1 | Integrar `entrega-15.bundle` (trae 04 a 14) y hacer las verificaciones en Studio de las Fases 00, 02 a 10 y 09B | 2026-12-16 |
 | 2 | Elegir dónde guardar el repositorio sin GitHub desde la nube (GitLab con espejo o artifact privado) | 2026-12-15 |
 | 3 | Sensación de conducción del FM-86 (tras probar un turno) | 2026-12-15 |
-| 4 | Aprobar la Fase 10 | 2026-12-15 |
+| 4 | Frecuencia de eventos (recomendado: lluvia en 1 de cada 3 sesiones de 20 min) y aprobar la Fase 11 | 2026-12-16 |
 | 5 | INCADE (si se busca colaboración y cuándo) y registros nominales (requiere revisión legal) | 2026-12-15 |
 
 ## Cola de verificación en Studio
@@ -65,6 +67,7 @@ Vacía.
 | 12 | 2026-12-15 | más `fase/08-npc` | Enviada: Fase 08 |
 | 13 | 2026-12-15 | más `fase/09-conductor` | Enviada: Fase 09 |
 | 14 | 2026-12-15 | más `fase/09b-capacitacion` | Enviada: Fase 09B |
+| 15 | 2026-12-16 | más `fase/10-eventos` | Enviada: Fase 10 |
 
 Última vuelta recibida: ninguna.
 
