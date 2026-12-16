@@ -141,7 +141,7 @@ def _material_bruma(bpy, m, bruma, D, noche):
             superficie = suma.outputs[0]
     if noche:
         luz = None
-        if m.name == "horizonte_fachada":
+        if m.name == "horizonte_fachada" or m.name.startswith("fachada"):
             img = bpy.data.images.load(str(C.RAIZ / "assets" / "ciudad" / "atlas" / "ventanas_noche.png"), check_existing=True)
             tex = nt.nodes.new("ShaderNodeTexImage")
             tex.image = img

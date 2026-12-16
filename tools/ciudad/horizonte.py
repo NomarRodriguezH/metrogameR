@@ -42,6 +42,7 @@ CIUDAD = (-99.35, 19.20, -98.90, 19.65)  # lon/lat: CAJA_METRO del importador
 MOSAICO = 2000.0  # m
 ALTURA_MIN = 35.0  # Config.AlturaMinimaHorizonteMetros
 COTA_VALLE = 2236.0  # m: fondo del valle (percentil bajo del DEM en la ciudad)
+BAJO_SUELO = 0.5  # studs
 UMBRAL_CERRO = 25.0  # m sobre el valle: por debajo, el suelo se queda plano (ondulaciones y restos del DSM)
 
 
@@ -101,7 +102,9 @@ def terreno(acu: G.Acumulador, clave: str, plano: Plano, dem: DEM, x0, y0, lado,
             lon, lat = _inverso(plano, x, y)
             h = dem.relativa(lon, lat)
             hs[i][j] = h
-            pts[i][j] = (x / F / MPS, h / F / MPS, -y / F / MPS)
+            # La alfombra va BAJO_SUELO studs abajo: el suelo de la escena (losas grises y calles de
+            # los corredores) está en Y = 0 y dos caras coplanares parpadean.
+            pts[i][j] = (x / F / MPS, h / F / MPS - BAJO_SUELO, -y / F / MPS)
             uvs[i][j] = uv_fn(x, y) if uv_fn else (i / n, j / n)
     for i in range(n):
         for j in range(n):
@@ -182,11 +185,20 @@ def construir():
         j = int((y - y0c) // MOSAICO)
         return grupo(i, j), i, j
 
+    # Bandas 0 y 1 de los corredores de la rebanada: ahí los edificios ya están en las capas
+    # cercana y media; el horizonte empieza a RADIO_MEDIA del eje (vista-ciudad §6.1).
+    from geo import Polilinea
+
+    ejes = [Polilinea([plano.xy(lo, la) for la, lo in C.puntos(k)]) for k in C.CORREDORES]
+    stats["fuera_por_corredor"] = 0
     for e in altos:
         lon = sum(p[0] for p in e["pts"]) / len(e["pts"])
         lat = sum(p[1] for p in e["pts"]) / len(e["pts"])
         x, y = plano.xy(lon, lat)
         if any(math.hypot(*(a - b for a, b in zip(plano.xy(ic["lon"], ic["lat"]), (x, y)))) < 60 for ic in iconos):
+            continue
+        if any(eje.proyectar(x, y)[1] < C.RADIO_MEDIA for eje in ejes):
+            stats["fuera_por_corredor"] += 1
             continue
         clave, i, j = clave_de(x, y)
         if not (0 <= i < nx and 0 <= j < ny):

@@ -7,42 +7,42 @@
    "reproducible": true,
    "distintos": [],
    "malla_mas_pesada": {
-    "archivo": "LA-05-cercana/tinaco_0.obj",
-    "triangulos": 2926
+    "archivo": "LA-06-cercana/banqueta_0.obj",
+    "triangulos": 9920
    },
    "bloque_mas_pesado": {
-    "bloque": "LA-07-cercana",
-    "triangulos": 9192
+    "bloque": "LA-06-cercana",
+    "triangulos": 26839
    },
-   "triangulos_total": 62903,
+   "triangulos_total": 87671,
    "presupuesto_por_bloque": {
     "LA-00-cercana": 80,
     "LA-01-cercana": 2860,
     "LA-01-media": 340,
     "LA-02-media": 10,
-    "LA-03-cercana": 5946,
+    "LA-03-cercana": 7934,
     "LA-03-media": 460,
-    "LA-04-cercana": 7554,
+    "LA-04-cercana": 10170,
     "LA-04-media": 690,
-    "LA-05-cercana": 6729,
+    "LA-05-cercana": 7779,
     "LA-05-media": 840,
-    "LA-06-cercana": 8007,
+    "LA-06-cercana": 26839,
     "LA-06-media": 870,
-    "LA-07-cercana": 9192,
+    "LA-07-cercana": 4678,
     "LA-07-media": 890,
-    "LA-08-cercana": 6108,
+    "LA-08-cercana": 8928,
     "LA-08-media": 900,
-    "LA-09-cercana": 5582,
+    "LA-09-cercana": 6382,
     "LA-09-media": 860,
-    "LA-10-cercana": 2945,
+    "LA-10-cercana": 4241,
     "LA-10-media": 180,
-    "LA-11-cercana": 160,
-    "LA-12-cercana": 810,
-    "LA-14-cercana": 160,
-    "LA-15-cercana": 190,
-    "LA-16-cercana": 190,
-    "LA-17-cercana": 260,
-    "LA-18-cercana": 90
+    "LA-11-cercana": 140,
+    "LA-12-cercana": 780,
+    "LA-14-cercana": 140,
+    "LA-15-cercana": 180,
+    "LA-16-cercana": 180,
+    "LA-17-cercana": 240,
+    "LA-18-cercana": 80
    }
   },
   "L9": {
@@ -51,33 +51,33 @@
    "distintos": [],
    "malla_mas_pesada": {
     "archivo": "L9-01-cercana/banqueta_0.obj",
-    "triangulos": 2820
+    "triangulos": 5070
    },
    "bloque_mas_pesado": {
     "bloque": "L9-01-cercana",
-    "triangulos": 11841
+    "triangulos": 14883
    },
-   "triangulos_total": 35050,
+   "triangulos_total": 41650,
    "presupuesto_por_bloque": {
     "L9-00-cercana": 80,
-    "L9-01-cercana": 11841,
+    "L9-01-cercana": 14883,
     "L9-01-media": 480,
-    "L9-02-cercana": 3155,
+    "L9-02-cercana": 3861,
     "L9-02-media": 80,
-    "L9-03-cercana": 6384,
+    "L9-03-cercana": 8142,
     "L9-03-media": 840,
-    "L9-04-cercana": 3846,
+    "L9-04-cercana": 4960,
     "L9-04-media": 3046,
-    "L9-05-cercana": 984,
+    "L9-05-cercana": 974,
     "L9-05-media": 1704,
     "L9-06-cercana": 784,
     "L9-06-media": 1128,
-    "L9-07-cercana": 388,
+    "L9-07-cercana": 378,
     "L9-07-media": 310
    }
   },
   "JAM": {
-   "archivos": 68,
+   "archivos": 71,
    "reproducible": true,
    "distintos": [],
    "malla_mas_pesada": {
@@ -86,21 +86,21 @@
    },
    "bloque_mas_pesado": {
     "bloque": "JAM-02-cercana",
-    "triangulos": 12044
+    "triangulos": 13802
    },
-   "triangulos_total": 22524,
+   "triangulos_total": 24358,
    "presupuesto_por_bloque": {
-    "JAM--1-cercana": 160,
-    "JAM--2-cercana": 310,
+    "JAM--1-cercana": 150,
+    "JAM--2-cercana": 290,
     "JAM--3-cercana": 50,
-    "JAM-00-cercana": 640,
-    "JAM-01-cercana": 6040,
+    "JAM-00-cercana": 620,
+    "JAM-01-cercana": 6276,
     "JAM-01-media": 920,
-    "JAM-02-cercana": 12044,
+    "JAM-02-cercana": 13802,
     "JAM-02-media": 820,
-    "JAM-03-cercana": 90,
+    "JAM-03-cercana": 70,
     "JAM-03-media": 660,
-    "JAM-05-cercana": 410,
+    "JAM-05-cercana": 320,
     "JAM-08-cercana": 200,
     "JAM-09-cercana": 110,
     "JAM-10-cercana": 70
@@ -111,40 +111,40 @@
    "reproducible": true,
    "distintos": [],
    "malla_mas_pesada": {
-    "archivo": "LB-05-cercana/tinaco_0.obj",
-    "triangulos": 3234
+    "archivo": "LB-04-cercana/banqueta_0.obj",
+    "triangulos": 8080
    },
    "bloque_mas_pesado": {
     "bloque": "LB-05-cercana",
-    "triangulos": 12579
+    "triangulos": 16847
    },
-   "triangulos_total": 59506,
+   "triangulos_total": 79210,
    "presupuesto_por_bloque": {
-    "LB--1-cercana": 710,
-    "LB--2-cercana": 420,
-    "LB--3-cercana": 160,
-    "LB--4-cercana": 140,
-    "LB--5-cercana": 500,
+    "LB--1-cercana": 660,
+    "LB--2-cercana": 390,
+    "LB--3-cercana": 150,
+    "LB--4-cercana": 130,
+    "LB--5-cercana": 460,
     "LB--6-cercana": 100,
-    "LB--7-cercana": 180,
-    "LB-00-cercana": 210,
-    "LB-01-cercana": 6106,
+    "LB--7-cercana": 110,
+    "LB-00-cercana": 170,
+    "LB-01-cercana": 8440,
     "LB-01-media": 1050,
-    "LB-02-cercana": 6016,
+    "LB-02-cercana": 7126,
     "LB-02-media": 860,
-    "LB-03-cercana": 9132,
+    "LB-03-cercana": 9324,
     "LB-03-media": 880,
-    "LB-04-cercana": 5006,
+    "LB-04-cercana": 15658,
     "LB-04-media": 850,
-    "LB-05-cercana": 12579,
+    "LB-05-cercana": 16847,
     "LB-05-media": 890,
-    "LB-06-cercana": 5017,
+    "LB-06-cercana": 5325,
     "LB-06-media": 890,
-    "LB-07-cercana": 5514,
+    "LB-07-cercana": 6622,
     "LB-07-media": 930,
-    "LB-08-cercana": 1006,
+    "LB-08-cercana": 998,
     "LB-08-media": 260,
-    "LB-09-cercana": 100
+    "LB-09-cercana": 90
    }
   },
   "horizonte": {
@@ -159,7 +159,7 @@
     "bloque": "H00-01",
     "triangulos": 7440
    },
-   "triangulos_total": 136862,
+   "triangulos_total": 136852,
    "presupuesto_por_bloque": {
     "H00-00": 7200,
     "H00-01": 7440,
@@ -175,7 +175,7 @@
     "H01-05": 514,
     "H02-00": 3690,
     "H02-01": 1224,
-    "H02-02": 1355,
+    "H02-02": 1345,
     "H02-03": 3096,
     "H02-04": 5062,
     "H02-05": 10,

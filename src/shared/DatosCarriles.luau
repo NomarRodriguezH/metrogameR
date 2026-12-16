@@ -1,6 +1,6 @@
 --!strict
 -- GENERADO por tools/ciudad/datos_luau.py: no editar a mano.
--- Hash de carriles y manifiestos: 0e3baf4e62e27d09.
+-- Hash de carriles y manifiestos: 1bc936f9fc75c2ff.
 -- Studs del mundo (hipótesis A, F = 2). Puntos aplanados: { x1, y1, z1, x2, y2, z2, … }.
 -- Carriles: { id, tipo, nombre, velocidad (studs/s), puntos }; un carril por sentido y carril,
 -- circulando en el sentido de sus puntos. Cruces: { x, y, z, ciclo (s), fase (s) }.
@@ -8,7 +8,7 @@
 -- Cetram: andenes del CETRAM como segmento { x0, y0, z0, x1, y1, z1 }.
 
 return {
-    Meta = { hash = "0e3baf4e62e27d09" },
+    Meta = { hash = "1bc936f9fc75c2ff" },
     LA = {
         Carriles = {
             {

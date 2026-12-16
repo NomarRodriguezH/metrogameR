@@ -80,6 +80,7 @@ def agregar(acu: G.Acumulador, corredor: str, mp, bloque, stats: dict):
         return C.dueno(*mp.plano.xy(lon, lat)) == corredor
 
     # Puentes en la capa cercana.
+    vias = mp.vias_mundo([mp.ref])
     for p in datos["puentes"]:
         pts_mundo, s_lista = [], []
         lon_c = sum(q[0] for q in p["pts"]) / len(p["pts"])
@@ -105,8 +106,13 @@ def agregar(acu: G.Acumulador, corredor: str, mp, bloque, stats: dict):
         if peatonal:
             G.cinta(acu.malla(b, "barandal", 12 * n), G.desplazar(pts_mundo, ancho / 2 / MPS), 0.08 / MPS, alto / MPS, 1.1 / MPS)
             for x, z in (pts_mundo[0], pts_mundo[-1]):
+                if any(math.hypot(x - vx, z - vz) < M.LIBRE_VIA_M / MPS for vx, vz in vias):
+                    continue  # torre de escalera sobre la vía: el acceso real baja al andén
                 G.caja(acu.malla(b, "puente", 12), (x, 0, z), (3.0 / MPS, alto / MPS, 3.0 / MPS))
         for x, z, _ in G.muestrear(pts_mundo, 25 / MPS):
+            # Ninguna pila sobre la vía (el Periférico cruza Zaragoza encima de la Línea A).
+            if any(math.hypot(x - vx, z - vz) < M.LIBRE_VIA_M / MPS for vx, vz in vias):
+                continue
             G.caja(acu.malla(b, "puente", 12), (x, 0, z), (1.2 / MPS, (alto - 0.8) / MPS, 1.2 / MPS))
         clave = "puentes_peatonales" if peatonal else "puentes_vehiculares"
         stats["referencias"][clave] = stats["referencias"].get(clave, 0) + 1

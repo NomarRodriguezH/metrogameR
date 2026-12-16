@@ -203,8 +203,8 @@ def construir(corredor: str) -> tuple[G.Acumulador, dict, dict]:
         coords = ft["geometry"]["coordinates"]
         linea, s_lista, corte = [], [], []
         pr = dict(pr, _orden=k)
-        for lon, lat in coords:
-            x, y = mp.plano.xy(lon, lat)
+        for lon, lat, xy in _densificar(mp, coords, 20.0):
+            x, y = xy
             s, l, tg = mp.sl(x, y)
             if abs(l) > C.RADIO_CERCANA or not (s_min <= s <= s_max) or not visible(corredor, s, est_s):
                 if len(linea) >= 2:
@@ -246,6 +246,25 @@ def construir(corredor: str) -> tuple[G.Acumulador, dict, dict]:
     R.agregar(acu, corredor, mp, bloque, stats)
     stats["edificios_fuente"] = len(edificios)
     return acu, stats, {"s0": s0}
+
+
+def _densificar(mp, coords, paso: float):
+    """(lon, lat, (x, y)) cada `paso` m como máximo. OSM deja tramos rectos de cientos de metros
+    sin vértices; sin densificar, un solo vértice fuera del tramo visible quitaba la calle entera.
+    Los vértices originales conservan su (lon, lat) (los cruces se reconocen por él)."""
+    r = []
+    previo = None
+    for lon, lat in coords:
+        xy = mp.plano.xy(lon, lat)
+        if previo is not None:
+            (x0, y0), (x1, y1) = previo, xy
+            n = int(math.hypot(x1 - x0, y1 - y0) // paso)
+            for i in range(1, n + 1):
+                t = i / (n + 1)
+                r.append((None, None, (x0 + (x1 - x0) * t, y0 + (y1 - y0) * t)))
+        r.append((lon, lat, xy))
+        previo = xy
+    return r
 
 
 JERARQUIA = {"motorway": 5, "trunk": 4, "primary": 3, "secondary": 2, "tertiary": 1}
