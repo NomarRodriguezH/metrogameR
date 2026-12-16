@@ -453,3 +453,48 @@ Formato: fecha · decisión · motivo · fuente.
   (`assets/ciudad/muestra/LA-03-cercana`); las mallas completas (~54 MB) van en un paquete aparte
   (`ciudad-assets-NN.tar.gz`) con cada entrega y se regeneran con `tools/ciudad/` (deterministas:
   mismos sha256 que el manifiesto).
+- 2026-12-16 · **Fase 12 · Importación por glTF:** el Importador 3D toma una sola malla por OBJ;
+  con glTF importa muchas MeshParts de un archivo. `tools/ciudad/paquetes.py` junta las mallas en
+  7 paquetes `.glb` (LA y L9 cercana y media, horizonte banda 2 y 3, vehículos), cada objeto
+  nombrado `<bloque>__<material>_<k>` · https://create.roblox.com/docs/art/modeling/3d-importer
+- 2026-12-16 · **Las mallas se colocan por nombre, no por cómo las inserte el importador:**
+  `IntegracionCiudad` clona cada MeshPart de `ServerStorage.CiudadImportada` (los `.rbxm` que
+  guarda Studio en `assets/roblox/ciudad/`, que Rojo sincroniza) y le pone el centro, el tamaño y
+  el color del manifiesto. Así no importa la escala ni la posición con que se insertó. Un corredor
+  con alguna malla faltante no se integra (se queda la ciudad gris sin huecos).
+- 2026-12-16 · **Streaming:** un Model por bloque con `ModelStreamingMode = Atomic`; el horizonte
+  `Persistent` (vista-ciudad §6.3, alternativa 2). SLIM sigue en beta de cliente en 2026, así que
+  va detrás de `Config.HorizonteSLIM` (apagado) y se mide en la Fase 18 ·
+  https://devforum.roblox.com/t/client-beta-introducing-scalable-lightweight-interactive-models-slim/4034709 ·
+  https://create.roblox.com/docs/workspace/streaming/slim
+- 2026-12-16 · **Reemplazo de las cajas grises:** donde hay mallas (caja de cada bloque + 8 studs)
+  se destruyen los edificios y calzadas grises; los puentes grises quedan invisibles para conservar
+  su colisión. El suelo gris se queda y la alfombra del horizonte va 0.5 studs abajo (sin caras
+  coplanares).
+- 2026-12-16 · **Tráfico (TraficoCalle):** simulación con estado en el cliente, solo en los carriles
+  dentro de `RadioTraficoStuds`: seguimiento tipo IDM simplificado (hueco mínimo + hueco de
+  tiempo), semáforo de dos ejes por rumbo con 3 s de ámbar y todo rojo, línea de alto antes del
+  borde de la calle transversal (medio ancho medido con los carriles), conexiones entre carriles y
+  reciclaje. Los semáforos usan la hora del servidor: todos los clientes ven las mismas fases sin
+  red. Probado con 4 minutos simulados: nadie se encima, cero conflictos entre ejes, menos del 3 %
+  cruza en rojo (solo quien no alcanzó a frenar en ámbar).
+- 2026-12-16 · **Personas (PersonasCalle):** posiciones como función del tiempo (sin estado, sin red).
+  Los pasos peatonales de OSM casi nunca caen junto a un semáforo, así que se generan cruces en
+  cada semáforo, a todo lo ancho de cada calle tras sus líneas de alto; se cruza con el verde del
+  otro eje y a la velocidad necesaria para terminar antes del ámbar.
+- 2026-12-16 · **Calles densificadas cada 20 m** antes de recortarlas al tramo visible: OSM deja
+  tramos rectos de cientos de metros y un solo vértice fuera quitaba la calle entera (faltaba un
+  arroyo de Zaragoza). LA pasa de 62 903 a 88 063 triángulos, dentro de presupuesto.
+- 2026-12-16 · **Ninguna pila ni torre de escalera de puente a menos de 12 m de la vía.**
+- 2026-12-16 · **Horizonte sin los edificios de las bandas 0 y 1:** se omiten los edificios altos a
+  menos de `RadioCorredorCiudadMediaMetros` de los ejes de la rebanada (ya están en las capas del
+  corredor).
+- 2026-12-16 · **Ventanas de noche con máscara emisiva de SurfaceAppearance** (publicadas en
+  2026): la máscara se pone en Studio (contenido de edición) y el cliente solo cambia
+  `EmissiveStrength` (`IntensidadVentanasNoche`, menos de 10 por el aviso del DevForum) ·
+  https://devforum.roblox.com/t/emissive-masks-are-now-live-for-published-experiences/4357705 ·
+  https://devforum.roblox.com/t/4250112
+- 2026-12-16 · **Orientación del Sky:** la documentación no dice a qué eje mira cada cara. Los
+  renders usan Ft = norte (−Z), Bk = sur, Lf = oeste, Rt = este; Studio lo comprueba con el cubo
+  rotulado `assets/ciudad/cielo-prueba` y fija `OrientacionCieloGrados` ·
+  https://create.roblox.com/docs/environment/skybox

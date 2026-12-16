@@ -3,7 +3,7 @@
  "presupuesto_por_bloque": 60000,
  "resultados": {
   "LA": {
-   "archivos": 215,
+   "archivos": 217,
    "reproducible": true,
    "distintos": [],
    "malla_mas_pesada": {
@@ -14,16 +14,16 @@
     "bloque": "LA-06-cercana",
     "triangulos": 26839
    },
-   "triangulos_total": 87671,
+   "triangulos_total": 88063,
    "presupuesto_por_bloque": {
     "LA-00-cercana": 80,
     "LA-01-cercana": 2860,
     "LA-01-media": 340,
     "LA-02-media": 10,
     "LA-03-cercana": 7934,
-    "LA-03-media": 460,
+    "LA-03-media": 620,
     "LA-04-cercana": 10170,
-    "LA-04-media": 690,
+    "LA-04-media": 922,
     "LA-05-cercana": 7779,
     "LA-05-media": 840,
     "LA-06-cercana": 26839,

@@ -24,7 +24,16 @@ python tools/ciudad/prueba_ciudad.py              # N2: reproducible y límites;
 python tools/ciudad/render.py --todas             # renders de corredor y referencias
 python tools/ciudad/render_horizonte.py --vistas --cielos   # relieve, horizonte y cielos (build/ciudad/cielos/)
 python tools/ciudad/render_vehiculos.py
+# Fase 12
+python tools/ciudad/paquetes.py                   # → build/ciudad/paquetes/*.glb para el Importador 3D
+python3 tools/ciudad/datos_luau.py                # → src/shared/DatosCiudadMallas, DatosCarriles, DatosCielos
+python3 tools/ciudad/presupuestos.py              # → evidencia/fase-12/presupuestos.md
+python tools/ciudad/render_compuesto.py           # → evidencia/fase-12/ (bandas 0 a 3, día y noche)
+python tools/ciudad/render_horizonte.py --cielos --solo-variantes --lado 1024   # cielos para subir
 ```
+
+Tras regenerar mallas: `prueba_ciudad.py` (copia los manifiestos a `assets/`), luego
+`datos_luau.py` y `paquetes.py`, en ese orden.
 
 Las pruebas que no necesitan Blender están en `tests/datos/test_ciudad_pipeline.py` (pytest) y
 revisan los manifiestos versionados y que las constantes sean las de `Config.luau`.
@@ -44,4 +53,7 @@ revisan los manifiestos versionados y que las constantes sean las de `Config.lua
 | `horizonte.py` | Bandas 2 y 3: edificios altos, íconos, alfombra urbana, relieve del DEM |
 | `vehiculos.py` | Vehículos y personas low poly, carriles y rutas peatonales |
 | `comparar.py` | Comparación de fuentes por bloques de 500 m |
+| `paquetes.py` | Paquetes glTF por corredor y capa para Studio (Fase 12) |
+| `datos_luau.py` | Módulos Luau generados de mallas, carriles y cielos (Fase 12) |
+| `presupuestos.py` | Presupuestos por bloque contra Config (Fase 12) |
 | `render*.py` | Renders de evidencia y cielos |

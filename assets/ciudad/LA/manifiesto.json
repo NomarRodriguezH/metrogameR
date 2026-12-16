@@ -765,6 +765,23 @@
    "capa": "media",
    "archivos": [
     {
+     "archivo": "LA-03-media/copa_0.obj",
+     "material": "copa",
+     "color": "4f7a3a",
+     "triangulos": 160,
+     "centro_studs": [
+      10589.925,
+      16.721,
+      7086.112
+     ],
+     "tamano_studs": [
+      341.238,
+      22.729,
+      427.228
+     ],
+     "sha256": "1a6e6235eee113c37342909711910442e7a7f27980a4ee843ac8957d6f60f386"
+    },
+    {
      "archivo": "LA-03-media/manzana_8d9a9a_0.obj",
      "material": "manzana_8d9a9a",
      "color": "8d9a9a",
@@ -833,17 +850,18 @@
      "sha256": "4da88f7041b4271316e88abd2c42fe5002d845ce4cc35b44239cc2a636345a5f"
     }
    ],
-   "triangulos": 460,
+   "triangulos": 620,
    "materiales": [
+    "copa",
     "manzana_8d9a9a",
     "manzana_a88470",
     "manzana_b9ab92",
     "manzana_c9c2b2"
    ],
    "centro_studs": [
-    10795.664,
-    22.634,
-    6210.606
+    10754.517,
+    21.451,
+    6385.707
    ]
   },
   {
@@ -1225,6 +1243,23 @@
    "capa": "media",
    "archivos": [
     {
+     "archivo": "LA-04-media/copa_0.obj",
+     "material": "copa",
+     "color": "4f7a3a",
+     "triangulos": 232,
+     "centro_studs": [
+      10731.849,
+      16.721,
+      7166.8
+     ],
+     "tamano_studs": [
+      436.695,
+      22.729,
+      492.525
+     ],
+     "sha256": "7e5527189083f64178d79040294ec3255b0aa87d7426ff12102a32187953e7a4"
+    },
+    {
      "archivo": "LA-04-media/manzana_8d9a9a_0.obj",
      "material": "manzana_8d9a9a",
      "color": "8d9a9a",
@@ -1293,17 +1328,18 @@
      "sha256": "4b9d010e3ce7cc65b736982d90c5359bb1e6e871bde1a2f0555576beb6f16a94"
     }
    ],
-   "triangulos": 690,
+   "triangulos": 922,
    "materiales": [
+    "copa",
     "manzana_8d9a9a",
     "manzana_a88470",
     "manzana_b9ab92",
     "manzana_c9c2b2"
    ],
    "centro_studs": [
-    11844.933,
-    22.634,
-    6083.176
+    11622.316,
+    21.451,
+    6299.901
    ]
   },
   {
@@ -4303,11 +4339,13 @@
   ],
   "referencias": {
    "puentes_vehiculares": 9,
-   "puentes_peatonales": 38
+   "puentes_peatonales": 38,
+   "deportivo_leandro_valle_arboles": 49
   },
   "triangulos_referencias": {
    "puentes_vehiculares": 1080,
-   "puentes_peatonales": 2690
+   "puentes_peatonales": 2690,
+   "leandro": 392
   },
   "edificios_fuente": 18351
  }

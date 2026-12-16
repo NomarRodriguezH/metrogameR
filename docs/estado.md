@@ -45,19 +45,23 @@ Desde el 2026-12-16, por decisión del dueño, la nube trabaja en **modo autóno
 - **Fase 11 — Pipeline de ciudad:** entregada (entrega 16, con `ciudad-assets-16.tar.gz`). Espera
   la importación del bloque de muestra en Studio y, sin bloquear, la opinión del dueño sobre la
   fuente por zona y los renders. Decisión técnica: mallas por el Importador 3D (H-36).
+- **Fase 12 — Ciudad integrada en Línea A y Pantitlán L9:** entregada (entrega 17, con
+  `ciudad-assets-17.tar.gz`). Espera la importación de los paquetes glTF y los cielos en Studio,
+  los viajes grabados y las mediciones de cuadros por segundo; y la opinión del dueño (¿se reconoce
+  la zona?).
 
 ## Siguiente
 
-**Fase 12 — Ciudad integrada en Línea A y Pantitlán L9.** Arranca en modo autónomo.
+**Fase 13 — Arquetipo Jamaica Línea 4.** Arranca en modo autónomo.
 
 ## Esperando al dueño
 
 | # | Qué | Desde |
 |---|---|---|
-| 1 | Integrar `entrega-16.bundle` (trae 04 a 15) y hacer las verificaciones en Studio de las Fases 00, 02 a 11 y 09B | 2026-12-16 |
+| 1 | Integrar `entrega-17.bundle` (trae 04 a 16) y hacer las verificaciones en Studio de las Fases 00, 02 a 12 y 09B (la 12 incluye importar la ciudad) | 2026-12-16 |
 | 2 | Elegir dónde guardar el repositorio sin GitHub desde la nube (GitLab con espejo o artifact privado) | 2026-12-15 |
 | 3 | Sensación de conducción del FM-86 (tras probar un turno) | 2026-12-15 |
-| 4 | Opinión sobre la ciudad generada: fuente por zona y si «se siente CDMX» (renders de `evidencia/fase-11/`) | 2026-12-16 |
+| 4 | Opinión sobre la ciudad: fuente por zona, si «se siente CDMX» y si se reconoce el tramo (renders de `evidencia/fase-11/` y `evidencia/fase-12/`) | 2026-12-16 |
 | 5 | INCADE (si se busca colaboración y cuándo) y registros nominales (requiere revisión legal) | 2026-12-15 |
 
 ## Cola de verificación en Studio
@@ -84,6 +88,7 @@ Vacía.
 | 14 | 2026-12-15 | más `fase/09b-capacitacion` | Enviada: Fase 09B |
 | 15 | 2026-12-16 | más `fase/10-eventos` | Enviada: Fase 10 |
 | 16 | 2026-12-16 | más `fase/11-pipeline-ciudad` | Enviada: Fase 11 (más `ciudad-assets-16.tar.gz`) |
+| 17 | 2026-12-16 | más `fase/12-ciudad-la` | Enviada: Fase 12 (más `ciudad-assets-17.tar.gz`) |
 
 Última vuelta recibida: ninguna.
 

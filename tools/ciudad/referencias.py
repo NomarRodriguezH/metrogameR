@@ -19,7 +19,8 @@ import geometria as G
 import mapeo as M
 
 MPS = G.MPS
-IDS_AREA = {"cetram": ("w", 43705661), "palacio": ("r", 20951534), "deportiva": ("w", 346399050), "jamaica": ("w", 1164605686)}
+IDS_AREA = {"cetram": ("w", 43705661), "palacio": ("r", 20951534), "deportiva": ("w", 346399050), "jamaica": ("w", 1164605686),
+             "leandro": ("w", 346399044)}
 _cache: dict = {}
 
 
@@ -120,7 +121,13 @@ def agregar(acu: G.Acumulador, corredor: str, mp, bloque, stats: dict):
 
     areas = datos["areas"]
     # CETRAM Pantitlán: cubiertas largas paralelas al eje mayor del polígono.
-    for clave, funcion in (("cetram", _cetram), ("palacio", _cupula), ("deportiva", _arboleda), ("jamaica", _mercado)):
+    def leandro(acu, mp, pts, bloque, stats):
+        # Deportivo Leandro Valle (visible desde Agrícola Oriental, fase-12 §3.5): arboleda y
+        # canchas como masa verde, igual que la Ciudad Deportiva.
+        _arboleda(acu, mp, pts, bloque, stats, "deportivo_leandro_valle_arboles")
+
+    for clave, funcion in (("cetram", _cetram), ("palacio", _cupula), ("deportiva", _arboleda), ("jamaica", _mercado),
+                           ("leandro", leandro)):
         if clave in areas and dentro(*areas[clave][0]):
             antes = total()
             funcion(acu, mp, areas[clave], bloque, stats)
@@ -232,7 +239,7 @@ def _cupula(acu, mp, pts, bloque, stats):
     stats["referencias"]["palacio_de_los_deportes"] = 1
 
 
-def _arboleda(acu, mp, pts, bloque, stats):
+def _arboleda(acu, mp, pts, bloque, stats, clave="arboleda_deportiva_arboles"):
     from shapely.geometry import Point, Polygon
 
     pl = _plano(mp, pts)
@@ -256,7 +263,7 @@ def _arboleda(acu, mp, pts, bloque, stats):
                 n += 1
             x += paso
         y += paso
-    stats["referencias"]["arboleda_deportiva_arboles"] = n
+    stats["referencias"][clave] = n
 
 
 def _mercado(acu, mp, pts, bloque, stats):

@@ -1,13 +1,13 @@
 --!strict
 -- GENERADO por tools/ciudad/datos_luau.py: no editar a mano.
--- Hash de los manifiestos: f61612ae45590006.
+-- Hash de los manifiestos: 52f77aad9b259c0c.
 -- Mallas: { n = nombre, b = bloque, c = capa, m = material, h = color (hex),
 --          v = { cx, cy, cz, sx, sy, sz, triangulos } }
 -- Centro y tamaño en studs del mundo (hipótesis A, F = 2). El nombre es el del objeto en el
 -- paquete .glb que importa la sesión de Studio.
 
 return {
-    Meta = { hash = "f61612ae45590006", F = 2, metrosPorStud = 0.28, hipotesis = "A" },
+    Meta = { hash = "52f77aad9b259c0c", F = 2, metrosPorStud = 0.28, hipotesis = "A" },
     Corredores = {
         LA = {
             Mallas = {
@@ -316,6 +316,14 @@ return {
                     v = { 11357.18, 28.93, 5361.55, 1668.12, 36.43, 1768.23, 1804 },
                 },
                 {
+                    n = "LA-03-media__copa_0",
+                    b = "LA-03-media",
+                    c = "media",
+                    m = "copa",
+                    h = "4f7a3a",
+                    v = { 10589.92, 16.72, 7086.11, 341.24, 22.73, 427.23, 160 },
+                },
+                {
                     n = "LA-03-media__manzana_8d9a9a_0",
                     b = "LA-03-media",
                     c = "media",
@@ -506,6 +514,14 @@ return {
                     m = "toldo",
                     h = "c8453a",
                     v = { 11730.92, 7.36, 5532.34, 136.88, 0.43, 188.06, 60 },
+                },
+                {
+                    n = "LA-04-media__copa_0",
+                    b = "LA-04-media",
+                    c = "media",
+                    m = "copa",
+                    h = "4f7a3a",
+                    v = { 10731.85, 16.72, 7166.8, 436.69, 22.73, 492.52, 232 },
                 },
                 {
                     n = "LA-04-media__manzana_8d9a9a_0",
