@@ -1,0 +1,162 @@
+[
+  {
+    "clave": "anden_trenLlegando",
+    "texto": "Tren llegando. Detrás de la línea amarilla.",
+    "tipo": "anden"
+  },
+  {
+    "clave": "anden_accesoCerrado",
+    "texto": "Acceso fuera de la rebanada de prueba",
+    "tipo": "anden"
+  },
+  {
+    "clave": "anden_salidaCerrada",
+    "texto": "Salida a la calle cerrada en esta prueba",
+    "tipo": "anden"
+  },
+  {
+    "clave": "anden_lluvia",
+    "texto": "Servicio lento por lluvia en Línea A",
+    "tipo": "anden"
+  },
+  {
+    "clave": "anden_restablecimiento",
+    "texto": "Servicio restablecido en Línea A",
+    "tipo": "anden"
+  },
+  {
+    "clave": "anden_objetoEnVias",
+    "texto": "Retraso por objeto en la vía",
+    "tipo": "anden"
+  },
+  {
+    "clave": "anden_avisoBarrera",
+    "texto": "Permanece dentro de la estación",
+    "tipo": "anden"
+  },
+  {
+    "clave": "anden_sinServicio",
+    "texto": "Servicio concluido. Reanuda a las 5:00",
+    "tipo": "anden"
+  },
+  {
+    "clave": "proximo_A_pantitln",
+    "texto": "Próximo tren dirección Pantitlán",
+    "tipo": "anden"
+  },
+  {
+    "clave": "proximo_A_lapaz",
+    "texto": "Próximo tren dirección La Paz",
+    "tipo": "anden"
+  },
+  {
+    "clave": "proximo_9_tacubaya",
+    "texto": "Próximo tren dirección Tacubaya",
+    "tipo": "anden"
+  },
+  {
+    "clave": "siguiente_LA-01",
+    "texto": "Siguiente estación: Pantitlán",
+    "tipo": "llegada"
+  },
+  {
+    "clave": "estacion_LA-01",
+    "texto": "Estación Pantitlán. Correspondencia con Línea 1, 5 y 9",
+    "tipo": "llegada"
+  },
+  {
+    "clave": "siguiente_LA-02",
+    "texto": "Siguiente estación: Agrícola Oriental",
+    "tipo": "llegada"
+  },
+  {
+    "clave": "estacion_LA-02",
+    "texto": "Estación Agrícola Oriental",
+    "tipo": "llegada"
+  },
+  {
+    "clave": "siguiente_LA-03",
+    "texto": "Siguiente estación: Canal de San Juan",
+    "tipo": "llegada"
+  },
+  {
+    "clave": "estacion_LA-03",
+    "texto": "Estación Canal de San Juan",
+    "tipo": "llegada"
+  },
+  {
+    "clave": "estacion_L9-01",
+    "texto": "Estación Pantitlán. Correspondencia con Línea 1, 5 y A",
+    "tipo": "llegada"
+  },
+  {
+    "clave": "siguiente_L7-08",
+    "texto": "Siguiente estación: Auditorio",
+    "tipo": "llegada"
+  },
+  {
+    "clave": "estacion_L7-08",
+    "texto": "Estación Auditorio",
+    "tipo": "llegada"
+  },
+  {
+    "clave": "siguiente_L4-02",
+    "texto": "Siguiente estación: Jamaica",
+    "tipo": "llegada"
+  },
+  {
+    "clave": "estacion_L4-02",
+    "texto": "Estación Jamaica. Correspondencia con Línea 9",
+    "tipo": "llegada"
+  },
+  {
+    "clave": "siguiente_LB-17",
+    "texto": "Siguiente estación: Múzquiz",
+    "tipo": "llegada"
+  },
+  {
+    "clave": "estacion_LB-17",
+    "texto": "Estación Múzquiz",
+    "tipo": "llegada"
+  },
+  {
+    "clave": "siguiente_LB-18",
+    "texto": "Siguiente estación: Ecatepec",
+    "tipo": "llegada"
+  },
+  {
+    "clave": "estacion_LB-18",
+    "texto": "Estación Ecatepec",
+    "tipo": "llegada"
+  },
+  {
+    "clave": "siguiente_LB-19",
+    "texto": "Siguiente estación: Olímpica",
+    "tipo": "llegada"
+  },
+  {
+    "clave": "estacion_LB-19",
+    "texto": "Estación Olímpica",
+    "tipo": "llegada"
+  },
+  {
+    "clave": "correspondencia_1",
+    "texto": "Correspondencia con Línea 1",
+    "tipo": "anden"
+  },
+  {
+    "clave": "correspondencia_5",
+    "texto": "Correspondencia con Línea 5",
+    "tipo": "anden"
+  },
+  {
+    "clave": "correspondencia_9",
+    "texto": "Correspondencia con Línea 9",
+    "tipo": "anden"
+  },
+  {
+    "clave": "correspondencia_A",
+    "texto": "Correspondencia con Línea A",
+    "tipo": "anden"
+  }
+]

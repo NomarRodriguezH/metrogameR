@@ -14,6 +14,8 @@ local EstadoCliente = {
     lluvia = 0, -- Fase 10: intensidad de la lluvia (0–1), la mezcla Luz.client
     factorTrafico = 1, -- Fase 10: velocidad del tráfico de la calle
     tiempoTrafico = 0, -- Fase 10: tiempo del tráfico (avanza más lento con lluvia)
+    aBordo = nil :: number?, -- Fase 16: id del tren en el que va el jugador (audio del interior)
+    cabina = nil :: any, -- Fase 16: último estado de la cabina del conductor (Conductor.client)
 }
 
 return EstadoCliente

@@ -866,6 +866,7 @@ canalEstado.OnClientEvent:Connect(function(e: any)
         local t = muescas[i + 8]
         t.BackgroundTransparency = if i == e.pos then 0 else 0.6
     end
+    EstadoCliente.cabina = e -- Fase 16: sonidos de cabina (FU, hombre muerto, pitido de SACEM)
     -- Alarmas grandes.
     if e.fu then
         alarma.Visible = true

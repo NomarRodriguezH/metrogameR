@@ -81,6 +81,7 @@ local function limpiar()
     end
     trenes = {}
     aBordo = nil
+    EstadoCliente.aBordo = nil
 end
 
 local function recibir(factor: any, paquete: any)
@@ -276,6 +277,7 @@ RunService.PreSimulation:Connect(function(dt: number)
     if raiz and not offsetPortal then
         local id, k = carroBajo(raiz)
         aBordo = if id and k then { tren = id, coche = k } else nil
+        EstadoCliente.aBordo = if aBordo then aBordo.tren else nil -- Fase 16: audio del interior
     end
     -- Publicación a 10 Hz.
     espera -= dt
