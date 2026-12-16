@@ -56,19 +56,22 @@ Desde el 2026-12-16, por decisión del dueño, la nube trabaja en **modo autóno
 - **Fase 14 — Arquetipo Auditorio Línea 7:** entregada (entrega 19). Espera la verificación en
   Studio (recorrido calle → andén grabado y cronometrado, tren de paso, capturas comparadas con
   prensa y Commons) y la opinión del dueño (¿se reconoce como estación profunda de la Línea 7?).
+- **Fase 15 — Corredor B en Ecatepec:** entregada (entrega 20, con `ciudad-assets-20.tar.gz`).
+  Espera la importación de los paquetes (ahora con LB) y el recorrido con cámara libre en Studio,
+  y la decisión del dueño sobre la fuente ganadora en la periferia (recomendada: fusión).
 
 ## Siguiente
 
-**Fase 15 — Corredor B en Ecatepec.** Arranca en modo autónomo.
+**Fase 16 — Audio.** Arranca en modo autónomo.
 
 ## Esperando al dueño
 
 | # | Qué | Desde |
 |---|---|---|
-| 1 | Integrar `entrega-19.bundle` (trae 04 a 18) y hacer las verificaciones en Studio de las Fases 00, 02 a 14 y 09B (la 12 y la 13 incluyen importar la ciudad) | 2026-12-16 |
+| 1 | Integrar `entrega-20.bundle` (trae 04 a 19) y hacer las verificaciones en Studio de las Fases 00, 02 a 15 y 09B (la 12, 13 y 15 incluyen importar la ciudad con `ciudad-assets-20.tar.gz`) | 2026-12-16 |
 | 2 | Elegir dónde guardar el repositorio sin GitHub desde la nube (GitLab con espejo o artifact privado) | 2026-12-15 |
 | 3 | Sensación de conducción del FM-86 (tras probar un turno) | 2026-12-15 |
-| 4 | Opinión sobre la ciudad: fuente por zona, si «se siente CDMX» y si se reconoce el tramo (renders de `evidencia/fase-11/` y `evidencia/fase-12/`) | 2026-12-16 |
+| 4 | Opinión sobre la ciudad: fuente por zona (también la periferia de la Fase 15), si «se siente CDMX» y si se reconoce el tramo (renders de `evidencia/fase-11/` y `evidencia/fase-12/`) | 2026-12-16 |
 | 5 | INCADE (si se busca colaboración y cuándo) y registros nominales (requiere revisión legal) | 2026-12-15 |
 
 ## Cola de verificación en Studio
@@ -98,6 +101,7 @@ Vacía.
 | 17 | 2026-12-16 | más `fase/12-ciudad-la` | Enviada: Fase 12 (más `ciudad-assets-17.tar.gz`) |
 | 18 | 2026-12-16 | más `fase/13-jamaica-l4` | Enviada: Fase 13 (más `ciudad-assets-18.tar.gz`) |
 | 19 | 2026-12-16 | más `fase/14-auditorio-l7` | Enviada: Fase 14 |
+| 20 | 2026-12-16 | más `fase/15-corredor-b` | Enviada: Fase 15 (más `ciudad-assets-20.tar.gz`) |
 
 Última vuelta recibida: ninguna.
 

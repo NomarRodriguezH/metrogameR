@@ -1,12 +1,12 @@
 --!strict
 -- GENERADO por tools/datos/importar.py el 2026-12-16: no editar a mano.
--- Hash de los datos de origen: 918a6fec07568c3c · versión de esquema 1.
+-- Hash de los datos de origen: e55fe4acc558491f · versión de esquema 1.
 -- Coordenadas en metros reales del plano local; la conversión a studs es de Escala.
 
 return {
     Meta = {
         generado = "2026-12-16",
-        hashDatos = "918a6fec07568c3c",
+        hashDatos = "e55fe4acc558491f",
         versionEsquema = 1,
         origen = "Zócalo/Tenochtitlan (L2-13); x al oriente, y al norte; metros reales",
         fuentes = "SGIRPC CDMX, STC, Wikipedia (CC BY-SA), OpenStreetMap (ODbL); ver docs/atribuciones.md",
@@ -8195,6 +8195,45 @@ return {
                 "y_anden_m",
                 "fuente_anden",
             },
+            adn = {
+                id = "LB-17",
+                fuente = "Familia B simple (Fase 15 §3.2): volumen gris con la franja verde de la Línea B, sin ficha de estación; provisional H-03",
+                familia = "b_simple",
+                paleta = {
+                    muro = "#B1B3B3",
+                    senal = "#00843D",
+                    cubierta = "#B1B3B3",
+                    columna = "#9A9C9C",
+                    piso_a = "#8E8E8A",
+                    piso_b = "#A3A39E",
+                },
+                materiales = {
+                    muro = "Concrete",
+                    cubierta = "Metal",
+                    columna = "Concrete",
+                    piso = "Concrete",
+                },
+                cubierta = "losa_plana",
+                columnas = {
+                    tipo = "rectangular",
+                    separacion_m = 15,
+                    ancho_m = 0.5,
+                },
+                piso = "liso",
+                icono = "generico",
+                arte = "ninguno",
+                rasgos = {
+                    "volumen_simple",
+                },
+                provisionales = {
+                    {
+                        campo = "volumen",
+                        valor = "volumen simple gris y verde",
+                        foto = "fotos de la estación para su ADN (fuera de la rebanada jugable; H-03)",
+                        tipo = "familia",
+                    },
+                },
+            },
         },
         ["LB-18"] = {
             id = "LB-18",
@@ -8237,6 +8276,45 @@ return {
                 "y_anden_m",
                 "fuente_anden",
             },
+            adn = {
+                id = "LB-18",
+                fuente = "Familia B simple (Fase 15 §3.2): volumen gris con la franja verde de la Línea B, sin ficha de estación; provisional H-03",
+                familia = "b_simple",
+                paleta = {
+                    muro = "#B1B3B3",
+                    senal = "#00843D",
+                    cubierta = "#B1B3B3",
+                    columna = "#9A9C9C",
+                    piso_a = "#8E8E8A",
+                    piso_b = "#A3A39E",
+                },
+                materiales = {
+                    muro = "Concrete",
+                    cubierta = "Metal",
+                    columna = "Concrete",
+                    piso = "Concrete",
+                },
+                cubierta = "losa_plana",
+                columnas = {
+                    tipo = "rectangular",
+                    separacion_m = 15,
+                    ancho_m = 0.5,
+                },
+                piso = "liso",
+                icono = "generico",
+                arte = "ninguno",
+                rasgos = {
+                    "volumen_simple",
+                },
+                provisionales = {
+                    {
+                        campo = "volumen",
+                        valor = "volumen simple gris y verde",
+                        foto = "fotos de la estación para su ADN (fuera de la rebanada jugable; H-03)",
+                        tipo = "familia",
+                    },
+                },
+            },
         },
         ["LB-19"] = {
             id = "LB-19",
@@ -8278,6 +8356,45 @@ return {
                 "x_anden_m",
                 "y_anden_m",
                 "fuente_anden",
+            },
+            adn = {
+                id = "LB-19",
+                fuente = "Familia B simple (Fase 15 §3.2): volumen gris con la franja verde de la Línea B, sin ficha de estación; provisional H-03",
+                familia = "b_simple",
+                paleta = {
+                    muro = "#B1B3B3",
+                    senal = "#00843D",
+                    cubierta = "#B1B3B3",
+                    columna = "#9A9C9C",
+                    piso_a = "#8E8E8A",
+                    piso_b = "#A3A39E",
+                },
+                materiales = {
+                    muro = "Concrete",
+                    cubierta = "Metal",
+                    columna = "Concrete",
+                    piso = "Concrete",
+                },
+                cubierta = "losa_plana",
+                columnas = {
+                    tipo = "rectangular",
+                    separacion_m = 15,
+                    ancho_m = 0.5,
+                },
+                piso = "liso",
+                icono = "generico",
+                arte = "ninguno",
+                rasgos = {
+                    "volumen_simple",
+                },
+                provisionales = {
+                    {
+                        campo = "volumen",
+                        valor = "volumen simple gris y verde",
+                        foto = "fotos de la estación para su ADN (fuera de la rebanada jugable; H-03)",
+                        tipo = "familia",
+                    },
+                },
             },
         },
         ["LB-20"] = {

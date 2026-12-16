@@ -535,3 +535,20 @@ Formato: fecha · decisión · motivo · fuente.
   `EstadoServicio.TrenPasoOrigen_<clave>`.
 - 2026-12-16 · **Velocidad de la escalera eléctrica** en `Config.VelocidadEscaleraElectricaStuds`
   (2 studs/s = 0.56 m/s); antes fija en 0.75 m/s en `Modulos`. Afecta también a Pantitlán L9 y Jamaica.
+- 2026-12-16 · **Fase 15 · Huellas gigantes de Microsoft partidas «como manzana»** (sección 9.2): el
+  modelo de Microsoft funde hileras de casas adosadas en polígonos de miles de m²; se recortan con
+  una retícula de lotes de 14 m alineada al rectángulo mínimo y cada lote lleva su altura y color.
+  Las gigantes de OSM y Google se quedan enteras (mercados, naves, centros comerciales reales) con
+  la altura limitada a 9 m. Vale para todos los corredores.
+- 2026-12-16 · **Defectos de forma:** se cuentan por fuente y procedencia (`comparacion.md`:
+  gigantes, diminutas < 15 m², astillas con compacidad < 0.15, inválidas y traslapes > 20 %) y la
+  generación descarta diminutas y astillas.
+- 2026-12-16 · **Raleo de la capa cercana con el polígono real** (reducido al 92 %) en lugar de su
+  caja alineada a los ejes: con manzanas en diagonal a la vía la caja daba traslapes que no existen
+  y vaciaba la colonia (en LB la capa cercana pasa de 1 223 a 1 932 edificios). Vale para todos los
+  corredores.
+- 2026-12-16 · **Corredor B sin juego** (`Escena15`): vía de superficie de LB-17 a LB-19 con portales,
+  estaciones en volumen simple (familia `b_simple`, gris `#B1B3B3` y verde `#00843D`, rotuladas
+  PROVISIONAL) y la ciudad de mallas del corredor LB; se llega con «Ir a corredor Línea B ·
+  Ecatepec». Los trenes de paso de la Línea B (opcionales, §1.1) no se hicieron: el tren de paso
+  actual para en una sola estación; quedan para cuando el corredor tenga juego.

@@ -84,6 +84,9 @@ def simplificar(anillo):
         p = p.buffer(0)
         if p.geom_type != "Polygon":
             return None
+    # Defectos de forma (fase-15 §3.3): diminutas (< 15 m²) y astillas (compacidad < 0.15) fuera.
+    if p.area < 15 or (p.length > 0 and 4 * math.pi * p.area / p.length ** 2 < 0.15):
+        return None
     q = p.simplify(0.6, preserve_topology=True)
     if q.geom_type != "Polygon" or q.is_empty:
         return None
@@ -91,6 +94,50 @@ def simplificar(anillo):
     if len(pts) > 12:
         pts = list(q.minimum_rotated_rectangle.exterior.coords)[:-1]
     return pts if len(pts) >= 3 else None
+
+
+LOTE_M = 14.0  # lado del lote al subdividir una huella gigante «como manzana» (sección 9.2)
+
+
+def _subdividir(huellas, cuenta: dict):
+    """Huellas gigantes de Microsoft ML partidas en lotes (requerimientos §9.2; fase-15 §3.3).
+
+    El modelo de Microsoft funde hileras de casas adosadas en un solo polígono de miles de m²; con
+    una sola altura queda una «nave» que no existe. Se recorta con una retícula de LOTE_M alineada
+    al rectángulo mínimo y cada lote (≥ 30 m²) es un edificio con su propia altura y color. Las
+    gigantes de OSM y Google se quedan enteras (suelen ser mercados, naves o centros comerciales
+    reales) con la altura limitada de siempre."""
+    from shapely.geometry import Polygon, box
+    from shapely import affinity
+
+    for e in huellas:
+        if e["area"] <= C.AREA_GIGANTE or e.get("origen") != "Microsoft ML Buildings":
+            yield e
+            continue
+        poly = Polygon(e["anillo"])
+        if not poly.is_valid:
+            poly = poly.buffer(0)
+        rect = list(poly.minimum_rotated_rectangle.exterior.coords)
+        ang = math.degrees(math.atan2(rect[1][1] - rect[0][1], rect[1][0] - rect[0][0]))
+        c = poly.centroid
+        girado = affinity.rotate(poly, -ang, origin=c)
+        x0, y0, x1, y1 = girado.bounds
+        cuenta["gigantes"] += 1
+        k = 0
+        x = x0
+        while x < x1:
+            y = y0
+            while y < y1:
+                pieza = girado.intersection(box(x, y, x + LOTE_M, y + LOTE_M))
+                y += LOTE_M
+                if pieza.is_empty or pieza.area < 30 or pieza.geom_type != "Polygon":
+                    continue
+                pieza = affinity.rotate(pieza, ang, origin=c)
+                k += 1
+                yield dict(e, id=f"{e['id']}-{k}", anillo=list(pieza.exterior.coords)[:-1], area=pieza.area,
+                           subdividida=True)
+            x += LOTE_M
+        cuenta["piezas"] += k
 
 
 def construir(corredor: str) -> tuple[G.Acumulador, dict, dict]:
@@ -101,7 +148,8 @@ def construir(corredor: str) -> tuple[G.Acumulador, dict, dict]:
     s_min = min(est_s) - 600
     s_max = max(est_s) + C.CORREDORES[corredor]["prolongacion"] + 600
     edificios = []
-    for e in Fu.huellas("fusion", caja):
+    subdivididas = {"gigantes": 0, "piezas": 0}
+    for e in _subdividir(Fu.huellas("fusion", caja), subdivididas):
         pts = simplificar(e["anillo"])
         if not pts:
             continue
@@ -131,6 +179,8 @@ def construir(corredor: str) -> tuple[G.Acumulador, dict, dict]:
         return f"{corredor}-{int((s - s0) // C.BLOQUE) + 1:02d}-{capa}"
 
     stats = {"cercana": 0, "media": 0, "tinacos": 0, "antenas": 0, "arboles": 0, "postes": 0, "puestos": 0}
+    stats["gigantes_subdivididas"] = subdivididas["gigantes"]
+    stats["piezas_de_gigantes"] = subdivididas["piezas"]
     # Capa cercana: extrusiones con props.
     for e in (x for x in edificios if x["capa"] == "cercana"):
         b = bloque(e["s"], "cercana")

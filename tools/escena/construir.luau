@@ -25,6 +25,7 @@ local GENERADORES = {
     ["10"] = "ServerScriptService.Servidor.Generacion.Escena03",
     ["13"] = "ServerScriptService.Servidor.Generacion.Escena13",
     ["14"] = "ServerScriptService.Servidor.Generacion.Escena14",
+    ["15"] = "ServerScriptService.Servidor.Generacion.Escena15",
 }
 local ruta = GENERADORES[nn]
 if not ruta then
@@ -74,6 +75,10 @@ elseif nn == "14" then
     -- Auditorio L7: estación profunda desde el ADN, acceso largo y tren de paso detenido.
     local escena = mundo.modulo(ruta).generar(ws, { escala = 2 })
     camaras = require("./camaras14")(mundo, escena)
+elseif nn == "15" then
+    -- Corredor B en Ecatepec: vía, estaciones en volumen simple y avenida (sin mallas importadas).
+    local escena = mundo.modulo(ruta).generar(ws, { escala = 2, hipotesis = "A" })
+    camaras = require("./camaras15")(mundo, escena)
 elseif nn == "04" then
     -- Escena en gris con un tren en cada estación y las puertas abiertas (criterio 2).
     local escena = mundo.modulo(ruta).generar(ws, { ciudad = false })

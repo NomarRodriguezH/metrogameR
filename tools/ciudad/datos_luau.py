@@ -19,7 +19,7 @@ from pathlib import Path
 
 RAIZ = Path(__file__).resolve().parents[2]
 ASSETS = RAIZ / "assets" / "ciudad"
-CORREDORES = ["LA", "L9", "JAM"]  # JAM desde la Fase 13
+CORREDORES = ["LA", "L9", "JAM", "LB"]  # JAM desde la Fase 13
 MALLAS = RAIZ / "src" / "shared" / "DatosCiudadMallas.luau"
 CARRILES = RAIZ / "src" / "shared" / "DatosCarriles.luau"
 CIELOS = RAIZ / "src" / "shared" / "DatosCielos.luau"

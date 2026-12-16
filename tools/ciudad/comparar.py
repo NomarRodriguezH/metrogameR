@@ -79,6 +79,59 @@ def bloques(corredor: str) -> list[dict]:
     return filas
 
 
+def defectos(corredor: str) -> dict:
+    """Defectos de forma por fuente en la capa cercana del corredor (fase-15 §3.3, criterio 4):
+    gigantes (> AreaHuellaGiganteM2), diminutas (< 15 m²), astillas (compacidad 4πA/P² < 0.15),
+    inválidas (polígono que se cruza) y traslapes (pares que se enciman más del 20 % del menor).
+    En la fusión, además, por procedencia."""
+    from shapely.geometry import Polygon
+    from shapely.strtree import STRtree
+
+    plano = Plano()
+    eje = Polilinea([plano.xy(lon, lat) for lat, lon in C.puntos(corredor)])
+    caja = C.caja(corredor, C.RADIO_CERCANA + 100)
+    r = {}
+    for fuente in FUENTES:
+        polis, origenes = [], []
+        cuenta = {"huellas": 0, "gigantes": 0, "diminutas": 0, "astillas": 0, "invalidas": 0, "traslapes": 0}
+        por_origen: dict[str, dict] = {}
+        for e in F.huellas(fuente, caja):
+            x, y = centro(e)
+            s, d, _ = eje.proyectar(x, y)
+            if d > C.RADIO_CERCANA or not 0 < s < eje.longitud:
+                continue
+            p = Polygon(e["anillo"])
+            o = por_origen.setdefault(e["origen"], {"huellas": 0, "gigantes": 0, "diminutas": 0, "astillas": 0})
+            cuenta["huellas"] += 1
+            o["huellas"] += 1
+            if e["area"] > C.AREA_GIGANTE:
+                cuenta["gigantes"] += 1
+                o["gigantes"] += 1
+            if e["area"] < 15:
+                cuenta["diminutas"] += 1
+                o["diminutas"] += 1
+            if p.length > 0 and 4 * 3.14159 * p.area / p.length ** 2 < 0.15:
+                cuenta["astillas"] += 1
+                o["astillas"] += 1
+            if not p.is_valid:
+                cuenta["invalidas"] += 1
+                p = p.buffer(0)
+            polis.append(p)
+        arbol = STRtree(polis)
+        for i, p in enumerate(polis):
+            for j in arbol.query(p):
+                j = int(j)
+                if j <= i:
+                    continue
+                q = polis[j]
+                inter = p.intersection(q).area
+                if inter > 0.2 * min(p.area, q.area):
+                    cuenta["traslapes"] += 1
+        cuenta["por_origen"] = por_origen
+        r[fuente] = cuenta
+    return r
+
+
 LAMINAS = {"LA": "LA-02", "L9": "L9-01", "JAM": "JAM-01", "LB": "LB-04"}
 COLOR_ORIGEN = {"OpenStreetMap": (70, 110, 190), "Microsoft ML Buildings": (220, 120, 40), "Google Open Buildings": (60, 160, 90)}
 
@@ -164,6 +217,29 @@ def main():
         if k in LAMINAS:
             fila = next(f for f in filas if f["bloque"] == LAMINAS[k])
             L += [f"![Planta del bloque {fila['bloque']}: OSM contra fusión]({lamina(k, fila)})", ""]
+    L += ["## Defectos de forma por fuente (capa cercana)", "",
+          "Gigantes: más de 3 000 m² (`AreaHuellaGiganteM2`); diminutas: menos de 15 m²; astillas: compacidad",
+          "4πA/P² menor que 0.15; inválidas: polígono que se cruza; traslapes: pares que se enciman más del 20 %",
+          "del menor. En la generación, las gigantes de Microsoft se parten en lotes de 14 m «como manzana»",
+          "(sección 9.2) y las demás se limitan a 9 m de altura; diminutas y astillas se descartan al",
+          "simplificar.", "",
+          "| Corredor | Fuente | Huellas | Gigantes | Diminutas | Astillas | Inválidas | Traslapes |",
+          "|---|---|---:|---:|---:|---:|---:|---:|"]
+    detalle = []
+    resumen_def = {}
+    for k in C.CORREDORES:
+        dfs = defectos(k)
+        resumen_def[k] = dfs
+        for fuente in FUENTES:
+            d = dfs[fuente]
+            L.append(f"| {k} | {'OSM' if fuente == 'osm' else 'fusión'} | {d['huellas']} | {d['gigantes']} | {d['diminutas']} | "
+                     f"{d['astillas']} | {d['invalidas']} | {d['traslapes']} |")
+        for origen, o in sorted(dfs["fusion"]["por_origen"].items()):
+            detalle.append(f"| {k} | {origen} | {o['huellas']} | {o['gigantes']} | {o['diminutas']} | {o['astillas']} |")
+    L += ["", "Fusión por procedencia:", "", "| Corredor | Procedencia | Huellas | Gigantes | Diminutas | Astillas |",
+          "|---|---|---:|---:|---:|---:|", *detalle, ""]
+    resultado["defectos"] = resumen_def
+    (SALIDA / "comparacion.json").write_text(json.dumps(resultado, ensure_ascii=False, indent=1) + "\n")
     L += ["## Parecido visual", "",
           "Renders 3D con la fuente elegida (fusión con OSM por encima donde cubre lo mismo):",
           "`fase11-la-aerea.png`, `fase11-lb-aerea.png`, `fase11-jam-aerea.png`, `fase11-l9-anden.png`,",

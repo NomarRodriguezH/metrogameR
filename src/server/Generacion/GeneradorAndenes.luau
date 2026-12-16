@@ -25,6 +25,7 @@ local Familias = {
     nueve_elevada_terminal = require(script.Parent.Familias.NueveElevadaTerminal),
     cuatro_elevada = require(script.Parent.Familias.CuatroElevada),
     siete_profunda = require(script.Parent.Familias.SieteProfunda),
+    b_simple = require(script.Parent.Familias.BSimple),
 }
 local G = Cajas.GRIS
 

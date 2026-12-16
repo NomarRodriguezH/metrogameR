@@ -158,6 +158,9 @@ def despejar(edificios: list[dict], vias: list[tuple[float, float]]) -> list[dic
 
 def ralear(edificios: list[dict]) -> list[dict]:
     """Raleo de la capa cercana (H-13): por prioridad y altura; fuera lo que se traslapa."""
+    from shapely import affinity
+    from shapely.geometry import Polygon
+
     orden = sorted(range(len(edificios)), key=lambda i: (-edificios[i]["prio"], -edificios[i]["altura"], edificios[i]["id"]))
     rej = Rejilla(40.0)
     aceptados = []
@@ -168,13 +171,17 @@ def ralear(edificios: list[dict]) -> list[dict]:
         cx, cz = (min(xs) + max(xs)) / 2, (min(zs) + max(zs)) / 2
         mx, mz = (max(xs) - min(xs)) / 2 * 0.92, (max(zs) - min(zs)) / 2 * 0.92
         caja = (cx - mx, cz - mz, cx + mx, cz + mz)
-        choca = e["capa"] == "cercana" and any(
-            caja[0] < o[2] and caja[2] > o[0] and caja[1] < o[3] and caja[3] > o[1]
+        # Polígono real reducido al 92 % (no su caja alineada a los ejes: con manzanas en diagonal
+        # a la vía, la caja daba traslapes que no existen y vaciaba la colonia).
+        poli = affinity.scale(Polygon(e["mundo"]), 0.92, 0.92) if e["capa"] == "cercana" else None
+        choca = poli is not None and any(
+            caja[0] < o[0][2] and caja[2] > o[0][0] and caja[1] < o[0][3] and caja[3] > o[0][1]
+            and poli.intersection(o[1]).area > 0.05 * min(poli.area, o[1].area)
             for o in rej.cerca(*caja)
         )
         if not choca:
             aceptados.append(e)
-            if e["capa"] == "cercana":
-                rej.agregar(*caja, caja)
+            if poli is not None:
+                rej.agregar(*caja, (caja, poli))
     aceptados.sort(key=lambda e: e["id"])
     return aceptados

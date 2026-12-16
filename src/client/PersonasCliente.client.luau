@@ -93,10 +93,11 @@ local function reconstruir()
     activo = type(F) == "number" and type(hip) == "string" and CiudadMallas.aplica(F, hip)
     asignadas = {}
     if activo then
-        local carriles, c = TraficoCalle.preparar({ DatosCarriles.LA, DatosCarriles.L9, DatosCarriles.JAM })
+        local carriles, c =
+            TraficoCalle.preparar({ DatosCarriles.LA, DatosCarriles.L9, DatosCarriles.JAM, DatosCarriles.LB })
         cruces = c
         rutas, filas = PersonasCalle.preparar(
-            { DatosCarriles.LA, DatosCarriles.L9, DatosCarriles.JAM },
+            { DatosCarriles.LA, DatosCarriles.L9, DatosCarriles.JAM, DatosCarriles.LB },
             cruces,
             carriles
         )

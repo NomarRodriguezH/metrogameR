@@ -142,4 +142,17 @@ if Config.v.GenerarEscena14 then
     end)
 end
 
+if Config.v.GenerarEscena15 then
+    -- Fase 15: corredor B en Ecatepec (sin juego).
+    local Escena15 = require(script.Parent.Generacion.Escena15)
+    local corredorB = Escena15.generar(workspace)
+    Pruebas.alIrCorredorB(function()
+        return corredorB:GetAttribute("Aparicion")
+    end)
+    Escala.cambio(function()
+        corredorB:Destroy()
+        corredorB = Escena15.generar(workspace)
+    end)
+end
+
 Pruebas.iniciar(red, eventoJuego)

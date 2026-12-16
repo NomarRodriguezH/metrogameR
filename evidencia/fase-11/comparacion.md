@@ -59,6 +59,42 @@ Total en la capa cercana: OSM 65, fusión 1935. Recomendada en 5 de 5 bloques: f
 
 ![Planta del bloque LB-04: OSM contra fusión](fuentes-LB-04.png)
 
+## Defectos de forma por fuente (capa cercana)
+
+Gigantes: más de 3 000 m² (`AreaHuellaGiganteM2`); diminutas: menos de 15 m²; astillas: compacidad
+4πA/P² menor que 0.15; inválidas: polígono que se cruza; traslapes: pares que se enciman más del 20 %
+del menor. En la generación, las gigantes de Microsoft se parten en lotes de 14 m «como manzana»
+(sección 9.2) y las demás se limitan a 9 m de altura; diminutas y astillas se descartan al
+simplificar.
+
+| Corredor | Fuente | Huellas | Gigantes | Diminutas | Astillas | Inválidas | Traslapes |
+|---|---|---:|---:|---:|---:|---:|---:|
+| LA | OSM | 193 | 7 | 3 | 1 | 0 | 0 |
+| LA | fusión | 3162 | 30 | 169 | 1 | 0 | 15 |
+| L9 | OSM | 1040 | 4 | 0 | 1 | 0 | 0 |
+| L9 | fusión | 1429 | 4 | 31 | 1 | 0 | 1 |
+| JAM | OSM | 4 | 0 | 0 | 0 | 0 | 0 |
+| JAM | fusión | 440 | 0 | 16 | 0 | 0 | 5 |
+| LB | OSM | 65 | 0 | 7 | 0 | 0 | 0 |
+| LB | fusión | 1935 | 18 | 112 | 0 | 0 | 6 |
+
+Fusión por procedencia:
+
+| Corredor | Procedencia | Huellas | Gigantes | Diminutas | Astillas |
+|---|---|---:|---:|---:|---:|
+| LA | Google Open Buildings | 1556 | 4 | 158 | 0 |
+| LA | Microsoft ML Buildings | 1413 | 19 | 8 | 0 |
+| LA | OpenStreetMap | 193 | 7 | 3 | 1 |
+| L9 | Google Open Buildings | 201 | 0 | 30 | 0 |
+| L9 | Microsoft ML Buildings | 188 | 0 | 1 | 0 |
+| L9 | OpenStreetMap | 1040 | 4 | 0 | 1 |
+| JAM | Google Open Buildings | 396 | 0 | 16 | 0 |
+| JAM | Microsoft ML Buildings | 40 | 0 | 0 | 0 |
+| JAM | OpenStreetMap | 4 | 0 | 0 | 0 |
+| LB | Google Open Buildings | 740 | 4 | 94 | 0 |
+| LB | Microsoft ML Buildings | 1130 | 14 | 11 | 0 |
+| LB | OpenStreetMap | 65 | 0 | 7 | 0 |
+
 ## Parecido visual
 
 Renders 3D con la fuente elegida (fusión con OSM por encima donde cubre lo mismo):

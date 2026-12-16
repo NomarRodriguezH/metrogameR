@@ -31,7 +31,7 @@ def main():
          "Una pieza es una MeshPart (una malla de un material). El tráfico y las personas no cuentan: son",
          "reservas fijas del cliente (`CantidadTraficoVisible` × 2 piezas, `CantidadPersonasVisibles` × 3).", ""]
     resumen = []
-    for corredor in ("LA", "L9", "JAM", "horizonte"):
+    for corredor in ("LA", "L9", "JAM", "LB", "horizonte"):
         man = json.loads((RAIZ / "assets" / "ciudad" / corredor / "manifiesto.json").read_text(encoding="utf-8"))
         bloques = man["bloques"]
         L += [f"## {corredor}", "", "| Bloque | Capa | Triángulos | Piezas | Malla mayor | Dentro |", "|---|---|---:|---:|---:|---|"]

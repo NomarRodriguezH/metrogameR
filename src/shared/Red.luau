@@ -90,6 +90,7 @@ local ACCIONES_PRUEBAS = {
     activarObjeto = true, -- Fase 10
     irJamaica = true, -- Fase 13
     irAuditorio = true, -- Fase 14
+    irCorredorB = true, -- Fase 15
     volverPantitlan = true, -- Fase 13
 }
 Red.registrar("pruebas", function(d)

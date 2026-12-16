@@ -85,7 +85,8 @@ local function modeloImportado(tipo: string): BasePart?
 end
 
 local function iniciarCalle()
-    local carriles, cruces = TraficoCalle.preparar({ DatosCarriles.LA, DatosCarriles.L9, DatosCarriles.JAM })
+    local carriles, cruces =
+        TraficoCalle.preparar({ DatosCarriles.LA, DatosCarriles.L9, DatosCarriles.JAM, DatosCarriles.LB })
     local nuevo =
         TraficoCalle.nuevo(carriles, cruces, Config.v.CantidadTraficoVisible, DatosCarriles.Vehiculos, 1)
     for i, veh in nuevo.vehiculos do

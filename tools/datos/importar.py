@@ -175,7 +175,7 @@ def textos_esperados() -> dict:
 
 
 FAMILIAS = {"A_superficie", "A_subterranea_terminal", "nueve_elevada_terminal", "cuatro_elevada",
-            "siete_profunda"}
+            "siete_profunda", "b_simple"}
 MATERIALES = {"Concrete", "Marble", "Metal", "Glass", "SmoothPlastic", "DiamondPlate", "Granite", "Slate", "Plastic",
               "Wood", "Brick", "CorrodedMetal", "Fabric", "Neon"}
 CUBIERTAS = {"boveda_canon", "lucernario", "plafon_perforado", "losa_plana", "vigas_madera"}

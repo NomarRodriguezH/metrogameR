@@ -1495,6 +1495,16 @@ local definiciones: { Definicion } = {
         estado = "propuesto",
     },
     {
+        nombre = "GenerarEscena15",
+        grupo = "Pruebas",
+        valor = true,
+        unidad = "bool",
+        rango = nil,
+        proposito = "Genera el corredor B en Ecatepec (Fase 15), sin juego, para recorrerlo con cámara libre",
+        nota = "Fase 15; se llega con el menú de pruebas",
+        estado = "propuesto",
+    },
+    {
         nombre = "GenerarEscena14",
         grupo = "Pruebas",
         valor = true,

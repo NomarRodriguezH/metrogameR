@@ -64,35 +64,35 @@
      "archivo": "L9-01-cercana/antena_0.obj",
      "material": "antena",
      "color": "9a9ca0",
-     "triangulos": 240,
+     "triangulos": 340,
      "centro_studs": [
-      10500.606,
+      10549.252,
       30.714,
-      3723.185
+      3701.206
      ],
      "tamano_studs": [
-      1120.637,
+      1258.181,
       40.0,
-      1220.1
+      1176.141
      ],
-     "sha256": "fe2ed94771c1b114ae404ffbd15f49d6575aa21fe945582b8bf0b3791539e041"
+     "sha256": "67798f2e27969a5b78571d86458c80b5c6c9f440a9950ea2dafa5d1fa22d2238"
     },
     {
      "archivo": "L9-01-cercana/azotea_0.obj",
      "material": "azotea",
      "color": "8c8a84",
-     "triangulos": 259,
+     "triangulos": 451,
      "centro_studs": [
-      10580.875,
+      10565.604,
       26.785,
-      3619.494
+      3603.606
      ],
      "tamano_studs": [
-      1348.336,
+      1378.879,
       32.143,
-      1564.513
+      1596.287
      ],
-     "sha256": "caa3317205e6e89f78d927dd72c39615fd6709c106e14aa132987730ca50447f"
+     "sha256": "7d788b935abb0005a0037f121a000d5a164a846fdac11ad017723893a54a7af8"
     },
     {
      "archivo": "L9-01-cercana/banqueta_0.obj",
@@ -234,126 +234,126 @@
      "archivo": "L9-01-cercana/fachada_7f98a3_0.obj",
      "material": "fachada_7f98a3",
      "color": "7f98a3",
-     "triangulos": 178,
+     "triangulos": 218,
      "centro_studs": [
-      10578.084,
+      10597.664,
       21.428,
-      3557.098
+      3710.912
      ],
      "tamano_studs": [
-      1185.227,
+      1205.346,
       42.857,
-      1375.474
+      1219.624
      ],
-     "sha256": "b0f312215ba483059d9475ca8403fd555e335e52ffca2e1697236df074984d69"
+     "sha256": "18fdf8dcb7e016146a13441dfdc92ea93a4036159222a19c7e9d64d3e34f06e4"
     },
     {
      "archivo": "L9-01-cercana/fachada_9f4f45_0.obj",
      "material": "fachada_9f4f45",
      "color": "9f4f45",
-     "triangulos": 56,
+     "triangulos": 212,
      "centro_studs": [
-      10786.458,
+      10546.183,
       21.428,
-      3689.079
+      3524.057
      ],
      "tamano_studs": [
-      610.071,
+      1340.038,
       42.857,
-      1107.147
+      1437.189
      ],
-     "sha256": "4b1c27067964a70d22811b9762edbba17be514fc8f7ea1843b01117458afcd92"
+     "sha256": "92cd711e2235a0eeb60ae60626bfa1c965fa639c16b492ac49acc43be1b747a7"
     },
     {
      "archivo": "L9-01-cercana/fachada_9fb380_0.obj",
      "material": "fachada_9fb380",
      "color": "9fb380",
-     "triangulos": 56,
+     "triangulos": 144,
      "centro_studs": [
-      10610.119,
+      10589.219,
       21.428,
-      3904.33
+      3776.068
      ],
      "tamano_studs": [
-      1260.377,
+      1302.176,
       42.857,
-      662.778
+      1061.29
      ],
-     "sha256": "920877ef9770d6dc952c197bf7953ecf863bd8175b4aeb1ec822c26088182df1"
+     "sha256": "3e74b59eb31f4d19d8053eeb9296b268101a86af433f9420d5aa4d4b02b61f22"
     },
     {
      "archivo": "L9-01-cercana/fachada_b8644c_0.obj",
      "material": "fachada_b8644c",
      "color": "b8644c",
-     "triangulos": 80,
+     "triangulos": 128,
      "centro_studs": [
-      10690.04,
+      10404.632,
       21.428,
-      3651.173
+      3575.917
      ],
      "tamano_studs": [
-      941.517,
+      1055.606,
       42.857,
-      1376.407
+      1225.895
      ],
-     "sha256": "201d3e7db81906a7c1c038bd238f9ae5b70b9d9b32df9bc3c07c135dd0becebc"
+     "sha256": "eed5facf5e43633d2081f08191bee6e86214a5f53ae4993cac217a4c1fb7606f"
     },
     {
      "archivo": "L9-01-cercana/fachada_cfa34f_0.obj",
      "material": "fachada_cfa34f",
      "color": "cfa34f",
-     "triangulos": 188,
+     "triangulos": 252,
      "centro_studs": [
-      10554.782,
+      10566.661,
       21.428,
-      3583.85
+      3644.852
      ],
      "tamano_studs": [
-      1285.212,
+      1308.97,
       42.857,
-      1208.579
+      1330.585
      ],
-     "sha256": "247528288bf6affdc3cf214edf199a9cecc45b71c4fcf8361cd04b9af1a6d6e3"
+     "sha256": "0ae9604d44dace589320be803293639e112508c64862ca2bfee9c2131c32268f"
     },
     {
      "archivo": "L9-01-cercana/fachada_d4c19c_0.obj",
      "material": "fachada_d4c19c",
      "color": "d4c19c",
-     "triangulos": 186,
+     "triangulos": 248,
      "centro_studs": [
-      10623.252,
+      10614.843,
       21.428,
-      3669.595
+      3633.78
      ],
      "tamano_studs": [
-      1215.547,
+      1232.365,
       42.857,
-      1464.311
+      1535.939
      ],
-     "sha256": "2d1aebcb7f28af8a43b243c1d093cb423bc5a29dcf59fb2186ae6fb8302f32cd"
+     "sha256": "ea82ecd9b70fe4fcfa885e020124fa4ca083b6e2570dc03e73c69c6618b80e12"
     },
     {
      "archivo": "L9-01-cercana/fachada_dedad0_0.obj",
      "material": "fachada_dedad0",
      "color": "dedad0",
-     "triangulos": 92,
+     "triangulos": 216,
      "centro_studs": [
       10687.871,
       21.428,
-      3654.897
+      3667.975
      ],
      "tamano_studs": [
       1134.344,
       42.857,
-      1200.832
+      1226.988
      ],
-     "sha256": "60b809ce6644cbc4e142657668c0108a757bfcfcfab323d256986150667f33c6"
+     "sha256": "327714ad47c8a2e8b951e26b6044c1e8affe74a7d3f45d991c96b1d27f489228"
     },
     {
      "archivo": "L9-01-cercana/fachada_e6e1d3_0.obj",
      "material": "fachada_e6e1d3",
      "color": "e6e1d3",
-     "triangulos": 114,
+     "triangulos": 220,
      "centro_studs": [
       10562.204,
       21.428,
@@ -364,7 +364,7 @@
       42.857,
       1494.121
      ],
-     "sha256": "1baa7265608ff917b183e92570c235cb5de99fe6e52ba9c3f118a446787e2709"
+     "sha256": "509c78647b9f6bf149093c24d21b5bcd7f22f8fdbaf1ff4322d1ee4d69a2776c"
     },
     {
      "archivo": "L9-01-cercana/paradero_0.obj",
@@ -438,18 +438,18 @@
      "archivo": "L9-01-cercana/tinaco_0.obj",
      "material": "tinaco",
      "color": "1c1c1e",
-     "triangulos": 1628,
+     "triangulos": 2640,
      "centro_studs": [
-      10586.798,
+      10574.362,
       28.928,
-      3638.322
+      3607.445
      ],
      "tamano_studs": [
-      1309.822,
+      1334.693,
       36.429,
-      1518.779
+      1580.531
      ],
-     "sha256": "ac8c59c75910df0156da03cb7aaf9101cf06c1235b43e5130679f462afcba1b9"
+     "sha256": "860f130c95d4d9dfeec8c51de92a6a71d51d1264b7da65005513cb169bffe4a4"
     },
     {
      "archivo": "L9-01-cercana/toldo_0.obj",
@@ -486,7 +486,7 @@
      "sha256": "f4692ef2c6494cb5ef14062edc8e5ca84bb5f96fdd5ddb82b4cbc0314e077ec6"
     }
    ],
-   "triangulos": 14883,
+   "triangulos": 16875,
    "materiales": [
     "antena",
     "azotea",
@@ -515,9 +515,9 @@
     "tronco"
    ],
    "centro_studs": [
-    10872.355,
+    10852.251,
     15.503,
-    3529.712
+    3519.904
    ]
   },
   {
@@ -556,7 +556,7 @@
       69.643,
       1853.553
      ],
-     "sha256": "8b771d105475d3588ee3ee010f18056809f59a5fbffb387855fba2663b050815"
+     "sha256": "138edcbe417b3a41908721ad63e555b73c95c70d0ff1c714f8b8b62725d35f67"
     },
     {
      "archivo": "L9-01-media/manzana_b9ab92_0.obj",
@@ -614,24 +614,24 @@
      "archivo": "L9-02-cercana/antena_0.obj",
      "material": "antena",
      "color": "9a9ca0",
-     "triangulos": 220,
+     "triangulos": 370,
      "centro_studs": [
-      10498.678,
-      30.714,
-      4543.425
+      10432.213,
+      36.072,
+      4522.556
      ],
      "tamano_studs": [
-      1320.826,
-      40.0,
-      1660.387
+      1453.757,
+      29.285,
+      1702.126
      ],
-     "sha256": "74e6933f03d12458cef237be565562230a0c9ef77ce73e815c3a12abcafb26b6"
+     "sha256": "580498251cce9a6e42b18eebed1d4a8c465f093959220c090eb7556c1bc9d248"
     },
     {
      "archivo": "L9-02-cercana/azotea_0.obj",
      "material": "azotea",
      "color": "8c8a84",
-     "triangulos": 269,
+     "triangulos": 484,
      "centro_studs": [
       10385.035,
       26.785,
@@ -642,7 +642,7 @@
       32.143,
       1951.234
      ],
-     "sha256": "74d6b794ef5ee385f8959d32b636277e523c4ad4bc6202757ad84e2c5ac22ce8"
+     "sha256": "1df4ac3c80ed5625ad7e1e00aabc079d719749c6bbcc14726bef9e15fccb47fe"
     },
     {
      "archivo": "L9-02-cercana/banqueta_0.obj",
@@ -699,137 +699,137 @@
      "archivo": "L9-02-cercana/fachada_7f98a3_0.obj",
      "material": "fachada_7f98a3",
      "color": "7f98a3",
-     "triangulos": 156,
+     "triangulos": 244,
      "centro_studs": [
       10442.959,
       21.428,
-      4621.508
+      4614.653
      ],
      "tamano_studs": [
       1370.645,
       42.857,
-      1882.183
+      1895.894
      ],
-     "sha256": "6797d97195ca9c2a0ef21025405790d164fe2ddd2828fbda650e27eff17dc7e6"
+     "sha256": "ec1b904c5249daec8388980769438bae223240d318596ae1f7acc67c10ed4037"
     },
     {
      "archivo": "L9-02-cercana/fachada_9f4f45_0.obj",
      "material": "fachada_9f4f45",
      "color": "9f4f45",
-     "triangulos": 144,
+     "triangulos": 260,
      "centro_studs": [
-      10538.592,
+      10512.434,
       21.428,
-      4665.483
+      4545.202
      ],
      "tamano_studs": [
-      1244.505,
+      1296.821,
       42.857,
-      1461.152
+      1701.714
      ],
-     "sha256": "1a1b63e50c4e51cdfbda9f8cbee7f9163f61cee683f48f04d4a7f5fd27b66f2a"
+     "sha256": "e7bfed74ab9b377e5bde4fa15f80794a8844827801e215b5ccffe59919388e11"
     },
     {
      "archivo": "L9-02-cercana/fachada_9fb380_0.obj",
      "material": "fachada_9fb380",
      "color": "9fb380",
-     "triangulos": 92,
+     "triangulos": 188,
      "centro_studs": [
-      10424.143,
+      10391.631,
       21.428,
-      4636.094
+      4611.028
      ],
      "tamano_studs": [
-      1515.648,
+      1580.671,
       42.857,
-      1559.944
+      1610.076
      ],
-     "sha256": "7a7f73a7c90fd0eb8b75ac55d9ad82a089de76c1bda96e2b47884fbfc44203db"
+     "sha256": "bd9071bb48515ba55060692c059cd04cbaad6b5b1bdb06f4d373bf7dd5fe1046"
     },
     {
      "archivo": "L9-02-cercana/fachada_b8644c_0.obj",
      "material": "fachada_b8644c",
      "color": "b8644c",
-     "triangulos": 110,
+     "triangulos": 262,
      "centro_studs": [
-      10497.013,
+      10355.447,
       21.428,
-      4468.705
+      4528.276
      ],
      "tamano_studs": [
-      1137.875,
+      1480.768,
       42.857,
-      1450.516
+      1569.658
      ],
-     "sha256": "77d2387d908565a6bf292624815f84d12db991387522274bee74deb0d2f5ce21"
+     "sha256": "c7fd21ad838f2d952aecb4b40eae8e4eee561092d0dfc55a6f1b329a6646f292"
     },
     {
      "archivo": "L9-02-cercana/fachada_cfa34f_0.obj",
      "material": "fachada_cfa34f",
      "color": "cfa34f",
-     "triangulos": 116,
+     "triangulos": 180,
      "centro_studs": [
-      10495.834,
+      10359.221,
       21.428,
-      4647.979
+      4624.178
      ],
      "tamano_studs": [
-      1088.429,
+      1361.654,
       42.857,
-      1638.19
+      1685.791
      ],
-     "sha256": "183a70d0c3d6072ec8efa7a1408b6aee79ae78ca68f5059cfb544e981b4556bb"
+     "sha256": "3ea68dbb591907f158a245573bb69f9d6fec86b560ccfc9d2d6c6c58579d0f44"
     },
     {
      "archivo": "L9-02-cercana/fachada_d4c19c_0.obj",
      "material": "fachada_d4c19c",
      "color": "d4c19c",
-     "triangulos": 124,
+     "triangulos": 232,
      "centro_studs": [
-      10446.722,
+      10415.084,
       21.428,
       4486.057
      ],
      "tamano_studs": [
-      1190.26,
+      1253.537,
       42.857,
       1749.382
      ],
-     "sha256": "ec21cf6dca140aa2c036542a8d9e7ac98f2ca7ef0647aabe1bca2b495276a10c"
+     "sha256": "722c19e3b7c24f70e8f8af95c270b5052be8786f8f76dadd76e4c7053c190d83"
     },
     {
      "archivo": "L9-02-cercana/fachada_dedad0_0.obj",
      "material": "fachada_dedad0",
      "color": "dedad0",
-     "triangulos": 92,
+     "triangulos": 184,
      "centro_studs": [
-      10298.916,
+      10371.704,
       21.428,
-      4577.12
+      4505.294
      ],
      "tamano_studs": [
-      1246.865,
+      1392.44,
       42.857,
-      1444.473
+      1732.919
      ],
-     "sha256": "a7ce234a0d4c2ab78d18c7f1480c78a8a1bdbe5c7bb199e1a9e0bf1aa6bdff0f"
+     "sha256": "b613509eb811e988e7900d878c8b6d4129d9ad30d59af2a722e1f442f1ba5d19"
     },
     {
      "archivo": "L9-02-cercana/fachada_e6e1d3_0.obj",
      "material": "fachada_e6e1d3",
      "color": "e6e1d3",
-     "triangulos": 120,
+     "triangulos": 206,
      "centro_studs": [
       10350.026,
       21.428,
-      4630.851
+      4586.129
      ],
      "tamano_studs": [
       1523.845,
       42.857,
-      1530.313
+      1619.758
      ],
-     "sha256": "6661f3481a6a3433a340609434db2490d2e1316d940a3ee514f71cefc79f78bb"
+     "sha256": "9ce806630215a870cb246602937fd4e69f774eaccd4265ecf19815cb0d07ddd6"
     },
     {
      "archivo": "L9-02-cercana/poste_0.obj",
@@ -852,21 +852,21 @@
      "archivo": "L9-02-cercana/tinaco_0.obj",
      "material": "tinaco",
      "color": "1c1c1e",
-     "triangulos": 1408,
+     "triangulos": 2728,
      "centro_studs": [
-      10417.463,
+      10389.775,
       28.928,
       4585.136
      ],
      "tamano_studs": [
-      1465.271,
+      1520.648,
       36.429,
       1908.997
      ],
-     "sha256": "c49eb4207418ef915d5dea93a80ae13838381f27393ffa58096fcf3db40f0bd4"
+     "sha256": "6ba7f8c9964de23dee82807c4a1d12e79fb452b1d93d136422fb119e7a813587"
     }
    ],
-   "triangulos": 3861,
+   "triangulos": 6348,
    "materiales": [
     "antena",
     "azotea",
@@ -885,9 +885,9 @@
     "tinaco"
    ],
    "centro_studs": [
-    10355.52,
-    19.94,
-    4508.401
+    10329.53,
+    20.297,
+    4491.478
    ]
   },
   {
@@ -898,18 +898,18 @@
      "archivo": "L9-02-media/manzana_a88470_0.obj",
      "material": "manzana_a88470",
      "color": "a88470",
-     "triangulos": 30,
+     "triangulos": 20,
      "centro_studs": [
       9428.572,
       20.893,
-      3735.984
+      3642.857
      ],
      "tamano_studs": [
       394.285,
       41.786,
-      580.539
+      394.286
      ],
-     "sha256": "a2b3f3b85087ab9441cb955a4be5f163a978986cf09b44aadfb01910d0660147"
+     "sha256": "b047091e59f86bdb0a46f0b41c48c13b2434699b505fea5ffd3d7d85987e6def"
     },
     {
      "archivo": "L9-02-media/manzana_b9ab92_0.obj",
@@ -946,7 +946,7 @@
      "sha256": "88d00131e742d54331583738a1577a8d624ea68715cca370c0569976d2078459"
     }
    ],
-   "triangulos": 80,
+   "triangulos": 70,
    "materiales": [
     "manzana_a88470",
     "manzana_b9ab92",
@@ -955,7 +955,7 @@
    "centro_studs": [
     9427.63,
     20.893,
-    3638.185
+    3607.143
    ]
   },
   {
@@ -966,35 +966,35 @@
      "archivo": "L9-03-cercana/antena_0.obj",
      "material": "antena",
      "color": "9a9ca0",
-     "triangulos": 350,
+     "triangulos": 720,
      "centro_studs": [
       10112.572,
       30.714,
-      5086.024
+      5070.21
      ],
      "tamano_studs": [
       1388.555,
       40.0,
-      1979.674
+      2011.302
      ],
-     "sha256": "853fa99c1f40c55f783dc43dcdcae0f0a755275feb3c55739d9954f0a9a316a1"
+     "sha256": "16e54cdc9051b261390676ee632aaeefc6a3c8496957935c88b2fd74878764fa"
     },
     {
      "archivo": "L9-03-cercana/azotea_0.obj",
      "material": "azotea",
      "color": "8c8a84",
-     "triangulos": 304,
+     "triangulos": 586,
      "centro_studs": [
-      10038.2,
+      10071.269,
       26.785,
-      5090.792
+      5080.54
      ],
      "tamano_studs": [
-      1558.091,
+      1624.228,
       32.143,
-      2128.097
+      2210.834
      ],
-     "sha256": "6168cec14fec6d845e4dff3cf1118000fb8c4dcf4d8330fb94c1e3b9d4c19cbb"
+     "sha256": "ffab9e0859a9551a4d437ac00049cb5db76c9107e94a119b33ca693ac56c789c"
     },
     {
      "archivo": "L9-03-cercana/banqueta_0.obj",
@@ -1102,137 +1102,137 @@
      "archivo": "L9-03-cercana/fachada_7f98a3_0.obj",
      "material": "fachada_7f98a3",
      "color": "7f98a3",
-     "triangulos": 132,
+     "triangulos": 360,
      "centro_studs": [
-      10023.249,
+      10110.998,
       21.428,
-      5204.292
+      5046.788
      ],
      "tamano_studs": [
-      1130.69,
+      1383.919,
       42.857,
-      1444.238
+      2081.009
      ],
-     "sha256": "7e572c7420ee890afbb882101d770ecb98521b977d4aaa091f36dd6aa53e9e86"
+     "sha256": "824bb69bb20f164eb67009a09554f19b43474b50610d0ecca9ac6ebe0851fb28"
     },
     {
      "archivo": "L9-03-cercana/fachada_9f4f45_0.obj",
      "material": "fachada_9f4f45",
      "color": "9f4f45",
-     "triangulos": 112,
+     "triangulos": 264,
      "centro_studs": [
-      10105.798,
+      10146.354,
       21.428,
-      5137.59
+      5082.917
      ],
      "tamano_studs": [
-      1392.943,
+      1474.057,
       42.857,
-      1770.864
+      1974.408
      ],
-     "sha256": "47b9b0e2008da6b43c08b7f8710841abdbd76b11762b9f10b5f7e719f1d3b151"
+     "sha256": "a2f5d73c0acc0dbbfd40cd5cf1960b0a45d3577c6be971f47d1d91355c3c59ff"
     },
     {
      "archivo": "L9-03-cercana/fachada_9fb380_0.obj",
      "material": "fachada_9fb380",
      "color": "9fb380",
-     "triangulos": 166,
+     "triangulos": 316,
      "centro_studs": [
-      9865.162,
+      9883.589,
       21.428,
-      5029.212
+      5066.125
      ],
      "tamano_studs": [
-      1212.014,
+      1248.868,
       42.857,
-      1772.169
+      2054.606
      ],
-     "sha256": "0d97243958aedc26bf32d3b4f05e4a24dcb02c4bf3976636ec0b0f27f9383a67"
+     "sha256": "d736b5e8214f1301028cde32dc70b4383597a2f99121bd39013c56317a89dd6e"
     },
     {
      "archivo": "L9-03-cercana/fachada_b8644c_0.obj",
      "material": "fachada_b8644c",
      "color": "b8644c",
-     "triangulos": 144,
+     "triangulos": 200,
      "centro_studs": [
-      10145.623,
+      10194.444,
       21.428,
-      5152.322
+      5124.881
      ],
      "tamano_studs": [
-      1343.246,
+      1245.603,
       42.857,
-      2005.036
+      2059.918
      ],
-     "sha256": "2cf17f25f61500e6b88d14de9fddeafb50493b822d702129a08f9575c988cbad"
+     "sha256": "f180b319359e1ebc10f96438ac2d317e5a446e257e50ecd046ed1bbf413e89fc"
     },
     {
      "archivo": "L9-03-cercana/fachada_cfa34f_0.obj",
      "material": "fachada_cfa34f",
      "color": "cfa34f",
-     "triangulos": 188,
+     "triangulos": 350,
      "centro_studs": [
-      9841.765,
+      9931.703,
       21.428,
-      5195.208
+      5143.981
      ],
      "tamano_studs": [
-      975.711,
+      1155.589,
       42.857,
-      1735.839
+      1838.292
      ],
-     "sha256": "78d2aa8ad6956ae7533285cb67a2cb31d4460b7a2823d243d9735d320cdd0407"
+     "sha256": "159f5111bf06f4cfb550da504b09fbdcca8a3ca29de78cb2c4800631e3ee7967"
     },
     {
      "archivo": "L9-03-cercana/fachada_d4c19c_0.obj",
      "material": "fachada_d4c19c",
      "color": "d4c19c",
-     "triangulos": 108,
+     "triangulos": 200,
      "centro_studs": [
-      9985.945,
+      9929.077,
       21.428,
-      5089.228
+      4932.059
      ],
      "tamano_studs": [
-      870.185,
+      983.92,
       42.857,
-      2124.97
+      1913.872
      ],
-     "sha256": "9c4ed2b77f3fd7d63806561639549d55253f14beb9eee68645e8e5f5039f65da"
+     "sha256": "832114a71ec1000e7f69b7071cd24048112a41ac4d93ea22ae51f85df8e65ed3"
     },
     {
      "archivo": "L9-03-cercana/fachada_dedad0_0.obj",
      "material": "fachada_dedad0",
      "color": "dedad0",
-     "triangulos": 104,
+     "triangulos": 228,
      "centro_studs": [
-      9700.787,
+      9923.803,
       21.428,
-      5021.679
+      5194.693
      ],
      "tamano_studs": [
-      441.221,
+      939.255,
       42.857,
-      1788.392
+      1982.529
      ],
-     "sha256": "1fbaa1b786e90ec160d3855a4fc0f80a4f3710acf82fc91ed7c718b1c1914469"
+     "sha256": "a898cbab2e32619f9ed9e71cc8dd1da6cb5acd08d5717b1edb1667c9f556ed6c"
     },
     {
      "archivo": "L9-03-cercana/fachada_e6e1d3_0.obj",
      "material": "fachada_e6e1d3",
      "color": "e6e1d3",
-     "triangulos": 210,
+     "triangulos": 338,
      "centro_studs": [
-      9919.426,
+      9930.212,
       21.428,
       5104.275
      ],
      "tamano_studs": [
-      1071.072,
+      1092.645,
       42.857,
       2081.791
      ],
-     "sha256": "b2f13c7da85e16c653d2ec1e7742e8fcedc3127c9c07d0fee03ed52a02c720bf"
+     "sha256": "453cbe5e57db28d731fe4b3bbe88fbaace0bd963fee10389adeae9f0bf02756e"
     },
     {
      "archivo": "L9-03-cercana/poste_0.obj",
@@ -1272,18 +1272,18 @@
      "archivo": "L9-03-cercana/tinaco_0.obj",
      "material": "tinaco",
      "color": "1c1c1e",
-     "triangulos": 1914,
+     "triangulos": 3916,
      "centro_studs": [
       10094.424,
       28.928,
-      5098.592
+      5065.191
      ],
      "tamano_studs": [
       1406.883,
       36.429,
-      2031.519
+      2141.616
      ],
-     "sha256": "4a764366b96ad412cdf946847556c748e6598a7576db1e1269657deec7f055ad"
+     "sha256": "9f58a5d6dfbf0d725d57d94e9a8d35dce6a9bc32e2a7b2962dcaa17dfb80609d"
     },
     {
      "archivo": "L9-03-cercana/tronco_0.obj",
@@ -1303,7 +1303,7 @@
      "sha256": "2097b2d06ec2e886701c9fb0cc15cbbc4a7fda7fd568f2cb31c691c77e77c8df"
     }
    ],
-   "triangulos": 8142,
+   "triangulos": 11888,
    "materiales": [
     "antena",
     "azotea",
@@ -1327,9 +1327,9 @@
     "tronco"
    ],
    "centro_studs": [
-    9866.578,
+    9891.353,
     17.872,
-    5116.962
+    5102.085
    ]
   },
   {
@@ -1368,13 +1368,30 @@
       41.786,
       2177.745
      ],
-     "sha256": "15c33c8d46038300ac61004adadbe129fe3f9ff089e165aed8d7187333db8b22"
+     "sha256": "f8e12747f2632c9cc3866f482615b403edf7c29ed72abd8d85a5202c973f4a33"
     },
     {
      "archivo": "L9-03-media/manzana_a88470_0.obj",
      "material": "manzana_a88470",
      "color": "a88470",
-     "triangulos": 160,
+     "triangulos": 170,
+     "centro_studs": [
+      10071.429,
+      27.857,
+      5996.727
+     ],
+     "tamano_studs": [
+      1680.0,
+      55.714,
+      4244.882
+     ],
+     "sha256": "0f2f6f372b02357be7f2540611e09be6be1a1e0debc1b0e9a5380488d6846e48"
+    },
+    {
+     "archivo": "L9-03-media/manzana_b9ab92_0.obj",
+     "material": "manzana_b9ab92",
+     "color": "b9ab92",
+     "triangulos": 180,
      "centro_studs": [
       10071.429,
       27.857,
@@ -1383,26 +1400,9 @@
      "tamano_studs": [
       1680.0,
       55.714,
-      4251.428
-     ],
-     "sha256": "28ddad20cf41aa2a0c75ef19cafde2fa913cdf347584c151143283b3a1bbad11"
-    },
-    {
-     "archivo": "L9-03-media/manzana_b9ab92_0.obj",
-     "material": "manzana_b9ab92",
-     "color": "b9ab92",
-     "triangulos": 180,
-     "centro_studs": [
-      10053.597,
-      27.857,
-      6000.0
-     ],
-     "tamano_studs": [
-      1644.336,
-      55.714,
       3822.858
      ],
-     "sha256": "0e535c13e103fd31f1044c648e0bf2d68fa032ee56395aced6d07370ddbcb8ad"
+     "sha256": "38a974482a6071c43fe528a543a5733d81a924081cb701a4d1864107c5a1c437"
     },
     {
      "archivo": "L9-03-media/manzana_c9c2b2_0.obj",
@@ -1419,10 +1419,10 @@
       55.714,
       2266.464
      ],
-     "sha256": "36ed15ddd5ac26020bdadff1de3dab310dfaa98ff18029245e84fae624e798c4"
+     "sha256": "d7b3d7f21e9743ee473ae4b8814b7410cf147952bc35826834996d795c34ba6e"
     }
    ],
-   "triangulos": 840,
+   "triangulos": 850,
    "materiales": [
     "copa",
     "manzana_8d9a9a",
@@ -1431,9 +1431,9 @@
     "manzana_c9c2b2"
    ],
    "centro_studs": [
-    9841.828,
+    9845.395,
     24.237,
-    6475.297
+    6474.642
    ]
   },
   {
@@ -1444,35 +1444,35 @@
      "archivo": "L9-04-cercana/antena_0.obj",
      "material": "antena",
      "color": "9a9ca0",
-     "triangulos": 130,
+     "triangulos": 290,
      "centro_studs": [
-      9272.71,
+      9235.324,
       30.714,
-      4882.477
+      4882.03
      ],
      "tamano_studs": [
-      489.848,
+      535.653,
       40.0,
-      1802.697
+      1803.592
      ],
-     "sha256": "d4215155ae7d811f4b19871b435ef09016ff1201dd3bc96fd66a742a52318c5d"
+     "sha256": "43e62dc99a6547c5dfeeb85ebf98343896ee4716c998fb3efa78fe2e13eac84e"
     },
     {
      "archivo": "L9-04-cercana/azotea_0.obj",
      "material": "azotea",
      "color": "8c8a84",
-     "triangulos": 156,
+     "triangulos": 260,
      "centro_studs": [
-      9176.434,
+      9160.711,
       26.785,
       4889.891
      ],
      "tamano_studs": [
-      745.602,
+      791.173,
       32.143,
       2038.437
      ],
-     "sha256": "e0ecf6686fac7bc0c3652da230f10da59af8e4c8f2dbd58f525253ed1fb22aa7"
+     "sha256": "b17b312ee7daba7581002942a92303891ec112d3aad316c284fbbb25a12109cf"
     },
     {
      "archivo": "L9-04-cercana/banqueta_0.obj",
@@ -1580,120 +1580,120 @@
      "archivo": "L9-04-cercana/fachada_7f98a3_0.obj",
      "material": "fachada_7f98a3",
      "color": "7f98a3",
-     "triangulos": 92,
+     "triangulos": 156,
      "centro_studs": [
-      9257.424,
+      9239.383,
       21.428,
       4688.724
      ],
      "tamano_studs": [
-      478.402,
+      514.484,
       42.857,
       1538.657
      ],
-     "sha256": "03d9a4f40c541943cc3daa59ebe133040b844f627fc40e808b828af55889341f"
+     "sha256": "bc4ba6af622de77fd618be298f126dddeac118b8cc47ffadde9641700648216c"
     },
     {
      "archivo": "L9-04-cercana/fachada_9f4f45_0.obj",
      "material": "fachada_9f4f45",
      "color": "9f4f45",
-     "triangulos": 114,
+     "triangulos": 134,
      "centro_studs": [
-      9242.478,
+      9206.857,
       21.428,
-      4428.865
+      4418.276
      ],
      "tamano_studs": [
-      601.417,
+      530.176,
       42.857,
-      959.29
+      938.113
      ],
-     "sha256": "97afa5407de7e45d78e48dc1367409501087b012b1a0da5f2fb8e6e767e81162"
+     "sha256": "979c7821895642793294a2cd9b76d2b732d5be28d0ed551a0b245c78238987d6"
     },
     {
      "archivo": "L9-04-cercana/fachada_9fb380_0.obj",
      "material": "fachada_9fb380",
      "color": "9fb380",
-     "triangulos": 24,
+     "triangulos": 72,
      "centro_studs": [
-      9174.478,
+      9188.645,
       16.072,
-      4942.862
+      4814.495
      ],
      "tamano_studs": [
-      565.004,
+      593.338,
       32.143,
-      1413.299
+      1670.033
      ],
-     "sha256": "b994349feb43af92042145bf62aa28aed87363d4151816acd0ff36660aeab917"
+     "sha256": "f175dd70b74ee37503093dc99fd54aa52e38837519099d47c680a733c66a95ba"
     },
     {
      "archivo": "L9-04-cercana/fachada_b8644c_0.obj",
      "material": "fachada_b8644c",
      "color": "b8644c",
-     "triangulos": 132,
+     "triangulos": 196,
      "centro_studs": [
-      9138.319,
+      9165.776,
       21.428,
       4757.899
      ],
      "tamano_studs": [
-      669.371,
+      724.286,
       42.857,
       1774.454
      ],
-     "sha256": "6ed4923967e53c253db0f7a7889eb5b8a773ddb0426a7e624b8925e677e9aaa2"
+     "sha256": "426a6355923fe0ae4f9ffa33533e7612b422712fa8597419422314d27a642b4e"
     },
     {
      "archivo": "L9-04-cercana/fachada_cfa34f_0.obj",
      "material": "fachada_cfa34f",
      "color": "cfa34f",
-     "triangulos": 64,
+     "triangulos": 104,
      "centro_studs": [
       9210.87,
       21.428,
-      4960.311
+      4933.822
      ],
      "tamano_studs": [
       676.73,
       42.857,
-      1897.597
+      1950.575
      ],
-     "sha256": "e2c1d2ff63aab70c5d6f04eb6bfc888b02b3a89a579f90e7382874d3cd6776fa"
+     "sha256": "c7f6c43de361bcb7a47a5a5d50bdc70a60e72487b236c4054f50feacfcd63e4f"
     },
     {
      "archivo": "L9-04-cercana/fachada_d4c19c_0.obj",
      "material": "fachada_d4c19c",
      "color": "d4c19c",
-     "triangulos": 24,
+     "triangulos": 128,
      "centro_studs": [
-      9275.717,
+      9151.091,
       21.428,
-      4458.868
+      4793.358
      ],
      "tamano_studs": [
-      185.67,
+      771.935,
       42.857,
-      765.905
+      1688.605
      ],
-     "sha256": "9bf826f372d5d4d615948a60be59e7b036e2390b90d35dd377e280020603d29b"
+     "sha256": "150b9e45318e767b82e31414195715cb27ce060f28b503c6854ac3e5f4b03938"
     },
     {
      "archivo": "L9-04-cercana/fachada_dedad0_0.obj",
      "material": "fachada_dedad0",
      "color": "dedad0",
-     "triangulos": 58,
+     "triangulos": 122,
      "centro_studs": [
-      9214.229,
-      16.072,
-      5192.279
+      9253.499,
+      21.428,
+      4906.758
      ],
      "tamano_studs": [
-      527.056,
-      32.143,
-      1296.862
+      605.596,
+      42.857,
+      1867.903
      ],
-     "sha256": "d716567eb51d665e968f1a1126ac35af4c49ee9f53b8467ff138c4f97aa0e0bb"
+     "sha256": "6623a483ae9480b7682c20e92f57aabaaebf708899d9d20bcc02406873fa9f07"
     },
     {
      "archivo": "L9-04-cercana/fachada_e6e1d3_0.obj",
@@ -1703,14 +1703,14 @@
      "centro_studs": [
       9169.829,
       21.428,
-      4881.896
+      4921.197
      ],
      "tamano_studs": [
       591.881,
       42.857,
-      1210.251
+      1131.651
      ],
-     "sha256": "0033721c0d9bd29cbc08be4aa0f6fbcf124e25116051c564e95d8e8bde5cc287"
+     "sha256": "beb87de5a71d0a2793be698f94d4be61e99be38e2fb1f6be46e85d9f57bb766e"
     },
     {
      "archivo": "L9-04-cercana/poste_0.obj",
@@ -1750,18 +1750,18 @@
      "archivo": "L9-04-cercana/tinaco_0.obj",
      "material": "tinaco",
      "color": "1c1c1e",
-     "triangulos": 1012,
+     "triangulos": 1738,
      "centro_studs": [
-      9199.175,
+      9206.452,
       28.928,
       4766.735
      ],
      "tamano_studs": [
-      643.047,
+      657.602,
       36.429,
       1744.105
      ],
-     "sha256": "d4f7a786b423df499da59a7033089b709618b2cb1eec8a4ebd723dd10f39c149"
+     "sha256": "edd259aed7d5ccf8063ae0996dc82fa43771788089c7ca593341dee3c2b2e838"
     },
     {
      "archivo": "L9-04-cercana/tronco_0.obj",
@@ -1781,7 +1781,7 @@
      "sha256": "5a774765d6991aea3b24ec4550e0fcfe03f734774d1b4f61518a3f0501bcdee0"
     }
    ],
-   "triangulos": 4960,
+   "triangulos": 6354,
    "materiales": [
     "antena",
     "azotea",
@@ -1805,9 +1805,9 @@
     "tronco"
    ],
    "centro_studs": [
-    9114.039,
-    17.341,
-    4950.415
+    9106.877,
+    17.609,
+    4946.534
    ]
   },
   {
@@ -1863,24 +1863,24 @@
       41.786,
       5232.29
      ],
-     "sha256": "65073a7c299ac35a4d13074db2b86597f4014468bbbfd31883347c0debcbc264"
+     "sha256": "f6713424e0fe13f1c8409db75eacfe048b25612da2961d1fa94d21c3ad4cf955"
     },
     {
      "archivo": "L9-04-media/manzana_b9ab92_0.obj",
      "material": "manzana_b9ab92",
      "color": "b9ab92",
-     "triangulos": 110,
+     "triangulos": 100,
      "centro_studs": [
-      8956.761,
+      9000.0,
       27.857,
       5518.732
      ],
      "tamano_studs": [
-      909.336,
+      822.858,
       55.714,
       5003.178
      ],
-     "sha256": "1fddea3b11cb842e7794cf157021e125ccb9a32b0fd7fb02dea68f0739691d1e"
+     "sha256": "d41fdfd46953a7efd226ab16434ef99966cfab8120d672a8e604977c69a42eda"
     },
     {
      "archivo": "L9-04-media/manzana_c9c2b2_0.obj",
@@ -1900,7 +1900,7 @@
      "sha256": "d1b9e89a1b08fd565f1062c8bc3053de2a77bb32a8fc8a17ae88ce5f5e901de7"
     }
    ],
-   "triangulos": 3046,
+   "triangulos": 3036,
    "materiales": [
     "copa",
     "manzana_8d9a9a",
@@ -1909,7 +1909,7 @@
     "manzana_c9c2b2"
    ],
    "centro_studs": [
-    8900.947,
+    8909.595,
     22.844,
     5926.162
    ]
@@ -2234,13 +2234,15 @@
   }
  ],
  "estadisticas": {
-  "cercana": 419,
-  "media": 155,
-  "tinacos": 271,
-  "antenas": 94,
+  "cercana": 769,
+  "media": 154,
+  "tinacos": 501,
+  "antenas": 172,
   "arboles": 48,
   "postes": 213,
   "puestos": 6,
+  "gigantes_subdivididas": 92,
+  "piezas_de_gigantes": 3030,
   "paraderos": [
    [
     11152.58,
@@ -2463,6 +2465,6 @@
     ]
    ]
   ],
-  "edificios_fuente": 4437
+  "edificios_fuente": 4992
  }
 }

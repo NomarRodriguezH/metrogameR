@@ -584,5 +584,191 @@
    },
    "recomendada": "fusion"
   }
- ]
+ ],
+ "defectos": {
+  "LA": {
+   "osm": {
+    "huellas": 193,
+    "gigantes": 7,
+    "diminutas": 3,
+    "astillas": 1,
+    "invalidas": 0,
+    "traslapes": 0,
+    "por_origen": {
+     "OpenStreetMap": {
+      "huellas": 193,
+      "gigantes": 7,
+      "diminutas": 3,
+      "astillas": 1
+     }
+    }
+   },
+   "fusion": {
+    "huellas": 3162,
+    "gigantes": 30,
+    "diminutas": 169,
+    "astillas": 1,
+    "invalidas": 0,
+    "traslapes": 15,
+    "por_origen": {
+     "OpenStreetMap": {
+      "huellas": 193,
+      "gigantes": 7,
+      "diminutas": 3,
+      "astillas": 1
+     },
+     "Microsoft ML Buildings": {
+      "huellas": 1413,
+      "gigantes": 19,
+      "diminutas": 8,
+      "astillas": 0
+     },
+     "Google Open Buildings": {
+      "huellas": 1556,
+      "gigantes": 4,
+      "diminutas": 158,
+      "astillas": 0
+     }
+    }
+   }
+  },
+  "L9": {
+   "osm": {
+    "huellas": 1040,
+    "gigantes": 4,
+    "diminutas": 0,
+    "astillas": 1,
+    "invalidas": 0,
+    "traslapes": 0,
+    "por_origen": {
+     "OpenStreetMap": {
+      "huellas": 1040,
+      "gigantes": 4,
+      "diminutas": 0,
+      "astillas": 1
+     }
+    }
+   },
+   "fusion": {
+    "huellas": 1429,
+    "gigantes": 4,
+    "diminutas": 31,
+    "astillas": 1,
+    "invalidas": 0,
+    "traslapes": 1,
+    "por_origen": {
+     "OpenStreetMap": {
+      "huellas": 1040,
+      "gigantes": 4,
+      "diminutas": 0,
+      "astillas": 1
+     },
+     "Microsoft ML Buildings": {
+      "huellas": 188,
+      "gigantes": 0,
+      "diminutas": 1,
+      "astillas": 0
+     },
+     "Google Open Buildings": {
+      "huellas": 201,
+      "gigantes": 0,
+      "diminutas": 30,
+      "astillas": 0
+     }
+    }
+   }
+  },
+  "JAM": {
+   "osm": {
+    "huellas": 4,
+    "gigantes": 0,
+    "diminutas": 0,
+    "astillas": 0,
+    "invalidas": 0,
+    "traslapes": 0,
+    "por_origen": {
+     "OpenStreetMap": {
+      "huellas": 4,
+      "gigantes": 0,
+      "diminutas": 0,
+      "astillas": 0
+     }
+    }
+   },
+   "fusion": {
+    "huellas": 440,
+    "gigantes": 0,
+    "diminutas": 16,
+    "astillas": 0,
+    "invalidas": 0,
+    "traslapes": 5,
+    "por_origen": {
+     "Google Open Buildings": {
+      "huellas": 396,
+      "gigantes": 0,
+      "diminutas": 16,
+      "astillas": 0
+     },
+     "Microsoft ML Buildings": {
+      "huellas": 40,
+      "gigantes": 0,
+      "diminutas": 0,
+      "astillas": 0
+     },
+     "OpenStreetMap": {
+      "huellas": 4,
+      "gigantes": 0,
+      "diminutas": 0,
+      "astillas": 0
+     }
+    }
+   }
+  },
+  "LB": {
+   "osm": {
+    "huellas": 65,
+    "gigantes": 0,
+    "diminutas": 7,
+    "astillas": 0,
+    "invalidas": 0,
+    "traslapes": 0,
+    "por_origen": {
+     "OpenStreetMap": {
+      "huellas": 65,
+      "gigantes": 0,
+      "diminutas": 7,
+      "astillas": 0
+     }
+    }
+   },
+   "fusion": {
+    "huellas": 1935,
+    "gigantes": 18,
+    "diminutas": 112,
+    "astillas": 0,
+    "invalidas": 0,
+    "traslapes": 6,
+    "por_origen": {
+     "Microsoft ML Buildings": {
+      "huellas": 1130,
+      "gigantes": 14,
+      "diminutas": 11,
+      "astillas": 0
+     },
+     "OpenStreetMap": {
+      "huellas": 65,
+      "gigantes": 0,
+      "diminutas": 7,
+      "astillas": 0
+     },
+     "Google Open Buildings": {
+      "huellas": 740,
+      "gigantes": 4,
+      "diminutas": 94,
+      "astillas": 0
+     }
+    }
+   }
+  }
+ }
 }

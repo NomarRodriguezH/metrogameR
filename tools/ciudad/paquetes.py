@@ -23,7 +23,7 @@ from pathlib import Path
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 import corredores as C  # noqa: E402
 
-CORREDORES_F12 = ["LA", "L9", "JAM"]  # Fase 12: Línea A y Pantitlán L9 (Jamaica y LB van en las 13 y 15)
+CORREDORES_F12 = ["LA", "L9", "JAM", "LB"]  # Fase 12: Línea A y Pantitlán L9 (Jamaica y LB van en las 13 y 15)
 
 
 def nombre_objeto(archivo: str) -> str:

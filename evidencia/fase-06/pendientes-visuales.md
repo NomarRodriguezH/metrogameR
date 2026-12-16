@@ -14,9 +14,9 @@ No se edita a mano. Cada fila dice qué valor se usó y qué foto lo confirmarí
 | LA-01 | sí | paleta.muro | #D8D2C4 | andén de Línea A en Pantitlán con los muros y trabes a la vista |
 | LA-01 | sí | columnas | porticada, cada 8 m, 0.8 m | intercolumnio del andén porticado de Pantitlán A |
 | LA-01 | sí | paleta.piso | #6E6A63/#9A968E | piso del andén de Pantitlán A |
-| LB-17 | no | todo el ADN | familia B superficie | foto libre de la estación que muestre el campo |
-| LB-18 | no | todo el ADN | familia B superficie | foto libre de la estación que muestre el campo |
-| LB-19 | no | todo el ADN | familia B superficie | foto libre de la estación que muestre el campo |
+| LB-17 | sí | volumen | volumen simple gris y verde | fotos de la estación para su ADN (fuera de la rebanada jugable; H-03) |
+| LB-18 | sí | volumen | volumen simple gris y verde | fotos de la estación para su ADN (fuera de la rebanada jugable; H-03) |
+| LB-19 | sí | volumen | volumen simple gris y verde | fotos de la estación para su ADN (fuera de la rebanada jugable; H-03) |
 
 ## Por confirmar (sin rótulo)
 

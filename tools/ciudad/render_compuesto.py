@@ -45,6 +45,11 @@ VISTAS = {
     "jamaica-anden-reforma": ("JAM", "L4-02", 0, -6.0, 13.0, "reforma", 45),
     "jamaica-anden-centro": ("JAM", "L4-02", -50, -6.0, 13.0, "latinoamericana", 55),
     "jamaica-anden-mercado": ("JAM", "L4-02", 0, 6.0, 13.0, "mercado", 70),
+    # Fase 15: corredor B (Av. Central Carlos Hank González), a la altura de la cabina y desde la
+    # banqueta, y Olímpica con el volumen comercial.
+    "lb-avenida": ("LB", "LB-18", 60, 1.2, 3.0, 0, 70),
+    "lb-banqueta": ("LB", "LB-18", 30, 24.0, 1.7, 25, 75),
+    "lb-olimpica": ("LB", "LB-19", -200, -120, 60, 15, 65),
 }
 MEZCLA = [("compacto", 0.24), ("sedan", 0.22), ("taxi", 0.16), ("microbus", 0.12), ("autobus", 0.06), ("carga", 0.12),
           ("moto", 0.08)]

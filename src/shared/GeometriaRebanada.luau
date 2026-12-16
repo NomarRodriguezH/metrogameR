@@ -73,10 +73,12 @@ end
 -- Tramo corto de paso (Fase 13): una estación intermedia con un portal en cada sentido, a
 -- `mitadMetros` reales del centro del andén (comprimidos con F). Mismo contrato que nuevo(),
 -- así que GeneradorVia y GeneradorAndenes lo usan sin cambios de interfaz.
+-- `estacion` puede ser una lista (Fase 15: corredor B de LB-17 a LB-19); los portales quedan a
+-- `mitadMetros` más allá de la primera y de la última.
 function GeometriaRebanada.tramoCorto(
     F: number,
     linea: string,
-    estacion: string,
+    estacion: string | { string },
     mitadMetros: number,
     carros: number?
 )
@@ -84,19 +86,24 @@ function GeometriaRebanada.tramoCorto(
     local tr = Traza.nuevo(linea, F)
     local n = carros or Config.v.CantidadCochesTren
     local largoTren = (n * Config.v.LongitudCarroMetros + (n - 1) * Config.v.SeparacionCarrosMetros) / mps
-    local dE = tr:estacion(estacion).d
+    local lista: { string } = if type(estacion) == "table" then estacion else { estacion :: string }
+    local dMin, dMax = math.huge, -math.huge
+    for _, id in lista do
+        local d = tr:estacion(id).d
+        dMin, dMax = math.min(dMin, d), math.max(dMax, d)
+    end
     local mitad = Config.v.LongitudAndenMetros / 2 / mps + mitadMetros / F / mps
     local cola = largoTren + 30 / mps
     local rangos: { [string]: Rango } = {
         [linea] = {
             linea = linea,
-            d0 = dE - mitad - cola,
-            d1 = dE + mitad + cola,
+            d0 = dMin - mitad - cola,
+            d1 = dMax + mitad + cola,
             sentido = 1,
             terminal = nil,
-            portal = dE + mitad,
-            portal0 = dE - mitad,
-            estaciones = { estacion },
+            portal = dMax + mitad,
+            portal0 = dMin - mitad,
+            estaciones = lista,
         },
     }
     return setmetatable({
