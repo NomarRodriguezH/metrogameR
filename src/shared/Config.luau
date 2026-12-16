@@ -1954,6 +1954,16 @@ local definiciones: { Definicion } = {
         estado = "propuesto",
     },
     {
+        nombre = "LucesConSombraCadaN",
+        grupo = "Rendimiento",
+        valor = 2,
+        unidad = "luminarias",
+        rango = { min = 1, max = 6 },
+        proposito = "En andenes con luces puntuales con sombra (Auditorio), solo una de cada N proyecta sombra",
+        nota = "Fase 18 §3.6: Auditorio pasa de 24 a 12 luces con sombra; 1 = todas",
+        estado = "propuesto",
+    },
+    {
         nombre = "ReintentosGuardado",
         grupo = "Guardado",
         valor = 3,

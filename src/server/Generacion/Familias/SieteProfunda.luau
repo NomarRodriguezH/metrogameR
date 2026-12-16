@@ -244,7 +244,9 @@ function SieteProfunda.generar(ctx: Modulos.Ctx)
             x += 1.5
         end
         local luzA = -L / 2 + 6
+        local k = 0
         while luzA <= L / 2 - 6 do
+            k += 1
             local luz = ctx.caja(
                 "Luminaria",
                 luzA,
@@ -261,7 +263,9 @@ function SieteProfunda.generar(ctx: Modulos.Ctx)
             foco.Range = 16
             foco.Brightness = 1.2
             foco.Color = Color3.fromRGB(255, 205, 150)
-            foco.Shadows = true
+            -- Fase 18: sombra solo en una de cada `LucesConSombraCadaN` (las sombras de luces
+            -- puntuales son lo más caro del andén profundo en gama baja).
+            foco.Shadows = (k - 1) % Config.v.LucesConSombraCadaN == 0
             foco.Parent = luz
             luzA += 12
         end
