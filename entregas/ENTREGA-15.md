@@ -78,7 +78,7 @@ Con la rama `fase/10-eventos`: `rojo serve` y Play.
 
 **Ajuste importante:** las probabilidades de `Config` (0.02 y 0.03 por minuto de juego) ponían
 lluvia casi todo el tiempo con el día de 40 minutos. Bajaron a 0.0006 (lluvia en ≈ 1 de cada 3
-sesiones de 20 minutos) y 0.001. **Decisión tuya pendiente:** la frecuencia.
+sesiones de 20 minutos) y 0.001. **Decisión del dueño:** lluvia en 1 de cada 3 sesiones.
 
 **Errores que las pruebas encontraron y se corrigieron:** el objeto caía lejos de los trenes y se
 retiraba antes de que alguno llegara; ahora aparece delante de un tren en marcha, más allá de su

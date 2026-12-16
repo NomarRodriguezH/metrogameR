@@ -845,7 +845,7 @@ local definiciones: { Definicion } = {
         unidad = "por minuto de juego",
         rango = { min = 0, max = 0.05 },
         proposito = "Probabilidad de lluvia por minuto de juego y línea",
-        nota = "H-32: por minuto de reloj de juego y por línea. Con el día de 40 min (36 min de juego por minuto real) da lluvia en ≈ 1 de cada 3 sesiones de 20 min (recomendación al dueño, Fase 10 §9); 0.02 la ponía en casi todas",
+        nota = "H-32: por minuto de reloj de juego y por línea. Con el día de 40 min (36 min de juego por minuto real) da lluvia en ≈ 1 de cada 3 sesiones de 20 min (decisión del dueño, 2026-12-16); 0.02 la ponía en casi todas",
         estado = "propuesto",
     },
     {

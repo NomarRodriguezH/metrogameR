@@ -379,7 +379,7 @@ Formato: fecha · decisión · motivo · fuente.
   `ProbabilidadObjetoEnVias` de 0.03 a 0.001, por minuto de reloj de juego y por línea · Con el
   día de 40 minutos pasan 36 minutos de juego por minuto real: 0.02 daba lluvia casi siempre.
   0.0006 da lluvia en ≈ 1 de cada 3 sesiones de 20 minutos (recomendación al dueño, Fase 10 §9;
-  prueba N1 de frecuencia). **Pendiente de decisión del dueño.**
+  prueba N1 de frecuencia). **Decisión del dueño (2026-12-16): lluvia en 1 de cada 3 sesiones.**
 - 2026-12-16 · Segmento inundable de la Línea A: 575–735 m de juego desde Pantitlán, la trinchera a
   cielo abierto a la salida del túnel (cota −3 m, el punto descubierto más bajo del perfil) y la
   superficie que le sigue · Provisional (`SegmentoInundableLA`); el túnel es más bajo, pero no

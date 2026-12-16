@@ -28,8 +28,8 @@ Lo mantiene el chat maestro. Última actualización: 2026-12-16.
 - **Fase 09B — Modo capacitación:** entregada (entrega 14), antes de la Fase 10 por pedido del
   dueño (con versiones mínimas de lluvia, objeto e inundación por tren). Espera la verificación en
   Studio (C1, C3, C7, C10; instructor con 2 clientes).
-- **Fase 10 — Eventos:** entregada (entrega 15). Espera la verificación en Studio y la decisión
-  del dueño sobre la frecuencia de eventos (recomendado: lluvia en 1 de cada 3 sesiones).
+- **Fase 10 — Eventos:** entregada (entrega 15). Espera la verificación en Studio. Decisión del
+  dueño: lluvia en 1 de cada 3 sesiones de 20 minutos.
 
 ## Siguiente
 
@@ -42,7 +42,7 @@ Lo mantiene el chat maestro. Última actualización: 2026-12-16.
 | 1 | Integrar `entrega-15.bundle` (trae 04 a 14) y hacer las verificaciones en Studio de las Fases 00, 02 a 10 y 09B | 2026-12-16 |
 | 2 | Elegir dónde guardar el repositorio sin GitHub desde la nube (GitLab con espejo o artifact privado) | 2026-12-15 |
 | 3 | Sensación de conducción del FM-86 (tras probar un turno) | 2026-12-15 |
-| 4 | Frecuencia de eventos (recomendado: lluvia en 1 de cada 3 sesiones de 20 min) y aprobar la Fase 11 | 2026-12-16 |
+| 4 | Aprobar la Fase 11 | 2026-12-16 |
 | 5 | INCADE (si se busca colaboración y cuándo) y registros nominales (requiere revisión legal) | 2026-12-15 |
 
 ## Cola de verificación en Studio
