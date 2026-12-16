@@ -70,7 +70,12 @@ return function(mundo, escena)
     camara("anden-ciudad", ojo + tv * m(30), ojo + tv * m(30) - derecha * m(60) + Vector3.new(0, m(1), 0), 70)
     -- Vestíbulo bajo el viaducto: torniquetes, escaleras y la correspondencia cerrada.
     local vest = b:GetAttribute("Vestibulo")
-    camara("vestibulo", vest + tv * m(10) + derecha * m(6) + Vector3.new(0, m(1.7), 0), vest - derecha * m(6) + Vector3.new(0, m(1.8), 0), 85)
+    camara(
+        "vestibulo",
+        vest + tv * m(10) + derecha * m(6) + Vector3.new(0, m(1.7), 0),
+        vest - derecha * m(6) + Vector3.new(0, m(1.8), 0),
+        85
+    )
     -- Viaducto desde Congreso de la Unión (a nivel de calle, al costado).
     local calle = Vector3.new(centro.X, m(1.7), centro.Z) + derecha * m(45) - tv * m(60)
     camara("viaducto", calle, Vector3.new(centro.X, m(9), centro.Z), 70)
