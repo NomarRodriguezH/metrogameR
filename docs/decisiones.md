@@ -590,3 +590,51 @@ Formato: fecha · decisión · motivo · fuente.
   hay (a bordo; profundidad por la altura del jugador respecto a la calle; techo por un rayo hacia
   arriba; estación por partes cercanas llamadas Anden/Vestibulo) y funde en 2 s el volumen
   de cada sonido (`Config.FundidoAudioSegundos`). Ningún mensaje nuevo entre cliente y servidor.
+- 2026-12-16 · **Fase 17 · Sistema visual del HUD** (`Cliente/HUD/Tema` y `Componentes`): paleta
+  neutra oscura (tarjetas `#111216` al 90 %, borde fino) con acento del color de la línea leído de
+  `DatosRed` (Línea A en botones primarios y bordes); tipografía BuilderSans de la Fase 06 (negrita
+  en títulos y botones, media en el cuerpo); texto de 15 a 30 pt con tamaño fijo (`TextSize`, no
+  `TextScaled`) para que todo se lea igual; botones de al menos 44 × 44 pt
+  (`Config.TamanoToqueMinimo`, guías de Apple y Android). Componentes: pantalla, tarjeta, etiqueta,
+  botón, fila, aviso, contador y lista desplazable. Los módulos del HUD solo construyen y pintan;
+  los scripts conectan eventos. Así cada pantalla se arma en Lune para las pruebas.
+- 2026-12-16 · **Área segura:** toda ScreenGui del HUD usa `ScreenInsets = CoreUISafeInsets` (no
+  tapa la barra de Roblox ni la muesca). Las tarjetas laterales usan fracción del ancho con tope en
+  pt, y las listas largas (ayuda, créditos, misiones, escenarios, informe, menú de pruebas,
+  instructor) se desplazan dentro de su tarjeta.
+- 2026-12-16 · **Escala en pantallas grandes:** `UIScale` en cada ScreenGui con
+  `Tema.escalaPantalla` = mín(ancho/1280, alto/720) limitado a [1, 1.5]: 1 en celular y tableta,
+  ~1.4 en PC 1080p (sin ella las tarjetas se veían diminutas). Las funciones `ajustar` reciben el
+  área ya en unidades de la interfaz.
+- 2026-12-16 · **HUD adaptable:** `HUDPasajero.ajustar` y `HUDConductor.ajustar` reacomodan según el
+  área segura: en pantallas de menos de 520 pt de alto la tarjeta de misión deja la ruta y la
+  recompensa (siguen en el menú) y la de marcha deja destino y modo (el modo se ve en el VISUCAB);
+  la botonera de la cabina tiene una columna en pantallas de menos de 1100 pt de ancho y dos en
+  las demás; alarma, avisos, radio y el panel del sistema van en la franja libre entre la tarjeta
+  de marcha y la botonera.
+- 2026-12-16 · **Siguiente estación en banda inferior:** en el HUD del pasajero, la siguiente
+  estación y las restantes van en una banda abajo al centro, entre el control de movimiento y el
+  de salto de Roblox en celular; la tarjeta de misión queda arriba a la derecha, corta.
+- 2026-12-16 · **Modo vista (§3.7):** el pasajero lo activa con V, el botón «Vista» o la cruceta
+  abajo, y se activa solo a bordo con cielo abierto (lo calcula AudioCliente con un rayo hacia
+  arriba que ignora el tren): queda la banda con la siguiente estación y la hora límite. El
+  conductor ya tenía la vista exterior (C o botón «Exterior»): con ella quedan la velocidad, la
+  siguiente estación, la palanca en celular y las alarmas. V en la cabina sigue siendo el VG.
+- 2026-12-16 · **Cabina por sistema de control (§3.4b):** el sistema sale de
+  `DatosRed.Segmentos[línea][1].sistema_control`. SACEM: VISUCAB en el pupitre 3D (Fase 09).
+  PA 135: velocímetro con límite y señal lateral (verde, amarillo si se excede, rojo con objetivo
+  0). CBTC: pantalla de conducción genérica rotulada como aproximación. En la rebanada solo se
+  conduce la Línea A (SACEM); los otros dos se ven en las capturas de evidencia.
+- 2026-12-16 · **Avisos y alarmas son transitorios** y pueden quedar encima de las tarjetas; la
+  alarma va arriba de todo (ZIndex 3). La revisión de encimados no los cuenta.
+- 2026-12-16 · **Pantallas de andén con tipografía tipo LED** (`Enum.Font.Code` en Pantallas y en
+  los letreros del tren): son letreros del mundo, no HUD; se quedan así a propósito.
+- 2026-12-16 · **Revisión N4 en la nube** (`tools/hud/exportar.luau` + `tools/hud/render.py`): Lune
+  vuelca el árbol de cada pantalla armada para cada dispositivo y Python lo acomoda (UDim2,
+  AnchorPoint, UIListLayout, UIGridLayout, UIPadding, UISizeConstraint, AutomaticSize Y,
+  ScrollingFrame, UIScale) y lo dibuja con Inter (BuilderSans no está en la nube). Revisa toque
+  < 44 pt, salidas del área segura, texto que no cabe y tarjetas encimadas. Es una aproximación:
+  la verificación final es el emulador de Studio.
+- 2026-12-16 · **Módulos del HUD y Lune:** cargan `Compartido` con `FindFirstChild` antes de
+  `WaitForChild` (Lune no tiene `WaitForChild`) y lo convierten al tipo del sourcemap para que
+  luau-lsp resuelva los `require`.

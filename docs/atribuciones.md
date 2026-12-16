@@ -23,6 +23,9 @@ Registro por fuente de lo que entra al juego o a la base de datos.
 
 ## Textos de créditos para la Fase 17
 
+Implementados en `Textos.creditos` y la pantalla `Cliente/HUD/Creditos` (Fase 17), con el aviso
+de no afiliación (H-38) y la versión con el hash de los datos.
+
 Para la pantalla de créditos (mapa y ciudad):
 
 > Mapa y ciudad con datos de © Colaboradores de OpenStreetMap (ODbL), © Overture Maps Foundation
