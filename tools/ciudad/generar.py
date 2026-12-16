@@ -34,6 +34,7 @@ import corredores as C  # noqa: E402
 import fuentes as Fu  # noqa: E402
 import geometria as G  # noqa: E402
 import mapeo as M  # noqa: E402
+import referencias as R  # noqa: E402
 
 MPS = M.MPS
 VIALIDADES = {"LA": "linea-a", "L9": "linea-9", "JAM": "jamaica", "LB": "linea-b-ecatepec"}
@@ -42,7 +43,9 @@ CELDA_MEDIA = 60.0  # m de juego: manzanas fusionadas de la capa media
 COLORES = {
     "azotea": "8c8a84", "tinaco": "1c1c1e", "antena": "9a9ca0", "calle": "3d3f42", "banqueta": "a8a49c",
     "camellon": "6f8a4a", "copa": "4f7a3a", "tronco": "6b4a2f", "poste": "b0aca4", "cable": "202020",
-    "puesto": "cfc6b4", "toldo": "c8453a", "paradero": "6d7f8c",
+    "puesto": "cfc6b4", "toldo": "c8453a", "paradero": "6d7f8c", "puente": "a7a39b", "barandal": "4a6b8a",
+    "cetram_techo": "d8d4cc", "cetram_columna": "8e9196", "cupula_cobre": "8a5a3c", "concreto": "b4b0a8",
+    "mercado_techo": "c46b3c", "mercado_muro": "d9cfb8",
 }
 MEDIA = ["b9ab92", "a88470", "c9c2b2", "8d9a9a"]
 
@@ -104,7 +107,7 @@ def construir(corredor: str) -> tuple[G.Acumulador, dict, dict]:
         cx = sum(p[0] for p in pts) / len(pts)
         cy = sum(p[1] for p in pts) / len(pts)
         s, l, _ = mp.sl(cx, cy)
-        if not (s_min <= s <= s_max) or abs(l) > C.RADIO_MEDIA:
+        if not (s_min <= s <= s_max) or abs(l) > C.RADIO_MEDIA or C.dueno(cx, cy) != corredor:
             continue
         cercana = abs(l) <= C.RADIO_CERCANA and visible(corredor, s, est_s)
         if abs(l) <= C.RADIO_CERCANA and not cercana:
@@ -182,6 +185,8 @@ def construir(corredor: str) -> tuple[G.Acumulador, dict, dict]:
     lineas = [f for f in vias["features"] if f["geometry"]["type"] == "LineString"]
     for ft in sorted(lineas, key=lambda f: (f["properties"].get("osm_id") or 0, f["geometry"]["coordinates"][0])):
         pr = ft["properties"]
+        if pr.get("bridge"):
+            continue  # los puentes los modela referencias.py
         coords = ft["geometry"]["coordinates"]
         linea, s_lista = [], []
         for lon, lat in coords:
@@ -221,6 +226,7 @@ def construir(corredor: str) -> tuple[G.Acumulador, dict, dict]:
                 G.caja(acu.malla(b, "paradero", 12), (X, 2.4 / MPS, Z), (4.0 / MPS, 0.15 / MPS, 1.6 / MPS), rumbo)
                 for dx in (-1.8, 1.8):
                     G.caja(acu.malla(b, "paradero", 12), (X + dx / MPS * math.cos(rumbo), 0, Z + dx / MPS * math.sin(rumbo)), (0.1 / MPS, 2.4 / MPS, 0.1 / MPS))
+    R.agregar(acu, corredor, mp, bloque, stats)
     stats["edificios_fuente"] = len(edificios)
     return acu, stats, {"s0": s0}
 
@@ -261,7 +267,8 @@ def _material(bpy, nombre: str):
     if m:
         return m
     m = bpy.data.materials.new(nombre)
-    hexa = nombre.split("_")[-1] if "_" in nombre else COLORES.get(nombre, "888888")
+    cola = nombre.rsplit("_", 1)[-1]
+    hexa = cola if len(cola) == 6 and all(c in "0123456789abcdef" for c in cola) else COLORES.get(nombre, "888888")
     r, g, b = (int(hexa[i:i + 2], 16) / 255 for i in (0, 2, 4))
     m.diffuse_color = (r ** 2.2, g ** 2.2, b ** 2.2, 1)
     m.use_nodes = True

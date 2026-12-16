@@ -1,0 +1,256 @@
+"""Fase 11 §3.4 · Referencias visuales paramétricas low poly de la rebanada.
+
+- Puentes: el del Periférico (Av. Canal de San Juan, OSM w27572971) y todo puente vehicular o
+  peatonal de OSM en la capa cercana del corredor (los peatonales de Zaragoza son parte de la
+  vista): tablero, pilas y, en los peatonales, torres de escalera.
+- CETRAM Pantitlán (OSM w43705661): andenes de autobús con cubiertas largas sobre columnas.
+- Palacio de los Deportes (OSM r20951534): cúpula facetada de cobre (16 × 4).
+- Arboleda de la Ciudad Deportiva (OSM w346399050): árboles low poly dentro del polígono.
+- Mercado de Jamaica (OSM w1164605686): nave con bóvedas en serie.
+Equilibrio silueta/triángulos documentado en evidencia/fase-11/referencias.md.
+"""
+from __future__ import annotations
+
+import math
+
+import alturas as A
+import corredores as C
+import geometria as G
+
+MPS = G.MPS
+IDS_AREA = {"cetram": ("w", 43705661), "palacio": ("r", 20951534), "deportiva": ("w", 346399050), "jamaica": ("w", 1164605686)}
+_cache: dict = {}
+
+
+def _osm():
+    """Polígonos de las referencias y puentes de OSM (lon, lat) del extracto."""
+    if _cache:
+        return _cache
+    import osmium
+
+    import fuentes as Fu
+
+    class H(osmium.SimpleHandler):
+        def __init__(self):
+            super().__init__()
+            self.areas = {}
+            self.puentes = []
+
+        def area(self, a):
+            clave = ("w" if a.from_way() else "r", a.orig_id())
+            for nombre, ident in IDS_AREA.items():
+                if clave == ident:
+                    for ext in a.outer_rings():
+                        self.areas[nombre] = [(n.lon, n.lat) for n in ext]
+                        break
+
+        def way(self, w):
+            if not w.tags.get("bridge") or not w.tags.get("highway"):
+                return
+            if w.tags.get("highway") not in ("trunk", "primary", "secondary", "tertiary", "footway", "motorway", "primary_link", "trunk_link"):
+                return
+            try:
+                pts = [(n.lon, n.lat) for n in w.nodes]
+            except Exception:
+                return
+            self.puentes.append({"id": w.id, "pts": pts, "highway": w.tags.get("highway"),
+                                 "lanes": w.tags.get("lanes"), "layer": w.tags.get("layer"), "name": w.tags.get("name")})
+
+    h = H()
+    h.apply_file(str(Fu.PBF), locations=True)
+    h.puentes.sort(key=lambda p: p["id"])
+    _cache["areas"] = h.areas
+    _cache["puentes"] = h.puentes
+    return _cache
+
+
+def agregar(acu: G.Acumulador, corredor: str, mp, bloque, stats: dict):
+    datos = _osm()
+    x0, y0, x1, y1 = C.caja(corredor, C.RADIO_MEDIA + 2500)
+    stats.setdefault("referencias", {})
+
+    def dentro(lon, lat, caja=(x0, y0, x1, y1)):
+        if not (caja[0] <= lon <= caja[2] and caja[1] <= lat <= caja[3]):
+            return False
+        return C.dueno(*mp.plano.xy(lon, lat)) == corredor
+
+    # Puentes en la capa cercana.
+    for p in datos["puentes"]:
+        pts_mundo, s_lista = [], []
+        lon_c = sum(q[0] for q in p["pts"]) / len(p["pts"])
+        lat_c = sum(q[1] for q in p["pts"]) / len(p["pts"])
+        if not dentro(lon_c, lat_c):
+            continue
+        for lon, lat in p["pts"]:
+            x, y = mp.plano.xy(lon, lat)
+            s, l, tg = mp.sl(x, y)
+            if abs(l) > C.RADIO_CERCANA:
+                continue
+            pts_mundo.append(mp.mundo_centro(s, l, tg))
+            s_lista.append(s)
+        if len(pts_mundo) < 2:
+            continue
+        peatonal = p["highway"] == "footway"
+        ancho = 2.6 if peatonal else max(int(p["lanes"] or 2), 2) * 3.2 + 1.0
+        alto = 5.6 if peatonal else 6.8 * (2 if p["layer"] == "2" else 1)
+        b = bloque(s_lista[len(s_lista) // 2], "cercana")
+        n = len(pts_mundo) - 1
+        G.cinta(acu.malla(b, "puente", 12 * n), pts_mundo, ancho / MPS, (alto - 0.8) / MPS, 0.8 / MPS)
+        if peatonal:
+            G.cinta(acu.malla(b, "barandal", 12 * n), G.desplazar(pts_mundo, ancho / 2 / MPS), 0.08 / MPS, alto / MPS, 1.1 / MPS)
+            for x, z in (pts_mundo[0], pts_mundo[-1]):
+                G.caja(acu.malla(b, "puente", 12), (x, 0, z), (3.0 / MPS, alto / MPS, 3.0 / MPS))
+        for x, z, _ in G.muestrear(pts_mundo, 25 / MPS):
+            G.caja(acu.malla(b, "puente", 12), (x, 0, z), (1.2 / MPS, (alto - 0.8) / MPS, 1.2 / MPS))
+        stats["referencias"]["puentes_peatonales" if peatonal else "puentes_vehiculares"] = (
+            stats["referencias"].get("puentes_peatonales" if peatonal else "puentes_vehiculares", 0) + 1)
+
+    areas = datos["areas"]
+    # CETRAM Pantitlán: cubiertas largas paralelas al eje mayor del polígono.
+    if "cetram" in areas and dentro(*areas["cetram"][0]):
+        _cetram(acu, mp, areas["cetram"], bloque, stats)
+    if "palacio" in areas and dentro(*areas["palacio"][0]):
+        _cupula(acu, mp, areas["palacio"], bloque, stats)
+    if "deportiva" in areas and dentro(*areas["deportiva"][0]):
+        _arboleda(acu, mp, areas["deportiva"], bloque, stats)
+    if "jamaica" in areas and dentro(*areas["jamaica"][0]):
+        _mercado(acu, mp, areas["jamaica"], bloque, stats)
+
+
+def _plano(mp, pts):
+    return [mp.plano.xy(lon, lat) for lon, lat in pts]
+
+
+def _ejes(pl):
+    """Rectángulo mínimo del polígono: centro, eje mayor unitario, largo y ancho (m)."""
+    from shapely.geometry import Polygon
+
+    r = Polygon(pl).minimum_rotated_rectangle
+    c = list(r.exterior.coords)[:4]
+    l1 = math.hypot(c[1][0] - c[0][0], c[1][1] - c[0][1])
+    l2 = math.hypot(c[2][0] - c[1][0], c[2][1] - c[1][1])
+    if l1 >= l2:
+        u = ((c[1][0] - c[0][0]) / l1, (c[1][1] - c[0][1]) / l1)
+        largo, ancho = l1, l2
+    else:
+        u = ((c[2][0] - c[1][0]) / l2, (c[2][1] - c[1][1]) / l2)
+        largo, ancho = l2, l1
+    cx = sum(p[0] for p in c) / 4
+    cy = sum(p[1] for p in c) / 4
+    return (cx, cy), u, largo, ancho
+
+
+def _cetram(acu, mp, pts, bloque, stats):
+    (cx, cy), u, largo, ancho = _ejes(_plano(mp, pts))
+    v = (-u[1], u[0])
+    filas = max(2, int(ancho // 14))
+    n = 0
+    for i in range(filas):
+        d = (i - (filas - 1) / 2) * 14
+        a = (cx + v[0] * d - u[0] * largo * 0.4, cy + v[1] * d - u[1] * largo * 0.4)
+        b = (cx + v[0] * d + u[0] * largo * 0.4, cy + v[1] * d + u[1] * largo * 0.4)
+        linea, s_med = [], 0.0
+        for x, y in (a, b):
+            s, l, tg = mp.sl(x, y)
+            linea.append(mp.mundo_centro(s, l, tg))
+            s_med = s
+        bl = bloque(s_med, "cercana")
+        G.cinta(acu.malla(bl, "cetram_techo", 12), linea, 7.0 / MPS, 4.2 / MPS, 0.35 / MPS)
+        for x, z, _ in G.muestrear(linea, 10 / MPS):
+            G.caja(acu.malla(bl, "cetram_columna", 12), (x, 0, z), (0.35 / MPS, 4.2 / MPS, 0.35 / MPS))
+            n += 1
+        G.cinta(acu.malla(bl, "banqueta", 12), linea, 3.0 / MPS, 0.0, 0.2 / MPS)
+    stats["referencias"]["cetram_andenes"] = filas
+
+
+def _cupula(acu, mp, pts, bloque, stats):
+    pl = _plano(mp, pts)
+    cx = sum(p[0] for p in pl) / len(pl)
+    cy = sum(p[1] for p in pl) / len(pl)
+    s, l, tg = mp.sl(cx, cy)
+    X, Z = mp.mundo_centro(s, l, tg)
+    cercana = abs(l) <= C.RADIO_CERCANA
+    radio = 66.0 if cercana else 66.0 / 2  # m: cúpula de unos 130 m de diámetro
+    alto = 30.0 * (1 if cercana else C.EXAGERACION)
+    b = bloque(s, "cercana" if cercana else "media")
+    m = acu.malla(b, "cupula_cobre", 16 * 4 * 2 + 16)
+    lados, anillos = 16, 4
+    filas = []
+    for k in range(anillos + 1):
+        f = k / anillos
+        r = radio * math.cos(f * math.pi / 2)
+        y = alto * math.sin(f * math.pi / 2) + 6.0
+        filas.append([m.vertice(((X * MPS + r * math.cos(2 * math.pi * j / lados)) / MPS, y / MPS,
+                                 (Z * MPS + r * math.sin(2 * math.pi * j / lados)) / MPS)) for j in range(lados)])
+    for k in range(anillos):
+        for j in range(lados):
+            a, bb = filas[k][j], filas[k][(j + 1) % lados]
+            c, d = filas[k + 1][(j + 1) % lados], filas[k + 1][j]
+            m.tri(a, c, bb)
+            m.tri(a, d, c)
+    # Tambor de base.
+    G.cilindro(acu.malla(b, "concreto", 64), (X, 0, Z), radio / MPS, 6.0 / MPS, 16)
+    stats["referencias"]["palacio_de_los_deportes"] = 1
+
+
+def _arboleda(acu, mp, pts, bloque, stats):
+    from shapely.geometry import Point, Polygon
+
+    pl = _plano(mp, pts)
+    poly = Polygon(pl)
+    x0, y0, x1, y1 = poly.bounds
+    paso = 38.0
+    n = 0
+    y = y0
+    while y < y1 and n < 1600:
+        x = x0
+        while x < x1 and n < 1600:
+            jx = (A.azar(round(x), round(y), "x") - 0.5) * paso * 0.8
+            jy = (A.azar(round(x), round(y), "y") - 0.5) * paso * 0.8
+            if poly.contains(Point(x + jx, y + jy)):
+                s, l, tg = mp.sl(x + jx, y + jy)
+                X, Z = mp.mundo_centro(s, l, tg)
+                cercana = abs(l) <= C.RADIO_CERCANA
+                k = 1.0 if cercana else 1 / 2 ** 0.5
+                b = bloque(s, "cercana" if cercana else "media")
+                G.copa(acu.malla(b, "copa", 8), (X, 1.5 / MPS, Z), 4.0 * k / MPS, 9.0 * k / MPS)
+                n += 1
+            x += paso
+        y += paso
+    stats["referencias"]["arboleda_deportiva_arboles"] = n
+
+
+def _mercado(acu, mp, pts, bloque, stats):
+    (cx, cy), u, largo, ancho = _ejes(_plano(mp, pts))
+    v = (-u[1], u[0])
+    s, l, tg = mp.sl(cx, cy)
+    cercana = abs(l) <= C.RADIO_CERCANA
+    b = bloque(s, "cercana" if cercana else "media")
+    esquinas = []
+    for a, c in ((-1, -1), (1, -1), (1, 1), (-1, 1)):
+        x = cx + u[0] * a * largo / 2 + v[0] * c * ancho / 2
+        y = cy + u[1] * a * largo / 2 + v[1] * c * ancho / 2
+        ss, ll, tt = mp.sl(x, y)
+        esquinas.append(mp.mundo_centro(ss, ll, tt))
+    G.extrusion(acu.malla(b, "mercado_muro", 16), esquinas, 0.0, 6.0 / MPS, acu.malla(b, "mercado_muro", 4))
+    # Bóvedas en serie a lo ancho (perfil de 6 segmentos cada 12 m).
+    naves = max(2, int(largo // 12))
+    m = acu.malla(b, "mercado_techo", naves * 6 * 2)
+    (ax, az), (bx, bz), (cx2, cz2), (dx, dz) = esquinas
+    for i in range(naves):
+        t0, t1 = i / naves, (i + 1) / naves
+        for k in range(6):
+            f0, f1 = k / 6, (k + 1) / 6
+            def punto(t, f):
+                # sobre el borde largo (a→b) en t, a lo ancho (a→d) en f
+                x = ax + (bx - ax) * t + (dx - ax) * f
+                z = az + (bz - az) * t + (dz - az) * f
+                y = 6.0 + 3.0 * math.sin(f * math.pi)
+                return (x, y / MPS, z)
+            # cada nave es una bóveda a lo ancho que se repite a lo largo
+            p00, p01 = punto(t0, f0), punto(t0, f1)
+            p10, p11 = punto(t1, f0), punto(t1, f1)
+            i0, i1, i2, i3 = m.vertice(p00), m.vertice(p01), m.vertice(p11), m.vertice(p10)
+            m.tri(i0, i2, i1)
+            m.tri(i0, i3, i2)
+    stats["referencias"]["mercado_de_jamaica_naves"] = naves

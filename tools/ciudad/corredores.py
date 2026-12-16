@@ -63,3 +63,27 @@ def caja(corredor: str, radio: float = RADIO_MEDIA) -> tuple[float, float, float
     dlon = radio / (111_000 * math.cos(math.radians(lat0)))
     return (min(p[1] for p in pts) - dlon, min(p[0] for p in pts) - dlat,
             max(p[1] for p in pts) + dlon, max(p[0] for p in pts) + dlat)
+
+
+_ejes = None
+
+
+def dueno(x: float, y: float) -> str:
+    """Corredor dueño de un punto del plano local: el de eje (estaciones y prolongación) más cercano.
+    Evita que la zona de Pantitlán salga dos veces (LA y L9)."""
+    global _ejes
+    if _ejes is None:
+        sys_path_geo()
+        from geo import Plano, Polilinea
+
+        plano = Plano()
+        _ejes = {k: Polilinea([plano.xy(lon, lat) for lat, lon in puntos(k)]) for k in CORREDORES}
+    return min(_ejes, key=lambda k: (_ejes[k].proyectar(x, y)[1], k))
+
+
+def sys_path_geo():
+    import sys
+
+    ruta = str(RAIZ / "tools" / "datos")
+    if ruta not in sys.path:
+        sys.path.insert(0, ruta)
