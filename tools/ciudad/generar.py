@@ -239,6 +239,8 @@ def construir(corredor: str) -> tuple[G.Acumulador, dict, dict]:
             else:
                 rumbo = math.atan2(-tg[1], tg[0])
                 G.caja(acu.malla(b, "paradero", 12), (X, 2.4 / MPS, Z), (4.0 / MPS, 0.15 / MPS, 1.6 / MPS), rumbo)
+                # Para las filas de personas de la Fase 12 (vista-ciudad §4.2): posición y rumbo.
+                stats.setdefault("paraderos", []).append([round(X, 2), 0.0, round(Z, 2), round(rumbo, 4)])
                 for dx in (-1.8, 1.8):
                     G.caja(acu.malla(b, "paradero", 12), (X + dx / MPS * math.cos(rumbo), 0, Z + dx / MPS * math.sin(rumbo)), (0.1 / MPS, 2.4 / MPS, 0.1 / MPS))
     R.agregar(acu, corredor, mp, bloque, stats)
@@ -323,13 +325,18 @@ def _calle(acu, linea, s_lista, pr, bloque, stats, corredor, corte=None):
 
 # ---------- Blender: materiales, objetos y exportación ----------
 
+def color(material: str) -> str:
+    """Color hexadecimal del material: el sufijo de 6 hex (fachada_<hex>) o la tabla COLORES."""
+    cola = material.rsplit("_", 1)[-1]
+    return cola if len(cola) == 6 and all(c in "0123456789abcdef" for c in cola) else COLORES.get(material, "888888")
+
+
 def _material(bpy, nombre: str):
     m = bpy.data.materials.get(nombre)
     if m:
         return m
     m = bpy.data.materials.new(nombre)
-    cola = nombre.rsplit("_", 1)[-1]
-    hexa = cola if len(cola) == 6 and all(c in "0123456789abcdef" for c in cola) else COLORES.get(nombre, "888888")
+    hexa = color(nombre)
     r, g, b = (int(hexa[i:i + 2], 16) / 255 for i in (0, 2, 4))
     m.diffuse_color = (r ** 2.2, g ** 2.2, b ** 2.2, 1)
     m.use_nodes = True
@@ -389,8 +396,10 @@ def exportar(acu: G.Acumulador, corredor: str, salida: Path, meta: dict) -> dict
             capa = bloque.split("-")[-1] if corredor != "horizonte" else ("horizonte" if bloque.startswith("H") else "lejana")
             b = bloques.setdefault(bloque, {"bloque": bloque, "capa": capa, "archivos": [],
                                              "triangulos": 0, "materiales": [], "centro_studs": None})
-            b["archivos"].append({"archivo": f"{bloque}/{nombre}.obj", "material": material, "triangulos": len(malla.t),
-                                  "centro_studs": list(centro), "sha256": sha})
+            tamano = [round(max(c) - min(c), 3) for c in (xs, ys, zs)]
+            b["archivos"].append({"archivo": f"{bloque}/{nombre}.obj", "material": material, "color": color(material),
+                                  "triangulos": len(malla.t), "centro_studs": list(centro), "tamano_studs": tamano,
+                                  "sha256": sha})
             b["triangulos"] += len(malla.t)
             if material not in b["materiales"]:
                 b["materiales"].append(material)

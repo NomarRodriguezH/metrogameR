@@ -185,11 +185,13 @@ def _cetram(acu, mp, pts, bloque, stats):
     for i in range(filas):
         f = (i + 0.5) / filas
         linea = [punto(0.1, f), punto(0.9, f)]
+        # Banqueta de cada andén: donde se forman las filas de personas (Fase 12).
+        stats.setdefault("cetram_andenes", []).append([[round(x, 2), 0.0, round(z, 2)] for x, z in linea])
         G.cinta(acu.malla(bl, "cetram_techo", 12), linea, 7.0 / MPS, 4.2 / MPS, 0.35 / MPS)
         for x, z, _ in G.muestrear(linea, 20 / MPS):  # columnas cada 20 m: silueta igual, mitad de triángulos
             G.caja(acu.malla(bl, "cetram_columna", 12), (x, 0, z), (0.35 / MPS, 4.2 / MPS, 0.35 / MPS))
         G.cinta(acu.malla(bl, "banqueta", 12), linea, 3.0 / MPS, 0.0, 0.2 / MPS)
-    stats["referencias"]["cetram_andenes"] = filas
+    stats["referencias"]["cetram_andenes"] = filas  # (las líneas van en stats["cetram_andenes"])
 
 
 def _cupula(acu, mp, pts, bloque, stats):

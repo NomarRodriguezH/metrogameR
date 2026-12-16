@@ -173,7 +173,9 @@ def carriles(corredor: str) -> dict:
         n = max(int(pr.get("lanes") or 2), 1)
         sentidos = [1] if pr.get("oneway") == "yes" else [1, -1]
         por_sentido = max(1, n // len(sentidos))
-        y = (6.8 if pr.get("bridge") else 0.0) / MPS
+        # Mismo alto que el tablero de referencias.py: 6.8 m, el doble en segundo nivel (layer 2,
+        # el Periférico sobre Zaragoza en Canal de San Juan).
+        y = (6.8 * (2 if str(pr.get("layer")) == "2" else 1) if pr.get("bridge") else 0.0) / MPS
         for sentido in sentidos:
             base = eje if sentido == 1 else eje[::-1]
             for k in range(por_sentido):

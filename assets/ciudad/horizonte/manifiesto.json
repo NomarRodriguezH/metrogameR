@@ -13,11 +13,17 @@
     {
      "archivo": "H00-00/alfombra_ladera_0.obj",
      "material": "alfombra_ladera",
+     "color": "7d8460",
      "triangulos": 7200,
      "centro_studs": [
       -31845.202,
       1860.145,
       37237.621
+     ],
+     "tamano_studs": [
+      17857.143,
+      2271.644,
+      17857.143
      ],
      "sha256": "24931a21676610c4cbe9f55f35761743239a33e3fafb00acfd869e56e5d8e403"
     }
@@ -39,33 +45,51 @@
     {
      "archivo": "H00-01/alfombra_ladera_0.obj",
      "material": "alfombra_ladera",
+     "color": "7d8460",
      "triangulos": 7040,
      "centro_studs": [
       -31845.202,
       1366.359,
       19380.478
      ],
+     "tamano_studs": [
+      17857.143,
+      1837.903,
+      17857.143
+     ],
      "sha256": "0732faa438f8d42f501c4d2e4dae60ede1be046fc9b58c57d2b473ad57c99ba0"
     },
     {
      "archivo": "H00-01/horizonte_azotea_0.obj",
      "material": "horizonte_azotea",
+     "color": "7e8187",
      "triangulos": 84,
      "centro_studs": [
       -24777.053,
       745.508,
       13655.95
      ],
+     "tamano_studs": [
+      2445.388,
+      300.542,
+      2086.838
+     ],
      "sha256": "b24a172c8146bde61a595b15604abfb471a22bd3655bc4e7b4fe0390c70e34dd"
     },
     {
      "archivo": "H00-01/horizonte_fachada_0.obj",
      "material": "horizonte_fachada",
+     "color": "a7aab0",
      "triangulos": 316,
      "centro_studs": [
       -24777.053,
       714.258,
       13655.95
+     ],
+     "tamano_studs": [
+      2445.388,
+      363.042,
+      2086.838
      ],
      "sha256": "7bb9d9b4e83c7d04e4aaa9f3258c524b5766f8e98df5855d59968d307dcef710"
     }
@@ -89,33 +113,51 @@
     {
      "archivo": "H00-02/alfombra_ciudad_0.obj",
      "material": "alfombra_ciudad",
+     "color": "b9ad98",
      "triangulos": 76,
      "centro_studs": [
       -24032.702,
       154.965,
       -3610.594
      ],
+     "tamano_studs": [
+      2232.143,
+      117.822,
+      7589.286
+     ],
      "sha256": "770e90fae1abc4b2f5cc184c3782f1373a67322335b35b36b999e625a0e47264"
     },
     {
      "archivo": "H00-02/alfombra_ladera_0.obj",
      "material": "alfombra_ladera",
+     "color": "7d8460",
      "triangulos": 5044,
      "centro_studs": [
       -31845.202,
       920.096,
       1523.335
      ],
+     "tamano_studs": [
+      17857.143,
+      1613.123,
+      17857.143
+     ],
      "sha256": "57d180650ca286e44d37627a58421154a038ae12759a60e360a9ea1589617892"
     },
     {
      "archivo": "H00-02/horizonte_icono_0.obj",
      "material": "horizonte_icono",
+     "color": "9aa3ad",
      "triangulos": 20,
      "centro_studs": [
       -25306.812,
       174.107,
       10385.203
+     ],
+     "tamano_studs": [
+      78.571,
+      348.214,
+      78.571
      ],
      "sha256": "ea8d63463773cb011d332e9158e26d79e57bdd7dbe47ee2b2b076a322f71322b"
     }
@@ -139,22 +181,34 @@
     {
      "archivo": "H00-03/alfombra_ciudad_0.obj",
      "material": "alfombra_ciudad",
+     "color": "b9ad98",
      "triangulos": 224,
      "centro_studs": [
       -25818.416,
       125.272,
       -16333.809
      ],
+     "tamano_studs": [
+      5803.572,
+      177.917,
+      17857.143
+     ],
      "sha256": "1459166956206bc8f727ad9f999572a493f4e9c6c0aedb94dd9022b0a73820f7"
     },
     {
      "archivo": "H00-03/alfombra_ladera_0.obj",
      "material": "alfombra_ladera",
+     "color": "7d8460",
      "triangulos": 4576,
      "centro_studs": [
       -31845.202,
       729.043,
       -16333.809
+     ],
+     "tamano_studs": [
+      17857.143,
+      1315.729,
+      17857.143
      ],
      "sha256": "1070740b2bfa14ff06aa851d17f044d95fac7ca0e3acaf011267d4c339769e82"
     }
@@ -177,22 +231,34 @@
     {
      "archivo": "H00-04/alfombra_ciudad_0.obj",
      "material": "alfombra_ciudad",
+     "color": "b9ad98",
      "triangulos": 518,
      "centro_studs": [
       -28050.559,
       139.733,
       -34190.951
      ],
+     "tamano_studs": [
+      10267.858,
+      148.667,
+      17857.142
+     ],
      "sha256": "b84319e6e94614154c7c135ad548c45702ee6095d39f105b19f525adf007b413"
     },
     {
      "archivo": "H00-04/alfombra_ladera_0.obj",
      "material": "alfombra_ladera",
+     "color": "7d8460",
      "triangulos": 3162,
      "centro_studs": [
       -31845.202,
       443.974,
       -34190.951
+     ],
+     "tamano_studs": [
+      17857.143,
+      627.5,
+      17857.142
      ],
      "sha256": "d9ccff256516d3ad027f12686563a63960565b6e9d0ed61e1e832e172038adfb"
     }
@@ -215,22 +281,34 @@
     {
      "archivo": "H00-05/alfombra_ciudad_0.obj",
      "material": "alfombra_ciudad",
+     "color": "b9ad98",
      "triangulos": 246,
      "centro_studs": [
       -27827.344,
       139.994,
       -44905.236
      ],
+     "tamano_studs": [
+      9821.429,
+      141.069,
+      3571.429
+     ],
      "sha256": "0a505510e688a6c27ff1f0cf775b1412eb00259b910662feecbb560f3df973db"
     },
     {
      "archivo": "H00-05/alfombra_ladera_0.obj",
      "material": "alfombra_ladera",
+     "color": "7d8460",
      "triangulos": 394,
      "centro_studs": [
       -33407.702,
       323.867,
       -44905.236
+     ],
+     "tamano_studs": [
+      14732.143,
+      321.121,
+      3571.429
      ],
      "sha256": "b14daea19d389f0a8296398121239185f19af9913d70e034449bcc4f0d006cfc"
     }
@@ -253,22 +331,34 @@
     {
      "archivo": "H01-00/alfombra_ciudad_0.obj",
      "material": "alfombra_ciudad",
+     "color": "b9ad98",
      "triangulos": 208,
      "centro_studs": [
       -7738.059,
       106.228,
       31210.835
      ],
+     "tamano_studs": [
+      5357.142,
+      212.457,
+      5803.571
+     ],
      "sha256": "b8c6314a9118cea1af0c5f8fcfb5bae81caec7167a3ab74e2732b2665ec49066"
     },
     {
      "archivo": "H01-00/alfombra_ladera_0.obj",
      "material": "alfombra_ladera",
+     "color": "7d8460",
      "triangulos": 6352,
      "centro_studs": [
       -13988.059,
       1511.23,
       37237.621
+     ],
+     "tamano_studs": [
+      17857.142,
+      2742.532,
+      17857.143
      ],
      "sha256": "317d1ec8ed1beb6140b1cbb95274c67aef37ad57f2b87ea6e168e59fcf5bebc4"
     }
@@ -291,55 +381,85 @@
     {
      "archivo": "H01-01/alfombra_ciudad_0.obj",
      "material": "alfombra_ciudad",
+     "color": "b9ad98",
      "triangulos": 1592,
      "centro_studs": [
       -10416.63,
       106.644,
       19380.478
      ],
+     "tamano_studs": [
+      10714.285,
+      213.287,
+      17857.143
+     ],
      "sha256": "282f3a0ad3d493f16cf68db7c28e605009fade1c27f70d4b768101ced614676f"
     },
     {
      "archivo": "H01-01/alfombra_ladera_0.obj",
      "material": "alfombra_ladera",
+     "color": "7d8460",
      "triangulos": 1928,
      "centro_studs": [
       -16889.844,
       524.243,
       19380.478
      ],
+     "tamano_studs": [
+      12053.571,
+      813.575,
+      17857.143
+     ],
      "sha256": "b409773929c999dae693086143dfbea08d8690a7cf318ba4320dcfec10eb452a"
     },
     {
      "archivo": "H01-01/horizonte_azotea_0.obj",
      "material": "horizonte_azotea",
+     "color": "7e8187",
      "triangulos": 174,
      "centro_studs": [
       -14102.248,
       325.712,
       17422.298
      ],
+     "tamano_studs": [
+      17400.034,
+      526.423,
+      13668.111
+     ],
      "sha256": "35a7660017cfc850b21a2e5520d09aac8abbc8c172de935991f2a42ae9c31829"
     },
     {
      "archivo": "H01-01/horizonte_fachada_0.obj",
      "material": "horizonte_fachada",
+     "color": "a7aab0",
      "triangulos": 616,
      "centro_studs": [
       -14102.248,
       294.462,
       17422.298
      ],
+     "tamano_studs": [
+      17400.034,
+      588.923,
+      13668.111
+     ],
      "sha256": "3f82fdda80e9370c4c41a39e1731a8ac59d1868fb906baf230d694f9f4a23b05"
     },
     {
      "archivo": "H01-01/horizonte_icono_0.obj",
      "material": "horizonte_icono",
+     "color": "9aa3ad",
      "triangulos": 60,
      "centro_studs": [
       -6814.994,
       238.393,
       14566.735
+     ],
+     "tamano_studs": [
+      78.572,
+      476.786,
+      78.571
      ],
      "sha256": "80a30133e6198357dff2813a6b68fce0c542b1f1ca875625d55543c3a84d04ee"
     }
@@ -365,55 +485,85 @@
     {
      "archivo": "H01-02/alfombra_ciudad_0.obj",
      "material": "alfombra_ciudad",
+     "color": "b9ad98",
      "triangulos": 1742,
      "centro_studs": [
       -13988.059,
       106.45,
       1523.335
      ],
+     "tamano_studs": [
+      17857.142,
+      212.899,
+      17857.143
+     ],
      "sha256": "984d8917c6e5250da0f046527757e1b3c479463514eadb1e4d817c047c443084"
     },
     {
      "archivo": "H01-02/alfombra_ladera_0.obj",
      "material": "alfombra_ladera",
+     "color": "7d8460",
      "triangulos": 702,
      "centro_studs": [
       -18452.344,
       324.349,
       3309.049
      ],
+     "tamano_studs": [
+      8928.571,
+      408.49,
+      14285.714
+     ],
      "sha256": "742ca0037c1c14f92a04eb1797d7a1c159aea3af3bc32451ad3c07095481052c"
     },
     {
      "archivo": "H01-02/horizonte_azotea_0.obj",
      "material": "horizonte_azotea",
+     "color": "7e8187",
      "triangulos": 717,
      "centro_studs": [
       -13892.682,
       425.824,
       1587.93
      ],
+     "tamano_studs": [
+      17270.491,
+      726.648,
+      17714.477
+     ],
      "sha256": "c351144ac11f0036eebb439f09802fbbb2e5388799cacc263079c3bd924e4895"
     },
     {
      "archivo": "H01-02/horizonte_fachada_0.obj",
      "material": "horizonte_fachada",
+     "color": "a7aab0",
      "triangulos": 2434,
      "centro_studs": [
       -13892.682,
       394.574,
       1587.93
      ],
+     "tamano_studs": [
+      17270.491,
+      789.148,
+      17714.477
+     ],
      "sha256": "6a713b77ec63c97e15d2cf1ac0837f0930041eca4ebae0b627e77afb10024b40"
     },
     {
      "archivo": "H01-02/horizonte_icono_0.obj",
      "material": "horizonte_icono",
+     "color": "9aa3ad",
      "triangulos": 170,
      "centro_studs": [
       -7995.249,
       219.643,
       3121.251
+     ],
+     "tamano_studs": [
+      486.01,
+      439.286,
+      8857.551
      ],
      "sha256": "320c78ba8c03839b7c2f0d6542b7661b5e4dc7b51b9404049e8f7360c57ae7d9"
     }
@@ -439,44 +589,68 @@
     {
      "archivo": "H01-03/alfombra_ciudad_0.obj",
      "material": "alfombra_ciudad",
+     "color": "b9ad98",
      "triangulos": 2244,
      "centro_studs": [
       -13988.059,
       106.625,
       -16333.809
      ],
+     "tamano_studs": [
+      17857.142,
+      213.25,
+      17857.143
+     ],
      "sha256": "721cc3d8f329b37781f5a32e8edcae1cf1b3cf78cd174fb281da62cc29afd5d4"
     },
     {
      "archivo": "H01-03/alfombra_ladera_0.obj",
      "material": "alfombra_ladera",
+     "color": "7d8460",
      "triangulos": 234,
      "centro_studs": [
       -13988.059,
       370.589,
       -16333.809
      ],
+     "tamano_studs": [
+      17857.142,
+      741.177,
+      17857.143
+     ],
      "sha256": "150bf36878d3be360cfc72c98a8efabd778567a9f9ced2506b46a947d44b7605"
     },
     {
      "archivo": "H01-03/horizonte_azotea_0.obj",
      "material": "horizonte_azotea",
+     "color": "7e8187",
      "triangulos": 24,
      "centro_studs": [
       -10076.78,
       97.143,
       -11545.641
      ],
+     "tamano_studs": [
+      9563.414,
+      34.286,
+      8061.687
+     ],
      "sha256": "2f06ee2baf5c97bd48245f5f6fa88df021317aee363540713f8fe124d2a93d62"
     },
     {
      "archivo": "H01-03/horizonte_fachada_0.obj",
      "material": "horizonte_fachada",
+     "color": "a7aab0",
      "triangulos": 96,
      "centro_studs": [
       -10076.78,
       57.143,
       -11545.641
+     ],
+     "tamano_studs": [
+      9563.414,
+      114.286,
+      8061.687
      ],
      "sha256": "c5f7f06fc6ee84bd09de82201637a5d7ba365f110aade33d0bb5141a8cdcc006"
     }
@@ -501,22 +675,34 @@
     {
      "archivo": "H01-04/alfombra_ciudad_0.obj",
      "material": "alfombra_ciudad",
+     "color": "b9ad98",
      "triangulos": 2580,
      "centro_studs": [
       -13988.059,
       107.066,
       -34190.951
      ],
+     "tamano_studs": [
+      17857.142,
+      214.132,
+      17857.142
+     ],
      "sha256": "a6a617053cb22ca4a2b1e994046735e230c2e99c137146126da8e63acc2a7ea2"
     },
     {
      "archivo": "H01-04/alfombra_ladera_0.obj",
      "material": "alfombra_ladera",
+     "color": "7d8460",
      "triangulos": 654,
      "centro_studs": [
       -13988.059,
       384.263,
       -30396.308
+     ],
+     "tamano_studs": [
+      17857.142,
+      692.795,
+      10267.857
      ],
      "sha256": "ce795a3e6a852a4c3095b5c210f6238eab186f98364c1073455710ce2650872c"
     }
@@ -539,11 +725,17 @@
     {
      "archivo": "H01-05/alfombra_ciudad_0.obj",
      "material": "alfombra_ciudad",
+     "color": "b9ad98",
      "triangulos": 514,
      "centro_studs": [
       -13988.059,
       76.618,
       -44905.236
+     ],
+     "tamano_studs": [
+      17857.142,
+      153.235,
+      3571.429
      ],
      "sha256": "78480b4115f454b876121e98451d04ff976d52843718d08f19ed3df1aebab8c9"
     }
@@ -565,22 +757,34 @@
     {
      "archivo": "H02-00/alfombra_ciudad_0.obj",
      "material": "alfombra_ciudad",
+     "color": "b9ad98",
      "triangulos": 1064,
      "centro_studs": [
       3869.084,
       107.071,
       34261.43
      ],
+     "tamano_studs": [
+      17857.143,
+      214.142,
+      11904.762
+     ],
      "sha256": "d6e91781157101c43d589d66c1ca3207bb71eae8126c62dfbe960281a7d4946f"
     },
     {
      "archivo": "H02-00/alfombra_ladera_0.obj",
      "material": "alfombra_ladera",
+     "color": "7d8460",
      "triangulos": 2626,
      "centro_studs": [
       3869.084,
       577.75,
       40139.406
+     ],
+     "tamano_studs": [
+      17857.143,
+      1089.445,
+      12053.572
      ],
      "sha256": "95fa2a5bd04c23f3e89f85e2736f0f561d0c66005fc0667671ed3dc4530e8136"
     }
@@ -603,44 +807,68 @@
     {
      "archivo": "H02-01/alfombra_ciudad_0.obj",
      "material": "alfombra_ciudad",
+     "color": "b9ad98",
      "triangulos": 1152,
      "centro_studs": [
       3869.084,
       101.573,
       19380.478
      ],
+     "tamano_studs": [
+      17857.143,
+      203.145,
+      17857.143
+     ],
      "sha256": "6e7308a4d96fb76716a867f8b74ac4523d84119ccf766aea133312f6ec2cccf4"
     },
     {
      "archivo": "H02-01/alfombra_ladera_0.obj",
      "material": "alfombra_ladera",
+     "color": "7d8460",
      "triangulos": 32,
      "centro_studs": [
       7886.941,
       209.218,
       17817.978
      ],
+     "tamano_studs": [
+      1785.714,
+      241.475,
+      2232.143
+     ],
      "sha256": "a5d59794695787e90457ca08e553725f03a3f63079ddc4b905dbed26e9e19b65"
     },
     {
      "archivo": "H02-01/horizonte_azotea_0.obj",
      "material": "horizonte_azotea",
+     "color": "7e8187",
      "triangulos": 8,
      "centro_studs": [
       -1604.248,
       74.285,
       23338.11
      ],
+     "tamano_studs": [
+      258.838,
+      22.857,
+      164.192
+     ],
      "sha256": "99aa3b6f679baea4bb5c7f748535169305c4287575429b818260db4a0247fc55"
     },
     {
      "archivo": "H02-01/horizonte_fachada_0.obj",
      "material": "horizonte_fachada",
+     "color": "a7aab0",
      "triangulos": 32,
      "centro_studs": [
       -1604.248,
       42.857,
       23338.11
+     ],
+     "tamano_studs": [
+      258.838,
+      85.714,
+      164.192
      ],
      "sha256": "4a9307030c5e1a6b5832e92d8f93f0681f00d94a36426859833f91148622c5e9"
     }
@@ -665,44 +893,68 @@
     {
      "archivo": "H02-02/alfombra_ciudad_0.obj",
      "material": "alfombra_ciudad",
+     "color": "b9ad98",
      "triangulos": 50,
      "centro_studs": [
       3869.084,
       0.0,
       1523.335
      ],
+     "tamano_studs": [
+      17857.143,
+      0.0,
+      17857.143
+     ],
      "sha256": "232427674ed9ff5b863c6c88898bcb6626ce097a985dfed324e35ee1a2919075"
     },
     {
      "archivo": "H02-02/horizonte_azotea_0.obj",
      "material": "horizonte_azotea",
+     "color": "7e8187",
      "triangulos": 255,
      "centro_studs": [
       3278.93,
       194.107,
       280.676
      ],
+     "tamano_studs": [
+      16693.626,
+      263.214,
+      15052.056
+     ],
      "sha256": "b8215da23d5372fa58bd6acb18e0ffd1b45ffef9c8478f07154c69236a2eca09"
     },
     {
      "archivo": "H02-02/horizonte_fachada_0.obj",
      "material": "horizonte_fachada",
+     "color": "a7aab0",
      "triangulos": 950,
      "centro_studs": [
       3278.93,
       162.857,
       280.676
      ],
+     "tamano_studs": [
+      16693.626,
+      325.714,
+      15052.056
+     ],
      "sha256": "ab363581f440fc4e070bfff92d62c10690c5a7c86f48b7b71c86e86b512508ad"
     },
     {
      "archivo": "H02-02/horizonte_icono_0.obj",
      "material": "horizonte_icono",
+     "color": "9aa3ad",
      "triangulos": 100,
      "centro_studs": [
       -2541.12,
       162.5,
       -2323.401
+     ],
+     "tamano_studs": [
+      2042.913,
+      325.0,
+      4166.709
      ],
      "sha256": "d78294044b342a0247b633a7309147dda05e51205aca79abc436e2b8f8b76479"
     }
@@ -727,44 +979,68 @@
     {
      "archivo": "H02-03/alfombra_ciudad_0.obj",
      "material": "alfombra_ciudad",
+     "color": "b9ad98",
      "triangulos": 1822,
      "centro_studs": [
       3869.084,
       106.338,
       -16333.809
      ],
+     "tamano_studs": [
+      17857.143,
+      212.675,
+      17857.143
+     ],
      "sha256": "9c37ac79021351a3aca46bbd6e67f1e85838629f7ffc21d2a052779b543c2dca"
     },
     {
      "archivo": "H02-03/alfombra_ladera_0.obj",
      "material": "alfombra_ladera",
+     "color": "7d8460",
      "triangulos": 1204,
      "centro_studs": [
       3869.084,
       432.063,
       -18565.951
      ],
+     "tamano_studs": [
+      17857.143,
+      864.127,
+      13392.858
+     ],
      "sha256": "f58a8e7ea495226a8f3d521457d8459a206851b76ef07883f49ae61a94b4054a"
     },
     {
      "archivo": "H02-03/horizonte_azotea_0.obj",
      "material": "horizonte_azotea",
+     "color": "7e8187",
      "triangulos": 14,
      "centro_studs": [
       -1053.186,
       495.461,
       -14167.328
      ],
+     "tamano_studs": [
+      3021.619,
+      853.779,
+      10574.012
+     ],
      "sha256": "847720e4c8c2fa5294550ac26ed82188e04f428378632189414815b21ed804f6"
     },
     {
      "archivo": "H02-03/horizonte_fachada_0.obj",
      "material": "horizonte_fachada",
+     "color": "a7aab0",
      "triangulos": 56,
      "centro_studs": [
       -1053.186,
       461.175,
       -14167.328
+     ],
+     "tamano_studs": [
+      3021.619,
+      922.35,
+      10574.012
      ],
      "sha256": "bcd71106d490a2e11ff07a43f9274311b64455c58515c715181c54dbe0aeea55"
     }
@@ -789,22 +1065,34 @@
     {
      "archivo": "H02-04/alfombra_ciudad_0.obj",
      "material": "alfombra_ciudad",
+     "color": "b9ad98",
      "triangulos": 1216,
      "centro_studs": [
       3869.084,
       106.876,
       -34190.951
      ],
+     "tamano_studs": [
+      17857.143,
+      213.751,
+      17857.142
+     ],
      "sha256": "45301e0921e11b63dd528e9e47bfa9a97470be239d8c8dcd3f12c26d276ab737"
     },
     {
      "archivo": "H02-04/alfombra_ladera_0.obj",
      "material": "alfombra_ladera",
+     "color": "7d8460",
      "triangulos": 3846,
      "centro_studs": [
       3869.084,
       714.089,
       -31735.594
+     ],
+     "tamano_studs": [
+      17857.143,
+      1267.482,
+      12946.428
      ],
      "sha256": "fa201fb352d3e0a629531138f101950994c7d9b961c57d6a17c12c005407d01b"
     }
@@ -827,11 +1115,17 @@
     {
      "archivo": "H02-05/alfombra_ciudad_0.obj",
      "material": "alfombra_ciudad",
+     "color": "b9ad98",
      "triangulos": 10,
      "centro_studs": [
       3869.084,
       0.0,
       -44905.236
+     ],
+     "tamano_studs": [
+      17857.143,
+      0.0,
+      3571.429
      ],
      "sha256": "24f7bd60c2e962c6687883f2c4a7d544fd7efbc3672632d79824a4f335b13a8f"
     }
@@ -853,22 +1147,34 @@
     {
      "archivo": "H03-00/alfombra_ciudad_0.obj",
      "material": "alfombra_ciudad",
+     "color": "b9ad98",
      "triangulos": 1122,
      "centro_studs": [
       21726.227,
       106.481,
       37237.621
      ],
+     "tamano_studs": [
+      17857.143,
+      212.961,
+      17857.143
+     ],
      "sha256": "d80ed953d68590fce18b8890b5ec7ddfc67fef71ec0dcce848978f5d886693ca"
     },
     {
      "archivo": "H03-00/alfombra_ladera_0.obj",
      "material": "alfombra_ladera",
+     "color": "7d8460",
      "triangulos": 1104,
      "centro_studs": [
       18378.013,
       457.284,
       41255.478
+     ],
+     "tamano_studs": [
+      11160.715,
+      729.045,
+      9821.429
      ],
      "sha256": "8d669ec5bddb42d48ea65726f17e555be7b5a794b01a924b28be25bdd45fc663"
     }
@@ -891,22 +1197,34 @@
     {
      "archivo": "H03-01/alfombra_ciudad_0.obj",
      "material": "alfombra_ciudad",
+     "color": "b9ad98",
      "triangulos": 1926,
      "centro_studs": [
       21726.227,
       106.877,
       19380.478
      ],
+     "tamano_studs": [
+      17857.143,
+      213.754,
+      17857.143
+     ],
      "sha256": "aab9ce7f323fe33daac452c482b1acc294046111cd4464aa681588fb18b33802"
     },
     {
      "archivo": "H03-01/alfombra_ladera_0.obj",
      "material": "alfombra_ladera",
+     "color": "7d8460",
      "triangulos": 712,
      "centro_studs": [
       24404.798,
       449.523,
       20422.144
+     ],
+     "tamano_studs": [
+      12500.0,
+      859.485,
+      7440.476
      ],
      "sha256": "ab8caed753f4b4632d81a9f73bda45f998bb13887b8c3363ec0c2f3c363fbf1d"
     }
@@ -929,33 +1247,51 @@
     {
      "archivo": "H03-02/alfombra_ciudad_0.obj",
      "material": "alfombra_ciudad",
+     "color": "b9ad98",
      "triangulos": 554,
      "centro_studs": [
       21726.227,
       100.709,
       1523.335
      ],
+     "tamano_studs": [
+      17857.143,
+      201.418,
+      17857.143
+     ],
      "sha256": "f6972223926a817df61fb622b4eb70c2603a72a43ef014ac4d730c1307ce79c0"
     },
     {
      "archivo": "H03-02/horizonte_azotea_0.obj",
      "material": "horizonte_azotea",
+     "color": "7e8187",
      "triangulos": 2,
      "centro_studs": [
       19372.537,
       71.429,
       6441.843
      ],
+     "tamano_studs": [
+      51.929,
+      0.0,
+      51.93
+     ],
      "sha256": "8940305c5ece5c88bf3697b43f6472658b51d5e20b9cca92690d24f573431bae"
     },
     {
      "archivo": "H03-02/horizonte_fachada_0.obj",
      "material": "horizonte_fachada",
+     "color": "a7aab0",
      "triangulos": 8,
      "centro_studs": [
       19372.537,
       35.715,
       6441.843
+     ],
+     "tamano_studs": [
+      51.929,
+      71.429,
+      51.93
      ],
      "sha256": "04cc6df57782c9e45cca23c22d9a9ebce93c4d66297fd38877b654a389507885"
     }
@@ -979,22 +1315,34 @@
     {
      "archivo": "H03-03/alfombra_ciudad_0.obj",
      "material": "alfombra_ciudad",
+     "color": "b9ad98",
      "triangulos": 150,
      "centro_studs": [
       21726.227,
       91.157,
       -16333.809
      ],
+     "tamano_studs": [
+      17857.143,
+      182.314,
+      17857.143
+     ],
      "sha256": "5d65a3928bd1fc0f34fb169b7dffef10ae81ee0e7ad08d51d736d21250a8399d"
     },
     {
      "archivo": "H03-03/alfombra_ladera_0.obj",
      "material": "alfombra_ladera",
+     "color": "7d8460",
      "triangulos": 26,
      "centro_studs": [
       13690.513,
       160.266,
       -23699.88
+     ],
+     "tamano_studs": [
+      1785.715,
+      320.531,
+      3125.0
      ],
      "sha256": "0d61aa323603a6a9798583f42dc7ade7106eceaa03776747c80a3f83a3af05b1"
     }
@@ -1017,22 +1365,34 @@
     {
      "archivo": "H03-04/alfombra_ciudad_0.obj",
      "material": "alfombra_ciudad",
+     "color": "b9ad98",
      "triangulos": 1128,
      "centro_studs": [
       21726.227,
       107.088,
       -34190.951
      ],
+     "tamano_studs": [
+      17857.143,
+      214.175,
+      17857.142
+     ],
      "sha256": "4682d5fba8973b6ad8f5765896129e404f89f0805c8230e598a567503a4b54b5"
     },
     {
      "archivo": "H03-04/alfombra_ladera_0.obj",
      "material": "alfombra_ladera",
+     "color": "7d8460",
      "triangulos": 182,
      "centro_studs": [
       21726.227,
       327.508,
       -34190.951
+     ],
+     "tamano_studs": [
+      17857.143,
+      495.584,
+      17857.142
      ],
      "sha256": "4041673f1180f2942ad5f5373fb73d093710a87e0f4c6dc989f33dbc0d520d9b"
     }
@@ -1055,22 +1415,34 @@
     {
      "archivo": "H03-05/alfombra_ciudad_0.obj",
      "material": "alfombra_ciudad",
+     "color": "b9ad98",
      "triangulos": 244,
      "centro_studs": [
       20163.727,
       107.022,
       -44905.236
      ],
+     "tamano_studs": [
+      14732.143,
+      214.044,
+      3571.429
+     ],
      "sha256": "2b24e289e5c882dc43283a25fed3dfc364077e32831177f25d1b77e7ac9f30cf"
     },
     {
      "archivo": "H03-05/alfombra_ladera_0.obj",
      "material": "alfombra_ladera",
+     "color": "7d8460",
      "triangulos": 144,
      "centro_studs": [
       28422.655,
       390.712,
       -44905.236
+     ],
+     "tamano_studs": [
+      4464.286,
+      441.844,
+      3571.429
      ],
      "sha256": "ccb35af669d6171669968fa25f0a4d42c7f4fddbac59d427045ba306922e0361"
     }
@@ -1093,22 +1465,34 @@
     {
      "archivo": "H04-00/alfombra_ciudad_0.obj",
      "material": "alfombra_ciudad",
+     "color": "b9ad98",
      "triangulos": 1168,
      "centro_studs": [
       37797.655,
       102.77,
       37237.621
      ],
+     "tamano_studs": [
+      14285.714,
+      205.541,
+      17857.143
+     ],
      "sha256": "2d183440992d8f45766cdaaa9b5de095910a20344d07c1ad4242cf0c7e93d26f"
     },
     {
      "archivo": "H04-00/alfombra_ladera_0.obj",
      "material": "alfombra_ladera",
+     "color": "7d8460",
      "triangulos": 6,
      "centro_studs": [
       37128.012,
       171.262,
       45942.978
+     ],
+     "tamano_studs": [
+      1339.285,
+      141.182,
+      446.429
      ],
      "sha256": "57f8ec0d4b757891f73340a80afb6e25975b14df00e2acde36b7b58f3ac1aeb7"
     }
@@ -1131,22 +1515,34 @@
     {
      "archivo": "H04-01/alfombra_ciudad_0.obj",
      "material": "alfombra_ciudad",
+     "color": "b9ad98",
      "triangulos": 1210,
      "centro_studs": [
       37797.655,
       106.875,
       19380.478
      ],
+     "tamano_studs": [
+      14285.714,
+      213.75,
+      17857.143
+     ],
      "sha256": "0438038f766102f3eaa0e968221ae3f5609f9689622100b1355e30d45d99e4d7"
     },
     {
      "archivo": "H04-01/alfombra_ladera_0.obj",
      "material": "alfombra_ladera",
+     "color": "7d8460",
      "triangulos": 1452,
      "centro_studs": [
       37797.655,
       453.844,
       19380.478
+     ],
+     "tamano_studs": [
+      14285.714,
+      907.689,
+      17857.143
      ],
      "sha256": "2b71937936379a67430af0dea2c821d79477f6629b7505ada3fdb6039c62f528"
     }
@@ -1169,22 +1565,34 @@
     {
      "archivo": "H04-02/alfombra_ciudad_0.obj",
      "material": "alfombra_ciudad",
+     "color": "b9ad98",
      "triangulos": 962,
      "centro_studs": [
       37797.655,
       106.993,
       1523.335
      ],
+     "tamano_studs": [
+      14285.714,
+      213.985,
+      17857.143
+     ],
      "sha256": "20157fa21784fa1efe23db6852ca06255390a9a548e3ef05c0bb6e93432c1a28"
     },
     {
      "archivo": "H04-02/alfombra_ladera_0.obj",
      "material": "alfombra_ladera",
+     "color": "7d8460",
      "triangulos": 212,
      "centro_studs": [
       37351.226,
       257.244,
       6880.478
+     ],
+     "tamano_studs": [
+      13392.857,
+      514.488,
+      7142.857
      ],
      "sha256": "87ad87d1036e24a4221ef46a8bd190fc4b01e1d42debc6466a07935f91139423"
     }
@@ -1207,11 +1615,17 @@
     {
      "archivo": "H04-03/alfombra_ciudad_0.obj",
      "material": "alfombra_ciudad",
+     "color": "b9ad98",
      "triangulos": 40,
      "centro_studs": [
       37797.655,
       0.0,
       -16333.809
+     ],
+     "tamano_studs": [
+      14285.714,
+      0.0,
+      17857.143
      ],
      "sha256": "2bcbe99d781305174973daf8004e6f8737580bee25bea765df67a344919e84ac"
     }
@@ -1233,22 +1647,34 @@
     {
      "archivo": "H04-04/alfombra_ciudad_0.obj",
      "material": "alfombra_ciudad",
+     "color": "b9ad98",
      "triangulos": 1394,
      "centro_studs": [
       37797.655,
       104.928,
       -34190.951
      ],
+     "tamano_studs": [
+      14285.714,
+      209.856,
+      17857.142
+     ],
      "sha256": "0832a335f56aec003cd0608b24bb7dfc3b6487229c2ec4d5d31a418de27a1116"
     },
     {
      "archivo": "H04-04/alfombra_ladera_0.obj",
      "material": "alfombra_ladera",
+     "color": "7d8460",
      "triangulos": 32,
      "centro_studs": [
       31770.87,
       361.637,
       -42003.451
+     ],
+     "tamano_studs": [
+      2232.143,
+      415.927,
+      2232.142
      ],
      "sha256": "563a22a762f16104112218cc295bc250c7432d8669288626b86a2f93484d9f2a"
     }
@@ -1271,22 +1697,34 @@
     {
      "archivo": "H04-05/alfombra_ciudad_0.obj",
      "material": "alfombra_ciudad",
+     "color": "b9ad98",
      "triangulos": 296,
      "centro_studs": [
       38913.727,
       105.1,
       -44905.236
      ],
+     "tamano_studs": [
+      12053.571,
+      210.201,
+      3571.429
+     ],
      "sha256": "5e41ec2acf240707d4cdf400e87df1bcd1588a9fe061be098f6d57cccde1ab7d"
     },
     {
      "archivo": "H04-05/alfombra_ladera_0.obj",
      "material": "alfombra_ladera",
+     "color": "7d8460",
      "triangulos": 90,
      "centro_studs": [
       31994.084,
       395.008,
       -44905.236
+     ],
+     "tamano_studs": [
+      2678.572,
+      433.252,
+      3571.429
      ],
      "sha256": "09186a98ec8fb8cceffe4bb35ef0477b7b319fb7945bbf770f1546b5c28c85d7"
     }
@@ -1309,22 +1747,34 @@
     {
      "archivo": "L00-00/sierra_0.obj",
      "material": "sierra",
+     "color": "6f7658",
      "triangulos": 4460,
      "centro_studs": [
       -98251.162,
       1606.567,
       59093.006
      ],
+     "tamano_studs": [
+      53571.428,
+      3213.134,
+      53571.428
+     ],
      "sha256": "9df2d293ed6f46012320d2c4115f0fcfa42337977ce605cd6385fd0d9ff0c7f0"
     },
     {
      "archivo": "L00-00/sierra_alta_0.obj",
      "material": "sierra_alta",
+     "color": "8a8f84",
      "triangulos": 148,
      "centro_studs": [
       -116666.341,
       3496.983,
       64115.327
+     ],
+     "tamano_studs": [
+      12276.786,
+      1371.698,
+      10044.643
      ],
      "sha256": "e2254293b9c4bedf6059a6bb7389e92c32d68810200294129d6939f0200ea822"
     }
@@ -1347,11 +1797,17 @@
     {
      "archivo": "L00-01/sierra_0.obj",
      "material": "sierra",
+     "color": "6f7658",
      "triangulos": 4608,
      "centro_studs": [
       -98251.162,
       1371.13,
       5521.578
+     ],
+     "tamano_studs": [
+      53571.428,
+      1702.515,
+      53571.429
      ],
      "sha256": "6ff7b0b2a5ea5a851bf630f294494381e916d7518dfe1a06d7d0995d8d480e55"
     }
@@ -1373,11 +1829,17 @@
     {
      "archivo": "L00-02/sierra_0.obj",
      "material": "sierra",
+     "color": "6f7658",
      "triangulos": 4608,
      "centro_studs": [
       -98251.162,
       1717.796,
       -48049.851
+     ],
+     "tamano_studs": [
+      53571.428,
+      2439.925,
+      53571.428
      ],
      "sha256": "1ec89e77b22d238eea93947617edffc7868fcc01f0eb020f04999b37caac6d3b"
     }
@@ -1399,22 +1861,34 @@
     {
      "archivo": "L01-00/sierra_0.obj",
      "material": "sierra",
+     "color": "6f7658",
      "triangulos": 4598,
      "centro_studs": [
       -44679.734,
       1496.375,
       59093.006
      ],
+     "tamano_studs": [
+      53571.429,
+      2992.75,
+      53571.428
+     ],
      "sha256": "0e5be1d536bc53f9963ef6c13346e0a0512fd3b8f82fa0516bb0b3659c752c37"
     },
     {
      "archivo": "L01-00/valle_lejano_0.obj",
      "material": "valle_lejano",
+     "color": "a29a86",
      "triangulos": 10,
      "centro_studs": [
       -43005.626,
       0.0,
       85320.685
+     ],
+     "tamano_studs": [
+      45758.929,
+      0.0,
+      1116.071
      ],
      "sha256": "f3dc81cd25bcdf60159067b19299b2d3836b7f70884f72d13456b02f58420360"
     }
@@ -1437,11 +1911,17 @@
     {
      "archivo": "L01-01/sierra_0.obj",
      "material": "sierra",
+     "color": "6f7658",
      "triangulos": 3072,
      "centro_studs": [
       -53608.305,
       1562.312,
       5521.578
+     ],
+     "tamano_studs": [
+      35714.286,
+      2117.237,
+      53571.429
      ],
      "sha256": "386141b61314cb9074a3797e4d169048aa806eee27d1d6f3b9d547c7600308ea"
     }
@@ -1463,11 +1943,17 @@
     {
      "archivo": "L01-02/sierra_0.obj",
      "material": "sierra",
+     "color": "6f7658",
      "triangulos": 4096,
      "centro_studs": [
       -44679.734,
       1316.277,
       -48049.851
+     ],
+     "tamano_studs": [
+      53571.429,
+      2632.554,
+      53571.428
      ],
      "sha256": "7afe346ab9d52cc4472dccdd819fc6b12ab559086449740f6bc4b6dff05c7fdb"
     }
@@ -1489,22 +1975,34 @@
     {
      "archivo": "L02-00/sierra_0.obj",
      "material": "sierra",
+     "color": "6f7658",
      "triangulos": 4142,
      "centro_studs": [
       8891.695,
       1255.815,
       59093.006
      ],
+     "tamano_studs": [
+      53571.428,
+      2511.631,
+      53571.428
+     ],
      "sha256": "f0ed66eac6ceff72aa8644c1a2020c3572bf62e4df752951399c42882b750ccb"
     },
     {
      "archivo": "L02-00/valle_lejano_0.obj",
      "material": "valle_lejano",
+     "color": "a29a86",
      "triangulos": 466,
      "centro_studs": [
       11123.837,
       0.0,
       59093.006
+     ],
+     "tamano_studs": [
+      49107.143,
+      0.0,
+      53571.428
      ],
      "sha256": "97c9f59e480d61882fed2c2791ccd81c55015e61f044d62e83e92b68ffd8d485"
     }
@@ -1527,22 +2025,34 @@
     {
      "archivo": "L02-02/sierra_0.obj",
      "material": "sierra",
+     "color": "6f7658",
      "triangulos": 1052,
      "centro_studs": [
       8891.695,
       276.611,
       -56978.423
      ],
+     "tamano_studs": [
+      53571.428,
+      553.223,
+      35714.285
+     ],
      "sha256": "c42d27fbf671b1f0b9192ba31d304dbf755c0c0682ed69cf9b508725170e6b76"
     },
     {
      "archivo": "L02-02/valle_lejano_0.obj",
      "material": "valle_lejano",
+     "color": "a29a86",
      "triangulos": 2020,
      "centro_studs": [
       9449.731,
       0.0,
       -56978.423
+     ],
+     "tamano_studs": [
+      50223.214,
+      0.0,
+      35714.285
      ],
      "sha256": "83cdbc51da6f3428c54565474b68840849bd2490675e10f6ef29d535cbab4450"
     }
@@ -1565,33 +2075,51 @@
     {
      "archivo": "L03-00/sierra_0.obj",
      "material": "sierra",
+     "color": "6f7658",
      "triangulos": 4196,
      "centro_studs": [
       62463.124,
       1600.258,
       59093.006
      ],
+     "tamano_studs": [
+      53571.429,
+      3200.517,
+      53571.428
+     ],
      "sha256": "365ee48247f5bba0f9252b25f852cfaae9fd272cf0f0349756aa0c9261c4f1e2"
     },
     {
      "archivo": "L03-00/sierra_alta_0.obj",
      "material": "sierra_alta",
+     "color": "8a8f84",
      "triangulos": 70,
      "centro_studs": [
       87574.731,
       3443.715,
       62999.256
      ],
+     "tamano_studs": [
+      3348.214,
+      1445.439,
+      41294.643
+     ],
      "sha256": "83d9340b7bdfd6564f65e61f6737cbcb3db95652eabcd119b67543d88fe57a40"
     },
     {
      "archivo": "L03-00/valle_lejano_0.obj",
      "material": "valle_lejano",
+     "color": "a29a86",
      "triangulos": 342,
      "centro_studs": [
       49070.266,
       0.0,
       59093.006
+     ],
+     "tamano_studs": [
+      26785.715,
+      0.0,
+      53571.428
      ],
      "sha256": "408a4de2c937a5fb0b2ae8771419e594a73d034d4d051baf965896c64c30f08d"
     }
@@ -1615,33 +2143,51 @@
     {
      "archivo": "L03-01/sierra_0.obj",
      "material": "sierra",
+     "color": "6f7658",
      "triangulos": 3888,
      "centro_studs": [
       62463.124,
       1584.287,
       5521.578
      ],
+     "tamano_studs": [
+      53571.429,
+      3168.575,
+      53571.429
+     ],
      "sha256": "10b569332746d9e88ead31672cbb45f156649df8febbb14144b0827528d157a5"
     },
     {
      "archivo": "L03-01/sierra_alta_0.obj",
      "material": "sierra_alta",
+     "color": "8a8f84",
      "triangulos": 26,
      "centro_studs": [
       78088.124,
       3049.213,
       7753.72
      ],
+     "tamano_studs": [
+      4464.285,
+      491.67,
+      11160.715
+     ],
      "sha256": "02c25d4027e6938aaf032a1c37eb010d0a235c9168bc238f38aff0902db2240c"
     },
     {
      "archivo": "L03-01/valle_lejano_0.obj",
      "material": "valle_lejano",
+     "color": "a29a86",
      "triangulos": 694,
      "centro_studs": [
       45164.016,
       0.0,
       5521.578
+     ],
+     "tamano_studs": [
+      18973.215,
+      0.0,
+      53571.429
      ],
      "sha256": "05250fe7fb13f5f10829f62888f640e856fd4a63578542049e574630283056b6"
     }
@@ -1665,22 +2211,34 @@
     {
      "archivo": "L03-02/sierra_0.obj",
      "material": "sierra",
+     "color": "6f7658",
      "triangulos": 4288,
      "centro_studs": [
       62463.124,
       822.24,
       -48049.851
      ],
+     "tamano_studs": [
+      53571.429,
+      1644.481,
+      53571.428
+     ],
      "sha256": "661dd02c4b2ad4f362294a9e23e926dde08838ac4735637fb8674a87e3c10413"
     },
     {
      "archivo": "L03-02/valle_lejano_0.obj",
      "material": "valle_lejano",
+     "color": "a29a86",
      "triangulos": 320,
      "centro_studs": [
       42931.874,
       0.0,
       -34098.959
+     ],
+     "tamano_studs": [
+      14508.929,
+      0.0,
+      25669.643
      ],
      "sha256": "f9d55b1ca153fe1e2a5288762891f921afec102d5c5e47284529ac4a34c02da5"
     }
@@ -1703,22 +2261,34 @@
     {
      "archivo": "L04-00/sierra_0.obj",
      "material": "sierra",
+     "color": "6f7658",
      "triangulos": 2652,
      "centro_studs": [
       107105.981,
       1903.277,
       59093.006
      ],
+     "tamano_studs": [
+      35714.286,
+      2620.396,
+      53571.428
+     ],
      "sha256": "46b634d7ed528eda151eec81cfcbf0f506c4b6b9807abe6da84b26466e569d62"
     },
     {
      "archivo": "L04-00/sierra_alta_0.obj",
      "material": "sierra_alta",
+     "color": "8a8f84",
      "triangulos": 420,
      "centro_studs": [
       94829.195,
       4042.913,
       63557.291
+     ],
+     "tamano_studs": [
+      11160.714,
+      2847.614,
+      44642.857
      ],
      "sha256": "0a01386ab4bf991ac30e15c98ee96fee0dad2d2d4d779b937e54b2daaa338ab1"
     }
@@ -1741,11 +2311,17 @@
     {
      "archivo": "L04-01/sierra_0.obj",
      "material": "sierra",
+     "color": "6f7658",
      "triangulos": 3072,
      "centro_studs": [
       107105.981,
       1323.127,
       5521.578
+     ],
+     "tamano_studs": [
+      35714.286,
+      1828.939,
+      53571.429
      ],
      "sha256": "beaaa5634b7f0ce350ef07c20196d29f2b1160cc11a560d5565f1cba6312e5eb"
     }
@@ -1767,11 +2343,17 @@
     {
      "archivo": "L04-02/sierra_0.obj",
      "material": "sierra",
+     "color": "6f7658",
      "triangulos": 3072,
      "centro_studs": [
       107105.981,
       905.601,
       -48049.851
+     ],
+     "tamano_studs": [
+      35714.286,
+      1111.759,
+      53571.428
      ],
      "sha256": "0f253460412fde4a19730cc53e2fecfc934633ccaf6381632f0a71d26d7b20a3"
     }
