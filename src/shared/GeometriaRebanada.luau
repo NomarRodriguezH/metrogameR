@@ -11,11 +11,12 @@ local Traza = require(script.Parent.Traza)
 
 export type Rango = {
     linea: string,
-    d0: number, -- inicio (extremo de la cola de la terminal)
+    d0: number, -- inicio (extremo de la cola de la terminal, o fondo del portal de entrada)
     d1: number, -- fin (fondo del portal de retorno)
     sentido: number, -- +1 si la rebanada avanza con d creciente
-    terminal: string,
+    terminal: string?, -- nil en un tramo de paso (Fase 13)
     portal: number, -- boca del portal de retorno
+    portal0: number?, -- boca del portal del otro extremo en un tramo de paso
     estaciones: { string },
 }
 
@@ -67,6 +68,38 @@ function GeometriaRebanada.nuevo(F: number)
     }, GeometriaRebanada)
 end
 
+-- Tramo corto de paso (Fase 13): una estación intermedia con un portal en cada sentido, a
+-- `mitadMetros` reales del centro del andén (comprimidos con F). Mismo contrato que nuevo(),
+-- así que GeneradorVia y GeneradorAndenes lo usan sin cambios de interfaz.
+function GeometriaRebanada.tramoCorto(F: number, linea: string, estacion: string, mitadMetros: number, carros: number?)
+    local mps = Config.v.MetrosPorStud
+    local tr = Traza.nuevo(linea, F)
+    local n = carros or Config.v.CantidadCochesTren
+    local largoTren = (n * Config.v.LongitudCarroMetros + (n - 1) * Config.v.SeparacionCarrosMetros) / mps
+    local dE = tr:estacion(estacion).d
+    local mitad = Config.v.LongitudAndenMetros / 2 / mps + mitadMetros / F / mps
+    local cola = largoTren + 30 / mps
+    local rangos: { [string]: Rango } = {
+        [linea] = {
+            linea = linea,
+            d0 = dE - mitad - cola,
+            d1 = dE + mitad + cola,
+            sentido = 1,
+            terminal = nil,
+            portal = dE + mitad,
+            portal0 = dE - mitad,
+            estaciones = { estacion },
+        },
+    }
+    return setmetatable({
+        F = F,
+        trazas = { [linea] = tr },
+        rangos = rangos,
+        largoTren = largoTren,
+        lineas = { linea },
+    }, GeometriaRebanada)
+end
+
 -- Identificador del tramo que contiene d (para nombrar bloques): «LA-01-02», «L9-01-02», etc.
 function GeometriaRebanada.tramo(self: any, linea: string, d: number): string
     local tr = self.trazas[linea]
@@ -88,7 +121,7 @@ end
 -- Información de las estaciones de la rebanada generadas en gris.
 function GeometriaRebanada.estaciones(self: any): { { id: string, linea: string, info: any } }
     local lista = {}
-    for _, linea in { "A", "9" } do
+    for _, linea in self.lineas or { "A", "9" } do
         for _, id in self.rangos[linea].estaciones do
             table.insert(lista, { id = id, linea = linea, info = self.trazas[linea]:estacion(id) })
         end

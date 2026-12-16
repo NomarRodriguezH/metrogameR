@@ -100,7 +100,8 @@ function GeneradorVia.generar(padre: Instance, opciones: Opciones): Model
             anden = geo:enAnden(linea, dd),
             andenAmplio = geo:enAnden(linea, dd, m(Config.v.LongitudTransicionEntreejeMetros)),
             entreeje = tr:entreeje(dd),
-            portal = (dd - rango.portal) * rango.sentido >= 0,
+            portal = (dd - rango.portal) * rango.sentido >= 0
+                or (rango.portal0 ~= nil and (rango.portal0 - dd) * rango.sentido >= 0),
             colaTresVias = colaTresVias(dd),
         })
         d += paso
@@ -388,16 +389,21 @@ function GeneradorVia.generar(padre: Instance, opciones: Opciones): Model
         end
     end
 
-    -- 4. Portal de retorno (H-16): fondo negro y marca.
-    do
-        local dP = rango.portal
+    -- 4. Portal de retorno (H-16): fondo negro y marca. En un tramo de paso (Fase 13) hay
+    -- también uno en el otro extremo.
+    local portales = { { rango.portal, rango.d1, rango.sentido } }
+    if rango.portal0 then
+        table.insert(portales, { rango.portal0, rango.d0, -rango.sentido })
+    end
+    for _, def in portales do
+        local dP, dFondo, haciaFuera = def[1], def[2], def[3]
         local bloque = Cajas.bloque(modelo, "Via_" .. geo:tramo(linea, dP))
-        local mu = muestras[#muestras]
+        local mu = if haciaFuera == rango.sentido then muestras[#muestras] else muestras[1]
         local w = anchoMedio(mu) + 0.6
-        local fondo = tr:posicion(rango.d1, 0)
+        local fondo = tr:posicion(dFondo, 0)
         local cfFondo = CFrame.lookAt(
             fondo + Vector3.new(0, m(alturaTunel / 2), 0),
-            fondo + tr:tangente(rango.d1) * rango.sentido + Vector3.new(0, m(alturaTunel / 2), 0)
+            fondo + tr:tangente(dFondo) * haciaFuera + Vector3.new(0, m(alturaTunel / 2), 0)
         )
         Cajas.caja(
             bloque,

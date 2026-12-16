@@ -38,12 +38,13 @@ import referencias as R  # noqa: E402
 
 MPS = M.MPS
 VIALIDADES = {"LA": "linea-a", "L9": "linea-9", "JAM": "jamaica", "LB": "linea-b-ecatepec"}
-LINEAS_VIA = {"LA": ["A", "9"], "L9": ["9", "A"], "JAM": ["9", "4"], "LB": ["B"]}
+LINEAS_VIA = {"LA": ["A", "9"], "L9": ["9", "A"], "JAM": ["4", "9"], "LB": ["B"]}
 CELDA_MEDIA = 60.0  # m de juego: manzanas fusionadas de la capa media
 COLORES = {
     "azotea": "8c8a84", "tinaco": "1c1c1e", "antena": "9a9ca0", "calle": "3d3f42", "banqueta": "a8a49c",
     "camellon": "6f8a4a", "copa": "4f7a3a", "tronco": "6b4a2f", "poste": "b0aca4", "cable": "202020",
     "puesto": "cfc6b4", "toldo": "c8453a", "paradero": "6d7f8c", "puente": "a7a39b", "barandal": "4a6b8a",
+    "escultura_base": "b3271e", "escultura_concreto": "8f8d88", "escultura_tubo": "c62b22",
     "cetram_techo": "d8d4cc", "cetram_columna": "8e9196", "cupula_cobre": "8a5a3c", "concreto": "b4b0a8",
     "mercado_techo": "c46b3c", "mercado_muro": "d9cfb8",
 }

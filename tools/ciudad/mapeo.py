@@ -28,7 +28,9 @@ EXPONENTE_FRENTE = 0.5  # Config.ExponenteFrenteCercano
 LIBRE_VIA_M = 12.0
 
 # Vía de referencia de cada corredor (traza SGIRPC).
-REFERENCIA = {"LA": "A", "L9": "9", "JAM": "9", "LB": "B"}
+# JAM va sobre la Línea 4 desde la Fase 13: la escena de Jamaica se arma sobre el viaducto de la
+# L4 (Escena13) y con la hipótesis A las calles se alinean con la vía de referencia.
+REFERENCIA = {"LA": "A", "L9": "9", "JAM": "4", "LB": "B"}
 
 
 class Mapeo:

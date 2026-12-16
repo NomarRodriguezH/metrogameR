@@ -33,7 +33,7 @@ export type Bloque = {
 
 local CiudadMallas = {}
 
-CiudadMallas.CORREDORES = { "LA", "L9" }
+CiudadMallas.CORREDORES = { "LA", "L9", "JAM" }
 
 local cache: { [string]: { Malla } } = {}
 

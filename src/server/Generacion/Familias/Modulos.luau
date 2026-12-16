@@ -499,6 +499,13 @@ function Modulos.pictograma(ctx: Ctx, cf: CFrame, lado: number, icono: string, c
         trazo(-0.4, -0.3, -0.1, -0.25, 0.04)
         trazo(-0.1, -0.25, 0.2, -0.3, 0.04)
         trazo(0.2, -0.3, 0.4, -0.25, 0.04)
+    elseif icono == "mazorca" then
+        -- Mazorca (provisional, H-33): granos en columnas y dos hojas.
+        for _, x in { -0.08, 0, 0.08 } do
+            trazo(x, -0.28, x, 0.3, 0.07)
+        end
+        trazo(-0.02, -0.38, -0.25, 0.05, 0.05)
+        trazo(0.02, -0.38, 0.25, 0.05, 0.05)
     elseif icono == "banderas" then
         for _, x in { -0.2, 0.15 } do
             trazo(x, -0.4, x, 0.35, 0.04)

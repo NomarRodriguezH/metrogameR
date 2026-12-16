@@ -40,6 +40,11 @@ VISTAS = {
     "agricola-cabina": ("LA", "LA-02", 40, 1.2, 3.0, 0, 70),
     "canal-cabina": ("LA", "LA-03", -120, 1.2, 3.0, 0, 70),
     "l9-anden-poniente": ("L9", "L9-01", 0, -7.0, 11.0, "poniente", 60),
+    # Fase 13: andén elevado de Jamaica L4 (lateral poniente). Ojos a 13 m: riel a ~10 m sobre
+    # Congreso de la Unión, andén 1.1 m sobre el riel y 1.6 m de la persona.
+    "jamaica-anden-reforma": ("JAM", "L4-02", 0, -6.0, 13.0, "reforma", 45),
+    "jamaica-anden-centro": ("JAM", "L4-02", -50, -6.0, 13.0, "latinoamericana", 55),
+    "jamaica-anden-mercado": ("JAM", "L4-02", 0, 6.0, 13.0, "mercado", 70),
 }
 MEZCLA = [("compacto", 0.24), ("sedan", 0.22), ("taxi", 0.16), ("microbus", 0.12), ("autobus", 0.06), ("carga", 0.12),
           ("moto", 0.08)]

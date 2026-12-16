@@ -121,12 +121,17 @@ def agregar(acu: G.Acumulador, corredor: str, mp, bloque, stats: dict):
 
     areas = datos["areas"]
     # CETRAM Pantitlán: cubiertas largas paralelas al eje mayor del polígono.
+    def jamaica(acu, mp, pts, bloque, stats):
+        _mercado(acu, mp, pts, bloque, stats)
+        _flores(acu, mp, pts, bloque, stats)
+        _escultura(acu, mp, bloque, stats)
+
     def leandro(acu, mp, pts, bloque, stats):
         # Deportivo Leandro Valle (visible desde Agrícola Oriental, fase-12 §3.5): arboleda y
         # canchas como masa verde, igual que la Ciudad Deportiva.
         _arboleda(acu, mp, pts, bloque, stats, "deportivo_leandro_valle_arboles")
 
-    for clave, funcion in (("cetram", _cetram), ("palacio", _cupula), ("deportiva", _arboleda), ("jamaica", _mercado),
+    for clave, funcion in (("cetram", _cetram), ("palacio", _cupula), ("deportiva", _arboleda), ("jamaica", jamaica),
                            ("leandro", leandro)):
         if clave in areas and dentro(*areas[clave][0]):
             antes = total()
@@ -264,6 +269,53 @@ def _arboleda(acu, mp, pts, bloque, stats, clave="arboleda_deportiva_arboles"):
             x += paso
         y += paso
     stats["referencias"][clave] = n
+
+
+COLORES_FLORES = ["c8283c", "f2c230", "e86fa0", "f4f1ea", "e8762c", "8b3fa8"]
+ESCULTURA = (19.41072, -99.12135)  # lat, lon: junto al acceso de L4-02 (provisional, ficha ADN)
+
+
+def _flores(acu, mp, pts, bloque, stats):
+    """Puestos de flores en la banqueta alrededor del Mercado de Jamaica (fase-13 §3.3): mesa,
+    toldo y cubetas de un color por puesto, cada 4 m a 3 m afuera del muro."""
+    from shapely.geometry import Polygon
+
+    pl = Polygon(_plano(mp, pts)).minimum_rotated_rectangle
+    anillo = list(pl.buffer(3.0, join_style=2).exterior.coords)
+    n = 0
+    for (x0, y0), (x1, y1) in zip(anillo, anillo[1:]):
+        largo = math.hypot(x1 - x0, y1 - y0)
+        k = 2.0
+        while k < largo - 2.0:
+            u = k / largo
+            x, y = x0 + (x1 - x0) * u, y0 + (y1 - y0) * u
+            s, l, tg = mp.sl(x, y)
+            X, Z = mp.mundo_centro(s, l, tg)
+            b = bloque(s, "cercana" if abs(l) <= C.RADIO_CERCANA else "media")
+            rumbo = math.atan2(-(y1 - y0), x1 - x0)
+            color = COLORES_FLORES[int(A.azar(round(x), round(y), "flor") * len(COLORES_FLORES))]
+            G.caja(acu.malla(b, "puesto", 12), (X, 0, Z), (2.4 / MPS, 0.9 / MPS, 1.2 / MPS), rumbo)
+            G.caja(acu.malla(b, f"flores_{color}", 12), (X, 0.9 / MPS, Z), (2.2 / MPS, 0.45 / MPS, 1.0 / MPS), rumbo)
+            G.caja(acu.malla(b, "toldo", 12), (X, 2.2 / MPS, Z), (2.8 / MPS, 0.12 / MPS, 2.0 / MPS), rumbo)
+            n += 1
+            k += 4.0
+    stats["referencias"]["puestos_de_flores"] = n
+
+
+def _escultura(acu, mp, bloque, stats):
+    """Escultura exterior de Jamaica (ficha ADN): volumen gris de concreto con tubos rojos y base
+    roja, como silueta de 6 m. Posición y forma provisionales (H-03)."""
+    x, y = mp.plano.xy(ESCULTURA[1], ESCULTURA[0])
+    s, l, tg = mp.sl(x, y)
+    X, Z = mp.mundo_centro(s, l, tg)
+    b = bloque(s, "cercana")
+    G.caja(acu.malla(b, "escultura_base", 12), (X, 0, Z), (3.2 / MPS, 0.5 / MPS, 3.2 / MPS))
+    G.caja(acu.malla(b, "escultura_concreto", 12), (X, 0.5 / MPS, Z), (1.6 / MPS, 5.5 / MPS, 1.0 / MPS), 0.3)
+    G.caja(acu.malla(b, "escultura_concreto", 12), (X + 0.8 / MPS, 3.0 / MPS, Z), (2.6 / MPS, 0.9 / MPS, 0.8 / MPS), -0.4)
+    for i, dx in enumerate((-0.9, 0.0, 0.9)):
+        G.cilindro(acu.malla(b, "escultura_tubo", 24), (X + dx / MPS, 0.5 / MPS, Z + 0.9 / MPS), 0.18 / MPS,
+                   (4.0 + i) / MPS, 6)
+    stats["referencias"]["escultura_jamaica"] = 1
 
 
 def _mercado(acu, mp, pts, bloque, stats):

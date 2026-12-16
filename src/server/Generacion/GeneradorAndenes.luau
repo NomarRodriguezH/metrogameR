@@ -23,6 +23,7 @@ local Familias = {
     A_superficie = require(script.Parent.Familias.ASuperficie),
     A_subterranea_terminal = require(script.Parent.Familias.ASubterraneaTerminal),
     nueve_elevada_terminal = require(script.Parent.Familias.NueveElevadaTerminal),
+    cuatro_elevada = require(script.Parent.Familias.CuatroElevada),
 }
 local G = Cajas.GRIS
 

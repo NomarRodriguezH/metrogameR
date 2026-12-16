@@ -41,7 +41,8 @@ CAMARAS = {
 }
 
 
-OBJETIVOS = {"palacio": (19.405275, -99.099804), "periferico": (19.398067, -99.058351)}
+OBJETIVOS = {"palacio": (19.405275, -99.099804), "periferico": (19.398067, -99.058351),
+             "reforma": (19.4246, -99.1743), "latinoamericana": (19.433866, -99.140611), "mercado": (19.408603, -99.122704)}
 
 
 def _objetivo(clave):

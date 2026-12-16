@@ -1,0 +1,71 @@
+{
+  "id": "L4-02",
+  "fuente": "datos/adn/L4-02.json (hex provisionales de familia Línea 4 desde foto de estación hermana, Fray Servando; Fase 13)",
+  "familia": "cuatro_elevada",
+  "paleta": {
+    "muro": "#9A9A96",
+    "panel": "#D96C1E",
+    "senal": "#6BBBAE",
+    "columna": "#9A9A96",
+    "cubierta": "#D9E2DE",
+    "piso_a": "#8E8E8A",
+    "piso_b": "#A3A39E",
+    "marmol": "#D8CBB0",
+    "correspondencia": "#F2C500"
+  },
+  "materiales": {
+    "muro": "Concrete",
+    "panel": "SmoothPlastic",
+    "columna": "Metal",
+    "cubierta": "Glass",
+    "piso": "Slate"
+  },
+  "cubierta": "lucernario",
+  "columnas": {
+    "tipo": "rectangular",
+    "separacion_m": 12,
+    "ancho_m": 0.45
+  },
+  "piso": "liso",
+  "icono": "mazorca",
+  "arte": "escultura_exterior",
+  "rasgos": [
+    "paneles_bajos_naranja",
+    "banda_cian",
+    "cubierta_franjas_translucidas",
+    "vestibulo_bajo_viaducto",
+    "correspondencia_l9_cerrada"
+  ],
+  "provisionales": [
+    {
+      "campo": "tipo_anden",
+      "valor": "laterales",
+      "foto": "foto del andén de Jamaica L4 (la ficha usa la familia: Fray Servando, dominio público) (H-03)",
+      "tipo": "familia"
+    },
+    {
+      "campo": "paleta",
+      "valor": "naranja #D96C1E, cian #6BBBAE, gris #9A9A96",
+      "foto": "foto con color fiel de los paneles y la banda en Jamaica L4 (H-03)",
+      "tipo": "familia"
+    },
+    {
+      "campo": "cubierta",
+      "valor": "lucernario",
+      "foto": "foto de la cubierta del andén de Jamaica L4 (H-03)",
+      "tipo": "familia"
+    },
+    {
+      "campo": "icono",
+      "valor": "mazorca",
+      "foto": "dibujo definitivo y revisión de derechos (H-33): foto del ícono en la estela o letrero",
+      "tipo": "por_confirmar"
+    },
+    {
+      "campo": "arte",
+      "valor": "escultura_exterior",
+      "foto": "escultura abstracta gris con tubos rojos (Commons, Metro_Jamaica_02.JPG, CC BY-SA 3.0) como silueta",
+      "tipo": "por_confirmar"
+    }
+  ]
+}

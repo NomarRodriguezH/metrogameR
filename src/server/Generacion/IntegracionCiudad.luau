@@ -97,11 +97,14 @@ local function fuentePorDefecto(): Instance?
     return if ok and ss then ss:FindFirstChild("CiudadImportada") else nil
 end
 
+-- corredores: los que integra esta escena (por defecto LA, L9 y el horizonte, que es uno solo
+-- para toda la red; la escena de Jamaica pide solo {"JAM"}).
 function IntegracionCiudad.aplicar(
     escena: Instance,
     F: number,
     hipotesis: string,
-    fuente: Instance?
+    fuente: Instance?,
+    corredores: { string }?
 ): Resultado
     local resultado: Resultado = { aplica = false, corredores = {}, retiradas = 0 }
     local origen = fuente or fuentePorDefecto()
@@ -117,7 +120,7 @@ function IntegracionCiudad.aplicar(
     raiz.Name = "CiudadMallas"
     local cubiertos: { CiudadMallas.Bloque } = {}
 
-    for _, corredor in { "LA", "L9", "horizonte" } do
+    for _, corredor in corredores or { "LA", "L9", "horizonte" } do
         local mallas = CiudadMallas.mallas(corredor)
         local faltan = 0
         for _, m in mallas do
