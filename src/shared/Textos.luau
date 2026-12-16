@@ -53,6 +53,7 @@ local Textos = {
         mapa = "Mapa",
         correr = "Correr",
         sesionDuplicada = "Tu partida se abrió en otro servidor. Vuelve a entrar.",
+        guardadoNoDisponible = "No se pudo cargar tu partida. Vuelve a entrar en un momento.",
         pesos = "{pesos} pesos",
         objetoRecogido = "Objeto recogido",
     },

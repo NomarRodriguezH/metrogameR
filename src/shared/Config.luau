@@ -1944,6 +1944,16 @@ local definiciones: { Definicion } = {
         estado = "propuesto",
     },
     {
+        nombre = "ReintentosGuardado",
+        grupo = "Guardado",
+        valor = 3,
+        unidad = "intentos",
+        rango = { min = 0, max = 6 },
+        proposito = "Intentos extra al abrir o cerrar la sesión de guardado si el almacén falla (espera 1, 2, 4… s)",
+        nota = "Fase 18 §3.7; ProfileStore además reintenta por dentro",
+        estado = "propuesto",
+    },
+    {
         nombre = "AdministradoresPrueba",
         grupo = "Pruebas",
         valor = {},
