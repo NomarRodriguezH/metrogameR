@@ -400,3 +400,56 @@ Formato: fecha · decisión · motivo · fuente.
 - 2026-12-16 · `EstadoServicio.EventoActivo` pasa de una palabra a un JSON
   `{ tipo, linea, fase, t, duracion, nivel, objeto, inicio }` (contrato de la Fase 10 §4); el
   cliente anima agua y trabajador con `inicio` sin más tráfico de red.
+- 2026-12-16 · **Subida de mallas (H-36): Importador 3D desde la sesión de Windows**, no
+  `EditableMesh` en tiempo de ejecución · `EditableMesh` tiene un presupuesto de memoria por
+  cliente (del orden de unas pocas mallas grandes) y su creación puede fallar en dispositivos con
+  poca memoria; la ciudad necesita cientos de mallas estáticas. Open Cloud Assets necesitaría una
+  clave del dueño y es una cuenta: queda como alternativa si el dueño la quiere ·
+  https://create.roblox.com/docs/reference/engine/classes/EditableMesh ·
+  https://devforum.roblox.com/t/3644678
+- 2026-12-16 · **Contrato de mallas de la ciudad:** OBJ por bloque y material (`<bloque>/<material>_<k>.obj`
+  con su `.mtl`), vértices en studs del mundo del juego con la hipótesis A ya aplicada en Python y
+  relativos a `centro_studs` del archivo; manifiesto por corredor con
+  `{bloque, capa, archivos[{archivo, material, triangulos, centro_studs, sha256}], triangulos,
+  materiales, centro_studs}`. El color de fachada va en el nombre del material (`fachada_<hex>`)
+  para que la Fase 12 lo aplique sin texturas.
+- 2026-12-16 · **Fuentes de edificios:** tres fuentes por Overture (release 2026-11-18.0): OSM,
+  Microsoft ML Buildings y Google Open Buildings, ya deduplicadas (cada huella de una sola
+  procedencia). INEGI no responde desde la nube. Recomendación técnica: fusión en todos los
+  bloques salvo L9-02 y L9-03, donde OSM ya es completo (`evidencia/fase-11/comparacion.md`). La
+  elección final por zona es del dueño (§9).
+- 2026-12-16 · **Alturas por regla:** casi ninguna huella trae altura (50 de 100 325) ni niveles
+  (908). Altura = etiqueta, o niveles × `AlturaNivelMetros`, o regla por zona y área
+  (`tools/ciudad/alturas.py`), con azar determinista (sha256 del id) para que sea reproducible.
+- 2026-12-16 · **Corredor dueño:** cada edificio y referencia pertenece a un solo corredor (el de
+  eje más cercano, `corredores.dueno`), para no duplicar Pantitlán entre LA y L9.
+- 2026-12-16 · **Piezas rígidas:** las referencias compactas que caen en la punta de un eje
+  (CETRAM Pantitlán) se colocan con su centro mapeado con la hipótesis A y tamaño real × F^−0.5;
+  mapear esquinas o filas por separado las deformaba (la proyección se pega al extremo del eje).
+  Fuera de la capa cercana la cúpula del Palacio va con radio /√F.
+- 2026-12-16 · **Cruces de calles:** banquetas y camellones se cortan en los nodos compartidos por
+  dos vialidades (medio ancho mayor + 2.5 m) y el asfalto lleva altura por jerarquía y orden
+  (pasos de 4 mm): sin caras coplanares que parpadeen en Roblox.
+- 2026-12-16 · **Relieve:** Copernicus DEM GLO-30 (S3 público) en lugar de AWS Terrain Tiles
+  (mejor resolución, licencia clara). Es un modelo de superficie: se le aplica una apertura
+  morfológica de 90 m sobre la malla de 30 m (quita torres y árboles; con 210 m el Marqués perdía
+  80 m de cima) y se pasa a 150 m con el máximo por celda. Altura sobre `COTA_VALLE` = 2 236 m;
+  bajo 25 m sobre el valle, plano. La alfombra plana del valle va con 2 triángulos por mosaico.
+- 2026-12-16 · **Horizonte:** el mosaico de 2 km sigue siendo la unidad de cálculo, pero se
+  exporta en bloques de 5 × 5 mosaicos (10 km) y la banda 3 en bloques de 30 km: un mosaico pesa
+  ~200 triángulos y exportarlos sueltos daba 998 archivos. Quedan 97 archivos, ninguno de más de
+  7 200 triángulos.
+- 2026-12-16 · **Textura de la alfombra urbana** (`assets/ciudad/atlas/alfombra.png`, 1024 px,
+  ~48 m por píxel sobre la ciudad): la trama sale de la red de calles de OSM (completa) y no de
+  las huellas (completas solo en algunas alcaldías); fuera del extracto BBBike, color urbano medio.
+  1024 px por ser el tamaño que Roblox garantiza; se prueba más en la Fase 12.
+- 2026-12-16 · **Cielos de respaldo:** 3 variantes de día (oriente, centro y poniente), 3 de
+  atardecer y 1 de noche, elegidas por diferencia media de píxeles < 6/255 entre las caras
+  laterales renderizadas desde 8 estaciones (`evidencia/fase-11/cielos.json`). La bruma es
+  perspectiva aérea en el material (1 − e^(−d/D), D de 9 a 14 km según la franja), para parecerse
+  a `Atmosphere` sin el volumen de Cycles.
+- 2026-12-16 · **Versionado de assets de ciudad:** se versionan los manifiestos
+  (`assets/ciudad/<corredor>/manifiesto.json`), carriles, vehículos, atlas y un bloque de muestra
+  (`assets/ciudad/muestra/LA-03-cercana`); las mallas completas (~54 MB) van en un paquete aparte
+  (`ciudad-assets-NN.tar.gz`) con cada entrega y se regeneran con `tools/ciudad/` (deterministas:
+  mismos sha256 que el manifiesto).

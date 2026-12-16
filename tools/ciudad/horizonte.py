@@ -12,8 +12,9 @@ Banda 3: sierras y volcanes del DEM del valle (malla de ~600 m) fuera de la ciud
 El relieve va con la altura sobre el fondo del valle (COTA_VALLE): el suelo de la ciudad queda
 plano y los cerros se levantan de él (H-47).
 
-Salida: <salida>/horizonte/<mosaico>/<material>_<k>.obj y manifiesto.json con triángulos por
-mosaico y totales (costo medido, §5d). También el atlas de ventanas assets/ciudad/atlas/.
+Salida: <salida>/horizonte/<bloque>/<material>_<k>.obj y manifiesto.json con triángulos por
+bloque y totales (costo medido, §5d). Bloques de exportación: 5 × 5 mosaicos (10 km) en la banda 2
+y 3 × 3 mosaicos de 10 km (30 km) en la banda 3. También el atlas de ventanas assets/ciudad/atlas/.
 
 Uso: python tools/ciudad/horizonte.py [--salida build/ciudad]
 """
@@ -147,6 +148,17 @@ def icono(acu, clave, plano, ic):
         G.cilindro(m, (X, h * 0.9, Z), r * 0.6, h * 0.1, 4)
 
 
+GRUPO = 5  # mosaicos de 2 km por lado de cada archivo de la banda 2 (10 km)
+GRUPO_LEJANO = 3  # mosaicos de 10 km por lado en la banda 3 (30 km)
+
+
+def grupo(i: int, j: int) -> str:
+    """Bloque de exportación de un mosaico de 2 km. El mosaico sigue siendo la unidad de cálculo
+    (§6.2.6), pero un mosaico pesa ~200 triángulos: exportar cada uno daba ~1 000 archivos para
+    importar a mano. Juntos de 5 × 5 siguen muy por debajo de 20 000 triángulos por malla."""
+    return f"H{i // GRUPO:02d}-{j // GRUPO:02d}"
+
+
 def construir():
     import generar as Gen  # noqa: F401  (materiales comparten nombres)
 
@@ -168,7 +180,7 @@ def construir():
     def clave_de(x, y):
         i = int((x - x0c) // MOSAICO)
         j = int((y - y0c) // MOSAICO)
-        return f"H{i:02d}-{j:02d}", i, j
+        return grupo(i, j), i, j
 
     for e in altos:
         lon = sum(p[0] for p in e["pts"]) / len(e["pts"])
@@ -197,7 +209,7 @@ def construir():
     # Alfombra urbana por mosaico.
     for i in range(nx):
         for j in range(ny):
-            clave = f"H{i:02d}-{j:02d}"
+            clave = grupo(i, j)
             x, y = x0c + i * MOSAICO, y0c + j * MOSAICO
             # Malla más fina si hay cerro en el mosaico.
             hmax = max(dem.relativa(*_inverso(plano, x + MOSAICO * a / 4, y + MOSAICO * b / 4)) for a in range(5) for b in range(5))
@@ -218,7 +230,7 @@ def construir():
         while y < ly1:
             dentro = x >= x0c and x + paso <= x1c and y >= y0c and y + paso <= y1c
             if not dentro:
-                terreno(acu, f"L{i:02d}-{j:02d}", plano, dem, x, y, paso, 16,
+                terreno(acu, f"L{i // GRUPO_LEJANO:02d}-{j // GRUPO_LEJANO:02d}", plano, dem, x, y, paso, 16,
                         lambda h: "sierra_alta" if h > 1800 else ("sierra" if h > 0 else "valle_lejano"))
                 stats["relieve_lejano"] += 1
             y += paso
@@ -384,13 +396,15 @@ def main():
     Gen.COLORES.update(COLORES_HORIZONTE)
     acu, stats = construir()
     man = Gen.exportar(acu, "horizonte", Path(a.salida), {"estadisticas": stats, "mosaico_m": MOSAICO, "cota_valle_m": COTA_VALLE,
+                                                          "bloque_banda2_m": MOSAICO * GRUPO, "bloque_banda3_m": 10000.0 * GRUPO_LEJANO,
                                                           "compresion": "uniforme con F en distancia y altura (bandas 2 y 3)"})
     atlas(C.RAIZ / "assets" / "ciudad" / "atlas")
     if a.alfombra or not (C.RAIZ / "assets" / "ciudad" / "atlas" / "alfombra.png").exists():
         textura_alfombra(C.RAIZ / "assets" / "ciudad" / "atlas")
     tri = sum(b["triangulos"] for b in man["bloques"])
     por = sorted(((b["bloque"], b["triangulos"]) for b in man["bloques"]), key=lambda x: -x[1])
-    print(f"[horizonte] {len(man['bloques'])} mosaicos, {tri:,} triángulos; más pesado {por[0]} · {stats}")
+    archivos = sum(len(b["archivos"]) for b in man["bloques"])
+    print(f"[horizonte] {len(man['bloques'])} bloques, {archivos} archivos, {tri:,} triángulos; más pesado {por[0]} · {stats}")
 
 
 if __name__ == "__main__":
