@@ -9,8 +9,9 @@ RadioCorredorCiudadCercanaMetros a cada lado) y cada fuente («osm» y «fusion�
 - triángulos de la extrusión;
 - en la fusión, el aporte de cada origen (OSM, Microsoft ML, Google).
 Recomendación por bloque: la fuente con más cobertura sin aumentar los defectos de forma
-desproporcionada. Escribe evidencia/fase-11/comparacion.json y comparacion.md (los renders del
-parecido visual los agrega render.py).
+desproporcionada. Escribe evidencia/fase-11/comparacion.json y comparacion.md, y una lámina en
+planta por corredor (OSM contra fusión coloreada por origen) en fuentes-<bloque>.png. Los renders 3D
+con la fuente elegida son los de render.py (fase11-*.png).
 
 Uso: python tools/ciudad/comparar.py
 """
@@ -78,6 +79,64 @@ def bloques(corredor: str) -> list[dict]:
     return filas
 
 
+LAMINAS = {"LA": "LA-02", "L9": "L9-01", "JAM": "JAM-01", "LB": "LB-04"}
+COLOR_ORIGEN = {"OpenStreetMap": (70, 110, 190), "Microsoft ML Buildings": (220, 120, 40), "Google Open Buildings": (60, 160, 90)}
+
+
+def _en(eje, s: float):
+    """Punto de la polilínea en el cadenamiento s."""
+    import bisect
+
+    i = min(max(bisect.bisect_right(eje.acum, s) - 1, 0), len(eje.p) - 2)
+    t = (s - eje.acum[i]) / max(eje.acum[i + 1] - eje.acum[i], 1e-9)
+    (x0, y0), (x1, y1) = eje.p[i], eje.p[i + 1]
+    return x0 + (x1 - x0) * t, y0 + (y1 - y0) * t
+
+
+def lamina(corredor: str, fila: dict) -> str:
+    """Planta del bloque: a la izquierda OSM, a la derecha la fusión con color por origen."""
+    from PIL import Image, ImageDraw
+
+    plano = Plano()
+    eje = Polilinea([plano.xy(lon, lat) for lat, lon in C.puntos(corredor)])
+    sm = (fila["s0"] + fila["s1"]) / 2
+    cx, cy = _en(eje, sm)
+    lado_m, lado_px = 800.0, 640
+    caja = C.caja(corredor, C.RADIO_CERCANA + 100)
+    img = Image.new("RGB", (lado_px * 2 + 20, lado_px + 56), (245, 244, 240))
+    d = ImageDraw.Draw(img)
+
+    def px(x, y):
+        return ((x - cx + lado_m / 2) / lado_m * lado_px, (cy - y + lado_m / 2) / lado_m * lado_px)
+
+    for i, fuente in enumerate(FUENTES):
+        panel = Image.new("RGB", (lado_px, lado_px), (226, 224, 218))
+        dp = ImageDraw.Draw(panel)
+        for e in F.huellas(fuente, caja):
+            x, y = centro(e)
+            if abs(x - cx) > lado_m / 2 + 50 or abs(y - cy) > lado_m / 2 + 50:
+                continue
+            color = (110, 110, 110) if fuente == "osm" else COLOR_ORIGEN.get(e["origen"], (90, 90, 90))
+            dp.polygon([px(a, b) for a, b in e["anillo"]], fill=color)
+        linea = []
+        s = max(0.0, sm - lado_m)
+        while s <= min(eje.longitud, sm + lado_m):
+            linea.append(px(*_en(eje, s)))
+            s += 10
+        if len(linea) > 1:
+            dp.line(linea, fill=(150, 30, 140), width=3)
+        dx = i * (lado_px + 20)
+        img.paste(panel, (dx, 30))
+        n = fila["fuentes"][fuente]["edificios"]
+        titulo = f"{fila['bloque']} - {'OSM' if fuente == 'osm' else 'Fusion'}: {n} edificios en la capa cercana del bloque"
+        d.text((dx + 6, 10), titulo, fill=(20, 20, 20))
+    d.text((6, lado_px + 38), "gris: OSM | fusion: azul OSM, naranja Microsoft ML, verde Google | morado: eje de la via | lado 800 m",
+           fill=(20, 20, 20))
+    nombre = f"fuentes-{fila['bloque']}.png"
+    img.save(SALIDA / nombre, optimize=True)
+    return nombre
+
+
 def main():
     SALIDA.mkdir(parents=True, exist_ok=True)
     resultado = {k: bloques(k) for k in C.CORREDORES}
@@ -102,6 +161,15 @@ def main():
         tot = {fu: sum(f["fuentes"][fu]["edificios"] for f in filas) for fu in FUENTES}
         L += ["", f"Total en la capa cercana: OSM {tot['osm']}, fusión {tot['fusion']}. "
               f"Recomendada en {sum(1 for f in filas if f['recomendada'] == 'fusion')} de {len(filas)} bloques: fusión.", ""]
+        if k in LAMINAS:
+            fila = next(f for f in filas if f["bloque"] == LAMINAS[k])
+            L += [f"![Planta del bloque {fila['bloque']}: OSM contra fusión]({lamina(k, fila)})", ""]
+    L += ["## Parecido visual", "",
+          "Renders 3D con la fuente elegida (fusión con OSM por encima donde cubre lo mismo):",
+          "`fase11-la-aerea.png`, `fase11-lb-aerea.png`, `fase11-jam-aerea.png`, `fase11-l9-anden.png`,",
+          "`fase11-agricola-cabina.png` y `fase11-canal-cabina.png`. La decisión de fuente por zona es",
+          "del dueño viendo estas láminas (§9 de la especificación); la recomendación técnica es la",
+          "fusión en todos los bloques salvo L9-02 y L9-03, donde OSM ya es completo.", ""]
     (SALIDA / "comparacion.md").write_text("\n".join(L) + "\n")
     print("evidencia/fase-11/comparacion.md")
 

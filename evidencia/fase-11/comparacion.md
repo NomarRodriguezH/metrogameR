@@ -21,6 +21,8 @@ Google Open Buildings, deduplicado). INEGI no se pudo descargar desde la nube (v
 
 Total en la capa cercana: OSM 193, fusión 3162. Recomendada en 8 de 8 bloques: fusión.
 
+![Planta del bloque LA-02: OSM contra fusión](fuentes-LA-02.png)
+
 ## Línea 9 Pantitlán – portal (L9)
 
 | Bloque | OSM edif. | Fusión edif. | OSM cobertura | Fusión cobertura | Gigantes OSM / fusión | Con altura OSM / fusión | Triángulos OSM / fusión | Fusión: OSM · MS · Google | Recomendada |
@@ -31,6 +33,8 @@ Total en la capa cercana: OSM 193, fusión 3162. Recomendada en 8 de 8 bloques: 
 
 Total en la capa cercana: OSM 1040, fusión 1429. Recomendada en 1 de 3 bloques: fusión.
 
+![Planta del bloque L9-01: OSM contra fusión](fuentes-L9-01.png)
+
 ## Jamaica (L9 y L4) (JAM)
 
 | Bloque | OSM edif. | Fusión edif. | OSM cobertura | Fusión cobertura | Gigantes OSM / fusión | Con altura OSM / fusión | Triángulos OSM / fusión | Fusión: OSM · MS · Google | Recomendada |
@@ -38,6 +42,8 @@ Total en la capa cercana: OSM 1040, fusión 1429. Recomendada en 1 de 3 bloques:
 | JAM-01 | 4 | 440 | 3% | 38% | 0 / 0 | 100% / 1% | 40 / 5 495 | 4 · 40 · 396 | **fusion** |
 
 Total en la capa cercana: OSM 4, fusión 440. Recomendada en 1 de 1 bloques: fusión.
+
+![Planta del bloque JAM-01: OSM contra fusión](fuentes-JAM-01.png)
 
 ## Línea B Múzquiz – Olímpica (LB)
 
@@ -50,4 +56,14 @@ Total en la capa cercana: OSM 4, fusión 440. Recomendada en 1 de 1 bloques: fus
 | LB-05 | 7 | 272 | 1% | 41% | 0 / 9 | 0% / 0% | 91 / 4 691 | 7 · 116 · 149 | **fusion** |
 
 Total en la capa cercana: OSM 65, fusión 1935. Recomendada en 5 de 5 bloques: fusión.
+
+![Planta del bloque LB-04: OSM contra fusión](fuentes-LB-04.png)
+
+## Parecido visual
+
+Renders 3D con la fuente elegida (fusión con OSM por encima donde cubre lo mismo):
+`fase11-la-aerea.png`, `fase11-lb-aerea.png`, `fase11-jam-aerea.png`, `fase11-l9-anden.png`,
+`fase11-agricola-cabina.png` y `fase11-canal-cabina.png`. La decisión de fuente por zona es
+del dueño viendo estas láminas (§9 de la especificación); la recomendación técnica es la
+fusión en todos los bloques salvo L9-02 y L9-03, donde OSM ya es completo.
 
