@@ -66,21 +66,47 @@ Desde el 2026-12-16, por decisión del dueño, la nube trabaja en **modo autóno
   las 4 resoluciones, la prueba con un jugador nuevo (criterio 3, N7) y la opinión del dueño
   sobre el estilo visual (capturas en `evidencia/fase-17/`).
 
+- **Fase 18 — Rendimiento y endurecimiento:** entregada (entrega 23). Espera el guion de medición
+  en Studio (emulador de gama baja, MicroProfiler, memoria, servidor local con varios clientes),
+  la tabla de celulares reales del dueño y su decisión sobre los objetivos.
+
 ## Siguiente
 
-**Fase 18 — Rendimiento.** Arranca en modo autónomo.
+**Fase 19 — Cierre.** En pausa por pedido del dueño (2026-12-16): antes de seguir, decidir cómo
+conectar GitHub o pasar el trabajo a otra sesión (ver «Cómo continuar»).
+
+## Cómo continuar (traspaso)
+
+- **Último paquete:** `entrega-23.bundle` (todas las ramas, `fase/00-herramientas` a
+  `fase/18-rendimiento`). Cada rama de fase sale de la anterior; la más nueva contiene todo.
+- **Reconstruir en otra sesión en la nube:** subir el paquete y correr
+  `git clone entrega-23.bundle metrogame && cd metrogame && git checkout fase/18-rendimiento`.
+  Leer `CLAUDE.md`, este archivo y `docs/fases/fase-19-*.md`.
+- **Herramientas de la nube:** Rojo 7.7.1, Lune 0.11.2, Selene, StyLua y luau-lsp (binarios en el
+  `PATH`); Python con numpy, pillow, shapely, osmium y bpy (Blender) para la ciudad; espeak-ng
+  para la voz de respaldo. Comprobaciones: `stylua --check src tests tools/escena`,
+  `selene --config selene-nube.toml src tests`, `lune run tests/correr`,
+  `python3 -m pytest -q tests/datos`, `rojo build default.project.json -o build/juego.rbxl`.
+- **Entregar:** `bash tools/nube/entregar.sh NN <carpeta>` arma `entrega-NN.bundle` (falla si hay
+  cambios sin commit).
+- **Paquetes de recursos que no van al repositorio:** `ciudad-assets-20.tar.gz` (mallas glTF y
+  cielos) y `audio-21.tar.gz` (WAV y hojas); se regeneran con `tools/ciudad` y `tools/audio`.
+- **Modo de trabajo:** autónomo en lo técnico (anotar en `docs/decisiones.md`); al dueño solo lo
+  no técnico. Una tarea programada horaria («Metro CDMX: continuar el plan de fases») reactivaba
+  la sesión; quedó desactivada al pausar.
 
 ## Esperando al dueño
 
 | # | Qué | Desde |
 |---|---|---|
-| 1 | Integrar `entrega-22.bundle` (trae 04 a 21) y hacer las verificaciones en Studio de las Fases 00, 02 a 17 y 09B (la 12, 13 y 15 incluyen importar la ciudad con `ciudad-assets-20.tar.gz`; la 16, subir las hojas de `audio-21.tar.gz`) | 2026-12-16 |
+| 1 | Integrar `entrega-23.bundle` (trae 04 a 22) y hacer las verificaciones en Studio de las Fases 00, 02 a 18 y 09B (la 12, 13 y 15 incluyen importar la ciudad con `ciudad-assets-20.tar.gz`; la 16, subir las hojas de `audio-21.tar.gz`) | 2026-12-16 |
 | 2 | Elegir dónde guardar el repositorio sin GitHub desde la nube (GitLab con espejo o artifact privado) | 2026-12-15 |
 | 3 | Sensación de conducción del FM-86 (tras probar un turno) | 2026-12-15 |
 | 4 | Opinión sobre la ciudad: fuente por zona (también la periferia de la Fase 15), si «se siente CDMX» y si se reconoce el tramo (renders de `evidencia/fase-11/` y `evidencia/fase-12/`) | 2026-12-16 |
 | 5 | INCADE (si se busca colaboración y cuándo) y registros nominales (requiere revisión legal) | 2026-12-15 |
 | 6 | Fase 16: elegir la voz de los anuncios (recomendada la voz del motor `102`, tras oírla en Studio) y el camino de subida del audio (recomendado: la sesión de Studio sube las 2 hojas de efectos) | 2026-12-16 |
 | 7 | Fase 17: estilo visual del HUD (capturas de `evidencia/fase-17/`) y dar el juego a alguien que no lo conozca (anotar dónde se atora) | 2026-12-16 |
+| 8 | Fase 18: aceptar o cambiar los objetivos de rendimiento tras la primera medición, y medir en un celular de gama media y uno de gama baja (guía en `ENTREGA-23.md`) | 2026-12-16 |
 
 ## Cola de verificación en Studio
 
@@ -112,6 +138,7 @@ Vacía.
 | 20 | 2026-12-16 | más `fase/15-corredor-b` | Enviada: Fase 15 (más `ciudad-assets-20.tar.gz`) |
 | 21 | 2026-12-16 | más `fase/16-audio` | Enviada: Fase 16 (más `audio-21.tar.gz`) |
 | 22 | 2026-12-16 | más `fase/17-hud` | Enviada: Fase 17 |
+| 23 | 2026-12-16 | más `fase/18-rendimiento` | Enviada: Fase 18 |
 
 Última vuelta recibida: ninguna.
 

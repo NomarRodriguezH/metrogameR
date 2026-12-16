@@ -638,3 +638,31 @@ Formato: fecha · decisión · motivo · fuente.
 - 2026-12-16 · **Módulos del HUD y Lune:** cargan `Compartido` con `FindFirstChild` antes de
   `WaitForChild` (Lune no tiene `WaitForChild`) y lo convierten al tipo del sourcemap para que
   luau-lsp resuelva los `require`.
+- 2026-12-16 · **Fase 18 · Estado de cabina en diferencias** (`EstadoDelta`): el servidor manda el
+  estado completo cada `Config.PeriodoEstadoCompletoSegundos` (1 s) y entre medio solo lo que
+  cambió desde ese completo (diferencia acumulada, no encadenada: si el canal no fiable pierde un
+  paquete, el siguiente lo corrige). Números redondeados (velocidad a 0.1 km/h, manómetros a 0.01).
+  Medido con `tools/rendimiento/carga` (JSON como aproximación del tamaño de la tabla en la red):
+  cabina de ~6.9 KB/s a ~1.0 KB/s por conductor; total de un conductor ~2.5 KB/s (objetivo ≤ 4).
+- 2026-12-16 · **Carga lógica en Lune** (`tests/arnes/CargaServidor`): motor, servicio automático
+  de A y 9, NPC, eventos y sesiones de conductor con 30 jugadores virtuales (6 conductores con
+  asistencias, 24 pasajeros a bordo al azar). El tiempo de paso es CPU de Luau en Lune: sirve para
+  comparar antes y después; el del servidor real se mide en Studio (MicroProfiler). Solo 2
+  conductores obtienen turno a la vez: un turno empieza cuando llega un tren a la terminal con
+  puertas abiertas y la rebanada tiene 7 trenes; los demás esperan (comportamiento correcto).
+- 2026-12-16 · **Presupuestos por bloque** (`tools/rendimiento/presupuestos`): la vía se cuenta por
+  celdas de 500 m (como los bloques de la ciudad), no como un solo bloque de varios km. Todos los
+  bloques quedan dentro de `Config` (2 000 instancias, 60 000 triángulos, 8 texturas); el más denso
+  es LA-06-cercana (31 546 triángulos).
+- 2026-12-16 · **Sombras en Auditorio:** solo una de cada `Config.LucesConSombraCadaN` (2)
+  luminarias proyecta sombra: de 24 a 12 luces puntuales con sombra en el andén profundo (las
+  sombras de luces puntuales son lo más caro de la iluminación Future en gama baja). El efecto en
+  cuadros por segundo se mide en Studio (guion de ENTREGA-23).
+- 2026-12-16 · **Streaming sin cambios en la nube:** `StreamingEnabled` ya está activo, la ciudad
+  importada es Atomic por bloque y el horizonte Persistent (Fase 12). No se cambian
+  `StreamingTargetRadius` ni `StreamingMinRadius` sin medir: la comparación (valores por omisión
+  contra mínimo de 192 studs, ~5 s de tren a 80 km/h) queda en el guion de Studio.
+- 2026-12-16 · **Guardado robusto:** `SesionGuardado` reintenta abrir y cerrar sesión con espera
+  1, 2, 4 s (`Config.ReintentosGuardado` = 3; ProfileStore además reintenta por dentro), saca al
+  jugador con «No se pudo cargar tu partida…» si no hay perfil (antes usaba el aviso de sesión
+  duplicada), marca guardados fallidos como pendientes y `BindToClose` libera todas las sesiones.
