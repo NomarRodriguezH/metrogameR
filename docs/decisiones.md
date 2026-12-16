@@ -498,3 +498,22 @@ Formato: fecha · decisión · motivo · fuente.
   renders usan Ft = norte (−Z), Bk = sur, Lf = oeste, Rt = este; Studio lo comprueba con el cubo
   rotulado `assets/ciudad/cielo-prueba` y fija `OrientacionCieloGrados` ·
   https://create.roblox.com/docs/environment/skybox
+- 2026-12-16 · **Fase 13 · Tren de paso sin tocar GrafoVia ni ServicioTrenes** (contrato §4): el
+  tren de la Línea 4 en Jamaica es una función determinista del tiempo (`TrenPaso`) con origen fijado
+  por el servidor (`EstadoServicio.TrenPasoOrigen`); el cliente lo dibuja con `ModeloTren`. Es
+  decorado (no se aborda) y no carga al servidor ni a la red. Perfil de reposo a reposo con
+  `AceleracionTren`, `FrenadoServicio` y el límite de elevado; para en el centro del andén y abre a
+  la derecha del sentido de marcha (andenes laterales, H-18).
+- 2026-12-16 · **Tramo corto de paso** (`GeometriaRebanada.tramoCorto`): mismo contrato que la
+  rebanada, con un portal en cada sentido (`portal0`); `GeneradorVia` dibuja el segundo portal y
+  `GeneradorAndenes` arma la estación sin cambios de interfaz. 450 m reales de viaducto a cada lado.
+- 2026-12-16 · **El corredor JAM se mapea sobre la Línea 4** (antes la 9): la escena de Jamaica
+  está sobre el viaducto de la L4 y con la hipótesis A las calles se alinean con su vía de
+  referencia; con la 9, Congreso de la Unión se habría corrido al alejarse del cruce. JAM pasa de
+  24 mil a 55 mil triángulos (más capa cercana visible desde el elevado), dentro de presupuesto.
+- 2026-12-16 · **Prueba del horizonte desde Jamaica:** con los ojos a 13 m (riel a ~10 m sobre
+  Congreso de la Unión, andén 1.1 m, persona 1.6 m) se reconocen por encima de las azoteas el perfil
+  de Reforma y la Torre Latinoamericana con su antena. Se quedan `AlturaMinimaHorizonteMetros` en
+  35 m y los preajustes de `Atmosphere`: con esos valores la silueta ya se reconoce, así que no se
+  movieron (no se probaron otros). La comparación con foto con licencia queda para Studio (Commons
+  no está en la red de la nube) y es la que decide si se ajustan.

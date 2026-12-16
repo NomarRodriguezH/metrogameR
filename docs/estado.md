@@ -49,16 +49,20 @@ Desde el 2026-12-16, por decisión del dueño, la nube trabaja en **modo autóno
   `ciudad-assets-17.tar.gz`). Espera la importación de los paquetes glTF y los cielos en Studio,
   los viajes grabados y las mediciones de cuadros por segundo; y la opinión del dueño (¿se reconoce
   la zona?).
+- **Fase 13 — Arquetipo Jamaica Línea 4:** entregada (entrega 18, con `ciudad-assets-18.tar.gz`).
+  Espera la verificación en Studio (recorrido, tren de paso, capturas al poniente con calidad 1, 5 y
+  10 a las 13:00 y 20:00, comparación con foto) y la opinión del dueño (¿se reconoce como elevada de
+  la Línea 4? ¿convence el horizonte?).
 
 ## Siguiente
 
-**Fase 13 — Arquetipo Jamaica Línea 4.** Arranca en modo autónomo.
+**Fase 14 — Arquetipo Auditorio Línea 7.** Arranca en modo autónomo.
 
 ## Esperando al dueño
 
 | # | Qué | Desde |
 |---|---|---|
-| 1 | Integrar `entrega-17.bundle` (trae 04 a 16) y hacer las verificaciones en Studio de las Fases 00, 02 a 12 y 09B (la 12 incluye importar la ciudad) | 2026-12-16 |
+| 1 | Integrar `entrega-18.bundle` (trae 04 a 17) y hacer las verificaciones en Studio de las Fases 00, 02 a 13 y 09B (la 12 y la 13 incluyen importar la ciudad) | 2026-12-16 |
 | 2 | Elegir dónde guardar el repositorio sin GitHub desde la nube (GitLab con espejo o artifact privado) | 2026-12-15 |
 | 3 | Sensación de conducción del FM-86 (tras probar un turno) | 2026-12-15 |
 | 4 | Opinión sobre la ciudad: fuente por zona, si «se siente CDMX» y si se reconoce el tramo (renders de `evidencia/fase-11/` y `evidencia/fase-12/`) | 2026-12-16 |
@@ -89,6 +93,7 @@ Vacía.
 | 15 | 2026-12-16 | más `fase/10-eventos` | Enviada: Fase 10 |
 | 16 | 2026-12-16 | más `fase/11-pipeline-ciudad` | Enviada: Fase 11 (más `ciudad-assets-16.tar.gz`) |
 | 17 | 2026-12-16 | más `fase/12-ciudad-la` | Enviada: Fase 12 (más `ciudad-assets-17.tar.gz`) |
+| 18 | 2026-12-16 | más `fase/13-jamaica-l4` | Enviada: Fase 13 (más `ciudad-assets-18.tar.gz`) |
 
 Última vuelta recibida: ninguna.
 
