@@ -2,12 +2,16 @@
 -- Luz del día (Fase 05 §3.4): Lighting.ClockTime desde el reloj replicado (interpolado con su
 -- ritmo), atmósfera por franja (PreajustesAtmosfera) con transición suave, y luminarias de las
 -- estaciones encendidas de noche.
+-- Fase 12: aire limpio tras la lluvia, cielo de respaldo por zona y hora (Sky con las imágenes
+-- subidas en Studio, si están en Config.CielosRespaldo) y ventanas de la ciudad encendidas de
+-- noche (SurfaceAppearance «Ventanas» con máscara emisiva, agregada en Studio).
 
 local Lighting = game:GetService("Lighting")
 local ReplicatedStorage = game:GetService("ReplicatedStorage")
 local RunService = game:GetService("RunService")
 
 local Compartido = ReplicatedStorage:WaitForChild("Compartido")
+local CiudadLuz = require(Compartido:WaitForChild("CiudadLuz"))
 local Config = require(Compartido:WaitForChild("Config"))
 local Red = require(Compartido:WaitForChild("Red"))
 local EstadoCliente = require(script.Parent:WaitForChild("EstadoCliente"))
@@ -54,6 +58,62 @@ workspace.DescendantAdded:Connect(function(x)
     end
 end)
 
+-- Fase 12: ventanas (SurfaceAppearance «Ventanas») registradas al aparecer.
+local ventanas: { Instance } = {}
+local function registrar(x: Instance)
+    if x:IsA("SurfaceAppearance") and x.Name == "Ventanas" then
+        table.insert(ventanas, x)
+    end
+end
+for _, x in workspace:GetDescendants() do
+    registrar(x)
+end
+workspace.DescendantAdded:Connect(registrar)
+
+local cielo: Sky? = nil
+local cieloActual = ""
+local intensidadVentanas = -1
+local llovio, finLluvia = false, nil :: number?
+local espera = 0
+
+local function actualizarCiudad(hora: number)
+    -- Cielo de respaldo de la zona (vista-ciudad §6.3): solo si sus imágenes ya se subieron.
+    local camara = workspace.CurrentCamera
+    local p = if camara then camara.CFrame.Position else Vector3.zero
+    local familia = CiudadLuz.familia(hora)
+    local base = CiudadLuz.variante(familia, p.X, p.Z)
+    local clave = familia .. ":" .. tostring(base)
+    if clave ~= cieloActual then
+        cieloActual = clave
+        local caras = CiudadLuz.caras(familia, base)
+        if caras then
+            local sky = cielo or Instance.new("Sky")
+            sky.Name = "CieloCiudad"
+            sky.SkyboxFt, sky.SkyboxBk = caras.Ft, caras.Bk
+            sky.SkyboxLf, sky.SkyboxRt = caras.Lf, caras.Rt
+            sky.SkyboxUp, sky.SkyboxDn = caras.Up, caras.Dn
+            sky.SkyboxOrientation = Vector3.new(0, Config.v.OrientacionCieloGrados, 0)
+            sky.Parent = Lighting
+            cielo = sky
+        end
+    end
+    -- Ventanas encendidas de noche.
+    local intensidad = CiudadLuz.ventanas(hora)
+    if math.abs(intensidad - intensidadVentanas) > 0.02 then
+        intensidadVentanas = intensidad
+        for i = #ventanas, 1, -1 do
+            local sa = ventanas[i]
+            if sa.Parent then
+                pcall(function()
+                    (sa :: any).EmissiveStrength = intensidad
+                end)
+            else
+                table.remove(ventanas, i)
+            end
+        end
+    end
+end
+
 RunService.RenderStepped:Connect(function(dt: number)
     local ritmo = estado:GetAttribute("RelojRitmo")
     if type(ritmo) ~= "number" then
@@ -72,8 +132,15 @@ RunService.RenderStepped:Connect(function(dt: number)
     -- Fase 10: con lluvia se mezcla la atmósfera de tormenta (EstadoCliente.lluvia, 0–1).
     local l = EstadoCliente.lluvia
     local tormenta = Config.v.PreajusteTormenta
-    local densidad = preajuste.densidad + (tormenta.densidad - preajuste.densidad) * l
-    local bruma = preajuste.bruma + (tormenta.bruma - preajuste.bruma) * l
+    -- Fase 12: tras la lluvia, aire limpio (menos densidad y bruma) que vuelve poco a poco.
+    if l > 0.05 then
+        llovio, finLluvia = true, nil
+    elseif llovio and not finLluvia then
+        finLluvia = os.clock()
+    end
+    local limpio = CiudadLuz.aireLimpio(if finLluvia then os.clock() - finLluvia else nil)
+    local densidad = (preajuste.densidad + (tormenta.densidad - preajuste.densidad) * l) * limpio
+    local bruma = (preajuste.bruma + (tormenta.bruma - preajuste.bruma) * l) * limpio
     local brillo = preajuste.brillo + (tormenta.brillo - preajuste.brillo) * l
     local color = mezclar(Color3.fromHex(preajuste.color), Color3.fromHex(tormenta.color), l)
     local ambiente = mezclar(Color3.fromHex(preajuste.ambiente), Color3.fromHex(tormenta.ambiente), l)
@@ -84,6 +151,12 @@ RunService.RenderStepped:Connect(function(dt: number)
     Lighting.OutdoorAmbient = mezclar(Lighting.OutdoorAmbient, ambiente, k)
     nubes.Cover = tormenta.nubes * l
     nubes.Density = 0.3 + 0.5 * l
+
+    espera -= dt
+    if espera <= 0 then
+        espera = 2
+        actualizarCiudad(hora)
+    end
 
     local esNoche = hora < 6.4 or hora >= 19.2
     if esNoche ~= noche then

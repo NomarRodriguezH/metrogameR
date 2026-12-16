@@ -273,23 +273,29 @@ CARAS = {  # Sky de Roblox: Ft (−Z del juego… se nombra por eje de Blender a
 }
 
 
-def cielos(bpy, acu, plano, dem, lado: int):
+def cielos(bpy, acu, plano, dem, lado: int, solo_variantes: bool = False):
     from PIL import Image
     import numpy as np
 
     CIELOS.mkdir(parents=True, exist_ok=True)
     resultado = {}
+    elegidas = {}
+    if solo_variantes:
+        # Solo las variantes elegidas en la Fase 11 (cielos.json), para subirlas a Roblox.
+        previo = json.loads((SALIDA / "cielos.json").read_text(encoding="utf-8"))
+        elegidas = {f: [v["base"] for v in r["variantes"]] for f, r in previo["franjas"].items()}
+    destino = CIELOS if not solo_variantes else CIELOS.parent / f"cielos-{lado}"
     for franja in FRANJAS:
         sc = escena(bpy, franja, lado, acu)
         mapas = {}
         for est in POSICIONES_CIELO:
-            if est not in C.estaciones():
+            if est not in C.estaciones() or (solo_variantes and est not in elegidas.get(franja, [])):
                 continue
             pos, _ = _posicion(plano, dem, est, 3.0)
             caras = []
             for cara, (rx, ry, rz) in CARAS.items():
                 ob = _camara(bpy, pos, tuple(math.radians(v) for v in (rx, ry, rz)), 90, lado, lado)
-                ruta = CIELOS / franja / est / f"{cara}.png"
+                ruta = destino / franja / est / f"{cara}.png"
                 ruta.parent.mkdir(parents=True, exist_ok=True)
                 sc.render.filepath = str(ruta)
                 bpy.ops.render.render(write_still=True)
@@ -298,7 +304,8 @@ def cielos(bpy, acu, plano, dem, lado: int):
                     caras.append(np.asarray(Image.open(ruta).convert("RGB"), dtype=np.float32))
             mapas[est] = np.concatenate(caras, axis=1)
             print(f"[cielo] {franja} {est}")
-        resultado[franja] = _agrupar(mapas)
+        if not solo_variantes:
+            resultado[franja] = _agrupar(mapas)
     return resultado
 
 
@@ -329,6 +336,7 @@ def main():
     ap.add_argument("--vistas", action="store_true")
     ap.add_argument("--cielos", action="store_true")
     ap.add_argument("--lado", type=int, default=256)
+    ap.add_argument("--solo-variantes", action="store_true", help="solo las variantes de cielos.json (para subir)")
     a = ap.parse_args()
     Gen.COLORES.update(H.COLORES_HORIZONTE)
     acu, stats = H.construir()
@@ -338,8 +346,9 @@ def main():
         informe["vistas"] = vistas(bpy, acu, plano, dem)
         (SALIDA / "horizonte-vistas.json").write_text(json.dumps(informe, ensure_ascii=False, indent=1))
     if a.cielos:
-        r = cielos(bpy, acu, plano, dem, a.lado)
-        (SALIDA / "cielos.json").write_text(json.dumps({"lado": a.lado, "franjas": r}, ensure_ascii=False, indent=1))
+        r = cielos(bpy, acu, plano, dem, a.lado, a.solo_variantes)
+        if not a.solo_variantes:
+            (SALIDA / "cielos.json").write_text(json.dumps({"lado": a.lado, "franjas": r}, ensure_ascii=False, indent=1))
 
 
 if __name__ == "__main__":

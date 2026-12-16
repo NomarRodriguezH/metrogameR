@@ -269,4 +269,54 @@ return function(t)
             end
         end
     end)
+
+    -- Luz de la ciudad (§3.2 y §3.6).
+    local CiudadLuz = mundo.modulo("ReplicatedStorage.Compartido.CiudadLuz")
+    local DatosCielos = mundo.modulo("ReplicatedStorage.Compartido.DatosCielos")
+
+    t.probar("luz: familia de cielo por hora y variante por zona", function()
+        t.esperar(CiudadLuz.familia(12)).igual("dia")
+        t.esperar(CiudadLuz.familia(18.5)).igual("atardecer")
+        t.esperar(CiudadLuz.familia(6)).igual("atardecer")
+        t.esperar(CiudadLuz.familia(22)).igual("noche")
+        t.esperar(CiudadLuz.familia(3)).igual("noche")
+        -- En cada estación de referencia se elige la variante que la contiene.
+        for familia, lista in DatosCielos do
+            for _, v in lista do
+                for _, pos in v.posiciones do
+                    t.esperar(CiudadLuz.variante(familia, pos.x, pos.z)).igual(v.base)
+                end
+            end
+        end
+    end)
+
+    t.probar("luz: cielo de respaldo solo con sus seis imágenes subidas", function()
+        t.esperar(CiudadLuz.caras("dia", "LA-03")).igual(nil)
+        t.esperar(CiudadLuz.caras("dia", nil)).igual(nil)
+        for familia, porBase in Config.v.CielosRespaldo do
+            for base in porBase do
+                local existe = false
+                for _, v in DatosCielos[familia] do
+                    existe = existe or v.base == base
+                end
+                t.esperar(existe).verdadero()
+            end
+        end
+    end)
+
+    t.probar("luz: aire limpio tras la lluvia que vuelve a lo normal", function()
+        t.esperar(CiudadLuz.aireLimpio(nil)).igual(1)
+        local justo = CiudadLuz.aireLimpio(0)
+        t.esperar(justo).cerca(1 - Config.v.ReduccionBrumaAireLimpio, 1e-9)
+        t.esperar(CiudadLuz.aireLimpio(Config.v.DuracionAireLimpioSegundos) > justo).verdadero()
+        t.esperar(CiudadLuz.aireLimpio(Config.v.DuracionAireLimpioSegundos * 10)).cerca(1, 1e-3)
+    end)
+
+    t.probar("luz: ventanas apagadas de día, encendidas de noche, con transición", function()
+        t.esperar(CiudadLuz.ventanas(12)).igual(0)
+        t.esperar(CiudadLuz.ventanas(22)).igual(Config.v.IntensidadVentanasNoche)
+        t.esperar(CiudadLuz.ventanas(2)).igual(Config.v.IntensidadVentanasNoche)
+        local medio = CiudadLuz.ventanas(19)
+        t.esperar(medio > 0 and medio < Config.v.IntensidadVentanasNoche).verdadero()
+    end)
 end

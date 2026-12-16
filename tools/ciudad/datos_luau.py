@@ -22,6 +22,8 @@ ASSETS = RAIZ / "assets" / "ciudad"
 CORREDORES = ["LA", "L9"]
 MALLAS = RAIZ / "src" / "shared" / "DatosCiudadMallas.luau"
 CARRILES = RAIZ / "src" / "shared" / "DatosCarriles.luau"
+CIELOS = RAIZ / "src" / "shared" / "DatosCielos.luau"
+F, MPS = 2.0, 0.28
 
 
 def n(v: float) -> str:
@@ -130,10 +132,35 @@ def carriles() -> None:
     CARRILES.write_text("\n".join(L), encoding="utf-8")
 
 
+def cielos() -> None:
+    """Variantes de cielo de respaldo (evidencia/fase-11/cielos.json) con la posición en el mundo
+    de cada estación de referencia (compresión uniforme, como el horizonte)."""
+    import csv
+
+    ruta = RAIZ / "evidencia" / "fase-11" / "cielos.json"
+    datos = json.loads(ruta.read_text(encoding="utf-8"))
+    est = {r["id"]: (float(r["x_m"]), float(r["y_m"])) for r in csv.DictReader(open(RAIZ / "datos" / "estaciones.csv", encoding="utf-8"))}
+    L = ["--!strict",
+         "-- GENERADO por tools/ciudad/datos_luau.py desde evidencia/fase-11/cielos.json: no editar a mano.",
+         f"-- Hash: {_hash([ruta])}. Por familia de cielo, cada variante (nombrada por su estación base)",
+         "-- con las estaciones de referencia que cubre y su posición en el mundo { id, X, Z } (studs).",
+         "",
+         "return {"]
+    for familia, r in datos["franjas"].items():
+        L.append(f"    {familia} = {{")
+        for v in r["variantes"]:
+            pos = ", ".join(f"{{ id = {texto(e)}, x = {n(est[e][0] / F / MPS)}, z = {n(-est[e][1] / F / MPS)} }}" for e in v["posiciones"])
+            L.append(f"        {{ base = {texto(v['base'])}, posiciones = {{ {pos} }} }},")
+        L.append("    },")
+    L += ["}", ""]
+    CIELOS.write_text("\n".join(L), encoding="utf-8")
+
+
 def main():
     mallas()
     carriles()
-    for r in (MALLAS, CARRILES):
+    cielos()
+    for r in (MALLAS, CARRILES, CIELOS):
         try:
             subprocess.run(["stylua", str(r)], check=False, cwd=RAIZ)
         except FileNotFoundError:
