@@ -17,6 +17,7 @@ local RunService = game:GetService("RunService")
 
 local Compartido = ReplicatedStorage.Compartido
 local Config = require(Compartido.Config)
+local EstadoDelta = require(Compartido.EstadoDelta)
 local Escenario = require(Compartido.Escenario)
 local EvaluacionProcedimiento = require(Compartido.EvaluacionProcedimiento)
 local Red = require(Compartido.Red)
@@ -405,6 +406,7 @@ function ServicioConductor.iniciar(red: Instance, servicioTrenes: any, guardado:
 
     -- Estado de cabina y mensajes.
     local espera = 0
+    local emisores: { [Player]: EstadoDelta.Emisor } = {}
     RunService.Heartbeat:Connect(function(dt)
         local sesion = ServicioConductor.sesion
         if not sesion then
@@ -427,10 +429,25 @@ function ServicioConductor.iniciar(red: Instance, servicioTrenes: any, guardado:
             return
         end
         espera = 1 / Config.v.FrecuenciaEstadoConductorHz
+        -- Fase 18: completo cada PeriodoEstadoCompletoSegundos y diferencias entre medio.
+        local ahora = os.clock()
         for jugador in sesion.cabinas do
             local st = sesion:estado(jugador)
             if st then
-                canal:FireClient(jugador, st)
+                local em = emisores[jugador]
+                if not em then
+                    em = EstadoDelta.emisor()
+                    emisores[jugador] = em
+                end
+                canal:FireClient(
+                    jugador,
+                    EstadoDelta.mensaje(em, st, ahora, Config.v.PeriodoEstadoCompletoSegundos)
+                )
+            end
+        end
+        for jugador in emisores do
+            if not sesion.cabinas[jugador] then
+                emisores[jugador] = nil
             end
         end
     end)

@@ -1944,6 +1944,16 @@ local definiciones: { Definicion } = {
         estado = "propuesto",
     },
     {
+        nombre = "PeriodoEstadoCompletoSegundos",
+        grupo = "Red",
+        valor = 1,
+        unidad = "s",
+        rango = { min = 0.2, max = 5 },
+        proposito = "Cada cuánto va completo el estado de cabina; entre medio solo las diferencias (EstadoDelta)",
+        nota = "Fase 18 §3.6: de ~6.9 a ~1.5 KB/s por conductor (medido en tools/rendimiento/carga)",
+        estado = "propuesto",
+    },
+    {
         nombre = "ReintentosGuardado",
         grupo = "Guardado",
         valor = 3,

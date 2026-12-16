@@ -26,6 +26,7 @@ local UserInputService = game:GetService("UserInputService")
 local Compartido = ReplicatedStorage:WaitForChild("Compartido")
 local Config = require(Compartido:WaitForChild("Config"))
 local DatosRed = require(Compartido:WaitForChild("DatosRed"))
+local EstadoDelta = require(Compartido:WaitForChild("EstadoDelta"))
 local ModeloCabina = require(Compartido:WaitForChild("ModeloCabina"))
 local Red = require(Compartido:WaitForChild("Red"))
 local SACEM = require(Compartido:WaitForChild("SACEM"))
@@ -604,8 +605,14 @@ end)
 
 -- ===== Estado del servidor =====
 local ultimoPitido = false
-canalEstado.OnClientEvent:Connect(function(e: any)
-    if type(e) ~= "table" then
+local receptor = EstadoDelta.receptor()
+canalEstado.OnClientEvent:Connect(function(m: any)
+    if type(m) ~= "table" then
+        return
+    end
+    -- Fase 18: completo o diferencia contra el último completo (EstadoDelta).
+    local e = EstadoDelta.recibir(receptor, m)
+    if not e then
         return
     end
     st = e

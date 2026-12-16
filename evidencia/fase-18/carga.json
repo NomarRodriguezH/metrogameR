@@ -1,0 +1,135 @@
+{
+  "corridas": [
+    {
+      "bytes": {
+        "avisos": 3220,
+        "conductor": 814395,
+        "npc": 143992,
+        "reloj": 104704,
+        "trenes": 2448000
+      },
+      "conductoresConTurno": 2,
+      "duracionRealSegundos": 10.835182006000196,
+      "jugadores": 30,
+      "lluvia": true,
+      "maxNPC": 217,
+      "maxTrenes": 7,
+      "nombre": "30 jugadores · lluvia · hora pico",
+      "pasos": 18000,
+      "resumen": {
+        "bytesConductorPorSegundo": 2507.5656790123458,
+        "bytesPasajeroPorSegundo": 1498.1644444444444,
+        "canales": {
+          "cabina": 1009.4012345679013,
+          "npc": 79.99555555555555,
+          "reloj": 58.16888888888889,
+          "trenes": 1360
+        },
+        "pasoMaxMs": 4.9856380001074285,
+        "pasoP99Ms": 1.341225000032864,
+        "pasoPromedioMs": 0.4594237391092217,
+        "presupuestoPasoMs": 100
+      },
+      "segundos": 1800
+    },
+    {
+      "bytes": {
+        "avisos": 2975,
+        "conductor": 804879,
+        "npc": 156616,
+        "reloj": 104704,
+        "trenes": 2448000
+      },
+      "conductoresConTurno": 2,
+      "duracionRealSegundos": 12.527472497999952,
+      "jugadores": 30,
+      "lluvia": false,
+      "maxNPC": 300,
+      "maxTrenes": 7,
+      "nombre": "30 jugadores · sin lluvia · hora valle",
+      "pasos": 18000,
+      "resumen": {
+        "bytesConductorPorSegundo": 2508.7231193926846,
+        "bytesPasajeroPorSegundo": 1505.1777777777777,
+        "canales": {
+          "cabina": 1003.5453416149069,
+          "npc": 87.00888888888889,
+          "reloj": 58.16888888888889,
+          "trenes": 1360
+        },
+        "pasoMaxMs": 10.49036700032957,
+        "pasoP99Ms": 1.8449929998496373,
+        "pasoPromedioMs": 0.5743584846125285,
+        "presupuestoPasoMs": 100
+      },
+      "segundos": 1800
+    },
+    {
+      "bytes": {
+        "avisos": 0,
+        "conductor": 0,
+        "npc": 165912,
+        "reloj": 104704,
+        "trenes": 2448000
+      },
+      "conductoresConTurno": 0,
+      "duracionRealSegundos": 10.67235444400012,
+      "jugadores": 1,
+      "lluvia": false,
+      "maxNPC": 300,
+      "maxTrenes": 7,
+      "nombre": "1 jugador (referencia)",
+      "pasos": 18000,
+      "resumen": {
+        "bytesConductorPorSegundo": 1510.3422222222223,
+        "bytesPasajeroPorSegundo": 1510.3422222222223,
+        "canales": {
+          "cabina": 0,
+          "npc": 92.17333333333333,
+          "reloj": 58.16888888888889,
+          "trenes": 1360
+        },
+        "pasoMaxMs": 3.6129000000073574,
+        "pasoP99Ms": 1.4407939997909125,
+        "pasoPromedioMs": 0.4671424101685362,
+        "presupuestoPasoMs": 100
+      },
+      "segundos": 1800
+    },
+    {
+      "bytes": {
+        "avisos": 3180,
+        "conductor": 5566460,
+        "npc": 143976,
+        "reloj": 104704,
+        "trenes": 2448000
+      },
+      "conductoresConTurno": 2,
+      "duracionRealSegundos": 10.989359826000054,
+      "jugadores": 30,
+      "lluvia": true,
+      "maxNPC": 217,
+      "maxTrenes": 7,
+      "nombre": "30 jugadores · lluvia · pico · cabina sin diferencias (antes)",
+      "pasos": 18000,
+      "resumen": {
+        "bytesConductorPorSegundo": 8382.753825024036,
+        "bytesPasajeroPorSegundo": 1498.1555555555556,
+        "canales": {
+          "cabina": 6884.59826946848,
+          "npc": 79.98666666666666,
+          "reloj": 58.16888888888889,
+          "trenes": 1360
+        },
+        "pasoMaxMs": 3.8684799997099617,
+        "pasoP99Ms": 1.4953750001041044,
+        "pasoPromedioMs": 0.4983855429439043,
+        "presupuestoPasoMs": 100
+      },
+      "segundos": 1800
+    }
+  ],
+  "fecha": "2026-12-16",
+  "nivel": "N1 (Lune, CPU de Luau; el servidor real se mide en N5/N6)",
+  "segundos": 1800
+}
