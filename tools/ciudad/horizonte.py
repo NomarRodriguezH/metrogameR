@@ -41,7 +41,7 @@ CIUDAD = (-99.35, 19.20, -98.90, 19.65)  # lon/lat: CAJA_METRO del importador
 MOSAICO = 2000.0  # m
 ALTURA_MIN = 35.0  # Config.AlturaMinimaHorizonteMetros
 COTA_VALLE = 2236.0  # m: fondo del valle (percentil bajo del DEM en la ciudad)
-UMBRAL_CERRO = 60.0  # m sobre el valle: por debajo, el suelo se queda plano (ruido de edificios del DSM)
+UMBRAL_CERRO = 25.0  # m sobre el valle: por debajo, el suelo se queda plano (ondulaciones y restos del DSM)
 
 
 class DEM:
@@ -54,22 +54,6 @@ class DEM:
         self.datos = list(img.getdata())
         self.lon0, self.lat0, self.lon1, self.lat1 = meta["caja"]
         self.minimo, self.escala = meta["altura_minima_m"], meta["escala_m"]
-        # El DEM de Copernicus es de superficie (incluye torres y arboledas): un mínimo 3 × 3
-        # (apertura morfológica simple) quita esos picos y deja el terreno; los cerros (de 1 km o
-        # más) apenas pierden 150 m de orilla.
-        w, hgt, d = self.ancho, self.alto, self.datos
-        filtrado = [0] * (w * hgt)
-        for y in range(hgt):
-            for x in range(w):
-                m = d[y * w + x]
-                for yy in (y - 1, y, y + 1):
-                    if 0 <= yy < hgt:
-                        fila = yy * w
-                        for xx in (x - 1, x, x + 1):
-                            if 0 <= xx < w and d[fila + xx] < m:
-                                m = d[fila + xx]
-                filtrado[y * w + x] = m
-        self.datos = filtrado
 
     def altura(self, lon: float, lat: float) -> float:
         fx = (lon - self.lon0) / (self.lon1 - self.lon0) * self.ancho - 0.5
@@ -103,10 +87,13 @@ def _inverso(plano: Plano, x: float, y: float):
     return plano.lon0 + x / plano.kx, plano.lat0 + y / plano.ky
 
 
-def terreno(acu: G.Acumulador, clave: str, plano: Plano, dem: DEM, x0, y0, lado, n, material_fn):
-    """Malla de terreno n × n celdas del cuadrado (x0, y0, lado) del plano; material por celda."""
+def terreno(acu: G.Acumulador, clave: str, plano: Plano, dem: DEM, x0, y0, lado, n, material_fn, uv_fn=None):
+    """Malla de terreno n × n celdas del cuadrado (x0, y0, lado) del plano; material por celda.
+
+    uv_fn(x, y) da la UV en la textura global de la alfombra; sin ella, UV local del mosaico."""
     pts = [[None] * (n + 1) for _ in range(n + 1)]
     hs = [[0.0] * (n + 1) for _ in range(n + 1)]
+    uvs = [[(0.0, 0.0)] * (n + 1) for _ in range(n + 1)]
     for i in range(n + 1):
         for j in range(n + 1):
             x, y = x0 + lado * i / n, y0 + lado * j / n
@@ -114,14 +101,15 @@ def terreno(acu: G.Acumulador, clave: str, plano: Plano, dem: DEM, x0, y0, lado,
             h = dem.relativa(lon, lat)
             hs[i][j] = h
             pts[i][j] = (x / F / MPS, h / F / MPS, -y / F / MPS)
+            uvs[i][j] = uv_fn(x, y) if uv_fn else (i / n, j / n)
     for i in range(n):
         for j in range(n):
             hmax = max(hs[i][j], hs[i + 1][j], hs[i][j + 1], hs[i + 1][j + 1])
             m = acu.malla(clave, material_fn(hmax), 2)
-            a = m.vertice(pts[i][j], (i / n, j / n))
-            b = m.vertice(pts[i + 1][j], ((i + 1) / n, j / n))
-            c = m.vertice(pts[i + 1][j + 1], ((i + 1) / n, (j + 1) / n))
-            d = m.vertice(pts[i][j + 1], (i / n, (j + 1) / n))
+            a = m.vertice(pts[i][j], uvs[i][j])
+            b = m.vertice(pts[i + 1][j], uvs[i + 1][j])
+            c = m.vertice(pts[i + 1][j + 1], uvs[i + 1][j + 1])
+            d = m.vertice(pts[i][j + 1], uvs[i][j + 1])
             # Y arriba y Z = −y: el orden (a, c, b) deja la normal hacia arriba.
             m.tri(a, c, b)
             m.tri(a, d, c)
@@ -215,7 +203,8 @@ def construir():
             hmax = max(dem.relativa(*_inverso(plano, x + MOSAICO * a / 4, y + MOSAICO * b / 4)) for a in range(5) for b in range(5))
             # Sin relieve el valle es plano (2 triángulos); con cerro, malla de 250 m (167 m si es alto).
             n = 1 if hmax <= 0 else (12 if hmax > 400 else 8)
-            terreno(acu, clave, plano, dem, x, y, MOSAICO, n, lambda h: "alfombra_ladera" if h > 120 else "alfombra_ciudad")
+            terreno(acu, clave, plano, dem, x, y, MOSAICO, n, lambda h: "alfombra_ladera" if h > 120 else "alfombra_ciudad",
+                    lambda px, py: ((px - x0c) / (nx * MOSAICO), (py - y0c) / (ny * MOSAICO)))
             stats["mosaicos"] += 1
     # Banda 3: sierras y volcanes fuera de la ciudad, mosaicos de 10 km con malla de ~600 m.
     lx0, ly0 = plano.xy(dem.lon0, dem.lat0)
@@ -273,6 +262,94 @@ def _altos_osm():
     return sorted(h.r, key=lambda e: e["id"])
 
 
+LADO_ALFOMBRA = 1024  # px: límite seguro de textura en Roblox; ~48 m por píxel sobre la ciudad
+SOBREMUESTREO = 4
+
+
+def textura_alfombra(salida: Path, plano: Plano | None = None):
+    """Textura global de la alfombra urbana (§6.2.3), generada desde OSM.
+
+    Las huellas de edificios de OSM son completas solo en algunas alcaldías; la red de calles sí
+    lo es. Por eso la trama urbana sale de las calles: se dibujan a 4096 px (~12 m), se reducen a
+    1024 px (~48 m) con promedio de caja (fracción de calle por píxel) y un difuminado de ~150 m da
+    la mancha urbana. Dentro de ella, color de azotea con las calles más oscuras (patrón de
+    manzanas) y las huellas que haya suman techo; fuera, terreno abierto. Parques en verde y agua
+    en azul grisáceo. Fuera del extracto de OSM (su caja es menor que la de los mosaicos) va el
+    color urbano medio: la zona metropolitana es ciudad casi continua. Fila 0 = norte."""
+    import numpy as np
+    import osmium
+    from PIL import Image, ImageDraw, ImageFilter
+
+    import fuentes as Fu
+
+    plano = plano or Plano()
+    x0c, y0c = plano.xy(CIUDAD[0], CIUDAD[1])
+    x1c, y1c = plano.xy(CIUDAD[2], CIUDAD[3])
+    W = math.ceil((x1c - x0c) / MOSAICO) * MOSAICO
+    Hh = math.ceil((y1c - y0c) / MOSAICO) * MOSAICO
+    n = LADO_ALFOMBRA * SOBREMUESTREO
+    capas = {k: Image.new("L", (n, n), 0) for k in ("techo", "verde", "agua", "calle", "extracto")}
+    lapiz = {k: ImageDraw.Draw(v) for k, v in capas.items()}
+
+    def px(lon, lat):
+        x, y = plano.xy(lon, lat)
+        return ((x - x0c) / W * n, (1 - (y - y0c) / Hh) * n)
+
+    verdes = {("leisure", "park"), ("landuse", "grass"), ("landuse", "forest"), ("natural", "wood"), ("landuse", "recreation_ground"),
+              ("leisure", "golf_course"), ("landuse", "cemetery"), ("natural", "scrub"), ("landuse", "meadow"), ("leisure", "pitch")}
+    calles = {"motorway", "trunk", "primary", "secondary", "tertiary", "unclassified", "residential", "living_street",
+              "motorway_link", "trunk_link", "primary_link", "secondary_link", "tertiary_link"}
+
+    class Hd(osmium.SimpleHandler):
+        def way(self, w):
+            if w.tags.get("highway") in calles:
+                pts = [px(q.lon, q.lat) for q in w.nodes if q.location.valid()]
+                if len(pts) >= 2:
+                    lapiz["calle"].line(pts, fill=255, width=1)
+
+        def area(self, a):
+            t = a.tags
+            if "building" in t:
+                capa = "techo"
+            elif t.get("natural") == "water" or t.get("landuse") == "reservoir":
+                capa = "agua"
+            elif any((k, t.get(k)) in verdes for k in ("leisure", "landuse", "natural")):
+                capa = "verde"
+            else:
+                return
+            for ext in a.outer_rings():
+                pts = [px(q.lon, q.lat) for q in ext]
+                if len(pts) >= 3:
+                    lapiz[capa].polygon(pts, fill=255)
+
+    Hd().apply_file(str(Fu.PBF), locations=True)
+    with osmium.io.Reader(str(Fu.PBF), osmium.osm.osm_entity_bits.NOTHING) as r:
+        caja = r.header().box()
+    a0, a1 = px(caja.bottom_left.lon, caja.bottom_left.lat), px(caja.top_right.lon, caja.top_right.lat)
+    lapiz["extracto"].rectangle([a0[0], a1[1], a1[0], a0[1]], fill=255)
+
+    def red(k):
+        return np.asarray(capas[k].resize((LADO_ALFOMBRA, LADO_ALFOMBRA), Image.Resampling.BOX), dtype=np.float32) / 255
+
+    calle_f = red("calle")
+    mancha = np.asarray(Image.fromarray((np.clip(calle_f * 4, 0, 1) * 255).astype(np.uint8)).filter(ImageFilter.BoxBlur(3)),
+                        dtype=np.float32) / 255
+    urbano = np.clip(mancha * 3.0, 0, 1)[..., None]
+    techo = np.clip(red("techo")[..., None] * 1.4, 0, 1)
+    verde_f, agua_f, dentro = red("verde")[..., None], red("agua")[..., None], red("extracto")[..., None]
+    C_CALLE, C_AZOTEA = np.array((118, 114, 108.0)), np.array((186, 172, 150.0))
+    C_ABIERTO, C_VERDE, C_AGUA = np.array((160, 150, 122.0)), np.array((112, 134, 88.0)), np.array((104, 128, 140.0))
+    trama = C_AZOTEA + (C_CALLE - C_AZOTEA) * np.clip(calle_f[..., None] * 3.0, 0, 1)
+    trama = trama + (C_AZOTEA - trama) * techo * 0.5
+    color = C_ABIERTO + (trama - C_ABIERTO) * urbano
+    color = color + (C_VERDE - color) * verde_f * (1 - techo)
+    color = color + (C_AGUA - color) * agua_f
+    medio = C_AZOTEA + (C_CALLE - C_AZOTEA) * 0.45
+    color = medio + (color - medio) * dentro
+    salida.mkdir(parents=True, exist_ok=True)
+    Image.fromarray(np.clip(np.round(color), 0, 255).astype(np.uint8)).save(salida / "alfombra.png", optimize=True)
+
+
 def atlas(salida: Path):
     """Atlas de ventanas: fachada de día y ventanas emisivas de noche (256 × 256, 4 × 4 niveles)."""
     from PIL import Image
@@ -302,12 +379,15 @@ def main():
 
     ap = argparse.ArgumentParser()
     ap.add_argument("--salida", default=str(C.RAIZ / "build" / "ciudad"))
+    ap.add_argument("--alfombra", action="store_true", help="rehacer la textura de la alfombra (lee todo el PBF)")
     a = ap.parse_args()
     Gen.COLORES.update(COLORES_HORIZONTE)
     acu, stats = construir()
     man = Gen.exportar(acu, "horizonte", Path(a.salida), {"estadisticas": stats, "mosaico_m": MOSAICO, "cota_valle_m": COTA_VALLE,
                                                           "compresion": "uniforme con F en distancia y altura (bandas 2 y 3)"})
     atlas(C.RAIZ / "assets" / "ciudad" / "atlas")
+    if a.alfombra or not (C.RAIZ / "assets" / "ciudad" / "atlas" / "alfombra.png").exists():
+        textura_alfombra(C.RAIZ / "assets" / "ciudad" / "atlas")
     tri = sum(b["triangulos"] for b in man["bloques"])
     por = sorted(((b["bloque"], b["triangulos"]) for b in man["bloques"]), key=lambda x: -x[1])
     print(f"[horizonte] {len(man['bloques'])} mosaicos, {tri:,} triángulos; más pesado {por[0]} · {stats}")

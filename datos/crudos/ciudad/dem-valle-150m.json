@@ -11,8 +11,8 @@
   "paso_m": 150.0,
   "ancho": 875,
   "alto": 590,
-  "altura_minima_m": 1808.0,
+  "altura_minima_m": 1838.0,
   "escala_m": 0.1,
-  "altura_maxima_m": 5408.13671875,
-  "nota": "fila 0 = norte; altura = minimo + valor × escala (superficie, incluye edificios y árboles)"
+  "altura_maxima_m": 5388.6650390625,
+  "nota": "fila 0 = norte; altura = minimo + valor × escala; terreno: apertura morfológica de 90 m sobre el DSM de 30 m (quita edificios y árboles sueltos) y máximo por celda de 150 m"
 }

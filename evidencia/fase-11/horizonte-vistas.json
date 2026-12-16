@@ -1,0 +1,50 @@
+{
+ "estadisticas": {
+  "edificios": 488,
+  "iconos": 12,
+  "mosaicos": 624,
+  "relieve_lejano": 110
+ },
+ "vistas": [
+  {
+   "vista": "relieve-canal-marques",
+   "estacion": "LA-03",
+   "objetivo": "marques",
+   "distancia_m": 3824,
+   "altura_objetivo_sobre_valle_m": 99,
+   "angulo_cima_grados": 1.43
+  },
+  {
+   "vista": "relieve-canal-estrella",
+   "estacion": "LA-03",
+   "objetivo": "estrella",
+   "distancia_m": 6920,
+   "altura_objetivo_sobre_valle_m": 185,
+   "angulo_cima_grados": 1.5
+  },
+  {
+   "vista": "relieve-martin-tepeyac",
+   "estacion": "L4-10",
+   "objetivo": "tepeyac",
+   "distancia_m": 1561,
+   "altura_objetivo_sobre_valle_m": 200,
+   "angulo_cima_grados": 7.2
+  },
+  {
+   "vista": "relieve-universidad-ajusco",
+   "estacion": "L3-21",
+   "objetivo": "ajusco",
+   "distancia_m": 15672,
+   "altura_objetivo_sobre_valle_m": 1674,
+   "angulo_cima_grados": 6.09
+  },
+  {
+   "vista": "horizonte-jamaica-reforma",
+   "estacion": "L4-02",
+   "objetivo": "reforma",
+   "distancia_m": 5717,
+   "altura_objetivo_sobre_valle_m": 0,
+   "angulo_cima_grados": -0.12
+  }
+ ]
+}
