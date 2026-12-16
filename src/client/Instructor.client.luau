@@ -29,6 +29,7 @@ local gui = Componentes.pantalla("Instructor", Tema.orden.dialogo)
 gui.Enabled = false
 local panel = PanelInstructor.construir(gui)
 gui.Parent = jugador:WaitForChild("PlayerGui")
+Componentes.escalaAutomatica(gui)
 local ESTACIONES = PanelInstructor.estaciones()
 
 local aprendiz: number? = nil

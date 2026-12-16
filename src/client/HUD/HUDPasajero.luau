@@ -6,8 +6,12 @@
 
 local ReplicatedStorage = game:GetService("ReplicatedStorage")
 
-local Compartido = ReplicatedStorage:WaitForChild("Compartido")
-local Textos = require(Compartido:WaitForChild("Textos"))
+-- FindFirstChild primero: así el módulo también carga en las pruebas con Lune. Los scripts que
+-- lo requieren ya esperaron a Compartido; sus módulos llegan con él.
+local Compartido = (
+    ReplicatedStorage:FindFirstChild("Compartido") or ReplicatedStorage:WaitForChild("Compartido")
+) :: typeof(ReplicatedStorage.Compartido)
+local Textos = require(Compartido.Textos)
 
 local Componentes = require(script.Parent.Componentes)
 local Tema = require(script.Parent.Tema)
@@ -98,25 +102,22 @@ function HUDPasajero.construir(padre: Instance): Refs
     -- Tarjeta de misión: arriba a la derecha, angosta para no tapar el centro.
     local t = Componentes.tarjeta(padre, "HUDMision", {
         ancho = Tema.ancho.hud,
-        fraccion = 0.4,
+        fraccion = 0.36,
         posicion = UDim2.new(1, -Tema.margen, 0, Tema.margen),
         ancla = Vector2.new(1, 0),
         acento = acento,
     })
-    local mision = Componentes.etiqueta(t, "", "subtitulo")
+    local mision = Componentes.etiqueta(t, "", "cuerpo")
+    mision.FontFace = Tema.fuenteNegrita
     local ruta = Componentes.etiqueta(t, "", "secundario")
-    local limite = Componentes.etiqueta(t, "")
-    local recompensa = Componentes.etiqueta(t, "", "pequeno")
-    local siguiente = Componentes.etiqueta(t, "")
-    siguiente.FontFace = Tema.fuenteNegrita
-    local restantes = Componentes.etiqueta(t, "", "pequeno")
+    local limite = Componentes.etiqueta(t, "", "pequeno")
+    local recompensa = Componentes.etiqueta(t, "", "secundario")
     local objeto = Componentes.etiqueta(t, "", "pequeno")
-    local pesos = Componentes.etiqueta(t, "", "secundario")
 
-    -- Botonera: arriba a la izquierda, debajo de los botones de Roblox.
+    -- Botonera arriba a la izquierda (debajo de los botones de Roblox) con los pesos.
     local botonera = Componentes.tarjeta(padre, "Botonera", {
         ancho = 3 * 96 + 2 * Tema.espacio,
-        fraccion = 0.5,
+        fraccion = 0.46,
         posicion = UDim2.fromOffset(Tema.margen, Tema.margen),
         ancla = Vector2.zero,
         transparente = true,
@@ -126,25 +127,34 @@ function HUDPasajero.construir(padre: Instance): Refs
     local menu = Componentes.boton(f, Textos.hud.menu, { variante = "secundario", ancho = ancho })
     local mapa = Componentes.boton(f, Textos.pasajeroUI.mapa, { variante = "secundario", ancho = ancho })
     local vista = Componentes.boton(f, Textos.hud.vista, { variante = "secundario", ancho = ancho })
+    local pesos = Componentes.aviso(botonera, "", "info")
+    pesos.Name = "Pesos"
+    pesos.Size = UDim2.new(0, 120, 0, 0)
+    pesos.TextSize = Tema.texto.pequeno
 
-    -- Modo vista: una banda abajo al centro con lo esencial.
+    -- Banda abajo al centro: siguiente estación siempre a la vista (y la hora límite en modo vista).
+    -- Queda entre el control de movimiento (abajo a la izquierda) y el de salto (abajo a la derecha).
     local compacto = Componentes.tarjeta(padre, "HUDCompacto", {
-        ancho = 520,
-        fraccion = 0.6,
+        ancho = 460,
+        fraccion = 0.4,
         posicion = UDim2.new(0.5, 0, 1, -Tema.margen),
         ancla = Vector2.new(0.5, 1),
         centrada = true,
     })
     compacto.Visible = false
     local compactoSiguiente = Componentes.etiqueta(compacto, "", "cuerpo", true)
+    compactoSiguiente.FontFace = Tema.fuenteNegrita
     local compactoLimite = Componentes.etiqueta(compacto, "", "pequeno", true)
+    -- Las estaciones restantes van en la banda (fuera del modo vista).
+    local siguiente = compactoSiguiente
+    local restantes = Componentes.etiqueta(compacto, "", "pequeno", true)
 
-    -- Avisos: arriba al centro, entre la botonera y la tarjeta.
+    -- Avisos: a la izquierda, debajo de la botonera (lejos de la tarjeta y de la banda).
     local avisos = Componentes.tarjeta(padre, "Avisos", {
-        ancho = 520,
-        fraccion = 0.5,
-        posicion = UDim2.new(0.5, 0, 0, Tema.margen),
-        ancla = Vector2.new(0.5, 0),
+        ancho = 420,
+        fraccion = 0.3,
+        posicion = UDim2.fromOffset(Tema.margen, Tema.margen + Tema.toque + 2 * Tema.espacio + 34),
+        ancla = Vector2.zero,
         transparente = true,
     })
 
@@ -169,24 +179,37 @@ function HUDPasajero.construir(padre: Instance): Refs
     }
 end
 
-local CAMPOS = { "mision", "ruta", "limite", "recompensa", "siguiente", "restantes", "objeto", "pesos" }
+local CAMPOS = { "mision", "ruta", "limite", "recompensa", "objeto", "pesos", "restantes" }
+
+-- Ajuste al tamaño de la pantalla (pt): en pantallas bajas la tarjeta deja la ruta y la
+-- recompensa (siguen en el menú de misiones) para no tapar el control de salto.
+function HUDPasajero.ajustar(r: Refs, _ancho: number, alto: number)
+    r.tarjeta:SetAttribute("Compacta", alto < 520)
+end
 
 function HUDPasajero.aplicar(r: Refs, l: Lineas, modoVista: boolean)
+    local compacta = r.tarjeta:GetAttribute("Compacta") == true
     for _, c in CAMPOS do
         local etiqueta = (r :: any)[c] :: TextLabel
         etiqueta.Text = (l :: any)[c]
         etiqueta.Visible = etiqueta.Text ~= ""
     end
+    if compacta then
+        r.ruta.Visible = false
+        r.recompensa.Visible = false
+    end
     r.limite.TextColor3 = if l.urgente then Tema.color.alerta else Tema.color.texto
-    r.tarjeta.Visible = not modoVista
+    r.tarjeta.Visible = not modoVista and l.mision ~= ""
     r.menu.Visible = not modoVista
     r.mapa.Visible = not modoVista
+    r.pesos.Visible = not modoVista
     r.vista.Text = if modoVista then Textos.hud.salirVista else Textos.hud.vista
-    r.compactoSiguiente.Text = l.siguiente
+    r.siguiente.Text = l.siguiente
+    r.siguiente.Visible = l.siguiente ~= ""
     r.compactoLimite.Text = l.limite
-    r.compactoSiguiente.Visible = l.siguiente ~= ""
-    r.compactoLimite.Visible = l.limite ~= ""
-    r.compacto.Visible = modoVista and (l.siguiente ~= "" or l.limite ~= "")
+    r.compactoLimite.Visible = modoVista and l.limite ~= ""
+    r.restantes.Visible = not modoVista and l.restantes ~= ""
+    r.compacto.Visible = l.siguiente ~= "" or (modoVista and l.limite ~= "")
 end
 
 -- Agrega un aviso; quita los más viejos por encima del máximo. Devuelve la etiqueta.

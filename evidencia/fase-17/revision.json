@@ -1,0 +1,422 @@
+[
+ {
+  "pantalla": "inicio",
+  "dispositivo": "telefono-chico",
+  "problemas": []
+ },
+ {
+  "pantalla": "como-jugar",
+  "dispositivo": "telefono-chico",
+  "problemas": []
+ },
+ {
+  "pantalla": "como-jugar-mando",
+  "dispositivo": "telefono-chico",
+  "problemas": []
+ },
+ {
+  "pantalla": "creditos",
+  "dispositivo": "telefono-chico",
+  "problemas": []
+ },
+ {
+  "pantalla": "pasajero-hud",
+  "dispositivo": "telefono-chico",
+  "problemas": []
+ },
+ {
+  "pantalla": "pasajero-vista",
+  "dispositivo": "telefono-chico",
+  "problemas": []
+ },
+ {
+  "pantalla": "pasajero-menu",
+  "dispositivo": "telefono-chico",
+  "problemas": []
+ },
+ {
+  "pantalla": "pasajero-resumen",
+  "dispositivo": "telefono-chico",
+  "problemas": []
+ },
+ {
+  "pantalla": "pasajero-confirmar",
+  "dispositivo": "telefono-chico",
+  "problemas": []
+ },
+ {
+  "pantalla": "conductor-turno",
+  "dispositivo": "telefono-chico",
+  "problemas": []
+ },
+ {
+  "pantalla": "conductor-escenarios",
+  "dispositivo": "telefono-chico",
+  "problemas": []
+ },
+ {
+  "pantalla": "conductor-cabina",
+  "dispositivo": "telefono-chico",
+  "problemas": []
+ },
+ {
+  "pantalla": "conductor-fu",
+  "dispositivo": "telefono-chico",
+  "problemas": []
+ },
+ {
+  "pantalla": "conductor-vista-exterior",
+  "dispositivo": "telefono-chico",
+  "problemas": []
+ },
+ {
+  "pantalla": "conductor-pa135",
+  "dispositivo": "telefono-chico",
+  "problemas": []
+ },
+ {
+  "pantalla": "conductor-cbtc",
+  "dispositivo": "telefono-chico",
+  "problemas": []
+ },
+ {
+  "pantalla": "conductor-resultado",
+  "dispositivo": "telefono-chico",
+  "problemas": []
+ },
+ {
+  "pantalla": "capacitacion-informe",
+  "dispositivo": "telefono-chico",
+  "problemas": []
+ },
+ {
+  "pantalla": "capacitacion-repeticion",
+  "dispositivo": "telefono-chico",
+  "problemas": []
+ },
+ {
+  "pantalla": "instructor",
+  "dispositivo": "telefono-chico",
+  "problemas": []
+ },
+ {
+  "pantalla": "menu-pruebas",
+  "dispositivo": "telefono-chico",
+  "problemas": []
+ },
+ {
+  "pantalla": "inicio",
+  "dispositivo": "telefono-grande",
+  "problemas": []
+ },
+ {
+  "pantalla": "como-jugar",
+  "dispositivo": "telefono-grande",
+  "problemas": []
+ },
+ {
+  "pantalla": "como-jugar-mando",
+  "dispositivo": "telefono-grande",
+  "problemas": []
+ },
+ {
+  "pantalla": "creditos",
+  "dispositivo": "telefono-grande",
+  "problemas": []
+ },
+ {
+  "pantalla": "pasajero-hud",
+  "dispositivo": "telefono-grande",
+  "problemas": []
+ },
+ {
+  "pantalla": "pasajero-vista",
+  "dispositivo": "telefono-grande",
+  "problemas": []
+ },
+ {
+  "pantalla": "pasajero-menu",
+  "dispositivo": "telefono-grande",
+  "problemas": []
+ },
+ {
+  "pantalla": "pasajero-resumen",
+  "dispositivo": "telefono-grande",
+  "problemas": []
+ },
+ {
+  "pantalla": "pasajero-confirmar",
+  "dispositivo": "telefono-grande",
+  "problemas": []
+ },
+ {
+  "pantalla": "conductor-turno",
+  "dispositivo": "telefono-grande",
+  "problemas": []
+ },
+ {
+  "pantalla": "conductor-escenarios",
+  "dispositivo": "telefono-grande",
+  "problemas": []
+ },
+ {
+  "pantalla": "conductor-cabina",
+  "dispositivo": "telefono-grande",
+  "problemas": []
+ },
+ {
+  "pantalla": "conductor-fu",
+  "dispositivo": "telefono-grande",
+  "problemas": []
+ },
+ {
+  "pantalla": "conductor-vista-exterior",
+  "dispositivo": "telefono-grande",
+  "problemas": []
+ },
+ {
+  "pantalla": "conductor-pa135",
+  "dispositivo": "telefono-grande",
+  "problemas": []
+ },
+ {
+  "pantalla": "conductor-cbtc",
+  "dispositivo": "telefono-grande",
+  "problemas": []
+ },
+ {
+  "pantalla": "conductor-resultado",
+  "dispositivo": "telefono-grande",
+  "problemas": []
+ },
+ {
+  "pantalla": "capacitacion-informe",
+  "dispositivo": "telefono-grande",
+  "problemas": []
+ },
+ {
+  "pantalla": "capacitacion-repeticion",
+  "dispositivo": "telefono-grande",
+  "problemas": []
+ },
+ {
+  "pantalla": "instructor",
+  "dispositivo": "telefono-grande",
+  "problemas": []
+ },
+ {
+  "pantalla": "menu-pruebas",
+  "dispositivo": "telefono-grande",
+  "problemas": []
+ },
+ {
+  "pantalla": "inicio",
+  "dispositivo": "tableta",
+  "problemas": []
+ },
+ {
+  "pantalla": "como-jugar",
+  "dispositivo": "tableta",
+  "problemas": []
+ },
+ {
+  "pantalla": "como-jugar-mando",
+  "dispositivo": "tableta",
+  "problemas": []
+ },
+ {
+  "pantalla": "creditos",
+  "dispositivo": "tableta",
+  "problemas": []
+ },
+ {
+  "pantalla": "pasajero-hud",
+  "dispositivo": "tableta",
+  "problemas": []
+ },
+ {
+  "pantalla": "pasajero-vista",
+  "dispositivo": "tableta",
+  "problemas": []
+ },
+ {
+  "pantalla": "pasajero-menu",
+  "dispositivo": "tableta",
+  "problemas": []
+ },
+ {
+  "pantalla": "pasajero-resumen",
+  "dispositivo": "tableta",
+  "problemas": []
+ },
+ {
+  "pantalla": "pasajero-confirmar",
+  "dispositivo": "tableta",
+  "problemas": []
+ },
+ {
+  "pantalla": "conductor-turno",
+  "dispositivo": "tableta",
+  "problemas": []
+ },
+ {
+  "pantalla": "conductor-escenarios",
+  "dispositivo": "tableta",
+  "problemas": []
+ },
+ {
+  "pantalla": "conductor-cabina",
+  "dispositivo": "tableta",
+  "problemas": []
+ },
+ {
+  "pantalla": "conductor-fu",
+  "dispositivo": "tableta",
+  "problemas": []
+ },
+ {
+  "pantalla": "conductor-vista-exterior",
+  "dispositivo": "tableta",
+  "problemas": []
+ },
+ {
+  "pantalla": "conductor-pa135",
+  "dispositivo": "tableta",
+  "problemas": []
+ },
+ {
+  "pantalla": "conductor-cbtc",
+  "dispositivo": "tableta",
+  "problemas": []
+ },
+ {
+  "pantalla": "conductor-resultado",
+  "dispositivo": "tableta",
+  "problemas": []
+ },
+ {
+  "pantalla": "capacitacion-informe",
+  "dispositivo": "tableta",
+  "problemas": []
+ },
+ {
+  "pantalla": "capacitacion-repeticion",
+  "dispositivo": "tableta",
+  "problemas": []
+ },
+ {
+  "pantalla": "instructor",
+  "dispositivo": "tableta",
+  "problemas": []
+ },
+ {
+  "pantalla": "menu-pruebas",
+  "dispositivo": "tableta",
+  "problemas": []
+ },
+ {
+  "pantalla": "inicio",
+  "dispositivo": "pc-1080p",
+  "problemas": []
+ },
+ {
+  "pantalla": "como-jugar",
+  "dispositivo": "pc-1080p",
+  "problemas": []
+ },
+ {
+  "pantalla": "como-jugar-mando",
+  "dispositivo": "pc-1080p",
+  "problemas": []
+ },
+ {
+  "pantalla": "creditos",
+  "dispositivo": "pc-1080p",
+  "problemas": []
+ },
+ {
+  "pantalla": "pasajero-hud",
+  "dispositivo": "pc-1080p",
+  "problemas": []
+ },
+ {
+  "pantalla": "pasajero-vista",
+  "dispositivo": "pc-1080p",
+  "problemas": []
+ },
+ {
+  "pantalla": "pasajero-menu",
+  "dispositivo": "pc-1080p",
+  "problemas": []
+ },
+ {
+  "pantalla": "pasajero-resumen",
+  "dispositivo": "pc-1080p",
+  "problemas": []
+ },
+ {
+  "pantalla": "pasajero-confirmar",
+  "dispositivo": "pc-1080p",
+  "problemas": []
+ },
+ {
+  "pantalla": "conductor-turno",
+  "dispositivo": "pc-1080p",
+  "problemas": []
+ },
+ {
+  "pantalla": "conductor-escenarios",
+  "dispositivo": "pc-1080p",
+  "problemas": []
+ },
+ {
+  "pantalla": "conductor-cabina",
+  "dispositivo": "pc-1080p",
+  "problemas": []
+ },
+ {
+  "pantalla": "conductor-fu",
+  "dispositivo": "pc-1080p",
+  "problemas": []
+ },
+ {
+  "pantalla": "conductor-vista-exterior",
+  "dispositivo": "pc-1080p",
+  "problemas": []
+ },
+ {
+  "pantalla": "conductor-pa135",
+  "dispositivo": "pc-1080p",
+  "problemas": []
+ },
+ {
+  "pantalla": "conductor-cbtc",
+  "dispositivo": "pc-1080p",
+  "problemas": []
+ },
+ {
+  "pantalla": "conductor-resultado",
+  "dispositivo": "pc-1080p",
+  "problemas": []
+ },
+ {
+  "pantalla": "capacitacion-informe",
+  "dispositivo": "pc-1080p",
+  "problemas": []
+ },
+ {
+  "pantalla": "capacitacion-repeticion",
+  "dispositivo": "pc-1080p",
+  "problemas": []
+ },
+ {
+  "pantalla": "instructor",
+  "dispositivo": "pc-1080p",
+  "problemas": []
+ },
+ {
+  "pantalla": "menu-pruebas",
+  "dispositivo": "pc-1080p",
+  "problemas": []
+ }
+]

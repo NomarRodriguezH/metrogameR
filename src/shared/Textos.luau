@@ -214,7 +214,6 @@ local Textos = {
         limite = "Límite {velocidad} km/h",
         rotuloPA135 = "Velocímetro PA 135 y señal lateral",
         rotuloCBTC = "Pantalla de conducción CBTC genérica (aproximación)",
-        rotuloSACEM = "VISUCAB (SACEM) en el pupitre",
         senalAmarillo = "Señal en amarillo: reduce",
         distanciaObjetivo = "Objetivo a {metros} m",
     },

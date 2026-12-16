@@ -6,11 +6,15 @@
 
 local ReplicatedStorage = game:GetService("ReplicatedStorage")
 
-local Compartido = ReplicatedStorage:WaitForChild("Compartido")
-local Config = require(Compartido:WaitForChild("Config"))
-local DatosRed = require(Compartido:WaitForChild("DatosRed"))
-local FichaTren = require(Compartido:WaitForChild("FichaTren"))
-local Textos = require(Compartido:WaitForChild("Textos"))
+-- FindFirstChild primero: así el módulo también carga en las pruebas con Lune. Los scripts que
+-- lo requieren ya esperaron a Compartido; sus módulos llegan con él.
+local Compartido = (
+    ReplicatedStorage:FindFirstChild("Compartido") or ReplicatedStorage:WaitForChild("Compartido")
+) :: typeof(ReplicatedStorage.Compartido)
+local Config = require(Compartido.Config)
+local DatosRed = require(Compartido.DatosRed)
+local FichaTren = require(Compartido.FichaTren)
+local Textos = require(Compartido.Textos)
 
 local Componentes = require(script.Parent.Componentes)
 local Tema = require(script.Parent.Tema)
@@ -188,6 +192,7 @@ export type Cabina = {
     marcha: Frame,
     velocidad: TextLabel,
     objetivo: TextLabel,
+    filaObjetivo: Frame,
     modo: TextLabel,
     posicion: TextLabel,
     siguiente: TextLabel,
@@ -197,7 +202,6 @@ export type Cabina = {
     lop: TextLabel,
     lado: TextLabel,
     filaEstado: Frame,
-    rotulo: TextLabel,
     provisional: TextLabel,
     alarma: Frame,
     alarmaTexto: TextLabel,
@@ -219,7 +223,12 @@ export type Cabina = {
 }
 
 local ANCHO_PALANCA = 84
-local ANCHO_BOTON = 96
+local ANCHO_BOTON = 140 -- «Freno de estacionamiento» en dos líneas de 15 pt
+
+-- Ancho de la botonera con 1 o 2 columnas (más la barra de desplazamiento).
+function HUDConductor.anchoBotonera(columnas: number): number
+    return columnas * ANCHO_BOTON + (columnas - 1) * Tema.espacio + 10
+end
 
 function HUDConductor.cabina(padre: Instance, sistema: Sistema?): Cabina
     local raiz = Instance.new("Frame")
@@ -275,41 +284,55 @@ function HUDConductor.cabina(padre: Instance, sistema: Sistema?): Cabina
 
     -- Tarjeta de marcha: arriba a la izquierda (se corre a la derecha de la palanca en celular).
     local marcha = Componentes.tarjeta(raiz, "Marcha", {
-        ancho = 250,
-        fraccion = 0.32,
+        ancho = 260,
+        fraccion = 0.34,
         posicion = UDim2.fromOffset(Tema.margen, Tema.margen),
         ancla = Vector2.zero,
         acento = Tema.acento("A"),
     })
-    local filaVel = Componentes.fila(marcha, 44)
+    local filaVel = Componentes.fila(marcha, 40, true)
     local velocidad = Componentes.etiqueta(filaVel, "", "titulo")
-    velocidad.Size = UDim2.new(0.62, 0, 1, 0)
+    velocidad.Size = UDim2.new(0.64, 0, 1, 0)
     velocidad.AutomaticSize = Enum.AutomaticSize.None
-    velocidad.TextSize = Tema.texto.contador
+    velocidad.TextSize = 26
     local posicion = Componentes.aviso(filaVel, "", "info")
-    posicion.Size = UDim2.new(0.38, -Tema.espacio, 1, 0)
+    posicion.Size = UDim2.new(0.36, -Tema.espacio, 1, 0)
     posicion.AutomaticSize = Enum.AutomaticSize.None
     posicion.TextXAlignment = Enum.TextXAlignment.Center
-    local objetivo = Componentes.etiqueta(marcha, "", "pequeno")
-    local modo = Componentes.etiqueta(marcha, "", "pequeno")
+    local filaObj = Componentes.fila(marcha, 20, true)
+    local objetivo = Componentes.etiqueta(filaObj, "", "pequeno")
+    objetivo.Size = UDim2.new(0.6, 0, 1, 0)
+    objetivo.AutomaticSize = Enum.AutomaticSize.None
+    local modo = Componentes.etiqueta(filaObj, "", "pequeno")
+    modo.Size = UDim2.new(0.4, -Tema.espacio, 1, 0)
+    modo.AutomaticSize = Enum.AutomaticSize.None
     local siguiente = Componentes.etiqueta(marcha, "", "cuerpo")
     siguiente.FontFace = Tema.fuenteNegrita
     local destino = Componentes.etiqueta(marcha, "", "secundario")
     local guia = Componentes.aviso(marcha, "", "info")
+    guia.TextSize = Tema.texto.pequeno
     local puertas = Componentes.etiqueta(marcha, "", "pequeno")
-    local filaEstado = Componentes.fila(marcha, 44)
+    local filaEstado = Componentes.fila(marcha, 28, true)
     local lop = Componentes.aviso(filaEstado, Textos.cabina.lop, "alerta")
     lop.Size = UDim2.new(0.5, -4, 1, 0)
     lop.AutomaticSize = Enum.AutomaticSize.None
+    lop.TextSize = Tema.texto.pequeno
     local lado = Componentes.aviso(filaEstado, "", "info")
     lado.Size = UDim2.new(0.5, -4, 1, 0)
     lado.AutomaticSize = Enum.AutomaticSize.None
-    local rotulo = Componentes.etiqueta(marcha, "", "secundario")
+    lado.TextSize = Tema.texto.pequeno
+    for _, chip in { posicion, lop, lado } do
+        local r = chip:FindFirstChildOfClass("UIPadding")
+        if r then
+            r.PaddingTop = UDim.new(0, 0)
+            r.PaddingBottom = UDim.new(0, 0)
+        end
+    end
 
     -- Botonera: a la derecha; se desplaza si no cabe (teléfono chico).
     local botonera = Instance.new("ScrollingFrame")
     botonera.Name = "Botonera"
-    botonera.Size = UDim2.new(0, 2 * ANCHO_BOTON + Tema.espacio + 10, 1, -2 * Tema.margen)
+    botonera.Size = UDim2.new(0, HUDConductor.anchoBotonera(2), 1, -2 * Tema.margen)
     botonera.Position = UDim2.new(1, -Tema.margen, 0, Tema.margen)
     botonera.AnchorPoint = Vector2.new(1, 0)
     botonera.BackgroundTransparency = 1
@@ -348,15 +371,9 @@ function HUDConductor.cabina(padre: Instance, sistema: Sistema?): Cabina
     })
     alarma.BackgroundColor3 = Tema.color.grave
     alarma.Visible = false
+    alarma.ZIndex = 3 -- encima de los avisos y del panel del sistema
     local alarmaTexto = Componentes.etiqueta(alarma, "", "subtitulo", true)
     local alarmaDetalle = Componentes.etiqueta(alarma, "", "pequeno", true)
-
-    local provisional = Componentes.aviso(raiz, Textos.cabina.provisional, "alerta")
-    provisional.Size = UDim2.new(0.4, 0, 0, 0)
-    provisional.Position = UDim2.new(0.5, 0, 1, -Tema.margen)
-    provisional.AnchorPoint = Vector2.new(0.5, 1)
-    provisional.TextSize = Tema.texto.pequeno
-    provisional.Visible = false
 
     -- Avisos (faltas, rechazos, llegadas) al centro; radio y ayuda abajo al centro.
     local avisos = Componentes.tarjeta(raiz, "Avisos", {
@@ -369,10 +386,13 @@ function HUDConductor.cabina(padre: Instance, sistema: Sistema?): Cabina
     local abajo = Componentes.tarjeta(raiz, "Abajo", {
         ancho = 460,
         fraccion = 0.42,
-        posicion = UDim2.new(0.5, 0, 1, -Tema.margen - 40),
+        posicion = UDim2.new(0.5, 0, 1, -Tema.margen),
         ancla = Vector2.new(0.5, 1),
         transparente = true,
     })
+    local provisional = Componentes.aviso(abajo, Textos.cabina.provisional, "alerta")
+    provisional.TextSize = Tema.texto.pequeno
+    provisional.Visible = false
     local radioLog = Componentes.tarjeta(abajo, "Radio", { fraccion = 1, transparente = true })
     local ayuda = Componentes.etiqueta(abajo, "", "pequeno", true)
     ayuda.BackgroundColor3 = Tema.color.fondo
@@ -409,6 +429,7 @@ function HUDConductor.cabina(padre: Instance, sistema: Sistema?): Cabina
         marcha = marcha,
         velocidad = velocidad,
         objetivo = objetivo,
+        filaObjetivo = filaObj,
         modo = modo,
         posicion = posicion,
         siguiente = siguiente,
@@ -418,7 +439,6 @@ function HUDConductor.cabina(padre: Instance, sistema: Sistema?): Cabina
         lop = lop,
         lado = lado,
         filaEstado = filaEstado,
-        rotulo = rotulo,
         provisional = provisional,
         alarma = alarma,
         alarmaTexto = alarmaTexto,
@@ -450,10 +470,6 @@ function HUDConductor.ponerSistema(c: Cabina, sistema: Sistema)
         c.panel.raiz:Destroy()
         c.panel = nil
     end
-    c.rotulo.Text = if sistema == "PA135"
-        then Textos.cabina.rotuloPA135
-        elseif sistema == "CBTC" then Textos.cabina.rotuloCBTC
-        else Textos.cabina.rotuloSACEM
     if sistema == "SACEM" then
         return
     end
@@ -469,6 +485,11 @@ function HUDConductor.ponerSistema(c: Cabina, sistema: Sistema)
         ancla = Vector2.new(1, 0),
         acento = if sistema == "CBTC" then Tema.color.radio else Tema.color.borde,
     })
+    Componentes.etiqueta(
+        raiz,
+        if sistema == "PA135" then Textos.cabina.rotuloPA135 else Textos.cabina.rotuloCBTC,
+        "secundario"
+    )
     local _, velocidad = Componentes.contador(raiz, "", "")
     local objetivo = Componentes.etiqueta(raiz, "", "pequeno")
     local p: Panel = { sistema = sistema, raiz = raiz, velocidad = velocidad, objetivo = objetivo }
@@ -625,9 +646,11 @@ end
 
 -- Modo vista (vista exterior o botón Vista): queda la marcha mínima, la palanca y las alarmas.
 function HUDConductor.vista(c: Cabina, activa: boolean, celular: boolean)
-    for _, x in { c.objetivo, c.modo, c.destino, c.puertas, c.rotulo } do
-        x.Visible = not activa
-    end
+    local compacta = c.marcha:GetAttribute("Compacta") == true
+    c.filaObjetivo.Visible = not activa
+    c.puertas.Visible = not activa
+    c.destino.Visible = not activa and not compacta
+    c.modo.Visible = not compacta
     c.botonera.Visible = not activa or celular
     c.abajo.Visible = not activa
     if c.panel then
@@ -638,13 +661,40 @@ function HUDConductor.vista(c: Cabina, activa: boolean, celular: boolean)
         else Textos.capacitacionUI.vistaExterior
 end
 
--- Coloca la tarjeta de marcha y la palanca según el dispositivo.
-function HUDConductor.dispositivo(c: Cabina, celular: boolean)
+-- Ajuste al tamaño de la pantalla (pt): botonera de una columna en pantallas angostas y tarjeta de
+-- marcha sin destino ni modo en pantallas bajas (el modo se ve en el VISUCAB).
+function HUDConductor.ajustar(c: Cabina, ancho: number, alto: number, celular: boolean)
+    local columnas = if ancho >= 1100 then 2 else 1
+    local anchoBotonera = HUDConductor.anchoBotonera(columnas)
+    c.botonera.Size = UDim2.new(0, anchoBotonera, 1, -2 * Tema.margen)
+    -- Tarjeta de marcha (a la derecha de la palanca en pantalla táctil).
     c.palanca.Visible = celular
-    c.marcha.Position = if celular
-        then UDim2.fromOffset(Tema.margen + ANCHO_PALANCA + Tema.espacio, Tema.margen)
-        else UDim2.fromOffset(Tema.margen, Tema.margen)
     c.ayuda.Visible = not celular
+    local x0 = Tema.margen + (if celular then ANCHO_PALANCA + Tema.espacio else 0)
+    c.marcha.Position = UDim2.fromOffset(x0, Tema.margen)
+    local anchoMarcha = math.min(260, 0.34 * ancho)
+    local compacta = alto < 520
+    c.marcha:SetAttribute("Compacta", compacta)
+    c.destino.Visible = not compacta
+    c.modo.Visible = not compacta
+    c.objetivo.Size = if compacta then UDim2.fromScale(1, 1) else UDim2.new(0.6, 0, 1, 0)
+    -- Franja libre entre la tarjeta y la botonera: alarma arriba, avisos al centro, radio abajo.
+    local izquierda = x0 + anchoMarcha + Tema.espacio
+    local derecha = ancho - Tema.margen - anchoBotonera - Tema.espacio
+    local banda = math.max(derecha - izquierda, 160)
+    local centro = izquierda + banda / 2
+    c.alarma.Position = UDim2.fromOffset(centro, Tema.margen)
+    c.alarma.Size = UDim2.fromOffset(banda, 0)
+    c.avisos.Position = UDim2.new(0, centro, 0.45, 0)
+    c.avisos.Size = UDim2.fromOffset(banda, 0)
+    c.abajo.Position = UDim2.new(0, centro, 1, -Tema.margen)
+    c.abajo.Size = UDim2.fromOffset(banda, 0)
+    if c.panel then
+        -- El panel del sistema va arriba de la franja (la alarma, si la hay, queda encima).
+        c.panel.raiz.AnchorPoint = Vector2.zero
+        c.panel.raiz.Position = UDim2.fromOffset(izquierda, Tema.margen)
+        c.panel.raiz.Size = UDim2.fromOffset(math.min(220, banda), 0)
+    end
 end
 
 -- Una línea de radio o un aviso con vida limitada; quita los más viejos.

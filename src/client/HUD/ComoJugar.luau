@@ -4,8 +4,12 @@
 
 local ReplicatedStorage = game:GetService("ReplicatedStorage")
 
-local Compartido = ReplicatedStorage:WaitForChild("Compartido")
-local Textos = require(Compartido:WaitForChild("Textos"))
+-- FindFirstChild primero: así el módulo también carga en las pruebas con Lune. Los scripts que
+-- lo requieren ya esperaron a Compartido; sus módulos llegan con él.
+local Compartido = (
+    ReplicatedStorage:FindFirstChild("Compartido") or ReplicatedStorage:WaitForChild("Compartido")
+) :: typeof(ReplicatedStorage.Compartido)
+local Textos = require(Compartido.Textos)
 
 local Componentes = require(script.Parent.Componentes)
 local Tema = require(script.Parent.Tema)

@@ -73,6 +73,16 @@ local function dispositivo(): string
     end
     return "pc"
 end
+-- Acomoda la cabina al área segura de la pantalla y al dispositivo (Fase 17).
+local function ajustarCabina()
+    local t = guiCabina.AbsoluteSize
+    local w, h = Componentes.escalar(guiCabina, t.X, t.Y)
+    HUDConductor.ajustar(ui, w, h, dispositivo() == "celular")
+end
+guiCabina:GetPropertyChangedSignal("AbsoluteSize"):Connect(ajustarCabina)
+ajustarCabina()
+Componentes.escalaAutomatica(guiDialogo)
+
 local function textoAyuda(): string
     local d = dispositivo()
     return if d == "mando"
@@ -494,7 +504,7 @@ local function entrar()
     ultimaMatriz = ""
     ui.raiz.Visible = true
     vistaExterior = false
-    HUDConductor.dispositivo(ui, dispositivo() == "celular")
+    ajustarCabina()
     HUDConductor.vista(ui, false, dispositivo() == "celular")
     ui.ayuda.Text = textoAyuda()
     local ctl = controles()
@@ -586,7 +596,7 @@ RunService.PreRender:Connect(function()
 end)
 UserInputService.LastInputTypeChanged:Connect(function()
     if enCabina then
-        HUDConductor.dispositivo(ui, dispositivo() == "celular")
+        ajustarCabina()
         ui.ayuda.Text = textoAyuda()
     end
     menuT.ayuda.Text = textoAyuda()

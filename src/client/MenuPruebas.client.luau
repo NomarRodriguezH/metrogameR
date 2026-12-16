@@ -121,6 +121,7 @@ local function construir()
         end
     end)
     gui.Parent = jugador:WaitForChild("PlayerGui")
+    Componentes.escalaAutomatica(gui)
 end
 
 if jugador:GetAttribute("PuedeProbar") then

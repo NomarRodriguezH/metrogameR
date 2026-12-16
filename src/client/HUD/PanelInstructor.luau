@@ -4,9 +4,13 @@
 
 local ReplicatedStorage = game:GetService("ReplicatedStorage")
 
-local Compartido = ReplicatedStorage:WaitForChild("Compartido")
-local DatosRed = require(Compartido:WaitForChild("DatosRed"))
-local Textos = require(Compartido:WaitForChild("Textos"))
+-- FindFirstChild primero: así el módulo también carga en las pruebas con Lune. Los scripts que
+-- lo requieren ya esperaron a Compartido; sus módulos llegan con él.
+local Compartido = (
+    ReplicatedStorage:FindFirstChild("Compartido") or ReplicatedStorage:WaitForChild("Compartido")
+) :: typeof(ReplicatedStorage.Compartido)
+local DatosRed = require(Compartido.DatosRed)
+local Textos = require(Compartido.Textos)
 
 local Componentes = require(script.Parent.Componentes)
 local Tema = require(script.Parent.Tema)
@@ -98,7 +102,7 @@ function PanelInstructor.construir(padre: Instance): Refs
     -- Mapa del tramo: barra con las estaciones y el tren del aprendiz.
     local mapa = Instance.new("Frame")
     mapa.Name = "Mapa"
-    mapa.Size = UDim2.new(1, 0, 0, 44)
+    mapa.Size = UDim2.new(1, 0, 0, 58)
     mapa.BackgroundColor3 = Tema.color.superficie
     mapa.BorderSizePixel = 0
     mapa.LayoutOrder = (raiz:GetAttribute("SiguienteOrden") or 1) :: number
@@ -107,13 +111,15 @@ function PanelInstructor.construir(padre: Instance): Refs
     local ids = PanelInstructor.estaciones()
     for i, id in ids do
         local m = Instance.new("TextLabel")
-        m.Size = UDim2.fromOffset(110, 18)
+        m.Size = UDim2.new(1 / #ids, -4, 0, 36)
         m.AnchorPoint = Vector2.new(if i == 1 then 0 elseif i == #ids then 1 else 0.5, 0)
         m.Position = UDim2.new((i - 1) / math.max(#ids - 1, 1), 0, 0, 22)
         m.BackgroundTransparency = 1
         m.TextColor3 = Tema.color.textoSecundario
         m.FontFace = Tema.fuenteMedia
-        m.TextSize = Tema.texto.pequeno
+        m.TextSize = 14
+        m.TextWrapped = true
+        m.TextYAlignment = Enum.TextYAlignment.Top
         m.TextXAlignment = if i == 1
             then Enum.TextXAlignment.Left
             elseif i == #ids then Enum.TextXAlignment.Right
@@ -130,8 +136,9 @@ function PanelInstructor.construir(padre: Instance): Refs
     marca.Position = UDim2.new(0, 0, 0, 4)
     marca.Parent = mapa
 
-    -- Título, aprendiz, estado, marcas, mapa, mensaje y enviar (~290 pt).
-    local lista = Componentes.desplazable(raiz, "Ordenes", UDim.new(1, -300))
+    -- Título, aprendiz, escenario, estado, marcas y mapa (~230 pt); órdenes, mensaje y «Enviar» se
+    -- desplazan (en el teléfono chico no cabe todo).
+    local lista = Componentes.desplazable(raiz, "Ordenes", UDim.new(1, -232))
     local botones: { [string]: TextButton } = {}
     for _, o in PanelInstructor.ordenes() do
         botones[o.accion] =
@@ -150,10 +157,10 @@ function PanelInstructor.construir(padre: Instance): Refs
     caja.FontFace = Tema.fuenteMedia
     caja.TextSize = Tema.texto.cuerpo
     caja.TextXAlignment = Enum.TextXAlignment.Left
-    caja.LayoutOrder = (raiz:GetAttribute("SiguienteOrden") or 1) :: number
-    raiz:SetAttribute("SiguienteOrden", caja.LayoutOrder + 1)
-    caja.Parent = raiz
-    local enviar = Componentes.boton(raiz, T.instructorEnviar)
+    caja.LayoutOrder = (lista:GetAttribute("SiguienteOrden") or 1) :: number
+    lista:SetAttribute("SiguienteOrden", caja.LayoutOrder + 1)
+    caja.Parent = lista
+    local enviar = Componentes.boton(lista, T.instructorEnviar)
     return {
         raiz = raiz,
         aprendiz = aprendiz,

@@ -54,6 +54,7 @@ local inicio = Inicio.construir(guiInicio)
 local creditos = Creditos.construir(guiInicio)
 local ayuda: ComoJugar.Refs? = nil
 guiInicio.Parent = playerGui
+Componentes.escalaAutomatica(guiInicio)
 
 local function actualizarEstado()
     Inicio.mostrarEstado(inicio, estadoServicio:GetAttribute("EventoActivo"))
@@ -115,6 +116,10 @@ local resumen = HUDPasajero.resumen(guiDialogo)
 local confirmar = HUDPasajero.confirmar(guiDialogo)
 guiHUD.Parent = playerGui
 guiDialogo.Parent = playerGui
+Componentes.escalaAutomatica(guiHUD, function(w, h)
+    HUDPasajero.ajustar(hud, w, h)
+end)
+Componentes.escalaAutomatica(guiDialogo)
 
 local function avisar(texto: string)
     local a = HUDPasajero.avisar(hud, texto, "info", Config.v.MaxAvisosVisibles)

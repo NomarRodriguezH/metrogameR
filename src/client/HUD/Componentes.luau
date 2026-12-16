@@ -54,7 +54,35 @@ function Componentes.pantalla(nombre: string, ordenDibujo: number): ScreenGui
     g.ScreenInsets = Enum.ScreenInsets.CoreUISafeInsets
     g.ZIndexBehavior = Enum.ZIndexBehavior.Sibling
     g.DisplayOrder = ordenDibujo
+    local escala = Instance.new("UIScale")
+    escala.Name = "Escala"
+    escala.Parent = g
     return g
+end
+
+-- Aplica la escala de Tema según el tamaño de la pantalla y devuelve el área en unidades de la
+-- interfaz (lo que ven las funciones `ajustar`).
+function Componentes.escalar(g: ScreenGui, ancho: number, alto: number): (number, number)
+    local s = Tema.escalaPantalla(ancho, alto)
+    local u = g:FindFirstChild("Escala") :: UIScale?
+    if u then
+        u.Scale = s
+    end
+    return ancho / s, alto / s
+end
+
+-- En el juego: mantiene la escala al cambiar el tamaño de la ventana y llama `alCambiar` con el
+-- área en unidades de la interfaz.
+function Componentes.escalaAutomatica(g: ScreenGui, alCambiar: ((number, number) -> ())?)
+    local function aplicar()
+        local a = g.AbsoluteSize
+        local w, h = Componentes.escalar(g, a.X, a.Y)
+        if alCambiar then
+            alCambiar(w, h)
+        end
+    end
+    g:GetPropertyChangedSignal("AbsoluteSize"):Connect(aplicar)
+    aplicar()
 end
 
 export type OpcionesTarjeta = {
@@ -200,10 +228,12 @@ function Componentes.elegir(b: TextButton, elegido: boolean, acento: Color3?)
 end
 
 -- Fila horizontal del alto de un botón; sus hijos se reparten el ancho con `Componentes.enFila`.
-function Componentes.fila(padre: Instance, alto: number?): Frame
+-- `sinBotones`: fila de solo etiquetas, que puede ser más baja que 44 pt.
+function Componentes.fila(padre: Instance, alto: number?, sinBotones: boolean?): Frame
     local f = Instance.new("Frame")
     f.Name = "Fila"
-    f.Size = UDim2.new(1, 0, 0, math.max(alto or Tema.toque, Tema.toque))
+    local h = alto or Tema.toque
+    f.Size = UDim2.new(1, 0, 0, if sinBotones then h else math.max(h, Tema.toque))
     f.BackgroundTransparency = 1
     f.LayoutOrder = orden(padre)
     local l = Instance.new("UIListLayout")

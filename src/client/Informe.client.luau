@@ -33,6 +33,7 @@ local MARCOS = { "verde", "amarillo", "naranja", "cero", "triangulo", "fu" }
 
 local gui = Componentes.pantalla("InformeCapacitacion", Tema.orden.dialogo)
 gui.Parent = jugador:WaitForChild("PlayerGui")
+Componentes.escalaAutomatica(gui)
 
 local informe: { [string]: any }? = nil
 local vista: InformeCapacitacion.Refs? = nil

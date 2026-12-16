@@ -5,9 +5,13 @@
 
 local ReplicatedStorage = game:GetService("ReplicatedStorage")
 
-local Compartido = ReplicatedStorage:WaitForChild("Compartido")
-local Config = require(Compartido:WaitForChild("Config"))
-local DatosRed = require(Compartido:WaitForChild("DatosRed"))
+-- FindFirstChild primero: así el módulo también carga en las pruebas con Lune. Los scripts que
+-- lo requieren ya esperaron a Compartido; sus módulos llegan con él.
+local Compartido = (
+    ReplicatedStorage:FindFirstChild("Compartido") or ReplicatedStorage:WaitForChild("Compartido")
+) :: typeof(ReplicatedStorage.Compartido)
+local Config = require(Compartido.Config)
+local DatosRed = require(Compartido.DatosRed)
 
 local Tema = {}
 
@@ -76,6 +80,12 @@ function Tema.acento(linea: string?): Color3
         return Color3.fromHex(l.color_hex)
     end
     return GRIS
+end
+
+-- Escala de la interfaz según el área segura (pt): 1 en celular y tableta, hasta 1.5 en pantallas
+-- grandes de PC para que el HUD no se vea diminuto a 1080p o más.
+function Tema.escalaPantalla(ancho: number, alto: number): number
+    return math.clamp(math.min(ancho / 1280, alto / 720), 1, 1.5)
 end
 
 -- Texto claro u oscuro según el fondo (contraste).
