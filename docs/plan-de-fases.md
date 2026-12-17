@@ -513,15 +513,23 @@ Más el checklist de la sección 15 con su evidencia.
 
 ---
 
-## Después de la rebanada (fuera de este plan, solo como referencia)
+## Después de la rebanada: plan de la red completa (R01–R10)
 
-20. Familias constructivas restantes por línea.
-21. ADN de las 189 estaciones restantes (pipeline de fotos y fichas).
-22. Generación de las 12 líneas por datos.
-23. Estaciones insignia a mano.
-24. Lugares emblemáticos.
-25. Economía, álbum y progresión.
-26. Monetización.
-27. Pulido y lanzamiento.
+Propuesto en la Fase 19 con su evidencia (`docs/reporte-rebanada.md` §6), pendiente de aprobación
+del dueño. Cada fase tiene su especificación en `docs/fases/fase-RNN-*.md`.
 
-Se planea con la evidencia de la Fase 19.
+| Fase | Especificación | Depende de |
+|---|---|---|
+| R01 · Grafo de vías y servicio de las 12 líneas | `fase-R01-red-de-vias.md` | rebanada |
+| R02 · Arquitectura del mundo (lugar único o por zonas) | `fase-R02-arquitectura-mundo.md` | R01 |
+| R03 · ADN de las estaciones de la red | `fase-R03-adn-red.md` | en paralelo |
+| R04 · Familias de estación faltantes | `fase-R04-familias.md` | R01, R02, R03 parcial |
+| R05 · Correspondencias grandes | `fase-R05-correspondencias.md` | R04 |
+| R06 · Ciudad de la red completa | `fase-R06-ciudad-red.md` | R02 |
+| R07 · Trenes y sistemas de control por línea | `fase-R07-trenes-control.md` | R01 |
+| R08 · Eventos por línea | `fase-R08-eventos-linea.md` | R01 |
+| R09 · Juego en la red completa | `fase-R09-juego-red.md` | R01, R05 |
+| R10 · Lanzamiento | `fase-R10-lanzamiento.md` | todas |
+
+Orden sugerido: R01 → R02 (decisión del mundo) → R04, R06, R07 y R08 en paralelo con R03 → R05 →
+R09 → R10. Las estaciones insignia hechas a mano y los lugares emblemáticos entran en R05 y R06.
