@@ -224,6 +224,21 @@ for _, esc in salida.escenas do
     end
 end
 salida.masDenso = masDenso
+-- Estaciones generadas en el juego (las lee el plano de la red, tools/evidencia/mapa_red.py).
+local generadas = {}
+for _, esc in salida.escenas do
+    for _, b in esc.bloques do
+        local id = string.match(b.bloque, "^estación (.+)$")
+        if id and not table.find(generadas, id) then
+            table.insert(generadas, id)
+        end
+    end
+end
+table.sort(generadas)
+if not fs.isDir("evidencia/generacion") then
+    fs.writeDir("evidencia/generacion")
+end
+fs.writeFile("evidencia/generacion/estaciones_generadas.json", serde.encode("json", generadas))
 salida.excedidos = excedidos
 fs.writeFile("evidencia/fase-18/presupuestos.json", serde.encode("json", salida, true))
 

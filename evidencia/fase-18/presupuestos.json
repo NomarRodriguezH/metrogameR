@@ -1335,7 +1335,7 @@
           "triangulos": 514
         }
       ],
-      "generacionSegundos": 1.0472543800001404,
+      "generacionSegundos": 0.9904344389999551,
       "nombre": "Escena03 · Pantitlán A y 9, Agrícola Oriental, Canal de San Juan (con ciudad LA y L9)",
       "total": {
         "instancias": 6226,
@@ -1564,7 +1564,7 @@
           "triangulos": 180
         }
       ],
-      "generacionSegundos": 0.08376735299998472,
+      "generacionSegundos": 0.07275081400007366,
       "nombre": "Escena13 · Jamaica L4 (con ciudad JAM)",
       "total": {
         "instancias": 1106,
@@ -1685,7 +1685,7 @@
           "triangulos": 0
         }
       ],
-      "generacionSegundos": 0.10898706099987976,
+      "generacionSegundos": 0.08991920200003278,
       "nombre": "Escena14 · Auditorio L7",
       "total": {
         "instancias": 1412,
@@ -2226,7 +2226,7 @@
           "triangulos": 12
         }
       ],
-      "generacionSegundos": 0.17927244099973905,
+      "generacionSegundos": 0.17798329499999,
       "nombre": "Escena15 · Corredor B (con ciudad LB)",
       "total": {
         "instancias": 2388,
@@ -2238,7 +2238,7 @@
     }
   ],
   "excedidos": {},
-  "fecha": "2026-12-16",
+  "fecha": "2026-12-17",
   "masDenso": {
     "bloque": "ciudad LA-06-cercana",
     "escena": "Escena03 · Pantitlán A y 9, Agrícola Oriental, Canal de San Juan (con ciudad LA y L9)",

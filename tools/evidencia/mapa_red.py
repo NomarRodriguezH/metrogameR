@@ -28,6 +28,8 @@ R_TIERRA = 6_371_008.8
 METROS_POR_STUD = 0.28  # docs/resolucion-huecos.md H-06
 F_ACTIVA = 2.0  # escala candidata activa, H-07 (se leerá de Config en la Fase 02)
 ORDEN_LINEAS = ["1", "2", "3", "4", "5", "6", "7", "8", "9", "A", "B", "12"]
+# Estaciones alrededor de las cuales hay ciudad de mallas generada (tools/ciudad/corredores.py).
+CIUDAD_GENERADA = {"LA": ["LA-01", "LA-02", "LA-03"], "L9": ["L9-01"], "JAM": ["L9-06", "L4-02"], "LB": ["LB-17", "LB-18", "LB-19"]}
 REBANADA = {"LA-01", "LA-02", "LA-03", "L9-01", "L7-08", "L4-02", "LB-17", "LB-18", "LB-19"}
 RECORTES = {
     # nombre: (x_min, y_min, x_max, y_max) en metros del plano local
@@ -261,6 +263,17 @@ def generar(salida: Path, recorte: str | None, capa: str = "red") -> None:
         else:
             o.append(polilinea(trazas[ln], color, grosor))
 
+    # Fase 19: zonas con ciudad generada (corredores de tools/ciudad, radio de la capa media).
+    if capa != "vista":
+        for corredor, ids in CIUDAD_GENERADA.items():
+            for i in ids:
+                e = next((x for x in estaciones if x["id"] == i), None)
+                if e:
+                    cx, cy = L.p(float(e["x_m"]), float(e["y_m"]))
+                    r = 1500.0 * L.s
+                    o.append(f'<circle cx="{cx:.1f}" cy="{cy:.1f}" r="{r:.1f}" fill="#E87722" fill-opacity="0.12" '
+                             'stroke="#E87722" stroke-opacity="0.5" stroke-width="2"/>')
+
     # Conectores de correspondencia entre puntos de andén de la misma estación física
     por_id = {e["id"]: e for e in estaciones}
     etiquetadas: set[str] = set()
@@ -411,7 +424,7 @@ def generar(salida: Path, recorte: str | None, capa: str = "red") -> None:
         # Leyenda de líneas con avance de construcción
         avance = estado_construccion(estaciones)
         filas = len(ORDEN_LINEAS)
-        alto_ley = filas * 46 + 190
+        alto_ley = filas * 46 + 236
         lx, ly = L.ancho - 960.0, L.alto - alto_ley - 230.0
         o.append(f'<rect x="{lx-20}" y="{ly-50}" width="910" height="{alto_ley}" fill="#fff" fill-opacity="0.93" '
                  'stroke="#222" stroke-width="2"/>')
@@ -441,6 +454,9 @@ def generar(salida: Path, recorte: str | None, capa: str = "red") -> None:
                  f'<text x="{lx+45}" y="{y}" font-size="22">Estación de la rebanada de prueba</text>')
         o.append(f'<circle cx="{lx+460}" cy="{y-8}" r="11" fill="#fff" stroke="#222" stroke-width="3"/>'
                  f'<text x="{lx+480}" y="{y}" font-size="22">Correspondencia</text>')
+        y += 46
+        o.append(f'<circle cx="{lx+15}" cy="{y-8}" r="16" fill="#E87722" fill-opacity="0.2" stroke="#E87722" stroke-width="2"/>'
+                 f'<text x="{lx+45}" y="{y}" font-size="22">Zona con ciudad generada (1.5 km)</text>')
     o.append("</g></svg>")
     salida.parent.mkdir(parents=True, exist_ok=True)
     salida.write_text("\n".join(o), encoding="utf-8")
