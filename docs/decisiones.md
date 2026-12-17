@@ -666,3 +666,12 @@ Formato: fecha · decisión · motivo · fuente.
   1, 2, 4 s (`Config.ReintentosGuardado` = 3; ProfileStore además reintenta por dentro), saca al
   jugador con «No se pudo cargar tu partida…» si no hay perfil (antes usaba el aviso de sesión
   duplicada), marca guardados fallidos como pendientes y `BindToClose` libera todas las sesiones.
+- 2026-12-17 · **Fase 19 · Config v1 congelado:** `VersionJuego` 0.19.0. Las 207 variables quedan
+  como v1 de la rebanada (tabla en `evidencia/fase-19/config-v1.md`); cualquier cambio posterior se
+  anota aquí con su medición.
+- 2026-12-17 · **Costo de la red sobre lo visible:** la ciudad se estima sobre los ~78 km de
+  superficie, elevado y trinchera de la longitud de servicio (`datos/segmentos.csv`), no sobre los
+  226 km (que incluyen maniobras y talleres); el promedio por km usa solo corredores lineales (JAM
+  es puntual). Herramienta: `tools/evidencia/costos19.py`.
+- 2026-12-17 · **Plano con avance:** `mapa_red.py` lee `evidencia/generacion/estaciones_generadas.json`
+  (lo escribe `tools/rendimiento/presupuestos.luau`) y dibuja las zonas con ciudad generada.

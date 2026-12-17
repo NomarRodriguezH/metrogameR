@@ -1,0 +1,144 @@
+{
+ "ciudad": [
+  {
+   "corredor": "LA",
+   "km": 3.66,
+   "triangulos_banda0": 109200,
+   "triangulos_banda1": 6522,
+   "piezas": 217,
+   "triangulos_por_km": 31654,
+   "piezas_por_km": 59.4
+  },
+  {
+   "corredor": "L9",
+   "km": 1.2,
+   "triangulos_banda0": 43681,
+   "triangulos_banda1": 7578,
+   "piezas": 112,
+   "triangulos_por_km": 42715,
+   "piezas_por_km": 93.3
+  },
+  {
+   "corredor": "JAM",
+   "km": 0.21,
+   "triangulos_banda0": 57501,
+   "triangulos_banda1": 2760,
+   "piezas": 84,
+   "triangulos_por_km": 285723,
+   "piezas_por_km": 398.3
+  },
+  {
+   "corredor": "LB",
+   "km": 2.39,
+   "triangulos_banda0": 95634,
+   "triangulos_banda1": 6700,
+   "piezas": 193,
+   "triangulos_por_km": 42900,
+   "piezas_por_km": 80.9
+  }
+ ],
+ "horizonte": {
+  "triangulos": 136852,
+  "bloques": 44
+ },
+ "estaciones": [
+  {
+   "estacion": "LA-01",
+   "familia": "A_subterranea_terminal",
+   "instancias": 673,
+   "partes": 254,
+   "triangulos": 3560,
+   "luces": 14
+  },
+  {
+   "estacion": "L9-01",
+   "familia": "nueve_elevada_terminal",
+   "instancias": 470,
+   "partes": 379,
+   "triangulos": 5060,
+   "luces": 38
+  },
+  {
+   "estacion": "LA-02",
+   "familia": "A_superficie",
+   "instancias": 412,
+   "partes": 372,
+   "triangulos": 7600,
+   "luces": 7
+  },
+  {
+   "estacion": "LA-03",
+   "familia": "A_superficie",
+   "instancias": 282,
+   "partes": 242,
+   "triangulos": 6040,
+   "luces": 7
+  },
+  {
+   "estacion": "L4-02",
+   "familia": "cuatro_elevada",
+   "instancias": 281,
+   "partes": 202,
+   "triangulos": 2936,
+   "luces": 38
+  },
+  {
+   "estacion": "L7-08",
+   "familia": "siete_profunda",
+   "instancias": 580,
+   "partes": 525,
+   "triangulos": 6812,
+   "luces": 24
+  },
+  {
+   "estacion": "LB-17",
+   "familia": "b_simple",
+   "instancias": 128,
+   "partes": 91,
+   "triangulos": 1092,
+   "luces": 14
+  },
+  {
+   "estacion": "LB-18",
+   "familia": "b_simple",
+   "instancias": 128,
+   "partes": 91,
+   "triangulos": 1092,
+   "luces": 14
+  },
+  {
+   "estacion": "LB-19",
+   "familia": "b_simple",
+   "instancias": 128,
+   "partes": 91,
+   "triangulos": 1092,
+   "luces": 14
+  }
+ ],
+ "via_instancias_por_km": 705,
+ "generacion_lune_segundos": {
+  "Escena03": 0.99,
+  "Escena13": 0.07,
+  "Escena14": 0.09,
+  "Escena15": 0.18
+ },
+ "km_por_tipo": {
+  "tunel": 118.3,
+  "superficie": 46.8,
+  "cubierta": 4.4,
+  "trinchera": 1.6,
+  "elevado": 29.9
+ },
+ "estimacion": {
+  "km_red": 226.0,
+  "km_visibles_estimados": 78.3,
+  "estaciones": 195,
+  "ciudad_triangulos": 3060408,
+  "ciudad_piezas": 6096,
+  "horizonte_triangulos": 136852,
+  "via_instancias": 159244,
+  "estaciones_instancias": 66777,
+  "estaciones_triangulos": 764487,
+  "generacion_estaciones_segundos": 28.8
+ }
+}

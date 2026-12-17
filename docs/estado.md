@@ -70,10 +70,20 @@ Desde el 2026-12-16, por decisión del dueño, la nube trabaja en **modo autóno
   en Studio (emulador de gama baja, MicroProfiler, memoria, servidor local con varios clientes),
   la tabla de celulares reales del dueño y su decisión sobre los objetivos.
 
+- **Fase 19 — Cierre de la rebanada:** entregada (entrega 24). Reporte final en
+  `docs/reporte-rebanada.md` (7 preguntas, decisiones §16, checklist §15, costo de la red, plan
+  R01–R10). Espera la partida completa con 2 clientes en Studio y la aprobación del dueño de la
+  rebanada y del plan de la red completa.
+
 ## Siguiente
 
-**Fase 19 — Cierre.** En pausa por pedido del dueño (2026-12-16): antes de seguir, decidir cómo
-conectar GitHub o pasar el trabajo a otra sesión (ver «Cómo continuar»).
+**El plan de fases de la rebanada (00–19) está completo.** Lo que sigue:
+
+1. Verificar en Studio y celular las Fases 00–19 (`entregas/ENTREGA-04.md` a `ENTREGA-24.md`).
+2. Que el dueño apruebe la rebanada y el plan R01–R10 de `docs/reporte-rebanada.md` §6.
+3. Escribir la especificación de R01 en `docs/fases/` (con `docs/fases/_plantilla.md`) y
+   empezar. Las especificaciones R01–R10 todavía no existen: la primera tarea de la siguiente IA
+   es escribirlas, empezando por R01.
 
 ## Cómo continuar (traspaso)
 
@@ -106,7 +116,7 @@ Guía completa para otra IA o persona: `docs/guia-para-ia.md`; mapa del código:
 
 | # | Qué | Desde |
 |---|---|---|
-| 1 | Integrar `entrega-23.bundle` (trae 04 a 22) y hacer las verificaciones en Studio de las Fases 00, 02 a 18 y 09B (la 12, 13 y 15 incluyen importar la ciudad con `ciudad-assets-20.tar.gz`; la 16, subir las hojas de `audio-21.tar.gz`) | 2026-12-16 |
+| 1 | Verificaciones en Studio de las Fases 00, 02 a 19 y 09B desde GitHub (`metrogameR`, rama `fase/19-cierre`); la 12, 13 y 15 incluyen importar la ciudad con `ciudad-assets-20.tar.gz` y la 16, subir las hojas de `audio-21.tar.gz` | 2026-12-16 |
 | 2 | Resuelto el 2026-12-17: el repositorio vive en GitHub como `NomarRodriguezH/metrogameR` (público); falta decidir qué pasa con el repositorio anterior `metrogame` | 2026-12-15 |
 | 3 | Sensación de conducción del FM-86 (tras probar un turno) | 2026-12-15 |
 | 4 | Opinión sobre la ciudad: fuente por zona (también la periferia de la Fase 15), si «se siente CDMX» y si se reconoce el tramo (renders de `evidencia/fase-11/` y `evidencia/fase-12/`) | 2026-12-16 |
@@ -114,6 +124,7 @@ Guía completa para otra IA o persona: `docs/guia-para-ia.md`; mapa del código:
 | 6 | Fase 16: elegir la voz de los anuncios (recomendada la voz del motor `102`, tras oírla en Studio) y el camino de subida del audio (recomendado: la sesión de Studio sube las 2 hojas de efectos) | 2026-12-16 |
 | 7 | Fase 17: estilo visual del HUD (capturas de `evidencia/fase-17/`) y dar el juego a alguien que no lo conozca (anotar dónde se atora) | 2026-12-16 |
 | 8 | Fase 18: aceptar o cambiar los objetivos de rendimiento tras la primera medición, y medir en un celular de gama media y uno de gama baja (guía en `ENTREGA-23.md`) | 2026-12-16 |
+| 9 | Fase 19: aprobar la rebanada y el plan de la red completa R01–R10 (`docs/reporte-rebanada.md` §6); jugar 15 minutos libres y decir si dan ganas de seguir | 2026-12-17 |
 
 ## Cola de verificación en Studio
 
@@ -146,6 +157,7 @@ Vacía.
 | 21 | 2026-12-16 | más `fase/16-audio` | Enviada: Fase 16 (más `audio-21.tar.gz`) |
 | 22 | 2026-12-16 | más `fase/17-hud` | Enviada: Fase 17 |
 | 23 | 2026-12-16 | más `fase/18-rendimiento` | Enviada: Fase 18 |
+| 24 | 2026-12-17 | más `fase/19-cierre` (en GitHub, sin paquete) | Subida: Fase 19 y documentación de traspaso |
 
 Última vuelta recibida: ninguna.
 

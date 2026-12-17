@@ -1906,10 +1906,10 @@ local definiciones: { Definicion } = {
     {
         nombre = "VersionJuego",
         grupo = "HUD",
-        valor = "0.17.0",
+        valor = "0.19.0",
         unidad = "",
         rango = nil,
-        proposito = "Versión que muestran los créditos (fase de la rebanada)",
+        proposito = "Versión que muestran los créditos (fase de la rebanada); 0.19.0 = Config v1 congelado",
         nota = "Fase 17",
         estado = "propuesto",
     },
