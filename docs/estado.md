@@ -77,6 +77,10 @@ conectar GitHub o pasar el trabajo a otra sesión (ver «Cómo continuar»).
 
 ## Cómo continuar (traspaso)
 
+- **Repositorio en GitHub (desde 2026-12-17):** https://github.com/NomarRodriguezH/metrogameR
+  (público), con todas las ramas. Una sesión nueva en la nube lo abre con el repositorio
+  seleccionado y trabaja en `fase/19-...` a partir de `fase/18-rendimiento`. Los paquetes ya no
+  hacen falta, salvo los de recursos (ciudad y audio), que no van al repositorio.
 - **Último paquete:** `entrega-23.bundle` (todas las ramas, `fase/00-herramientas` a
   `fase/18-rendimiento`). Cada rama de fase sale de la anterior; la más nueva contiene todo.
 - **Reconstruir en otra sesión en la nube:** subir el paquete y correr
@@ -100,7 +104,7 @@ conectar GitHub o pasar el trabajo a otra sesión (ver «Cómo continuar»).
 | # | Qué | Desde |
 |---|---|---|
 | 1 | Integrar `entrega-23.bundle` (trae 04 a 22) y hacer las verificaciones en Studio de las Fases 00, 02 a 18 y 09B (la 12, 13 y 15 incluyen importar la ciudad con `ciudad-assets-20.tar.gz`; la 16, subir las hojas de `audio-21.tar.gz`) | 2026-12-16 |
-| 2 | Elegir dónde guardar el repositorio sin GitHub desde la nube (GitLab con espejo o artifact privado) | 2026-12-15 |
+| 2 | Resuelto el 2026-12-17: el repositorio vive en GitHub como `NomarRodriguezH/metrogameR` (público); falta decidir qué pasa con el repositorio anterior `metrogame` | 2026-12-15 |
 | 3 | Sensación de conducción del FM-86 (tras probar un turno) | 2026-12-15 |
 | 4 | Opinión sobre la ciudad: fuente por zona (también la periferia de la Fase 15), si «se siente CDMX» y si se reconoce el tramo (renders de `evidencia/fase-11/` y `evidencia/fase-12/`) | 2026-12-16 |
 | 5 | INCADE (si se busca colaboración y cuándo) y registros nominales (requiere revisión legal) | 2026-12-15 |
