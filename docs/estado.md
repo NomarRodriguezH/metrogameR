@@ -77,6 +77,9 @@ conectar GitHub o pasar el trabajo a otra sesión (ver «Cómo continuar»).
 
 ## Cómo continuar (traspaso)
 
+Guía completa para otra IA o persona: `docs/guia-para-ia.md`; mapa del código:
+`docs/arquitectura.md`.
+
 - **Repositorio en GitHub (desde 2026-12-17):** https://github.com/NomarRodriguezH/metrogameR
   (público), con todas las ramas. Una sesión nueva en la nube lo abre con el repositorio
   seleccionado y trabaja en `fase/19-...` a partir de `fase/18-rendimiento`. Los paquetes ya no

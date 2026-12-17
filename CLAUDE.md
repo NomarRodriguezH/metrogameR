@@ -8,7 +8,9 @@ Lee, en este orden:
 
 1. Este archivo.
 2. `docs/estado.md`.
-3. La especificación de tu fase en `docs/fases/`.
+3. `docs/guia-para-ia.md` (cómo se trabaja: entorno, comprobaciones, ciclo de fase, errores ya
+   vistos) y `docs/arquitectura.md` (mapa del código).
+4. La especificación de tu fase en `docs/fases/`.
 
 Si eres el chat maestro, lee además `docs/plan-de-fases.md`, `docs/resolucion-huecos.md` y los
 issues abiertos.
@@ -68,13 +70,15 @@ Cita la fuente en `docs/decisiones.md` cuando la búsqueda decide algo.
 - Una fase entra a `main` solo con aprobación del dueño.
 - Nunca subir claves, tokens ni configuración personal.
 
-## Entregas por paquetes (modo vigente)
+## Repositorio y entregas (modo vigente desde 2026-12-17)
 
-- La nube no ve GitHub. Si eres una sesión en la nube, empieza reconstruyendo el repositorio desde
-  el último `vuelta-NN.bundle` o `entrega-NN.bundle` que subió el dueño. Sin paquete, pídelo antes
-  de trabajar.
-- Cada entrega lleva `entrega-NN.bundle` con todas las ramas y `entregas/ENTREGA-NN.md` con las
-  instrucciones y el mensaje para la sesión de Windows. Ver `docs/flujo-de-trabajo.md` §10.
+- El repositorio vive en GitHub: https://github.com/NomarRodriguezH/metrogameR (público). Cada
+  fase trabaja en su rama `fase/NN-nombre`, que sale de la rama de la fase anterior, y se sube con
+  `git push -u origin fase/NN-nombre`.
+- Cada entrega lleva `entregas/ENTREGA-NN.md` con las instrucciones para la sesión de Windows
+  (verificación en Studio) y el informe de cierre.
+- Antes, sin GitHub, se entregaban paquetes `entrega-NN.bundle` (`tools/nube/entregar.sh`); el
+  script sigue sirviendo para correr todas las comprobaciones antes de subir.
 
 ## Decisiones y estado
 
