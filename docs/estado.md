@@ -81,9 +81,9 @@ Desde el 2026-12-16, por decisión del dueño, la nube trabaja en **modo autóno
 
 1. Verificar en Studio y celular las Fases 00–19 (`entregas/ENTREGA-04.md` a `ENTREGA-24.md`).
 2. Que el dueño apruebe la rebanada y el plan R01–R10 de `docs/reporte-rebanada.md` §6.
-3. Escribir la especificación de R01 en `docs/fases/` (con `docs/fases/_plantilla.md`) y
-   empezar. Las especificaciones R01–R10 todavía no existen: la primera tarea de la siguiente IA
-   es escribirlas, empezando por R01.
+3. **R01 ya tiene especificación** (propuesta): `docs/fases/fase-R01-red-de-vias.md`. Tras la
+   aprobación, la siguiente IA la implementa en `fase/R01-red-de-vias` (sale de `main`) y escribe
+   las especificaciones R02–R10 con `docs/fases/_plantilla.md` a medida que avanza.
 
 ## Cómo continuar (traspaso)
 
